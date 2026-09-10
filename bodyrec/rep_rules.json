@@ -1,0 +1,33 @@
+{
+  "bicep_curl": {
+    "angle_key": "elbow_right",
+    "low_state_max": 40,
+    "high_state_min": 150,
+    "min_time_in_state_sec": 0.15,
+    "cooldown_sec": 0.25,
+    "count_edge": "high_to_low",
+    "min_angle": 0,
+    "max_angle": 180
+  },
+  "lateral_raise": {
+    "angle_key": "shoulder_right",
+    "low_state_max": 40,
+    "high_state_min": 70,
+    "min_time_in_state_sec": 0.15,
+    "cooldown_sec": 0.25,
+    "count_edge": "low_to_high",
+    "min_angle": 0,
+    "max_angle": 180
+  },
+  "squat": {
+    "angle_key": "knee_right",
+    "low_state_max": 130,
+    "high_state_min": 150,
+    "min_time_in_state_sec": 0.15,
+    "cooldown_sec": 0.25,
+    "count_edge": "low_to_high",
+    "min_angle": 0,
+    "max_angle": 180
+  }
+}
+

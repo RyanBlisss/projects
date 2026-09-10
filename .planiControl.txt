@@ -1,0 +1,150 @@
+iControl — Release Plan
+Phase 1 — Bug fixes  Done
+Fix	Time
+Cart load guard (false empty redirect)	done
+CheckoutSuccessPage race condition	done
+Dead AuthClient.ts	done
+Product type missing sku	done
+Remove leftover files	done
+Fix infinite scrolling	~2h
+Phase total: ~2h · 1 day
+
+Phase 2 — Backend  Done (FastAPI)
+Phase 3 — OTP (email + SMS)
+Task	Time
+Set up email provider (SMTP / SendGrid / Mailgun)	2h
+Wire email OTP into /auth/login/start	2h
+Set up SMS provider (Twilio or EU equivalent)	3h
+Wire SMS OTP into /auth/login/start	2h
+Test both flows end-to-end + error cases	3h
+Rate limiting & cooldown on OTP sends	2h
+Phase total: ~14h · 4 days
+
+Phase 4 — SuperFaktura integration
+Task	Time
+Set up SF API client (credentials, base calls)	2h
+Create invoice on Stripe webhook confirmation	3h
+Map order items → SF line items + VAT (20%)	2h
+Add superfakturaInvoiceId field to Strapi Order	30min
+Test end-to-end: pay → webhook → SF invoice → email	2h
+Phase total: ~10h · 3 days
+
+Phase 5 — Mobile
+Task	Time
+Audit every page on mobile (products, checkout, orders, account)	2h
+Fix checkout stepper on small screens	2h
+Cart sidebar mobile behaviour	1h
+Mobile menu polish	1h
+Login / register page layout on mobile	1h
+Test on iOS	1h
+Phase total: ~8h · 2 days
+
+Phase 6 — CMS & data
+Task	Time
+Switch Strapi SQLite → PostgreSQL	3h
+Lock down Strapi API permissions	2h
+CORS locked to production domain	30min
+Real product data, pricing, images	depends on content
+Phase total: ~6h · 2 days
+
+Phase 7 — Release checklist
+Task	Time
+.env.production for all three services	2h
+Rate limiting on auth endpoints	2h
+Stripe webhook signature verification	1h
+Error monitoring (Sentry or similar)	2h
+i18n audit — missing SK/EN keys	2h
+End-to-end purchase flow test	3h
+Phase total: ~12h · 3 days
+
+Summary
+Phase	Hours	Days
+Phase 1 (remaining)	~2h	1
+Phase 3 OTP	~14h	4
+Phase 4 SuperFaktura	~10h	3
+Phase 5 Mobile	~8h	2
+Phase 6 CMS	~6h	2
+Phase 7 Release	~12h	3
+Total	~52h	~15 days
+~3 weeks to ship at 3–4h/day.
+
+
+
+
+
+
+
+
+
+sk:
+
+
+tovo
+Race condition na stránke úspešnej platby	hotovo
+Mŕtvy AuthClient.ts	hotovo
+Chýbajúce sku v type Product	hotovo
+Odstránenie nepotrebných súborov	hotovo
+Oprava nekonečného scrollovania	~2h
+Celkom: ~2h · 1 deň
+
+Fáza 2 — Backend  Hotovo (FastAPI)
+Fáza 3 — OTP (email + SMS)
+Úloha	Čas
+Nastavenie email providera (SMTP / SendGrid / Mailgun)	2h
+Zapojenie email OTP do /auth/login/start	2h
+Nastavenie SMS providera (Twilio alebo EU ekvivalent)	3h
+Zapojenie SMS OTP do /auth/login/start	2h
+Testovanie oboch tokov + chybové stavy	3h
+Rate limiting a cooldown pri odosielaní OTP	2h
+Celkom: ~14h · 4 dni
+
+Fáza 4 — Integrácia SuperFaktúry
+Úloha	Čas
+Nastavenie SF API klienta (prihlasovacie údaje, základné volania)	2h
+Vytvorenie faktúry po potvrdení Stripe webhooku	3h
+Mapovanie položiek objednávky → SF položky + DPH (20%)	2h
+Pridanie poľa superfakturaInvoiceId do Strapi Order	30min
+Testovanie celého toku: platba → webhook → SF faktúra → email	2h
+Celkom: ~10h · 3 dni
+
+Fáza 5 — Mobilná verzia
+Úloha	Čas
+Audit každej stránky na mobile (produkty, pokladňa, objednávky, účet)	2h
+Oprava stepperа pokladne na malých obrazovkách	2h
+Správanie bočného panelu košíka na mobile	1h
+Doladenie mobilného menu	1h
+Rozloženie prihlásenia / registrácie na mobile	1h
+Testovanie na iOS	1h
+Celkom: ~8h · 2 dni
+
+Fáza 6 — CMS a dáta
+Úloha	Čas
+Prechod Strapi SQLite → PostgreSQL	3h
+Zamknutie API oprávnení Strapi	2h
+CORS obmedzený na produkčnú doménu	30min
+Reálne produktové dáta, ceny, obrázky	závisí od obsahu
+Celkom: ~6h · 2 dni
+
+Fáza 7 — Kontrolný zoznam pred vydaním
+Úloha	Čas
+.env.production pre všetky tri služby	2h
+Rate limiting na autentifikačných endpointoch	2h
+Overenie podpisu Stripe webhooku	1h
+Monitorovanie chýb (Sentry alebo podobné)	2h
+Audit prekladov — chýbajúce SK/EN kľúče	2h
+Testovanie celého nákupného toku	3h
+Celkom: ~12h · 3 dni
+
+Súhrn
+Fáza	Hodiny	Dni
+Fáza 1 (zostatok)	~2h	1
+Fáza 3 OTP	~14h	4
+Fáza 4 SuperFaktúra	~10h	3
+Fáza 5 Mobilná verzia	~8h	2
+Fáza 6 CMS	~6h	2
+Fáza 7 Vydanie	~12h	3
+Celkom	~52h	~15 dní
+~3 týždne do vydania pri 3–4h denne.iControl — Plán vydania
+Fáza 1 — Opravy chýb  Hotovo
+Oprava	Čas
+Ochrana pred presmerovaním pri prázdnom košíku	ho

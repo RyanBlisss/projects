@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/tomastaraba/projekty/mastering_juce/build/_deps/juce-subbuild/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

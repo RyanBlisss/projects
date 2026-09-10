@@ -1,0 +1,19 @@
+[package]
+name = "FastrBrowser"
+version = "0.1.0"
+edition = "2021"
+description = "A vim-style terminal browser for Fastr"
+
+[[bin]]
+name = "FastrBrowser"
+path = "src/main.rs"
+
+[dependencies]
+reqwest = { version = "0.13", features = ["blocking"] }
+scraper = "0.20"
+ratatui = "0.30"
+crossterm = "0.29"
+anyhow = "1"
+html5ever = "0.39"
+markup5ever_rcdom = "0.38"
+open = "5"
