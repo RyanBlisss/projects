@@ -1,0 +1,32 @@
+{
+	"geode": "5.8.2",
+	"gd": {
+		"win": "2.2081",
+		"mac": "2.2081",
+		"android": "2.2081",
+		"ios": "2.2081"
+	},
+	"id": "tomastaraba.guestmode",
+	"name": "Guest Mode",
+	"version": "1.0.0",
+	"developer": "tomastaraba",
+	"description": "Lets guests play normally, then discards everything they did the instant Guest Mode is turned off.",
+	"early-load": true,
+	"settings": {
+		"guest-mode": {
+			"type": "bool",
+			"name": "Guest Mode",
+			"description": "When ON, guests can play normally. Everything that happens while ON is discarded the instant it's turned back OFF.",
+			"default": false
+		},
+		"guest-mode-actions": {
+			"type": "button",
+			"name": "Status",
+			"description": "Check the current Guest Mode state (Normal / Guest Mode Active / Recovery Required).",
+			"buttons": {
+				"check-status": "Check Guest Mode Status",
+				"run-diagnostics": "Run Save-Format Diagnostics (safe, read-only)"
+			}
+		}
+	}
+}

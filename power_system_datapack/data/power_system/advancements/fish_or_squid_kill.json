@@ -1,0 +1,51 @@
+{
+  "criteria": {
+    "cod_kill": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": { "type": "minecraft:cod" }
+      }
+    },
+    "salmon_kill": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": { "type": "minecraft:salmon" }
+      }
+    },
+    "pufferfish_kill": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": { "type": "minecraft:pufferfish" }
+      }
+    },
+    "tropical_fish_kill": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": { "type": "minecraft:tropical_fish" }
+      }
+    },
+    "squid_kill": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": { "type": "minecraft:squid" }
+      }
+    },
+    "glow_squid_kill": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": { "type": "minecraft:glow_squid" }
+      }
+    }
+  },
+  "requirements": [
+    ["cod_kill"],
+    ["salmon_kill"],
+    ["pufferfish_kill"],
+    ["tropical_fish_kill"],
+    ["squid_kill"],
+    ["glow_squid_kill"]
+  ],
+  "rewards": {
+    "loot": ["power_system:fish_kill"]
+  }
+}

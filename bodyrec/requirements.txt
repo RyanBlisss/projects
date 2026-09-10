@@ -1,0 +1,11 @@
+# Core numeric
+numpy>=1.24
+
+# Video / CV (GUI windows needed, so not headless)
+opencv-python>=4.8,<5
+
+# Pose/Hands
+mediapipe==0.10.14   # compatible with Python 3.10
+
+# Classifier (uses MPS on Apple Silicon automatically)
+torch>=2.2,<3
