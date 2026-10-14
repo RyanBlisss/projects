@@ -42,9 +42,9 @@ fn input_number() -> i32 {
         Ok(num) => num,
         Err(_) => {
             println!("Invalid input. Please enter a valid integer.");
-            sleep(Duration::from_millis(500)); // Optional: Add a small delay before prompting again
+            sleep(Duration::from_millis(500));
             input_line.clear();
-            return input_number(); // Recursively call input() until a valid integer is entered
+            return input_number();
         }
     };
     println!("You entered: {}", number);
@@ -64,9 +64,9 @@ fn input_str() -> String {
         "/" => "/".to_string(),
         _ => {
             println!("Invalid operator. Please enter one of +, -, *, /.");
-            sleep(Duration::from_millis(500)); // Optional: Add a small delay before prompting again
+            sleep(Duration::from_millis(500));
             input_line.clear();
-            return input_str(); // Recursively call input() until a valid operator is entered
+            return input_str();
         }
     };
     input_line.clear();

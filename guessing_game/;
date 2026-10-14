@@ -1,0 +1,13 @@
+use std::fs::File;
+
+fn main() {
+    match File::open("hello.txt") {
+        Ok(file) => file,
+        Err(e) => {
+            // println!("Error opening file: {e}");
+            println!("Error opening file: {}", e);
+            panic!()
+            return;
+        }
+    };
+}

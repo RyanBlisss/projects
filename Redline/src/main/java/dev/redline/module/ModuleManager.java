@@ -1,0 +1,175 @@
+package dev.redline.module;
+
+import dev.redline.Redline;
+import dev.redline.event.Listener;
+import dev.redline.event.Priority;
+import dev.redline.event.events.KeyInputEvent;
+import dev.redline.module.client.HudModule;
+import dev.redline.module.client.MenuModule;
+import dev.redline.module.combat.Criticals;
+import dev.redline.module.combat.MultiAura;
+import dev.redline.module.combat.TPAura;
+import dev.redline.module.combat.AimBot;
+import dev.redline.module.combat.TriggerBot;
+import dev.redline.module.combat.AutoClicker;
+import dev.redline.module.combat.BowAimbot;
+import dev.redline.module.combat.MaceSmash;
+import dev.redline.module.combat.AutoMace;
+import dev.redline.module.combat.WindJump;
+import dev.redline.module.combat.CrystalAura;
+import dev.redline.module.combat.AnchorAura;
+import dev.redline.module.combat.BedAura;
+import dev.redline.module.combat.TNTAura;
+import dev.redline.module.combat.Surround;
+import dev.redline.module.combat.AutoTrap;
+import dev.redline.module.combat.HoleFill;
+import dev.redline.module.combat.AutoTotem;
+import dev.redline.module.combat.AutoArmor;
+import dev.redline.module.combat.AutoPot;
+import dev.redline.module.combat.AutoSoup;
+import dev.redline.module.combat.AntiVoid;
+import dev.redline.module.combat.ElytraFly;
+import dev.redline.module.combat.AutoDisconnect;
+import dev.redline.module.combat.KillAura;
+import dev.redline.module.combat.Reach;
+import dev.redline.module.combat.Velocity;
+import dev.redline.module.movement.Fly;
+import dev.redline.module.packet.Blink;
+import dev.redline.module.packet.FakeLag;
+import dev.redline.module.packet.PacketLogger;
+import dev.redline.module.packet.Timer;
+import dev.redline.module.world.FastBreak;
+import dev.redline.module.world.FastPlace;
+import dev.redline.module.world.Nuker;
+import dev.redline.module.world.Scaffold;
+import dev.redline.module.movement.Jesus;
+import dev.redline.module.movement.NoFall;
+import dev.redline.module.movement.Speed;
+import dev.redline.module.movement.Sprint;
+import dev.redline.module.movement.Step;
+import dev.redline.util.ChatUtil;
+
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Locale;
+import java.util.Map;
+
+public final class ModuleManager {
+	private final List<Module> modules = new ArrayList<>();
+	private final Map<String, Module> byName = new HashMap<>();
+	private final Map<Class<? extends Module>, Module> byClass = new HashMap<>();
+
+	/** The single place where modules are listed. Add new modules here. */
+	public void registerAll() {
+		// Movement
+		register(new Fly());
+		register(new Speed());
+		register(new Step());
+		register(new NoFall());
+		register(new Jesus());
+		register(new Sprint());
+
+		// Combat — fighting
+		register(new KillAura());
+		register(new MultiAura());
+		register(new TPAura());
+		register(new AimBot());
+		register(new TriggerBot());
+		register(new AutoClicker());
+		register(new BowAimbot());
+		register(new Reach());
+		register(new Velocity());
+		register(new Criticals());
+		// Combat — mace
+		register(new MaceSmash());
+		register(new AutoMace());
+		register(new WindJump());
+		// Combat — explosives and blocks
+		register(new CrystalAura());
+		register(new AnchorAura());
+		register(new BedAura());
+		register(new TNTAura());
+		register(new Surround());
+		register(new AutoTrap());
+		register(new HoleFill());
+		// Combat — survival
+		register(new AutoTotem());
+		register(new AutoArmor());
+		register(new AutoPot());
+		register(new AutoSoup());
+		register(new AntiVoid());
+		register(new ElytraFly());
+		register(new AutoDisconnect());
+
+		// Packet
+		register(new PacketLogger());
+		register(new Blink());
+		register(new FakeLag());
+		register(new Timer());
+
+		// World
+		register(new Scaffold());
+		register(new FastBreak());
+		register(new FastPlace());
+		register(new Nuker());
+
+		// Client
+		register(new HudModule());
+		register(new MenuModule());
+	}
+
+	public void init() {
+		registerAll();
+		Redline.EVENTS.subscribe(new Listener<>(KeyInputEvent.class, this::onKey, Priority.NORMAL, "ModuleManager"));
+	}
+
+	public void register(Module module) {
+		String key = module.name().toLowerCase(Locale.ROOT);
+		if (byName.containsKey(key)) {
+			throw new IllegalStateException("Duplicate module name: " + module.name());
+		}
+		modules.add(module);
+		byName.put(key, module);
+		byClass.put(module.getClass(), module);
+	}
+
+	private void onKey(KeyInputEvent event) {
+		if (!event.isPress() || event.screenOpen()) {
+			return;
+		}
+
+		boolean changed = false;
+		for (Module module : modules) {
+			if (module.bind().matches(event.key())) {
+				module.toggle();
+				changed = true;
+				if (module.category() != Category.Client && get(HudModule.class).toggleMessages()) {
+					ChatUtil.toggled(module);
+				}
+			}
+		}
+		if (changed) {
+			Redline.config().save();
+		}
+	}
+
+	/** Case-insensitive lookup, or {@code null}. */
+	public Module get(String name) {
+		return byName.get(name.toLowerCase(Locale.ROOT));
+	}
+
+	@SuppressWarnings("unchecked")
+	public <T extends Module> T get(Class<T> type) {
+		return (T) byClass.get(type);
+	}
+
+	public List<Module> all() {
+		return Collections.unmodifiableList(modules);
+	}
+
+	public List<Module> inCategory(Category category) {
+		return modules.stream().filter(m -> m.category() == category).toList();
+	}
+}

@@ -1,0 +1,5 @@
+{
+	"providers": [
+		{ "type": "ttf", "file": "redline:symbols_nerd_font_mono.ttf", "size": 9.0, "oversample": 3.0 }
+	]
+}

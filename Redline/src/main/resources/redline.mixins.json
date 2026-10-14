@@ -1,0 +1,28 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "dev.redline.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"ChatScreenMixin",
+		"ClientPacketListenerMixin",
+		"ConnectionMixin",
+		"EntityMixin",
+		"HudMixin",
+		"KeyboardHandlerMixin",
+		"LevelExtractorMixin",
+		"LivingEntityMixin",
+		"LocalPlayerMixin",
+		"MinecraftAccessor",
+		"MinecraftMixin",
+		"MultiPlayerGameModeAccessor",
+		"MultiPlayerGameModeMixin",
+		"PlayerMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
