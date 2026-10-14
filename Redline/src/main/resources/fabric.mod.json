@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "redline",
+	"version": "${version}",
+	"name": "Redline",
+	"description": "Client-side anti-cheat testing tool with precisely tunable modules. For use on your own servers only.",
+	"authors": ["CComps"],
+	"license": "All-Rights-Reserved",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["dev.redline.Redline"]
+	},
+	"mixins": ["redline.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.3",
+		"java": ">=25"
+	}
+}

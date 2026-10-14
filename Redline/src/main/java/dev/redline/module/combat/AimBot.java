@@ -1,0 +1,66 @@
+package dev.redline.module.combat;
+
+import dev.redline.event.events.TickEvent;
+import dev.redline.module.Category;
+import dev.redline.module.Module;
+import dev.redline.module.Style;
+import dev.redline.rotation.Rotation;
+import dev.redline.rotation.RotationUtil;
+import dev.redline.setting.BoolSetting;
+import dev.redline.setting.NumberSetting;
+import dev.redline.util.CombatUtil;
+import dev.redline.util.Targets;
+import net.minecraft.client.player.LocalPlayer;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.phys.Vec3;
+
+/**
+ * Aim assist: pulls your camera toward the target nearest your crosshair, through the same path
+ * as mouse input. You still click yourself.
+ */
+public final class AimBot extends Module {
+	private final NumberSetting range = number("Range", "Max distance to a target's hitbox", 4.5, 1.0, 8.0, 0.1);
+	private final NumberSetting fov = number("FOV", "Only assist toward targets within this view cone, degrees", 60, 1, 360, 1);
+	private final NumberSetting speed = number("Speed", "Max camera turn per tick per axis, degrees", 3.0, 0.5, 45.0, 0.5);
+	private final BoolSetting onlyClicking = bool("OnlyClicking", "Only assist while the attack key is held", true);
+	private final BoolSetting vertical = bool("Vertical", "Also adjust pitch (off = horizontal only)", true);
+	private final Targets targets = targets(true, true, false);
+
+	public AimBot() {
+		super("AimBot", "Assists your aim toward targets", Category.Combat, Style.Ghost);
+		on(TickEvent.Pre.class, e -> tick(mc.player));
+	}
+
+	private void tick(LocalPlayer player) {
+		if (onlyClicking.isOn() && !mc.options.keyAttack.isDown() || mc.gui.screen() != null) {
+			return;
+		}
+		LivingEntity best = null;
+		double bestAngle = Double.MAX_VALUE;
+		Vec3 eye = player.getEyePosition();
+		for (LivingEntity entity : targets.inRange(player, range.getDouble())) {
+			Vec3 center = entity.getBoundingBox().getCenter();
+			if (!player.hasLineOfSight(entity) || !CombatUtil.inFov(player, center, fov.getDouble())) {
+				continue;
+			}
+			double angle = RotationUtil.angle(new Rotation(player.getYRot(), player.getXRot()), RotationUtil.toward(eye, center));
+			if (angle < bestAngle) {
+				bestAngle = angle;
+				best = entity;
+			}
+		}
+		if (best == null) {
+			return;
+		}
+		var goal = RotationUtil.toward(eye, RotationUtil.closestPoint(best.getBoundingBox().deflate(0.1), eye));
+		if (!vertical.isOn()) {
+			goal = new Rotation(goal.yaw(), player.getXRot());
+		}
+		CombatUtil.turnToward(player, goal, speed.getFloat());
+	}
+
+	@Override
+	public String hudInfo() {
+		return fov.getInt() + "°";
+	}
+}
