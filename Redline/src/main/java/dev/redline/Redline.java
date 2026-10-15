@@ -3,6 +3,7 @@ package dev.redline;
 import dev.redline.command.CommandManager;
 import dev.redline.config.ConfigManager;
 import dev.redline.dev.DevCapture;
+import dev.redline.dev.ModuleTest;
 import dev.redline.event.EventBus;
 import dev.redline.module.ModuleManager;
 import dev.redline.packet.PacketCapture;
@@ -49,6 +50,7 @@ public final class Redline implements ClientModInitializer {
 		LOGGER.info("Redline initialized with {} modules", modules.all().size());
 
 		DevCapture.installIfRequested();
+		ModuleTest.installIfRequested();
 
 		if (Boolean.getBoolean("redline.auditMixins")) {
 			// Dev aid (set by `./gradlew runClient`): force-apply every mixin once the game loop starts,

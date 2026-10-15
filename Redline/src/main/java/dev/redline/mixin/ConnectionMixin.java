@@ -4,12 +4,14 @@ import com.llamalad7.mixinextras.injector.wrapmethod.WrapMethod;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import dev.redline.Redline;
 import dev.redline.event.events.PacketEvent;
+import dev.redline.packet.PacketSafety;
 import dev.redline.util.PacketUtil;
 import io.netty.channel.ChannelFutureListener;
 import io.netty.channel.ChannelHandlerContext;
 import net.minecraft.network.Connection;
 import net.minecraft.network.protocol.Packet;
 import net.minecraft.network.protocol.PacketFlow;
+import net.minecraft.network.protocol.game.ServerboundClientTickEndPacket;
 import org.jspecify.annotations.Nullable;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Shadow;
@@ -43,12 +45,34 @@ public abstract class ConnectionMixin {
 		}
 	}
 
-	/** The final packet handed to Netty, including queued and silent sends. */
-	@Inject(method = "sendPacket", at = @At("HEAD"))
+	@Shadow
+	private void sendPacket(Packet<?> packet, @Nullable ChannelFutureListener listener, boolean flush) {
+		throw new AssertionError("shadowed");
+	}
+
+	/**
+	 * The final packet handed to Netty, including queued and silent sends. Enforces the server's
+	 * movement rules first (see {@link PacketSafety}), then reports what actually goes out.
+	 */
+	@Inject(method = "sendPacket", at = @At("HEAD"), cancellable = true)
 	private void redline$sent(Packet<?> packet, @Nullable ChannelFutureListener listener, boolean flush, CallbackInfo ci) {
-		if (getReceiving() == PacketFlow.CLIENTBOUND) {
-			Redline.EVENTS.post(new PacketEvent.Sent(packet));
+		if (getReceiving() != PacketFlow.CLIENTBOUND) {
+			return;
 		}
+		switch (PacketSafety.check(packet)) {
+			case Drop -> {
+				ci.cancel();
+				return;
+			}
+			case SplitThenSend -> {
+				// Re-enters this method for the tick end (resets the flag, gets logged as Sent).
+				sendPacket(ServerboundClientTickEndPacket.INSTANCE, null, false);
+				PacketSafety.markPositionSent();
+			}
+			case Send -> {
+			}
+		}
+		Redline.EVENTS.post(new PacketEvent.Sent(packet));
 	}
 
 	/** Runs on the network thread, before vanilla dispatches the packet to its handler. */
