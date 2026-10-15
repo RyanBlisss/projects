@@ -9,7 +9,7 @@ import net.minecraft.network.protocol.game.ServerboundChatPacket;
 import net.minecraft.network.protocol.game.ServerboundMovePlayerPacket;
 import net.minecraft.network.protocol.game.ServerboundMoveVehiclePacket;
 
-/** Which outgoing packets lag-style modules (Blink, FakeLag) hold back. */
+/** Which outgoing packets Blink holds back. */
 public enum PacketFilter {
 	/** Only position/rotation packets. */
 	Movement,

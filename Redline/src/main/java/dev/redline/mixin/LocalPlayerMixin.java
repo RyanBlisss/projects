@@ -3,6 +3,7 @@ package dev.redline.mixin;
 import com.llamalad7.mixinextras.injector.wrapmethod.WrapMethod;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import dev.redline.Redline;
+import dev.redline.event.events.ItemSlowdownEvent;
 import dev.redline.event.events.MovementPacketEvent;
 import dev.redline.event.events.PlayerMoveEvent;
 import dev.redline.event.events.PlayerUpdateEvent;
@@ -13,6 +14,7 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 @Mixin(LocalPlayer.class)
 public abstract class LocalPlayerMixin {
@@ -34,6 +36,18 @@ public abstract class LocalPlayerMixin {
 	@Inject(method = "sendChanges", at = @At("TAIL"))
 	private void redline$afterMovementPacket(CallbackInfo ci) {
 		Redline.EVENTS.post(MovementPacketEvent.Post.INSTANCE);
+	}
+
+	@Inject(method = "itemUseSpeedMultiplier", at = @At("RETURN"), cancellable = true)
+	private void redline$itemUseSpeed(CallbackInfoReturnable<Float> cir) {
+		cir.setReturnValue(Redline.EVENTS.post(new ItemSlowdownEvent(cir.getReturnValueF(), true)).speed());
+	}
+
+	@Inject(method = "isSlowDueToUsingItem", at = @At("RETURN"), cancellable = true)
+	private void redline$itemUseStopsSprint(CallbackInfoReturnable<Boolean> cir) {
+		if (cir.getReturnValueZ()) {
+			cir.setReturnValue(Redline.EVENTS.post(new ItemSlowdownEvent(1f, true)).stopsSprint());
+		}
 	}
 
 	@WrapMethod(method = "move")

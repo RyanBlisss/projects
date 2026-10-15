@@ -33,9 +33,13 @@ import dev.redline.module.combat.AutoDisconnect;
 import dev.redline.module.combat.KillAura;
 import dev.redline.module.combat.Reach;
 import dev.redline.module.combat.Velocity;
+import dev.redline.module.movement.AntiAFK;
 import dev.redline.module.movement.Fly;
+import dev.redline.module.movement.Glide;
+import dev.redline.module.movement.NoSlow;
+import dev.redline.module.movement.Phase;
 import dev.redline.module.packet.Blink;
-import dev.redline.module.packet.FakeLag;
+import dev.redline.module.packet.PingSpoof;
 import dev.redline.module.packet.PacketLogger;
 import dev.redline.module.packet.Timer;
 import dev.redline.module.world.FastBreak;
@@ -70,6 +74,10 @@ public final class ModuleManager {
 		register(new NoFall());
 		register(new Jesus());
 		register(new Sprint());
+		register(new NoSlow());
+		register(new Glide());
+		register(new Phase());
+		register(new AntiAFK());
 
 		// Combat — fighting
 		register(new KillAura());
@@ -106,7 +114,7 @@ public final class ModuleManager {
 		// Packet
 		register(new PacketLogger());
 		register(new Blink());
-		register(new FakeLag());
+		register(new PingSpoof());
 		register(new Timer());
 
 		// World

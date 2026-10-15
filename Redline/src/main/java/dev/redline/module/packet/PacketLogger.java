@@ -38,7 +38,7 @@ import java.util.concurrent.atomic.AtomicInteger;
  * Logs packets to chat and/or a file, to study exactly what an anti-cheat receives.
  * <ul>
  *   <li>Outgoing packets are logged as they hit the wire ({@link PacketEvent.Sent}) — after every
- *   module changed them, including Blink/FakeLag releases.</li>
+ *   module changed them, including Blink/PingSpoof releases.</li>
  *   <li>Incoming packets are logged on arrival, before vanilla (or Velocity etc.) handles them.</li>
  *   <li>Packets held or dropped by other modules are marked {@code held}/{@code dropped}.</li>
  * </ul>

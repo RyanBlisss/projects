@@ -77,6 +77,19 @@ public abstract class MenuWindow {
 		return false;
 	}
 
+	/** While true, this window receives every key (the screen's shortcuts are suspended). */
+	public boolean isTyping() {
+		return false;
+	}
+
+	/**
+	 * Called once at the start of each frame, before {@link #rowCount()} and {@link #renderRow}.
+	 * Windows whose rows can change asynchronously (e.g. live packets) snapshot them here so the
+	 * count and the rows drawn always agree within a frame.
+	 */
+	protected void beginFrame() {
+	}
+
 	/** Whether ←/→ belong to this window right now (otherwise they switch workspaces). */
 	public boolean wantsHorizontalKeys() {
 		return false;
@@ -123,6 +136,7 @@ public abstract class MenuWindow {
 		if (Float.isNaN(x)) {
 			return;
 		}
+		beginFrame();
 		Font font = mc.font;
 		int wx = Math.round(x) + offsetX;
 		int wy = Math.round(y);

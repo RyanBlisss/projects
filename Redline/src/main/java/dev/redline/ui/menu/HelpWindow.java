@@ -21,7 +21,7 @@ final class HelpWindow extends MenuWindow {
 	private List<Line> lines() {
 		List<Line> lines = new ArrayList<>(List.of(
 			new Line("", "menu", true),
-			new Line("← →", "switch workspace (also 1–9)", false),
+			new Line("← →", "switch workspace (also 1–4)", false),
 			new Line("tab", "focus next window (also h / l)", false),
 			new Line("↑ ↓", "select (also k / j)", false),
 			new Line("space", "toggle module", false),
@@ -31,6 +31,13 @@ final class HelpWindow extends MenuWindow {
 			new Line("r", "reset setting to default", false),
 			new Line("q", "close settings window", false),
 			new Line("esc", "back / close menu", false),
+			new Line("", "packets (workspace 4)", true),
+			new Line("space", "pause / resume capture", false),
+			new Line("/", "filter by packet id", false),
+			new Line("d", "sent / received / both", false),
+			new Line("c", "clear", false),
+			new Line("f", "follow newest", false),
+			new Line("enter", "inspect selected packet", false),
 			new Line("", "binds", true)));
 		for (Module module : Redline.modules().all()) {
 			if (module.bind().isBound()) {
