@@ -1,6 +1,7 @@
 package dev.redline.mixin;
 
 import dev.redline.Redline;
+import dev.redline.event.events.BlockSlowdownEvent;
 import dev.redline.event.events.EdgeSafetyEvent;
 import dev.redline.event.events.InteractionRangeEvent;
 import net.minecraft.client.Minecraft;
@@ -23,6 +24,14 @@ public abstract class PlayerMixin {
 	private void redline$edgeSafety(CallbackInfoReturnable<Boolean> cir) {
 		if ((Object) this == Minecraft.getInstance().player) {
 			cir.setReturnValue(Redline.EVENTS.post(new EdgeSafetyEvent(cir.getReturnValueZ())).safe());
+		}
+	}
+
+	/** Ground speed factor (soul sand, honey). Player's override is the last in the chain. */
+	@Inject(method = "getBlockSpeedFactor", at = @At("RETURN"), cancellable = true)
+	private void redline$blockSpeed(CallbackInfoReturnable<Float> cir) {
+		if ((Object) this == Minecraft.getInstance().player) {
+			cir.setReturnValue(Redline.EVENTS.post(new BlockSlowdownEvent.Speed(cir.getReturnValueF())).factor());
 		}
 	}
 

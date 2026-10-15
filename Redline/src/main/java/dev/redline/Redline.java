@@ -5,6 +5,7 @@ import dev.redline.config.ConfigManager;
 import dev.redline.dev.DevCapture;
 import dev.redline.event.EventBus;
 import dev.redline.module.ModuleManager;
+import dev.redline.packet.PacketCapture;
 import dev.redline.rotation.RotationManager;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.loader.api.FabricLoader;
@@ -26,11 +27,15 @@ public final class Redline implements ClientModInitializer {
 	private static CommandManager commands;
 	private static ConfigManager config;
 	private static RotationManager rotations;
+	private static PacketCapture packets;
 
 	@Override
 	public void onInitializeClient() {
 		rotations = new RotationManager();
 		rotations.init();
+
+		packets = new PacketCapture();
+		packets.init();
 
 		modules = new ModuleManager();
 		modules.init();
@@ -69,5 +74,10 @@ public final class Redline implements ClientModInitializer {
 
 	public static RotationManager rotations() {
 		return rotations;
+	}
+
+	/** Recent packets, for the menu's packet viewer. */
+	public static PacketCapture packets() {
+		return packets;
 	}
 }

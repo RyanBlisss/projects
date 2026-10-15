@@ -60,7 +60,8 @@ final class SettingsWindow extends MenuWindow {
 		return rows.get(Math.clamp(selected, 0, rows.size() - 1));
 	}
 
-	boolean isTyping() {
+	@Override
+	public boolean isTyping() {
 		return mode != Mode.Browse;
 	}
 

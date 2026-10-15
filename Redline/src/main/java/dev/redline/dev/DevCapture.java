@@ -69,13 +69,18 @@ public final class DevCapture {
 			case 245 -> shot(mc, "05-workspace2");
 			case 250 -> key(mc, InputConstants.KEY_RIGHT, InputConstants.KEYCODE_RIGHT);
 			case 285 -> shot(mc, "06-workspace3");
-			case 290 -> {
+			case 290 -> key(mc, InputConstants.KEY_RIGHT, InputConstants.KEYCODE_RIGHT);
+			case 325 -> shot(mc, "07-packets");
+			case 327 -> key(mc, InputConstants.KEY_UP, InputConstants.KEYCODE_UP);
+			case 329 -> key(mc, InputConstants.KEY_RETURN, InputConstants.KEYCODE_RETURN);
+			case 360 -> shot(mc, "08-inspect");
+			case 365 -> {
 				mc.gui.setScreen(null);
 				Redline.commands().dispatch("get killaura");
 				Redline.commands().dispatch("list");
 			}
-			case 320 -> shot(mc, "07-chat");
-			case 330 -> {
+			case 395 -> shot(mc, "09-chat");
+			case 405 -> {
 				saved.forEach(Module::setEnabled);
 				Redline.LOGGER.info("DevCapture done");
 			}

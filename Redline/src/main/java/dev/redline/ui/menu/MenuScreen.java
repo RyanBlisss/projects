@@ -53,6 +53,7 @@ public final class MenuScreen extends Screen {
 	private float slide = 1f;
 	private float fade;
 	private boolean closeKeyArmed;
+	private boolean loggedFailure;
 
 	public MenuScreen(MenuModule owner) {
 		super(Component.literal("Redline"));
@@ -60,6 +61,8 @@ public final class MenuScreen extends Screen {
 		workspaces.add(new Workspace("movement · combat", new ModuleWindow(this, Category.Movement), new ModuleWindow(this, Category.Combat)));
 		workspaces.add(new Workspace("packet · world", new ModuleWindow(this, Category.Packet), new ModuleWindow(this, Category.World)));
 		workspaces.add(new Workspace("client · keys", new ModuleWindow(this, Category.Client), new HelpWindow()));
+		PacketStreamWindow stream = new PacketStreamWindow(this);
+		workspaces.add(new Workspace("packets · inspect", stream, new PacketInspectWindow(stream)));
 	}
 
 	// ---- workspace model ----------------------------------------------------
@@ -128,6 +131,16 @@ public final class MenuScreen extends Screen {
 		slide = 0f;
 	}
 
+	/** Moves focus to the inspect window next to the packet stream. */
+	void focusInspector() {
+		Workspace ws = workspace();
+		for (int i = 0; i < ws.tiles().size(); i++) {
+			if (ws.tiles().get(i) instanceof PacketInspectWindow) {
+				ws.focus = i;
+			}
+		}
+	}
+
 	void setTextInput(boolean active) {
 		minecraft.onTextInputFocusChange(this, active);
 	}
@@ -144,9 +157,9 @@ public final class MenuScreen extends Screen {
 		MenuWindow focused = ws.focused();
 		int key = event.input();
 
-		// While typing a value or capturing a bind, the settings window gets everything.
-		if (focused instanceof SettingsWindow settings && settings.isTyping()) {
-			return settings.keyPressed(event);
+		// While a window is typing (value, bind capture, filter), it gets everything.
+		if (focused.isTyping()) {
+			return focused.keyPressed(event);
 		}
 
 		if (closeKeyArmed && owner.bind().matches(InputConstants.getKey(event))) {
@@ -260,7 +273,16 @@ public final class MenuScreen extends Screen {
 			float share = window == ws.settings ? SETTINGS_SHARE : otherShare;
 			float tw = usable * share;
 			window.setTarget(cx, y, tw, h, dt);
-			window.render(g, offsetX, active && window == focused, dt, alpha);
+			try {
+				window.render(g, offsetX, active && window == focused, dt, alpha);
+			} catch (RuntimeException e) {
+				// A broken window must never take the game down; show it and keep going.
+				g.disableScissor();
+				if (!loggedFailure) {
+					Redline.LOGGER.error("Menu window '{}' failed to render", window.title(), e);
+					loggedFailure = true;
+				}
+			}
 			cx += tw + GAP_IN;
 		}
 	}
