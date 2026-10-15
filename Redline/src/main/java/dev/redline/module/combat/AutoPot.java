@@ -21,7 +21,7 @@ import net.minecraft.world.item.alchemy.PotionContents;
  * Throws a splash potion of Healing at your feet when health is low.
  * <ul>
  *   <li><b>Ghost</b>: selects the potion, turns your camera down at a human pace, throws, selects back.</li>
- *   <li><b>Blatant</b>: a rotation packet straight down, throw, switch back — all in one tick.</li>
+ *   <li><b>Blatant</b>: throws straight down without moving the camera, then switches back — all in one tick.</li>
  * </ul>
  */
 public final class AutoPot extends Module {
@@ -79,8 +79,8 @@ public final class AutoPot extends Module {
 		InventoryUtil.selectSlot(slot);
 
 		if (style() == Style.Blatant) {
-			CombatUtil.packetRotate(new Rotation(player.getYRot(), 90));
-			mc.gameMode.useItem(player, InteractionHand.MAIN_HAND);
+			// The use packet itself carries the rotation the potion is thrown along.
+			CombatUtil.withRotation(new Rotation(player.getYRot(), 90), () -> mc.gameMode.useItem(player, InteractionHand.MAIN_HAND));
 			InventoryUtil.selectSlot(previousSlot);
 			wait = cooldown.getInt();
 		} else {

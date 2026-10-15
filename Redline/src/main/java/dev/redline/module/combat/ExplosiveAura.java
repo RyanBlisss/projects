@@ -12,6 +12,7 @@ import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.phys.AABB;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.Vec3;
 
@@ -99,6 +100,10 @@ public abstract class ExplosiveAura extends Module {
 		float bestDamage = 0;
 		for (BlockPos pos : BlockPos.betweenClosed(feet.offset(-2, -1, -2), feet.offset(2, 2, 2))) {
 			if (Vec3.atCenterOf(pos).distanceTo(eye) > range.getDouble() || !isSpot(pos)) {
+				continue;
+			}
+			// A block can't be placed inside an entity (including the target or you).
+			if (mc.level.getBlockState(pos).canBeReplaced() && !mc.level.getEntities(null, new AABB(pos)).isEmpty()) {
 				continue;
 			}
 			Vec3 center = Vec3.atCenterOf(pos);

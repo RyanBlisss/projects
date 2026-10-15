@@ -86,6 +86,9 @@ public final class BowAimbot extends Module {
 	private static Float launchPitch(Vec3 from, Vec3 aim, double velocity) {
 		double dx = Math.hypot(aim.x - from.x, aim.z - from.z);
 		double dy = aim.y - from.y;
+		if (dx < 0.5) {
+			return null; // target (almost) straight above/below: no meaningful arc
+		}
 		double v = velocity * Math.pow(DRAG, dx / velocity / 2); // average speed over the flight
 		double v2 = v * v;
 		double root = v2 * v2 - GRAVITY * (GRAVITY * dx * dx + 2 * dy * v2);
@@ -93,7 +96,8 @@ public final class BowAimbot extends Module {
 			return null;
 		}
 		double angle = Math.atan((v2 - Math.sqrt(root)) / (GRAVITY * dx));
-		return (float) -Math.toDegrees(angle);
+		float pitch = (float) -Math.toDegrees(angle);
+		return Float.isFinite(pitch) ? pitch : null;
 	}
 
 	@Override

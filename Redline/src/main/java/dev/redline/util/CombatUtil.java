@@ -9,7 +9,13 @@ import net.minecraft.network.protocol.game.ServerboundPunchPacket;
 import net.minecraft.world.level.ServerExplosion;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.entity.Entity;
+import net.minecraft.world.damagesource.CombatRules;
+import net.minecraft.world.damagesource.DamageSource;
+import net.minecraft.world.effect.MobEffectInstance;
+import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.ai.attributes.Attributes;
+import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.phys.Vec3;
 
 public final class CombatUtil {
@@ -37,6 +43,26 @@ public final class CombatUtil {
 		player.turn((next.yaw() - from.yaw()) / TURN_FACTOR, (next.pitch() - from.pitch()) / TURN_FACTOR);
 	}
 
+	/**
+	 * Runs {@code action} with the player's rotation temporarily set to {@code rotation}, then restores
+	 * it in the same instant (the camera never renders it). Needed for item use: in 26.3
+	 * {@code ServerboundUseItemPacket} carries the player's current yaw/pitch, and the server throws
+	 * projectiles (potions, pearls, wind charges) along it — a separate rotation packet isn't enough.
+	 */
+	public static <T> T withRotation(Rotation rotation, java.util.function.Supplier<T> action) {
+		LocalPlayer player = Minecraft.getInstance().player;
+		float yaw = player.getYRot();
+		float pitch = player.getXRot();
+		player.setYRot(rotation.yaw());
+		player.setXRot(rotation.pitch());
+		try {
+			return action.get();
+		} finally {
+			player.setYRot(yaw);
+			player.setXRot(pitch);
+		}
+	}
+
 	/** Sends a rotation-only packet now (blatant "packet rotation" before an action). */
 	public static void packetRotate(Rotation rotation) {
 		LocalPlayer player = Minecraft.getInstance().player;
@@ -44,8 +70,11 @@ public final class CombatUtil {
 	}
 
 	/**
-	 * Vanilla explosion damage before armor/enchantments: {@code (impact² + impact) / 2 · 7 · 2·power + 1},
-	 * impact = (1 − distance/(2·power)) · exposure. Power: end crystal 6, respawn anchor / bed 5, TNT 4.
+	 * Expected explosion damage to {@code target}, following vanilla: base
+	 * {@code (impact² + impact) / 2 · 7 · 2·power + 1} (impact = (1 − distance/(2·power)) · exposure),
+	 * scaled by difficulty for players, reduced by armor/toughness ({@code CombatRules}) and Resistance.
+	 * Enchantments (Blast Protection) aren't visible client-side and are ignored.
+	 * Power: end crystal 6, respawn anchor / bed 5, TNT 4.
 	 */
 	public static float explosionDamage(Vec3 center, float power, LivingEntity target) {
 		double diameter = power * 2.0;
@@ -54,7 +83,24 @@ public final class CombatUtil {
 			return 0f;
 		}
 		double impact = (1.0 - distance) * ServerExplosion.getSeenPercent(center, target);
-		return (float) ((impact * impact + impact) / 2.0 * 7.0 * diameter + 1.0);
+		float damage = (float) ((impact * impact + impact) / 2.0 * 7.0 * diameter + 1.0);
+
+		if (target instanceof Player) {
+			damage = switch (target.level().getDifficulty()) {
+				case PEACEFUL -> 0f;
+				case EASY -> Math.min(damage / 2f + 1f, damage);
+				case NORMAL -> damage;
+				case HARD -> damage * 1.5f;
+			};
+		}
+		DamageSource source = target.level().damageSources().explosion(null, null);
+		damage = CombatRules.getDamageAfterAbsorb(target, damage, source, target.getArmorValue(),
+			(float) target.getAttributeValue(Attributes.ARMOR_TOUGHNESS));
+		MobEffectInstance resistance = target.getEffect(MobEffects.RESISTANCE);
+		if (resistance != null) {
+			damage *= Math.max(0f, 1f - (resistance.getAmplifier() + 1) * 0.2f);
+		}
+		return Math.max(0f, damage);
 	}
 
 	/** Whether the angle from the view to {@code point} is within {@code fov}/2. */

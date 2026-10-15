@@ -6,6 +6,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.CopyOnWriteArrayList;
+import java.util.function.BiConsumer;
 
 /**
  * Minimal synchronous event bus.
@@ -18,6 +19,12 @@ import java.util.concurrent.CopyOnWriteArrayList;
  */
 public final class EventBus {
 	private final Map<Class<?>, List<Listener<?>>> listeners = new ConcurrentHashMap<>();
+	private volatile BiConsumer<Listener<?>, Throwable> errorObserver;
+
+	/** Also notify {@code observer} when a listener throws (used by the dev test harness). */
+	public void observeErrors(BiConsumer<Listener<?>, Throwable> observer) {
+		this.errorObserver = observer;
+	}
 
 	public void subscribe(Listener<?> listener) {
 		List<Listener<?>> list = listeners.computeIfAbsent(listener.type(), type -> new CopyOnWriteArrayList<>());
@@ -58,6 +65,10 @@ public final class EventBus {
 			} catch (Throwable t) {
 				// One broken module must never crash the game or drop the connection.
 				Redline.LOGGER.error("Listener of {} threw on {}", listener.ownerName(), event.getClass().getSimpleName(), t);
+				BiConsumer<Listener<?>, Throwable> observer = errorObserver;
+				if (observer != null) {
+					observer.accept(listener, t);
+				}
 			}
 		}
 		return event;

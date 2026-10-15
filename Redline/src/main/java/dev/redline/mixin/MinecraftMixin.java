@@ -3,14 +3,17 @@ package dev.redline.mixin;
 import dev.redline.Redline;
 import dev.redline.event.events.TickEvent;
 import dev.redline.event.events.TickRateEvent;
+import dev.redline.resource.RedlinePackSource;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.multiplayer.ClientLevel;
 import net.minecraft.client.player.LocalPlayer;
+import net.minecraft.server.packs.repository.RepositorySource;
 import org.jspecify.annotations.Nullable;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
+import org.spongepowered.asm.mixin.injection.ModifyArg;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
@@ -21,6 +24,14 @@ public abstract class MinecraftMixin {
 
 	@Shadow
 	public @Nullable ClientLevel level;
+
+	/** Adds Redline's own assets (fonts) to the client resource packs; see {@link RedlinePackSource}. */
+	@ModifyArg(method = "<init>", at = @At(value = "INVOKE", target = "Lnet/minecraft/server/packs/repository/PackRepository;<init>([Lnet/minecraft/server/packs/repository/RepositorySource;)V"))
+	private RepositorySource[] redline$addPackSource(RepositorySource[] sources) {
+		RepositorySource[] all = java.util.Arrays.copyOf(sources, sources.length + 1);
+		all[sources.length] = new RedlinePackSource();
+		return all;
+	}
 
 	@Inject(method = "tick", at = @At("HEAD"))
 	private void redline$tickPre(CallbackInfo ci) {
@@ -34,6 +45,7 @@ public abstract class MinecraftMixin {
 		if (player != null && level != null) {
 			Redline.EVENTS.post(TickEvent.Post.INSTANCE);
 		}
+		Redline.EVENTS.post(TickEvent.Any.INSTANCE);
 	}
 
 	/** Feeds the DeltaTracker that decides how many ticks run per frame. */

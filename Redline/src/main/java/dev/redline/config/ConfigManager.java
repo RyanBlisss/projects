@@ -40,6 +40,12 @@ public final class ConfigManager {
 	private final Path file;
 	private final ModuleManager modules;
 	private boolean loading;
+	private volatile boolean readOnly;
+
+	/** While read-only, {@link #save()} does nothing (dev test harness). */
+	public void setReadOnly(boolean readOnly) {
+		this.readOnly = readOnly;
+	}
 
 	public ConfigManager(Path file, ModuleManager modules) {
 		this.file = file;
@@ -105,7 +111,7 @@ public final class ConfigManager {
 	}
 
 	public void save() {
-		if (loading) {
+		if (loading || readOnly) {
 			return;
 		}
 

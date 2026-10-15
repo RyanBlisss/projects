@@ -55,8 +55,10 @@ public final class Placer {
 		Rotation rotation = RotationUtil.toward(eye, hit.getLocation());
 
 		if (style == Style.Ghost) {
-			// Line of sight to the clicked point, like a real click.
-			HitResult seen = mc.level.clip(new ClipContext(eye, hit.getLocation(), ClipContext.Block.OUTLINE, ClipContext.Fluid.NONE, player));
+			// Line of sight to the clicked point, like a real click. Aim a hair *into* the face: a ray
+			// that ends exactly on the surface reports a miss.
+			Vec3 inside = hit.getLocation().subtract(Vec3.atLowerCornerOf(hit.getDirection().getUnitVec3i()).scale(0.05));
+			HitResult seen = mc.level.clip(new ClipContext(eye, inside, ClipContext.Block.OUTLINE, ClipContext.Fluid.NONE, player));
 			if (seen instanceof BlockHitResult block && !block.getBlockPos().equals(hit.getBlockPos())) {
 				return false;
 			}

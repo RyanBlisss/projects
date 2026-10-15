@@ -56,6 +56,12 @@ loom {
 			if (project.hasProperty("devCapture")) {
 				property "redline.devCapture", "true"
 			}
+			// `./gradlew runClient -PdevTest`: automated module tests in world "Redline Test" (see ModuleTest.java).
+			if (project.hasProperty("devTest")) {
+				property "redline.devTest", "true"
+				// `-PdevTestOnly=surround,autotrap`: run only tests whose name contains one of these.
+				property "redline.devTestOnly", project.findProperty("devTestOnly") ?: ""
+			}
 		}
 	}
 }

@@ -16,6 +16,14 @@ public final class TickEvent {
 		}
 	}
 
+	/** Every client tick, in a world or not (menus, loading). Rarely what a module wants. */
+	public static final class Any {
+		public static final Any INSTANCE = new Any();
+
+		private Any() {
+		}
+	}
+
 	/** After vanilla finished the tick. */
 	public static final class Post {
 		public static final Post INSTANCE = new Post();
