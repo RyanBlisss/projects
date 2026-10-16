@@ -14,15 +14,19 @@ import dev.redline.setting.BoolSetting;
 import dev.redline.setting.EnumSetting;
 import dev.redline.setting.NumberSetting;
 import dev.redline.util.BlockUtil;
+import dev.redline.util.CombatUtil;
 import dev.redline.util.MoveUtil;
+import dev.redline.util.Placer;
 import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.player.Input;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.BlockItem;
+import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.phys.AABB;
 import net.minecraft.world.phys.BlockHitResult;
-import net.minecraft.world.phys.HitResult;
 import net.minecraft.world.phys.Vec3;
 
 import java.util.concurrent.ThreadLocalRandom;
@@ -30,11 +34,13 @@ import java.util.concurrent.ThreadLocalRandom;
 /**
  * Places blocks under you as you walk.
  * <ul>
- *   <li><b>Ghost</b> — assisted legit bridging: auto-sneak at block edges ("eagle") and right-click for
- *   you when your own crosshair is on a face that extends the bridge. Your aim is never touched.</li>
- *   <li><b>Blatant</b> — finds the spot itself, aims (silently) at a neighbor face, places, optionally
- *   towers straight up while jump is held, and keeps you from walking off edges.</li>
+ *   <li><b>Ghost</b> — legit-looking bridging: auto-sneak at block edges ("eagle"); the head turns to the
+ *   face under your feet at a human pace ({@code AimSpeed}, on the mouse grid), and it clicks only once
+ *   that rotation is on the block, with line of sight and normal reach, after a random pause.</li>
+ *   <li><b>Blatant</b> — aims instantly (or at {@code TurnSpeed}) through anything, places, optionally
+ *   expands ahead, towers straight up while jump is held, and keeps you from walking off edges.</li>
  * </ul>
+ * Both aim silently: the server and your player model look at the face, your camera stays yours.
  * Placement reproduces a vanilla right-click: {@code ServerboundUseItemOnPacket}, swing client-side.
  */
 public final class Scaffold extends Module {
@@ -42,9 +48,11 @@ public final class Scaffold extends Module {
 
 	public enum Switch { Silent, Normal, None }
 
+	public enum Pick { First, Largest }
+
 	// Ghost
 	private final BoolSetting eagle = ghostOnly(bool("Eagle", "Sneak automatically at block edges", true));
-	private final BoolSetting autoPlace = ghostOnly(bool("AutoPlace", "Click when your crosshair is on a face that extends the bridge", true));
+	private final NumberSetting aimSpeed = ghostOnly(number("AimSpeed", "Head turn per tick per axis toward the face (server-side), degrees", 30, 5, 180, 1));
 	private final NumberSetting minDelay = ghostOnly(number("MinDelay", "Shortest wait between clicks, ticks", 1, 0, 10, 1));
 	private final NumberSetting maxDelay = ghostOnly(number("MaxDelay", "Longest wait between clicks, ticks", 3, 0, 10, 1));
 
@@ -54,6 +62,7 @@ public final class Scaffold extends Module {
 	private final EnumSetting<Rotations> rotations = blatantOnly(choice("Rotations", "Silent: server sees you aim at the face. None: place without aiming", Rotations.Silent));
 	private final NumberSetting turnSpeed = blatantOnly(number("TurnSpeed", "Max degrees per tick per axis (0 = instant)", 0, 0, 180, 1));
 	private final BoolSetting tower = blatantOnly(bool("Tower", "Go straight up while holding jump without moving", true));
+	private final BoolSetting towerMoving = blatantOnly(when(tower::isOn, bool("TowerMoving", "Also tower while walking (keeps your horizontal speed)", false)));
 	private final NumberSetting towerSpeed = blatantOnly(number("TowerSpeed", "Upward speed when towering, blocks/tick (vanilla jump 0.42)", 0.42, 0.10, 1.00, 0.01));
 	private final BoolSetting safeWalk = blatantOnly(bool("SafeWalk", "Never walk off edges", true));
 	private final BoolSetting keepSprint = blatantOnly(bool("KeepSprint", "Allow sprinting while scaffolding", false));
@@ -61,6 +70,7 @@ public final class Scaffold extends Module {
 	// Shared
 	private final EnumSetting<Switch> switchMode = choice("Switch",
 		"Silent: swap to blocks only for the placement. Normal: select the block slot. None: use the held item", Switch.Silent);
+	private final EnumSetting<Pick> pick = choice("Pick", "Which block stack to use: the held/first one, or the biggest in the hotbar", Pick.First);
 	private final BoolSetting swing = bool("Swing", "Play the swing animation (client-side only)", true);
 
 	private int cooldown;
@@ -69,7 +79,7 @@ public final class Scaffold extends Module {
 	public Scaffold() {
 		super("Scaffold", "Places blocks under you", Category.World, Style.Ghost, Style.Blatant);
 		on(PlayerUpdateEvent.class, e -> beforePhysics(mc.player));
-		on(TickEvent.Pre.class, e -> planBlatant(mc.player));
+		on(TickEvent.Pre.class, e -> plan(mc.player));
 		// Post: after this tick's movement packet carried the rotation, like a click on the next frame.
 		on(TickEvent.Post.class, e -> place(mc.player));
 		on(EdgeSafetyEvent.class, e -> {
@@ -99,9 +109,11 @@ public final class Scaffold extends Module {
 		if (!keepSprint.isOn() && pending != null) {
 			player.setSprinting(false);
 		}
-		// Tower: jump held, no horizontal input, a block to stand on just got placed.
-		if (tower.isOn() && player.input.keyPresses.jump() && !MoveUtil.hasMovementInput(player) && player.onGround()) {
-			player.setDeltaMovement(0, towerSpeed.getDouble(), 0);
+		// Tower: jump held, a block to stand on just got placed; standing still unless TowerMoving.
+		boolean moving = MoveUtil.hasMovementInput(player);
+		if (tower.isOn() && player.input.keyPresses.jump() && player.onGround() && (!moving || towerMoving.isOn())) {
+			Vec3 v = player.getDeltaMovement();
+			player.setDeltaMovement(moving ? v.x : 0, towerSpeed.getDouble(), moving ? v.z : 0);
 		}
 	}
 
@@ -111,30 +123,39 @@ public final class Scaffold extends Module {
 		return BlockUtil.isReplaceable(mc.level, under);
 	}
 
-	// ---- blatant ------------------------------------------------------------
+	// ---- aiming -------------------------------------------------------------
 
-	private void planBlatant(LocalPlayer player) {
+	/** Picks the face to click this tick and turns the server-side head toward it. */
+	private void plan(LocalPlayer player) {
 		pending = null;
-		if (style() != Style.Blatant) {
-			return;
-		}
 		BlockPos target = findTarget(player);
 		if (target == null) {
 			return;
 		}
 		pending = BlockUtil.findPlacement(mc.level, target);
-		if (pending != null && rotations.is(Rotations.Silent)) {
+		if (pending == null) {
+			return;
+		}
+		Vec3 eye = player.getEyePosition();
+		Rotation goal = RotationUtil.toward(eye, pending.hitVec());
+		if (style() == Style.Ghost) {
+			if (pending.hitVec().distanceTo(eye) > player.blockInteractionRange() || !Placer.canSee(pending.hitResult())) {
+				pending = null;
+				return;
+			}
+			CombatUtil.silentTurn(goal, aimSpeed.getFloat());
+		} else if (rotations.is(Rotations.Silent)) {
 			Rotation from = Redline.rotations().serverRotation();
-			Rotation goal = RotationUtil.toward(player.getEyePosition(), pending.hitVec());
 			Redline.rotations().request(RotationUtil.step(from, goal, turnSpeed.getFloat()), Priority.HIGH);
 		}
 	}
 
-	/** The first free spot below the feet, walking up to {@code Expand} blocks ahead. */
+	/** The first free spot below the feet, walking up to {@code Expand} blocks ahead (Blatant). */
 	private BlockPos findTarget(LocalPlayer player) {
 		BlockPos feet = BlockPos.containing(player.getX(), player.getY() - 1, player.getZ());
 		Vec3 dir = MoveUtil.inputDirection(player);
-		for (int i = 0; i <= expand.getInt(); i++) {
+		int ahead = style() == Style.Blatant ? expand.getInt() : 0;
+		for (int i = 0; i <= ahead; i++) {
 			BlockPos pos = BlockPos.containing(player.getX() + dir.x * i, feet.getY(), player.getZ() + dir.z * i);
 			if (BlockUtil.isReplaceable(mc.level, pos)) {
 				return pos;
@@ -151,29 +172,17 @@ public final class Scaffold extends Module {
 			return;
 		}
 
-		BlockHitResult hit;
-		if (style() == Style.Ghost) {
-			if (!autoPlace.isOn() || !(mc.hitResult instanceof BlockHitResult aimed) || aimed.getType() != HitResult.Type.BLOCK) {
-				return;
-			}
-			// Only clicks that extend the bridge: the new block lands below your feet level.
-			BlockPos result = aimed.getBlockPos().relative(aimed.getDirection());
-			if (result.getY() >= player.getY() || !BlockUtil.isReplaceable(mc.level, result)) {
-				return;
-			}
-			hit = aimed;
-		} else {
-			if (pending == null) {
-				return;
-			}
-			if (rotations.is(Rotations.Silent)
-				&& !RotationUtil.hits(player.getEyePosition(), Redline.rotations().serverRotation(), new AABB(pending.neighbor()), 6)) {
-				return; // still turning toward the face
-			}
-			hit = pending.hitResult();
+		if (pending == null) {
+			return;
 		}
+		// The movement packet just sent carried the rotation: click only if it's on the block.
+		boolean aims = style() == Style.Ghost || rotations.is(Rotations.Silent);
+		if (aims && !RotationUtil.hits(player.getEyePosition(), Redline.rotations().serverRotation(), new AABB(pending.neighbor()), 6)) {
+			return; // still turning toward the face
+		}
+		BlockHitResult hit = pending.hitResult();
 
-		int slot = BlockUtil.findBlockSlot(player);
+		int slot = pick.is(Pick.Largest) ? largestBlockSlot(player) : BlockUtil.findBlockSlot(player);
 		if (slot < 0 && !switchMode.is(Switch.None)) {
 			return;
 		}
@@ -199,8 +208,35 @@ public final class Scaffold extends Module {
 		return ThreadLocalRandom.current().nextInt(lo, hi + 1);
 	}
 
+	/** Hotbar slot holding the biggest stack of placeable blocks, or -1. */
+	private static int largestBlockSlot(LocalPlayer player) {
+		Inventory inventory = player.getInventory();
+		int best = -1;
+		for (int slot = 0; slot < Inventory.SELECTION_SIZE; slot++) {
+			ItemStack stack = inventory.getItem(slot);
+			if (stack.getItem() instanceof BlockItem && (best < 0 || stack.getCount() > inventory.getItem(best).getCount())) {
+				best = slot;
+			}
+		}
+		return best;
+	}
+
+	/** Blocks left to place: every placeable block stack in the hotbar. */
+	private static int blocksLeft(LocalPlayer player) {
+		Inventory inventory = player.getInventory();
+		int total = 0;
+		for (int slot = 0; slot < Inventory.SELECTION_SIZE; slot++) {
+			ItemStack stack = inventory.getItem(slot);
+			if (stack.getItem() instanceof BlockItem) {
+				total += stack.getCount();
+			}
+		}
+		return total;
+	}
+
 	@Override
 	public String hudInfo() {
-		return style() == Style.Ghost ? "Eagle" : (tower.isOn() ? "Tower" : "Bridge");
+		String mode = style() == Style.Ghost ? "Eagle" : (tower.isOn() ? "Tower" : "Bridge");
+		return mc.player == null ? mode : mode + " " + blocksLeft(mc.player);
 	}
 }

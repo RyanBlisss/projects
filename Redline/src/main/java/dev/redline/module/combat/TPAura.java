@@ -4,6 +4,7 @@ import dev.redline.event.events.TickEvent;
 import dev.redline.module.Category;
 import dev.redline.module.Module;
 import dev.redline.module.Style;
+import dev.redline.rotation.Rotation;
 import dev.redline.rotation.RotationUtil;
 import dev.redline.setting.NumberSetting;
 import dev.redline.util.CombatUtil;
@@ -50,9 +51,17 @@ public final class TPAura extends Module {
 		Vec3 end = target.position().subtract(toTarget.normalize());
 
 		List<Vec3> path = path(start, end);
-		path.forEach(p -> PacketUtil.send(new ServerboundMovePlayerPacket.Pos(p.x, p.y, p.z, false, false)));
-		CombatUtil.packetRotate(RotationUtil.toward(end.add(0, player.getEyeHeight(), 0), target.getBoundingBox().getCenter()));
+		Rotation aim = RotationUtil.toward(end.add(0, player.getEyeHeight(), 0), target.getBoundingBox().getCenter());
+		for (int i = 0; i < path.size(); i++) {
+			Vec3 p = path.get(i);
+			// Arrive at the last hop already facing the target.
+			PacketUtil.send(i < path.size() - 1
+				? new ServerboundMovePlayerPacket.Pos(p.x, p.y, p.z, false, false)
+				: new ServerboundMovePlayerPacket.PosRot(p.x, p.y, p.z, aim.yaw(), aim.pitch(), false, false));
+		}
 		CombatUtil.attack(target, true);
+		// Back home, keep looking at it.
+		CombatUtil.silentRotate(RotationUtil.toward(player.getEyePosition(), target.getBoundingBox().getCenter()));
 		for (int i = path.size() - 2; i >= 0; i--) {
 			Vec3 p = path.get(i);
 			PacketUtil.send(new ServerboundMovePlayerPacket.Pos(p.x, p.y, p.z, false, false));

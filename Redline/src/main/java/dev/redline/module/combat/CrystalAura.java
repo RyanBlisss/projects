@@ -134,7 +134,7 @@ public final class CrystalAura extends Module {
 				}
 			}
 			if (best != null) {
-				CombatUtil.packetRotate(RotationUtil.toward(eye, best.getBoundingBox().getCenter()));
+				CombatUtil.silentRotate(RotationUtil.toward(eye, best.getBoundingBox().getCenter()));
 				CombatUtil.attack(best, swing.isOn());
 				breakCooldown = breakDelay.getInt();
 			}

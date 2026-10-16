@@ -20,14 +20,16 @@ import net.minecraft.world.item.alchemy.PotionContents;
 /**
  * Throws a splash potion of Healing at your feet when health is low.
  * <ul>
- *   <li><b>Ghost</b>: selects the potion, turns your camera down at a human pace, throws, selects back.</li>
- *   <li><b>Blatant</b>: throws straight down without moving the camera, then switches back — all in one tick.</li>
+ *   <li><b>Ghost</b>: selects the potion, turns your head down at a human pace (server-side — your camera
+ *   stays), throws, selects back.</li>
+ *   <li><b>Blatant</b>: silent — the server and your player model look straight down (your camera doesn't)
+ *   and the potion slot is used and switched back within one tick, so your hotbar never visibly changes.</li>
  * </ul>
  */
 public final class AutoPot extends Module {
 	private final NumberSetting health = number("Health", "Throw at or below this health", 10, 1, 40, 0.5);
 	private final NumberSetting cooldown = number("Cooldown", "Ticks between potions", 20, 0, 100, 1);
-	private final NumberSetting turnSpeed = ghostOnly(number("TurnSpeed", "Camera turn per tick when looking down, degrees", 30, 5, 90, 1));
+	private final NumberSetting turnSpeed = ghostOnly(number("TurnSpeed", "Head turn per tick when looking down (server-side), degrees", 30, 5, 90, 1));
 
 	private int wait;
 	private int potionSlot = -1;
@@ -59,9 +61,9 @@ public final class AutoPot extends Module {
 	private void tick(LocalPlayer player) {
 		// Ghost: mid-throw — keep turning down, throw when there.
 		if (potionSlot >= 0) {
-			CombatUtil.turnToward(player, new Rotation(player.getYRot(), 90), turnSpeed.getFloat());
-			if (player.getXRot() >= 85) {
-				mc.gameMode.useItem(player, InteractionHand.MAIN_HAND);
+			Rotation aim = CombatUtil.silentTurn(new Rotation(player.getYRot(), 90), turnSpeed.getFloat());
+			if (aim.pitch() >= 85) {
+				CombatUtil.withRotation(aim, () -> mc.gameMode.useItem(player, InteractionHand.MAIN_HAND));
 				InventoryUtil.selectSlot(previousSlot);
 				potionSlot = -1;
 				wait = cooldown.getInt();
@@ -79,8 +81,10 @@ public final class AutoPot extends Module {
 		InventoryUtil.selectSlot(slot);
 
 		if (style() == Style.Blatant) {
-			// The use packet itself carries the rotation the potion is thrown along.
-			CombatUtil.withRotation(new Rotation(player.getYRot(), 90), () -> mc.gameMode.useItem(player, InteractionHand.MAIN_HAND));
+			Rotation down = new Rotation(player.getYRot(), 90);
+			CombatUtil.silentRotate(down);
+			// The use packet carries a rotation too (the potion is thrown along it): make it match.
+			CombatUtil.withRotation(down, () -> mc.gameMode.useItem(player, InteractionHand.MAIN_HAND));
 			InventoryUtil.selectSlot(previousSlot);
 			wait = cooldown.getInt();
 		} else {

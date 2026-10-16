@@ -3,10 +3,11 @@ package dev.redline.module.client;
 import dev.redline.module.Category;
 import dev.redline.module.Module;
 import dev.redline.module.Style;
+import dev.redline.ui.click.ClickGuiScreen;
 import dev.redline.ui.menu.MenuScreen;
 
 /**
- * The keyboard-driven menu (Right Shift by default). Enabled exactly while the menu is open;
+ * The click GUI (Right Shift by default). Enabled exactly while the menu is open;
  * that state is never saved, so the menu doesn't pop up on the next launch.
  */
 public final class MenuModule extends Module {
@@ -20,14 +21,14 @@ public final class MenuModule extends Module {
 
 	@Override
 	protected void onEnable() {
-		if (!(mc.gui.screen() instanceof MenuScreen)) {
-			mc.gui.setScreen(new MenuScreen(this));
+		if (!(mc.gui.screen() instanceof ClickGuiScreen)) {
+			mc.gui.setScreen(new ClickGuiScreen(this));
 		}
 	}
 
 	@Override
 	protected void onDisable() {
-		if (!closingFromScreen && mc.gui.screen() instanceof MenuScreen) {
+		if (!closingFromScreen && (mc.gui.screen() instanceof ClickGuiScreen || mc.gui.screen() instanceof MenuScreen)) {
 			mc.gui.setScreen(null);
 		}
 	}

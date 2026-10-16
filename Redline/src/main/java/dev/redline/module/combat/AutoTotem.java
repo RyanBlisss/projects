@@ -4,8 +4,10 @@ import dev.redline.event.events.TickEvent;
 import dev.redline.module.Category;
 import dev.redline.module.Module;
 import dev.redline.module.Style;
+import dev.redline.setting.BoolSetting;
 import dev.redline.setting.NumberSetting;
 import dev.redline.util.InventoryUtil;
+import net.minecraft.client.gui.screens.inventory.InventoryScreen;
 import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.world.inventory.ContainerInput;
 import net.minecraft.world.item.ItemStack;
@@ -16,8 +18,10 @@ import java.util.concurrent.ThreadLocalRandom;
 /**
  * Keeps a Totem of Undying in your offhand.
  * <ul>
- *   <li><b>Ghost</b>: does what your hands would — select the totem's hotbar slot, press F, select back,
- *   one step per tick after a short random delay. Needs a totem in the hotbar.</li>
+ *   <li><b>Ghost</b>: does what your hands would, each step after a random human delay. A totem in the
+ *   hotbar: select it, press F, select back. Only in the inventory: open the inventory, press F on the
+ *   totem, and close it again only once you're safe ({@code CloseHealth}) — while it's open, the next
+ *   pop is refilled right away, like players do mid-fight.</li>
  *   <li><b>Blatant</b>: moves a totem from anywhere in the inventory straight to the offhand with one
  *   inventory click, the tick it's needed, with the inventory closed.</li>
  * </ul>
@@ -26,12 +30,19 @@ public final class AutoTotem extends Module {
 	private final NumberSetting health = number("Health", "Only act at or below this health (0 = always keep one)", 0, 0, 40, 0.5);
 	private final NumberSetting minDelay = ghostOnly(number("MinDelay", "Shortest reaction, ticks", 2, 0, 20, 1));
 	private final NumberSetting maxDelay = ghostOnly(number("MaxDelay", "Longest reaction, ticks", 5, 0, 20, 1));
+	private final BoolSetting useInventory = ghostOnly(bool("UseInventory", "Open the inventory for totems that aren't in the hotbar", true));
+	private final NumberSetting closeHealth = ghostOnly(when(useInventory::isOn,
+		number("CloseHealth", "Close the inventory once health + absorption is at least this", 12, 0, 40, 0.5)));
 
-	/** Ghost swap sequence: -1 idle, otherwise ticks until the next step. */
-	private int wait = -1;
-	private int step;
+	/** Ghost steps, one per tick at most, each after {@link #wait}. */
+	private enum Step { Idle, Select, Swap, SelectBack, Open, Click, Close }
+
+	private Step step = Step.Idle;
+	private int wait;
 	private int previousSlot;
 	private int totemSlot;
+	/** Whether we opened the inventory (one the player opened themselves is left open). */
+	private boolean openedByUs;
 
 	public AutoTotem() {
 		super("AutoTotem", "Keeps a totem in your offhand", Category.Combat, Style.Ghost, Style.Blatant);
@@ -40,59 +51,118 @@ public final class AutoTotem extends Module {
 
 	@Override
 	protected void onEnable() {
-		wait = -1;
+		step = Step.Idle;
+		wait = 0;
 	}
 
 	private static boolean isTotem(ItemStack stack) {
 		return stack.is(Items.TOTEM_OF_UNDYING);
 	}
 
-	private void tick(LocalPlayer player) {
-		if (wait >= 0) {
-			continueGhostSwap();
-			return;
-		}
-		if (isTotem(player.getOffhandItem())) {
-			return;
-		}
-		if (health.getDouble() > 0 && player.getHealth() + player.getAbsorptionAmount() > health.getDouble()) {
-			return;
-		}
+	private boolean needsTotem(LocalPlayer player) {
+		return !isTotem(player.getOffhandItem())
+			&& (health.getDouble() <= 0 || player.getHealth() + player.getAbsorptionAmount() <= health.getDouble());
+	}
 
+	private void tick(LocalPlayer player) {
 		if (style() == Style.Blatant) {
 			int slot = InventoryUtil.findAnywhere(AutoTotem::isTotem);
-			if (slot >= 0 && InventoryUtil.canClickInventory()) {
+			if (needsTotem(player) && slot >= 0 && InventoryUtil.canClickInventory()) {
 				InventoryUtil.click(InventoryUtil.menuSlot(slot), InventoryUtil.OFFHAND_BUTTON, ContainerInput.SWAP);
 			}
 			return;
 		}
-
-		totemSlot = InventoryUtil.findHotbar(AutoTotem::isTotem);
-		if (totemSlot >= 0 && mc.gui.screen() == null) {
-			int lo = Math.min(minDelay.getInt(), maxDelay.getInt());
-			int hi = Math.max(minDelay.getInt(), maxDelay.getInt());
-			wait = ThreadLocalRandom.current().nextInt(lo, hi + 1);
-			step = 0;
-		}
-	}
-
-	private void continueGhostSwap() {
 		if (wait-- > 0) {
 			return;
 		}
-		switch (step++) {
-			case 0 -> {
-				previousSlot = mc.player.getInventory().getSelectedSlot();
+		boolean inventoryOpen = mc.gui.screen() instanceof InventoryScreen;
+		switch (step) {
+			case Idle -> start(player, inventoryOpen);
+			case Select -> {
+				previousSlot = player.getInventory().getSelectedSlot();
 				InventoryUtil.selectSlot(totemSlot);
+				step = Step.Swap;
 			}
-			case 1 -> InventoryUtil.swapOffhandLegit();
-			default -> {
+			case Swap -> {
+				InventoryUtil.swapOffhandLegit();
+				step = Step.SelectBack;
+			}
+			case SelectBack -> {
 				InventoryUtil.selectSlot(previousSlot);
-				wait = -1;
-				return;
+				step = Step.Idle;
+			}
+			case Open -> {
+				if (mc.gui.screen() == null) {
+					mc.gui.setScreen(new InventoryScreen(player));
+					openedByUs = true;
+					step = Step.Click;
+					wait = delay();
+				} else {
+					step = inventoryOpen ? Step.Click : Step.Idle; // something else opened meanwhile
+				}
+			}
+			case Click -> {
+				if (!inventoryOpen) {
+					step = Step.Idle; // closed by the player
+					return;
+				}
+				// Hover the totem, press F — the same click the inventory screen sends.
+				int slot = InventoryUtil.findAnywhere(AutoTotem::isTotem);
+				if (slot >= 0 && !isTotem(player.getOffhandItem())) {
+					InventoryUtil.click(InventoryUtil.menuSlot(slot), InventoryUtil.OFFHAND_BUTTON, ContainerInput.SWAP);
+				}
+				step = Step.Close;
+				wait = delay();
+			}
+			case Close -> {
+				if (!inventoryOpen) {
+					step = Step.Idle;
+					return;
+				}
+				if (!isTotem(player.getOffhandItem()) && InventoryUtil.findAnywhere(AutoTotem::isTotem) >= 0) {
+					step = Step.Click; // popped again while open: refill
+					wait = delay();
+					return;
+				}
+				if (player.getHealth() + player.getAbsorptionAmount() < closeHealth.getDouble()) {
+					return; // not safe yet: keep it open for the next pop
+				}
+				if (openedByUs) {
+					mc.gui.screen().onClose(); // same as Esc
+				}
+				step = Step.Idle;
 			}
 		}
-		wait = 0; // next step on the next tick
+	}
+
+	private void start(LocalPlayer player, boolean inventoryOpen) {
+		if (!needsTotem(player)) {
+			return;
+		}
+		int hotbar = InventoryUtil.findHotbar(AutoTotem::isTotem);
+		if (hotbar >= 0 && mc.gui.screen() == null) {
+			totemSlot = hotbar;
+			step = Step.Select;
+			wait = delay();
+			return;
+		}
+		if (!useInventory.isOn() || InventoryUtil.findAnywhere(AutoTotem::isTotem) < 0 || mc.gameMode.isServerControlledInventory()) {
+			return;
+		}
+		if (inventoryOpen) {
+			openedByUs = false;
+			step = Step.Click;
+			wait = delay();
+		} else if (mc.gui.screen() == null) {
+			step = Step.Open;
+			wait = delay();
+		}
+	}
+
+	private int delay() {
+		int lo = Math.min(minDelay.getInt(), maxDelay.getInt());
+		int hi = Math.max(minDelay.getInt(), maxDelay.getInt());
+		return ThreadLocalRandom.current().nextInt(lo, hi + 1);
 	}
 
 	@Override

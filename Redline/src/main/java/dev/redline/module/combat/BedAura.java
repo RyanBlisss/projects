@@ -8,7 +8,11 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.world.level.block.BedBlock;
 import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.block.state.properties.BedPart;
 import net.minecraft.world.phys.BlockHitResult;
+import net.minecraft.world.phys.Vec3;
+
+import java.util.Set;
 
 /** Bed bombing (beds explode in the Nether and the End): place a bed next to the target and use it. */
 public final class BedAura extends ExplosiveAura {
@@ -34,6 +38,27 @@ public final class BedAura extends ExplosiveAura {
 			Placer.useOn(hit, player.getInventory().getSelectedSlot(), Style.Ghost, swing.isOn());
 		}
 		return true;
+	}
+
+	/** Using either half of a bed explodes it at the head. */
+	private static BlockPos head(BlockPos pos) {
+		BlockState state = mc.level.getBlockState(pos);
+		return isBed(state) && state.getValue(BedBlock.PART) == BedPart.FOOT ? pos.relative(state.getValue(BedBlock.FACING)) : pos;
+	}
+
+	@Override
+	protected Vec3 explosionCenter(BlockPos pos) {
+		return Vec3.atCenterOf(head(pos));
+	}
+
+	@Override
+	protected Set<BlockPos> removedOnExplode(BlockPos pos) {
+		BlockState state = mc.level.getBlockState(pos);
+		if (!isBed(state)) {
+			return Set.of(pos);
+		}
+		BlockPos head = head(pos);
+		return Set.of(head, head.relative(state.getValue(BedBlock.FACING).getOpposite()));
 	}
 
 	@Override

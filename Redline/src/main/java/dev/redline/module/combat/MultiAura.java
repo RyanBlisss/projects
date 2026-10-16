@@ -5,6 +5,7 @@ import dev.redline.event.events.TickEvent;
 import dev.redline.module.Category;
 import dev.redline.module.Module;
 import dev.redline.module.Style;
+import dev.redline.rotation.Rotation;
 import dev.redline.rotation.RotationUtil;
 import dev.redline.setting.NumberSetting;
 import dev.redline.ui.Theme;
@@ -14,7 +15,6 @@ import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.gizmos.GizmoStyle;
 import net.minecraft.gizmos.Gizmos;
 import net.minecraft.world.entity.LivingEntity;
-import net.minecraft.world.phys.EntityHitResult;
 import net.minecraft.world.phys.Vec3;
 
 import java.util.List;
@@ -66,7 +66,7 @@ public final class MultiAura extends Module {
 			if (ready) {
 				Vec3 eye = player.getEyePosition();
 				for (LivingEntity target : inRange.subList(0, Math.min(maxTargets.getInt(), inRange.size()))) {
-					CombatUtil.packetRotate(RotationUtil.toward(eye, target.getBoundingBox().getCenter()));
+					CombatUtil.silentRotate(RotationUtil.toward(eye, target.getBoundingBox().getCenter()));
 					CombatUtil.attack(target, true);
 				}
 			}
@@ -80,8 +80,8 @@ public final class MultiAura extends Module {
 			current = inRange.get(index);
 		}
 		Vec3 eye = player.getEyePosition();
-		CombatUtil.turnToward(player, RotationUtil.toward(eye, RotationUtil.closestPoint(current.getBoundingBox().deflate(0.1), eye)), aimSpeed.getFloat());
-		if (ready && mc.hitResult instanceof EntityHitResult hit && hit.getEntity() == current) {
+		Rotation aim = CombatUtil.silentTurn(RotationUtil.toward(eye, RotationUtil.closestPoint(current.getBoundingBox().deflate(0.1), eye)), aimSpeed.getFloat());
+		if (ready && RotationUtil.hits(eye, aim, current.getBoundingBox(), player.entityInteractionRange())) {
 			CombatUtil.attack(current, true);
 		}
 	}

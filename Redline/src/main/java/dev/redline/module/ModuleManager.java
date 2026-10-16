@@ -6,6 +6,8 @@ import dev.redline.event.Priority;
 import dev.redline.event.events.KeyInputEvent;
 import dev.redline.module.client.HudModule;
 import dev.redline.module.client.MenuModule;
+import dev.redline.module.client.Rotations;
+import dev.redline.ui.Notifications;
 import dev.redline.module.combat.Criticals;
 import dev.redline.module.combat.MultiAura;
 import dev.redline.module.combat.TPAura;
@@ -39,6 +41,7 @@ import dev.redline.module.movement.Glide;
 import dev.redline.module.movement.NoSlow;
 import dev.redline.module.movement.Phase;
 import dev.redline.module.packet.Blink;
+import dev.redline.module.packet.ClientBrand;
 import dev.redline.module.packet.PingSpoof;
 import dev.redline.module.packet.PacketLogger;
 import dev.redline.module.packet.Timer;
@@ -116,6 +119,7 @@ public final class ModuleManager {
 		register(new Blink());
 		register(new PingSpoof());
 		register(new Timer());
+		register(new ClientBrand());
 
 		// World
 		register(new Scaffold());
@@ -126,6 +130,7 @@ public final class ModuleManager {
 		// Client
 		register(new HudModule());
 		register(new MenuModule());
+		register(new Rotations());
 	}
 
 	public void init() {
@@ -153,8 +158,14 @@ public final class ModuleManager {
 			if (module.bind().matches(event.key())) {
 				module.toggle();
 				changed = true;
-				if (module.category() != Category.Client && get(HudModule.class).toggleMessages()) {
-					ChatUtil.toggled(module);
+				if (module.category() != Category.Client) {
+					HudModule hud = get(HudModule.class);
+					if (hud.notifications()) {
+						Notifications.toggled(module);
+					}
+					if (hud.toggleMessages()) {
+						ChatUtil.toggled(module);
+					}
 				}
 			}
 		}

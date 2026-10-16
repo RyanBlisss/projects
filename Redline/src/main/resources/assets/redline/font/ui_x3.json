@@ -1,7 +1,7 @@
 {
 	"providers": [
-		{ "type": "ttf", "file": "redline:geist_medium.ttf", "size": 9.0, "oversample": 3.0 },
-		{ "type": "reference", "id": "redline:icons_x3" },
-		{ "type": "reference", "id": "minecraft:include/unifont" }
+		{"type": "ttf", "file": "redline:inter_regular.ttf", "size": 9.0, "oversample": 3.0},
+		{"type": "reference", "id": "redline:icons_x3"},
+		{"type": "reference", "id": "minecraft:include/unifont"}
 	]
 }
