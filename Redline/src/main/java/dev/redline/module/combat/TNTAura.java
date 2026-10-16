@@ -1,17 +1,28 @@
 package dev.redline.module.combat;
 
 import dev.redline.module.Style;
+import dev.redline.setting.NumberSetting;
 import dev.redline.util.InventoryUtil;
 import dev.redline.util.Placer;
 import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.core.BlockPos;
+import net.minecraft.world.entity.item.PrimedTnt;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.phys.AABB;
 import net.minecraft.world.phys.BlockHitResult;
+import net.minecraft.world.phys.Vec3;
 
-/** Places TNT next to the target and lights it with flint and steel. */
+/**
+ * Places TNT next to the target and lights it with flint and steel.
+ * Lit TNT burns for 4 seconds (80 ticks) before it explodes, so the target may have moved by then; the
+ * damage estimate is for where it stands when the TNT is lit. Blatant waits while {@code MaxLit} lit
+ * TNT are already around you, instead of placing more every {@code Delay} ticks.
+ */
 public final class TNTAura extends ExplosiveAura {
+	private final NumberSetting maxLit = blatantOnly(number("MaxLit", "Lit TNT allowed at once before placing more", 1, 1, 16, 1));
+
 	public TNTAura() {
 		super("TNTAura", "Places and ignites TNT near targets");
 	}
@@ -19,6 +30,18 @@ public final class TNTAura extends ExplosiveAura {
 	@Override
 	protected float power() {
 		return 4f;
+	}
+
+	@Override
+	protected boolean waiting(LocalPlayer player) {
+		AABB area = player.getBoundingBox().inflate(range.getDouble() + 6);
+		return mc.level.getEntitiesOfClass(PrimedTnt.class, area).size() >= maxLit.getInt();
+	}
+
+	/** Primed TNT (0.98 tall) sits on the block's floor and explodes 1/16 of its height up. */
+	@Override
+	protected Vec3 explosionCenter(BlockPos pos) {
+		return new Vec3(pos.getX() + 0.5, pos.getY() + 0.0625 * 0.98, pos.getZ() + 0.5);
 	}
 
 	private static int flintSlot() {

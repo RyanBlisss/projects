@@ -17,6 +17,7 @@ import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.Vec3;
 
 import java.util.List;
+import java.util.Set;
 import java.util.concurrent.ThreadLocalRandom;
 
 /**
@@ -58,6 +59,21 @@ public abstract class ExplosiveAura extends Module {
 	/** Blatant: whether {@code pos} can host the explosive right now. */
 	protected abstract boolean isSpot(BlockPos pos);
 
+	/** Blatant: hold off placing more (e.g. TNT still on its fuse). */
+	protected boolean waiting(LocalPlayer player) {
+		return false;
+	}
+
+	/** Where the explosion happens for the explosive at (or placed at) {@code pos}. */
+	protected Vec3 explosionCenter(BlockPos pos) {
+		return Vec3.atCenterOf(pos);
+	}
+
+	/** Blocks that are gone by the time it explodes; they don't shield anyone from the blast. */
+	protected Set<BlockPos> removedOnExplode(BlockPos pos) {
+		return Set.of(pos);
+	}
+
 	private void tick(LocalPlayer player) {
 		if (mc.gui.screen() != null) {
 			return;
@@ -79,7 +95,7 @@ public abstract class ExplosiveAura extends Module {
 			return;
 		}
 
-		if (cooldown-- > 0) {
+		if (cooldown-- > 0 || waiting(player)) {
 			return;
 		}
 		List<LivingEntity> enemies = targets.inRange(player, range.getDouble() + 6);
@@ -92,12 +108,16 @@ public abstract class ExplosiveAura extends Module {
 		}
 	}
 
-	/** Free (or already-ours) block around the target with the most damage that stays safe for us. */
+	/**
+	 * Block around the target with the most damage that stays safe for us. An explosive that's already
+	 * placed wins over a free spot, so one gets finished before the next is placed.
+	 */
 	private BlockPos bestSpot(LocalPlayer player, LivingEntity target) {
 		Vec3 eye = player.getEyePosition();
 		BlockPos feet = target.blockPosition();
 		BlockPos best = null;
 		float bestDamage = 0;
+		boolean bestPlaced = false;
 		for (BlockPos pos : BlockPos.betweenClosed(feet.offset(-2, -1, -2), feet.offset(2, 2, 2))) {
 			if (Vec3.atCenterOf(pos).distanceTo(eye) > range.getDouble() || !isSpot(pos)) {
 				continue;
@@ -106,12 +126,18 @@ public abstract class ExplosiveAura extends Module {
 			if (mc.level.getBlockState(pos).canBeReplaced() && !mc.level.getEntities(null, new AABB(pos)).isEmpty()) {
 				continue;
 			}
-			Vec3 center = Vec3.atCenterOf(pos);
-			float damage = CombatUtil.explosionDamage(center, power(), target);
-			float self = CombatUtil.explosionDamage(center, power(), player);
-			if (damage >= minDamage.getDouble() && damage > bestDamage
+			boolean placed = !mc.level.getBlockState(pos).canBeReplaced();
+			if (bestPlaced && !placed) {
+				continue;
+			}
+			Vec3 center = explosionCenter(pos);
+			Set<BlockPos> removed = removedOnExplode(pos.immutable());
+			float damage = CombatUtil.explosionDamage(center, power(), target, removed);
+			float self = CombatUtil.explosionDamage(center, power(), player, removed);
+			if (damage >= minDamage.getDouble() && (damage > bestDamage || placed && !bestPlaced)
 				&& self <= maxSelfDamage.getDouble() && self < player.getHealth() + player.getAbsorptionAmount()) {
 				bestDamage = damage;
+				bestPlaced = placed;
 				best = pos.immutable();
 			}
 		}

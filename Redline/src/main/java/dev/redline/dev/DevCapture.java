@@ -7,6 +7,9 @@ import dev.redline.event.Priority;
 import dev.redline.event.events.TickEvent;
 import dev.redline.module.Module;
 import dev.redline.module.client.MenuModule;
+import dev.redline.ui.Notifications;
+import dev.redline.ui.click.ClickGuiScreen;
+import dev.redline.ui.menu.MenuScreen;
 import dev.redline.module.combat.KillAura;
 import dev.redline.module.combat.Reach;
 import dev.redline.module.combat.Velocity;
@@ -23,7 +26,7 @@ import java.util.Map;
 
 /**
  * Dev-only visual check: {@code ./gradlew runClient -PdevCapture} sets {@code redline.devCapture}.
- * Once in a world it walks through the HUD, menu, a settings window, workspaces and chat output,
+ * Once in a world it walks through the HUD, the click GUI with settings open, the packet viewer and chat,
  * saving screenshots to {@code run/screenshots/redline-*.png}, then restores module states.
  * Does nothing in normal play.
  */
@@ -55,25 +58,22 @@ public final class DevCapture {
 				saved.put(module, module.isEnabled());
 				module.setEnabled(true);
 			});
+			case 70 -> {
+				Notifications.toggled(Redline.modules().get(KillAura.class));
+				Notifications.toggled(Redline.modules().get(Speed.class));
+			}
 			case 80 -> shot(mc, "01-hud");
 			case 90 -> Redline.modules().get(MenuModule.class).setEnabled(true);
-			case 125 -> shot(mc, "02-menu");
-			case 130 -> key(mc, InputConstants.KEY_DOWN, InputConstants.KEYCODE_DOWN);
-			case 132 -> key(mc, InputConstants.KEY_RETURN, InputConstants.KEYCODE_RETURN);
+			case 125 -> shot(mc, "02-clickgui");
+			case 130 -> {
+				if (mc.gui.screen() instanceof ClickGuiScreen gui) {
+					gui.expand(Redline.modules().get(KillAura.class));
+					gui.expand(Redline.modules().get(Speed.class));
+				}
+			}
 			case 165 -> shot(mc, "03-settings");
-			case 170 -> key(mc, InputConstants.KEY_TAB, InputConstants.KEYCODE_TAB); // settings → combat window
-			case 174 -> key(mc, InputConstants.KEY_RETURN, InputConstants.KEYCODE_RETURN);
-			case 205 -> shot(mc, "04-killaura-settings");
-			case 210 -> key(mc, InputConstants.KEY_ESCAPE, 27);
-			case 212 -> key(mc, InputConstants.KEY_RIGHT, InputConstants.KEYCODE_RIGHT);
-			case 245 -> shot(mc, "05-workspace2");
-			case 250 -> key(mc, InputConstants.KEY_RIGHT, InputConstants.KEYCODE_RIGHT);
-			case 285 -> shot(mc, "06-workspace3");
-			case 290 -> key(mc, InputConstants.KEY_RIGHT, InputConstants.KEYCODE_RIGHT);
-			case 325 -> shot(mc, "07-packets");
-			case 327 -> key(mc, InputConstants.KEY_UP, InputConstants.KEYCODE_UP);
-			case 329 -> key(mc, InputConstants.KEY_RETURN, InputConstants.KEYCODE_RETURN);
-			case 360 -> shot(mc, "08-inspect");
+			case 170 -> mc.gui.setScreen(new MenuScreen(Redline.modules().get(MenuModule.class)).showPackets());
+			case 205 -> shot(mc, "04-packets");
 			case 365 -> {
 				mc.gui.setScreen(null);
 				Redline.commands().dispatch("get killaura");

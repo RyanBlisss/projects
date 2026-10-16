@@ -12,6 +12,7 @@ import dev.redline.rotation.RotationUtil;
 import dev.redline.setting.BoolSetting;
 import dev.redline.setting.EnumSetting;
 import dev.redline.setting.NumberSetting;
+import dev.redline.util.CombatUtil;
 import dev.redline.ui.Theme;
 import dev.redline.util.PacketUtil;
 import net.minecraft.client.player.LocalPlayer;
@@ -25,7 +26,6 @@ import net.minecraft.world.entity.decoration.ArmorStand;
 import net.minecraft.world.entity.monster.Enemy;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.phys.AABB;
-import net.minecraft.world.phys.EntityHitResult;
 import net.minecraft.world.phys.Vec3;
 
 import java.util.concurrent.ThreadLocalRandom;
@@ -33,10 +33,10 @@ import java.util.concurrent.ThreadLocalRandom;
 /**
  * Attacks nearby entities automatically.
  * <ul>
- *   <li><b>Ghost</b>: only targets inside your field of view, turns the camera through the same path
- *   mouse input uses (at {@code AimSpeed}, on the mouse grid), and only attacks once vanilla's own
- *   crosshair pick lands on the target — reach and walls are exactly vanilla's.</li>
- *   <li><b>Blatant</b>: 360°, optional silent rotations, instant snaps, through walls, and a choice of
+ *   <li><b>Ghost</b>: only targets inside your field of view; the server-side head turns at a human pace
+ *   ({@code AimSpeed}, on the mouse grid) while your camera stays yours, and it only attacks once that
+ *   rotation points at the target within vanilla reach, with line of sight.</li>
+ *   <li><b>Blatant</b>: 360°, silent rotations (or none), instant snaps, through walls, and a choice of
  *   attacking before or after the tick's movement packet.</li>
  * </ul>
  * Each attack reproduces a 26.3 vanilla click: {@code ServerboundAttackPacket}, then
@@ -45,16 +45,13 @@ import java.util.concurrent.ThreadLocalRandom;
 public final class KillAura extends Module {
 	public enum Timing { Cooldown, CPS }
 
-	public enum Rotations { Silent, Client, None }
+	public enum Rotations { Silent, None }
 
 	public enum AimPoint { Nearest, Center, Head }
 
 	public enum Sort { Distance, Health, Angle }
 
 	public enum Phase { Pre, Post }
-
-	/** Vanilla {@code Entity.turn} multiplies mouse deltas by this. */
-	private static final double TURN_FACTOR = 0.15;
 
 	// Targeting
 	private final NumberSetting range = number("Range", "Targeting range, eyes to closest hitbox point (vanilla 3.00)", 3.00, 0.00, 8.00, 0.01);
@@ -76,11 +73,11 @@ public final class KillAura extends Module {
 
 	// Ghost
 	private final NumberSetting fov = ghostOnly(number("FOV", "Only target entities within this view cone, degrees", 70, 1, 360, 1));
-	private final NumberSetting aimSpeed = ghostOnly(number("AimSpeed", "Max camera turn per tick per axis, degrees", 6.0, 0.5, 90.0, 0.5));
+	private final NumberSetting aimSpeed = ghostOnly(number("AimSpeed", "Max head turn per tick per axis (server-side), degrees", 6.0, 0.5, 90.0, 0.5));
 
 	// Blatant
 	private final EnumSetting<Rotations> rotations = blatantOnly(choice("Rotations",
-		"Silent: only the server sees you aim. Client: camera turns. None: no aiming", Rotations.Silent));
+		"Silent: the server and your model aim, your camera doesn't. None: no aiming", Rotations.Silent));
 	private final NumberSetting turnSpeed = blatantOnly(number("TurnSpeed", "Max degrees per tick per axis (0 = instant snap)", 0, 0, 180, 1));
 	private final BoolSetting mouseGrid = blatantOnly(bool("MouseGrid", "Snap rotation changes to your sensitivity's mouse step", true));
 	private final EnumSetting<AimPoint> aimPoint = blatantOnly(choice("AimPoint", "Where on the hitbox to aim", AimPoint.Nearest));
@@ -96,6 +93,8 @@ public final class KillAura extends Module {
 	private final BoolSetting targetBox = bool("TargetBox", "Outline the current target", true);
 
 	private LivingEntity target;
+	/** The rotation going out with this tick's movement packet (null = not aiming). */
+	private Rotation aim;
 	private double clickBudget;
 	private double clickInterval;
 
@@ -124,6 +123,7 @@ public final class KillAura extends Module {
 	private void onTickStart() {
 		LocalPlayer player = mc.player;
 		target = findTarget(player);
+		aim = null;
 		if (target == null) {
 			clickBudget = 0;
 			return;
@@ -189,13 +189,11 @@ public final class KillAura extends Module {
 
 	// ---- aiming -------------------------------------------------------------
 
-	/** Turns the camera like the mouse would: {@code Entity.turn}, on the sensitivity grid, speed-limited. */
+	/** Silent, mouse-like turn toward the target: speed-limited, on the sensitivity grid. */
 	private void aimGhost(LocalPlayer player, LivingEntity target) {
 		Vec3 eye = player.getEyePosition();
-		Rotation from = new Rotation(player.getYRot(), player.getXRot());
 		Rotation goal = RotationUtil.toward(eye, RotationUtil.closestPoint(target.getBoundingBox().deflate(0.1), eye));
-		Rotation next = RotationUtil.snapToMouseGrid(from, RotationUtil.step(from, goal, aimSpeed.getFloat()));
-		player.turn((next.yaw() - from.yaw()) / TURN_FACTOR, (next.pitch() - from.pitch()) / TURN_FACTOR);
+		aim = CombatUtil.silentTurn(goal, aimSpeed.getFloat());
 	}
 
 	private void aimBlatant(LocalPlayer player, LivingEntity target) {
@@ -204,21 +202,15 @@ public final class KillAura extends Module {
 		}
 
 		Vec3 eye = player.getEyePosition();
-		Rotation from = rotations.is(Rotations.Silent)
-			? Redline.rotations().serverRotation()
-			: new Rotation(player.getYRot(), player.getXRot());
+		Rotation from = Redline.rotations().serverRotation();
 		Rotation goal = RotationUtil.toward(eye, aimPoint(target.getBoundingBox(), eye));
 		Rotation next = RotationUtil.step(from, goal, turnSpeed.getFloat());
 		if (mouseGrid.isOn()) {
 			next = RotationUtil.snapToMouseGrid(from, next);
 		}
 
-		if (rotations.is(Rotations.Silent)) {
-			Redline.rotations().request(next, Priority.HIGH);
-		} else {
-			player.setYRot(next.yaw());
-			player.setXRot(next.pitch());
-		}
+		Redline.rotations().request(next, Priority.HIGH);
+		aim = next;
 	}
 
 	private Vec3 aimPoint(AABB box, Vec3 eye) {
@@ -257,12 +249,13 @@ public final class KillAura extends Module {
 	}
 
 	private boolean canHit(LocalPlayer player, LivingEntity target) {
+		Vec3 eye = player.getEyePosition();
 		if (!isBlatant()) {
-			// Exactly what a click would hit: vanilla's crosshair pick (reach, walls, hitbox).
-			return mc.hitResult instanceof EntityHitResult hit && hit.getEntity() == target;
+			// What a click along the silent rotation would hit: vanilla reach, hitbox, no walls.
+			return aim != null && player.hasLineOfSight(target)
+				&& RotationUtil.hits(eye, aim, target.getBoundingBox(), player.entityInteractionRange());
 		}
 
-		Vec3 eye = player.getEyePosition();
 		AABB box = target.getBoundingBox();
 		if (box.distanceToSqr(eye) > range.getDouble() * range.getDouble()) {
 			return false;
@@ -270,10 +263,7 @@ public final class KillAura extends Module {
 		if (!requireAim.isOn() || rotations.is(Rotations.None)) {
 			return true;
 		}
-		Rotation aimed = rotations.is(Rotations.Silent)
-			? Redline.rotations().serverRotation()
-			: new Rotation(player.getYRot(), player.getXRot());
-		return RotationUtil.hits(eye, aimed, box, range.getDouble());
+		return aim != null && RotationUtil.hits(eye, aim, box, range.getDouble());
 	}
 
 	private void attack(LocalPlayer player, LivingEntity target) {

@@ -18,8 +18,9 @@ import java.util.concurrent.ThreadLocalRandom;
 /**
  * Base for modules that fill a set of positions with obsidian (Surround, AutoTrap, HoleFill).
  * <ul>
- *   <li><b>Ghost</b>: one block at a time with random pauses; the camera flicks to each face; needs line of sight.</li>
- *   <li><b>Blatant</b>: up to {@code PerTick} blocks per tick with rotation packets, through walls.</li>
+ *   <li><b>Ghost</b>: one block at a time with random pauses; the head turns to each face at {@code TurnSpeed}
+ *   (server-side, your camera stays); needs line of sight.</li>
+ *   <li><b>Blatant</b>: up to {@code PerTick} blocks per tick with silent rotations, through walls.</li>
  * </ul>
  * Subclasses only say which positions to fill, in order (supporting blocks first).
  */
@@ -27,6 +28,7 @@ public abstract class AutoPlaceModule extends Module {
 	protected final NumberSetting range = number("Range", "Max reach to a placed block's face", 4.5, 1.0, 6.0, 0.1);
 	private final NumberSetting minDelay = ghostOnly(number("MinDelay", "Shortest pause between blocks, ticks", 1, 0, 10, 1));
 	private final NumberSetting maxDelay = ghostOnly(number("MaxDelay", "Longest pause between blocks, ticks", 3, 0, 10, 1));
+	private final NumberSetting turnSpeed = ghostOnly(number("TurnSpeed", "Head turn per tick toward each face (server-side), degrees", 40, 5, 180, 1));
 	private final NumberSetting perTick = blatantOnly(number("PerTick", "Blocks per tick", 4, 1, 12, 1));
 	private final BoolSetting swing = bool("Swing", "Play the swing animation (client-side only)", true);
 
@@ -54,7 +56,11 @@ public abstract class AutoPlaceModule extends Module {
 			if (budget <= 0) {
 				break;
 			}
-			if (Placer.place(pos, this::isPlaceable, style(), range.getDouble(), swing.isOn())) {
+			Placer.Result result = Placer.place(pos, this::isPlaceable, style(), range.getDouble(), swing.isOn(), turnSpeed.getFloat());
+			if (result == Placer.Result.Aiming) {
+				break; // stay on this block until the head gets there
+			}
+			if (result == Placer.Result.Placed) {
 				budget--;
 				placed = true;
 			}

@@ -70,8 +70,10 @@ public abstract class Setting<T> {
 	 * Only show this setting (in {@code .get} and the menu) when {@code condition} holds, e.g. when a
 	 * mode or style it belongs to is selected. Hidden settings keep their value and can still be {@code .set}.
 	 */
+	/** Adds a visibility condition; several stack (all must hold), e.g. ghost-only and a mode. */
 	public void visibleWhen(BooleanSupplier condition) {
-		this.visibility = condition;
+		BooleanSupplier previous = visibility;
+		this.visibility = () -> previous.getAsBoolean() && condition.getAsBoolean();
 	}
 
 	public boolean isVisible() {

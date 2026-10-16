@@ -16,6 +16,13 @@ public final class Anim {
 		return 1f - inv * inv * inv;
 	}
 
+	/** Overshoots slightly past 1, then settles — the "jelly" pop. */
+	public static float easeOutBack(float t) {
+		float x = Math.clamp(t, 0f, 1f) - 1f;
+		float c1 = 1.70158f;
+		return 1f + (c1 + 1f) * x * x * x + c1 * x * x;
+	}
+
 	/** Seconds since the previous call on this clock, capped so a hitch doesn't skip animations. */
 	public static final class Clock {
 		private long last;

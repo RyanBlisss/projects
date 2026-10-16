@@ -26,6 +26,7 @@ import net.minecraft.client.gui.screens.DisconnectedScreen;
 import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.client.server.IntegratedServer;
 import net.minecraft.core.BlockPos;
+import net.minecraft.util.Mth;
 import net.minecraft.network.DisconnectionDetails;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.monster.zombie.Zombie;
@@ -84,6 +85,9 @@ public final class ModuleTest {
 	private static Ctx ctx;
 	private static boolean rejoinRequested;
 	private static double baselineSpeed = 0.215; // overwritten by the baseline walk
+	// Vanilla counts from the baseline runs (fallbacks: the theoretical vanilla values).
+	private static int vanillaBreaks = 6;
+	private static int vanillaThrows = 10;
 	private static long runStartNanos;
 
 	private ModuleTest() {
@@ -191,6 +195,30 @@ public final class ModuleTest {
 		return now < before ? null : item + " count unchanged (" + before + ")";
 	}
 
+	/** Records the position at tick 10 (after acceleration), for {@link #speedSince10}. */
+	private static void markAt10(Ctx c) {
+		if (c.tick == 10) {
+			c.data.put("from", mc().player.position());
+		}
+	}
+
+	/** Horizontal blocks/tick since tick 10, as a fraction of the baseline walk. */
+	private static double speedSince10(Ctx c, int ticks) {
+		return horizontal((Vec3) c.data.get("from"), mc().player.position()) / (ticks - 10) / baselineSpeed;
+	}
+
+	/** Null if the camera is still where the reset put it (yaw -90, pitch 0): modules must aim silently. */
+	private static String cameraUntouched() {
+		LocalPlayer p = mc().player;
+		return Math.abs(Mth.wrapDegrees(p.getYRot() + 90)) < 1 && Math.abs(p.getXRot()) < 1 ? null
+			: String.format("camera moved (yaw %.1f, pitch %.1f)", p.getYRot(), p.getXRot());
+	}
+
+	private static void trackLowestY(Ctx c) {
+		double y = mc().player.getY();
+		c.data.merge("lowest", y, (a, b) -> Math.min((double) a, (double) b));
+	}
+
 	private static void summonZombie(double dx, boolean noAi) {
 		cmd("summon husk " + (X + dx + 0.5) + " " + (Y + 1) + " " + (Z + 0.5) + (noAi ? " {NoAI:1b,PersistenceRequired:1b}" : " {PersistenceRequired:1b}"));
 	}
@@ -254,8 +282,16 @@ public final class ModuleTest {
 		add("Sprint", Sprint.class, null, 30, forward, null, c -> mc().player.isSprinting() ? null : "not sprinting");
 		add("Glide", Glide.class, null, 40, c -> cmd("tp @p " + (X + 0.5) + " " + (Y + 20) + " " + (Z + 0.5)), null,
 			c -> c.start.y - mc().player.getY() < 4 ? null : "fell " + String.format("%.1f", c.start.y - mc().player.getY()) + " blocks");
-		smoke(NoSlow.class, Style.Ghost, forward);
-		smoke(NoSlow.class, Style.Blatant, forward);
+		// NoSlow: eating (golden apples can always be eaten) slows vanilla walking to 0.20; cobwebs to ~0.05.
+		Consumer<Ctx> eatWhileWalking = c -> { give("golden_apple 16"); forward.accept(c); hold(c, mc().options.keyUse); };
+		add("NoSlow Ghost", NoSlow.class, Style.Ghost, 40, c -> { set(module(NoSlow.class), "ItemSpeed", "0.40"); eatWhileWalking.accept(c); },
+			ModuleTest::markAt10, c -> speedSince10(c, 40) > 0.30 ? null : String.format("eating speed %.2f of walking (vanilla 0.20)", speedSince10(c, 40)));
+		add("NoSlow Blatant Item", NoSlow.class, Style.Blatant, 40, c -> { set(module(NoSlow.class), "ItemSpeed", "1.00"); eatWhileWalking.accept(c); },
+			ModuleTest::markAt10, c -> speedSince10(c, 40) > 0.80 ? null : String.format("eating speed %.2f of walking", speedSince10(c, 40)));
+		add("NoSlow Blatant Webs", NoSlow.class, Style.Blatant, 40, c -> {
+			cmd("fill " + (X + 1) + " " + (Y + 1) + " " + (Z - 1) + " " + (X + 14) + " " + (Y + 2) + " " + (Z + 1) + " cobweb");
+			forward.accept(c);
+		}, ModuleTest::markAt10, c -> speedSince10(c, 40) > 0.80 ? null : String.format("speed in cobwebs %.2f of walking", speedSince10(c, 40)));
 		add("Phase Clip", Phase.class, null, 40, c -> { cmd("fill " + (X + 2) + " " + (Y + 1) + " " + (Z - 1) + " " + (X + 2) + " " + (Y + 2) + " " + (Z + 1) + " stone"); forward.accept(c); }, null, null);
 		add("Phase NoClip", Phase.class, null, 40, c -> { set(module(Phase.class), "Mode", "NoClip"); forward.accept(c); }, null, null);
 		add("AntiAFK", AntiAFK.class, null, 140, c -> set(module(AntiAFK.class), "Interval", "5"), null, null);
@@ -307,15 +343,32 @@ public final class ModuleTest {
 			cmd("setblock " + (X + 2) + " " + Y + " " + (Z + 1) + " obsidian");
 			summonZombie(2, true);
 		}, null, c -> zombieHurt(c) == null || countDropped(c, Items.END_CRYSTAL) == null ? null : "no crystal placed, zombie unhurt");
-		smoke(CrystalAura.class, Style.Ghost, c -> give("end_crystal 16"));
+		add("CrystalAura Ghost", CrystalAura.class, Style.Ghost, 60, c -> {
+			give("end_crystal 16");
+			c.data.put("count", 16);
+			cmd("setblock " + (X + 2) + " " + Y + " " + Z + " obsidian");
+			// The macro only acts on what's under the crosshair: look at the obsidian's top face.
+			cmd("tp @p " + (X + 0.5) + " " + (Y + 1) + " " + (Z + 0.5) + " -90 39");
+		}, null, c -> 16 - count(Items.END_CRYSTAL) >= 2 ? null : "placed " + (16 - count(Items.END_CRYSTAL)) + " crystals (needs place → break → place)");
 		add("AnchorAura Blatant", AnchorAura.class, Style.Blatant, 80, c -> {
 			set(module(AnchorAura.class), "Hostiles", "true");
 			give("respawn_anchor 4");
 			give("glowstone 16");
 			c.data.put("count", 4);
 			summonZombie(3, true);
-		}, null, c -> countDropped(c, Items.RESPAWN_ANCHOR));
-		smoke(BedAura.class, Style.Blatant, c -> { set(module(BedAura.class), "Hostiles", "true"); give("red_bed 4"); summonZombie(3, true); });
+		}, null, ModuleTest::zombieHurt); // Placing alone isn't enough: it has to go off.
+		add("BedAura Blatant", BedAura.class, Style.Blatant, 80, c -> {
+			set(module(BedAura.class), "Hostiles", "true");
+			// Beds only explode where you can't sleep (Nether, End): same platform, in the Nether.
+			String nether = "execute in minecraft:the_nether run ";
+			cmd(nether + "forceload add " + (X - 16) + " " + (Z - 16) + " " + (X + 16) + " " + (Z + 16));
+			cmd(nether + "kill @e[type=!player,x=" + X + ",y=" + Y + ",z=" + Z + ",distance=..30]");
+			cmd(nether + "fill " + (X - 8) + " " + Y + " " + (Z - 8) + " " + (X + 8) + " " + Y + " " + (Z + 8) + " stone");
+			cmd(nether + "fill " + (X - 8) + " " + (Y + 1) + " " + (Z - 8) + " " + (X + 8) + " " + (Y + 6) + " " + (Z + 8) + " air");
+			cmd(nether + "summon husk " + (X + 3.5) + " " + (Y + 1) + " " + (Z + 0.5) + " {NoAI:1b,PersistenceRequired:1b}");
+			cmd(nether + "tp @p " + (X + 0.5) + " " + (Y + 1) + " " + (Z + 0.5) + " -90 0");
+			give("red_bed 4");
+		}, null, ModuleTest::zombieHurt);
 		add("TNTAura Blatant", TNTAura.class, Style.Blatant, 60, c -> {
 			set(module(TNTAura.class), "Hostiles", "true");
 			give("tnt 8");
@@ -347,6 +400,9 @@ public final class ModuleTest {
 		for (Style style : Style.values()) {
 			add("AutoTotem " + style, AutoTotem.class, style, 40, c -> give("totem_of_undying 2"), null,
 				c -> mc().player.getOffhandItem().is(Items.TOTEM_OF_UNDYING) ? null : "no totem in offhand");
+			add("AutoTotem " + style + " Inventory", AutoTotem.class, style, 80, c -> cmd("item replace entity @p container.20 with totem_of_undying 2"), null,
+				c -> !mc().player.getOffhandItem().is(Items.TOTEM_OF_UNDYING) ? "no totem in offhand"
+					: mc().gui.screen() != null ? "inventory left open (" + mc().gui.screen().getClass().getSimpleName() + ")" : null);
 			add("AutoPot " + style, AutoPot.class, style, 60, c -> {
 				vulnerable();
 				give("splash_potion[potion_contents={potion:\"minecraft:healing\"}] 3");
@@ -355,8 +411,17 @@ public final class ModuleTest {
 				if (c.tick == 1) {
 					cmd("damage @p 12 minecraft:generic"); // items are in the hotbar by now
 				}
-			}, c -> countDropped(c, Items.SPLASH_POTION));
-			add("AutoSoup " + style, AutoSoup.class, style, 60, c -> {
+				c.data.merge("serverPitch", Redline.rotations().serverRotation().pitch(), (a, b) -> Math.max((float) a, (float) b));
+			}, c -> {
+				String thrown = countDropped(c, Items.SPLASH_POTION);
+				if (thrown != null) {
+					return thrown;
+				}
+				// The server (and the model) looked down, the camera didn't.
+				float serverPitch = (float) c.data.get("serverPitch");
+				return serverPitch < 80 ? "server never saw the player look down (max pitch " + serverPitch + ")" : cameraUntouched();
+			});
+			add("AutoSoup " + style, AutoSoup.class, style, 140, c -> {
 				vulnerable();
 				// Vanilla won't eat on a full hunger bar: set it directly, server-side. The reset's Saturation
 				// effect is still running and would refill it at once, so remove that first.
@@ -372,13 +437,50 @@ public final class ModuleTest {
 				if (c.tick == 1) {
 					cmd("damage @p 12 minecraft:generic");
 				}
-			}, c -> countDropped(c, Items.MUSHROOM_STEW));
-			smoke(AntiVoid.class, style, forward);
+			}, c -> 3 - count(Items.MUSHROOM_STEW) >= 2 ? null : "ate " + (3 - count(Items.MUSHROOM_STEW)) + "/2 soups"); // 10 food + 6 + 6 = full
+		}
+
+		// AntiVoid: a 3-wide shaft down to the void, right in the walking path.
+		Consumer<Ctx> voidAhead = c -> {
+			cmd("fill " + (X + 3) + " " + (mc().level.getMinY()) + " " + (Z - 1) + " " + (X + 5) + " " + Y + " " + (Z + 1) + " air");
+			forward.accept(c);
+		};
+		add("AntiVoid Ghost", AntiVoid.class, Style.Ghost, 60, voidAhead, ModuleTest::trackLowestY,
+			c -> (double) c.data.get("lowest") >= Y + 0.9 ? null : String.format("walked off the edge (lowest y %.1f)", (double) c.data.get("lowest")));
+		for (String mode : List.of("Motion", "Rescue")) {
+			add("AntiVoid Blatant " + mode, AntiVoid.class, Style.Blatant, 60, c -> { set(module(AntiVoid.class), "Mode", mode); voidAhead.accept(c); },
+				ModuleTest::trackLowestY, c -> (double) c.data.get("lowest") > Y - 12 ? null : String.format("fell into the void (lowest y %.1f)", (double) c.data.get("lowest")));
 		}
 		add("AutoArmor Blatant", AutoArmor.class, Style.Blatant, 40, c -> give("diamond_chestplate"), null,
 			c -> !mc().player.getItemBySlot(EquipmentSlot.CHEST).isEmpty() ? null : "chestplate not equipped");
 		smoke(AutoArmor.class, Style.Ghost, c -> give("diamond_chestplate"));
-		smoke(ElytraFly.class, null, forward);
+		add("ElytraFly", ElytraFly.class, null, 50, c -> {
+			set(module(ElytraFly.class), "Mode", "Control");
+			set(module(ElytraFly.class), "Speed", "0.50");
+			cmd("item replace entity @p armor.chest with elytra");
+			forward.accept(c);
+		}, c -> {
+			LocalPlayer p = mc().player;
+			if (c.tick == 1) {
+				cmd("tp @p " + (X + 0.5) + " " + (Y + 20) + " " + (Z + 0.5) + " -90 0");
+			}
+			// Gliding starts on a jump press while falling.
+			mc().options.keyJump.setDown(c.tick >= 8 && c.tick < 10);
+			if (c.tick == 14) {
+				c.data.put("from", p.position());
+			}
+			if (p.isFallFlying()) {
+				c.data.put("flying", true);
+			}
+		}, c -> {
+			if (!c.data.containsKey("flying")) {
+				return "never started gliding";
+			}
+			Vec3 from = (Vec3) c.data.get("from");
+			double moved = horizontal(from, mc().player.position());
+			double sank = from.y - mc().player.getY();
+			return moved > 8 && sank < 3 ? null : String.format("moved %.1f, sank %.1f in 36 ticks", moved, sank);
+		});
 
 		// Packet
 		smoke(PacketLogger.class, null, forward);
@@ -399,15 +501,67 @@ public final class ModuleTest {
 		});
 
 		// World
-		add("Scaffold Blatant", Scaffold.class, Style.Blatant, 60, c -> {
+		// Scaffold: a 20-block gap straight ahead (+X), 5 seconds to cross it.
+		Consumer<Ctx> gap = c -> {
 			give("cobblestone 64");
-			cmd("fill " + (X + 1) + " " + Y + " " + (Z - 1) + " " + (X + 10) + " " + Y + " " + (Z + 1) + " air");
-			forward.accept(c);
-		}, null, c -> mc().player.getY() >= Y + 0.5 ? null : "fell off (y " + String.format("%.1f", mc().player.getY()) + ")");
-		smoke(Scaffold.class, Style.Ghost, c -> give("cobblestone 64"));
-		smoke(FastBreak.class, Style.Ghost, null);
-		smoke(FastBreak.class, Style.Blatant, null);
-		smoke(FastPlace.class, null, null);
+			cmd("fill " + (X + 1) + " " + Y + " " + (Z - 1) + " " + (X + 20) + " " + Y + " " + (Z + 1) + " air");
+		};
+		Function<Ctx, String> bridged = c -> {
+			double y = mc().player.getY(), progress = mc().player.getX() - (X + 1);
+			return y < Y + 0.5 ? String.format("fell off (y %.1f)", y)
+				: progress < 3 ? String.format("only %.1f blocks over the gap", Math.max(0, progress)) : cameraUntouched();
+		};
+		// Both styles: you walk forward looking ahead; only the server-side head looks down at the faces.
+		for (Style style : Style.values()) {
+			add("Scaffold " + style, Scaffold.class, style, 100, c -> { gap.accept(c); forward.accept(c); }, null, bridged);
+		}
+
+		// FastBreak: mine a dirt block the harness puts back each time; vanilla first, for comparison.
+		BlockPos minePos = new BlockPos(X + 2, Y + 2, Z); // at eye level, straight ahead
+		Consumer<Ctx> mineDirt = c -> {
+			give("diamond_shovel");
+			cmd("setblock " + minePos.getX() + " " + minePos.getY() + " " + minePos.getZ() + " dirt");
+			hold(c, mc().options.keyAttack);
+		};
+		Consumer<Ctx> countBreaks = c -> {
+			boolean air = mc().level.getBlockState(minePos).isAir();
+			if (air && !c.data.containsKey("wasAir")) {
+				c.data.merge("breaks", 1, (a, b) -> (int) a + (int) b);
+				cmd("setblock " + minePos.getX() + " " + minePos.getY() + " " + minePos.getZ() + " dirt");
+			}
+			if (air) {
+				c.data.put("wasAir", true);
+			} else {
+				c.data.remove("wasAir");
+			}
+		};
+		add("FastBreak vanilla baseline", null, null, 60, mineDirt, countBreaks, c -> {
+			vanillaBreaks = (int) c.data.getOrDefault("breaks", 0);
+			return vanillaBreaks > 0 ? null : "couldn't mine at all";
+		});
+		add("FastBreak Ghost", FastBreak.class, Style.Ghost, 60, mineDirt, countBreaks, c -> {
+			int breaks = (int) c.data.getOrDefault("breaks", 0);
+			return breaks >= vanillaBreaks * 1.3 ? null : breaks + " blocks vs vanilla " + vanillaBreaks;
+		});
+		add("FastBreak Blatant", FastBreak.class, Style.Blatant, 60, c -> { set(module(FastBreak.class), "Multiplier", "3.00"); mineDirt.accept(c); }, countBreaks, c -> {
+			int breaks = (int) c.data.getOrDefault("breaks", 0);
+			return breaks >= vanillaBreaks * 1.5 ? null : breaks + " blocks vs vanilla " + vanillaBreaks;
+		});
+
+		// FastPlace: the right-click cooldown (vanilla 4 ticks) also paces throwing; snowballs show it.
+		Consumer<Ctx> throwSnowballs = c -> {
+			give("snowball 64");
+			cmd("tp @p " + (X + 0.5) + " " + (Y + 1) + " " + (Z + 0.5) + " -90 -30");
+			hold(c, mc().options.keyUse);
+		};
+		add("FastPlace vanilla baseline", null, null, 40, throwSnowballs, null, c -> {
+			vanillaThrows = 64 - count(Items.SNOWBALL);
+			return vanillaThrows > 0 ? null : "couldn't throw at all";
+		});
+		add("FastPlace", FastPlace.class, null, 40, c -> { set(module(FastPlace.class), "Delay", "1"); throwSnowballs.accept(c); }, null, c -> {
+			int thrown = 64 - count(Items.SNOWBALL);
+			return thrown >= vanillaThrows * 1.5 ? null : thrown + " throws vs vanilla " + vanillaThrows;
+		});
 		add("Nuker", Nuker.class, null, 100, c -> cmd("fill " + (X + 1) + " " + (Y + 1) + " " + (Z - 2) + " " + (X + 3) + " " + (Y + 2) + " " + (Z + 2) + " dirt"), null, c -> {
 			int dirt = 0;
 			for (BlockPos pos : BlockPos.betweenClosed(X + 1, Y + 1, Z - 2, X + 3, Y + 2, Z + 2)) {
@@ -449,7 +603,7 @@ public final class ModuleTest {
 		if (mc.gui.screen() != null && phase == Stage.WaitWorld) {
 			return; // still loading
 		}
-		if (awaitingServer) {
+		if (awaitingServer || mc.gui.screen() instanceof net.minecraft.client.gui.screens.LevelLoadingScreen) {
 			return;
 		}
 		if (wait > 0) {
@@ -485,6 +639,9 @@ public final class ModuleTest {
 	}
 
 	private static void reset() {
+		if (mc().gui.screen() != null) {
+			mc().gui.setScreen(null); // e.g. an inventory a module left open
+		}
 		for (Module module : Redline.modules().all()) {
 			if (module.category() != Category.Client) {
 				module.setEnabled(false);

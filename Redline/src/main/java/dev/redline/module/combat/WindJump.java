@@ -15,17 +15,17 @@ import net.minecraft.world.item.Items;
 
 /**
  * The mace launch: when you jump, look down, throw a wind charge at your feet, and look back —
- * the combo players do by hand to gain height for a smash. One step per tick, camera visibly moves.
+ * the combo players do by hand to gain height for a smash. The looking happens server-side (your
+ * model turns, your camera doesn't); the head turns back per the Rotations settings.
  */
 public final class WindJump extends Module {
 	private final NumberSetting pitch = number("Pitch", "How far down to look when throwing, degrees", 90, 45, 90, 1);
-	private final NumberSetting turnSpeed = number("TurnSpeed", "Camera turn per tick, degrees", 45, 10, 90, 1);
+	private final NumberSetting turnSpeed = number("TurnSpeed", "Head turn per tick (server-side), degrees", 45, 10, 90, 1);
 	private final BoolSetting onlyWithMace = bool("OnlyWithMace", "Only when a mace is in your hotbar", true);
 
 	/** -1 idle; otherwise the launch sequence step. */
 	private int step = -1;
 	private int previousSlot;
-	private float previousPitch;
 	private boolean jumpWasDown;
 
 	public WindJump() {
@@ -55,23 +55,19 @@ public final class WindJump extends Module {
 				return;
 			}
 			previousSlot = player.getInventory().getSelectedSlot();
-			previousPitch = player.getXRot();
 			InventoryUtil.selectSlot(charge);
 			step = 0;
 		}
 
 		if (step == 0) {
-			CombatUtil.turnToward(player, new Rotation(player.getYRot(), pitch.getFloat()), turnSpeed.getFloat());
-			if (player.getXRot() >= pitch.getFloat() - 1) {
-				mc.gameMode.useItem(player, InteractionHand.MAIN_HAND);
+			Rotation aim = CombatUtil.silentTurn(new Rotation(player.getYRot(), pitch.getFloat()), turnSpeed.getFloat());
+			if (aim.pitch() >= pitch.getFloat() - 1) {
+				CombatUtil.withRotation(aim, () -> mc.gameMode.useItem(player, InteractionHand.MAIN_HAND));
 				step = 1;
 			}
 		} else {
 			InventoryUtil.selectSlot(previousSlot);
-			CombatUtil.turnToward(player, new Rotation(player.getYRot(), previousPitch), turnSpeed.getFloat());
-			if (Math.abs(player.getXRot() - previousPitch) < 1) {
-				step = -1;
-			}
+			step = -1;
 		}
 	}
 }

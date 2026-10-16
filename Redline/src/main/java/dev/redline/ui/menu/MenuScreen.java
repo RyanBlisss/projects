@@ -65,6 +65,12 @@ public final class MenuScreen extends Screen {
 		workspaces.add(new Workspace("packets · inspect", stream, new PacketInspectWindow(stream)));
 	}
 
+	/** Opens on the packet stream / inspector workspace (from the click GUI's dock). */
+	public MenuScreen showPackets() {
+		current = workspaces.size() - 1;
+		return this;
+	}
+
 	// ---- workspace model ----------------------------------------------------
 
 	private static final class Workspace {
