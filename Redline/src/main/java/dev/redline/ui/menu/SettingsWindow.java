@@ -254,9 +254,8 @@ final class SettingsWindow extends MenuWindow {
 
 	private boolean captureKey(KeyEvent event) {
 		KeySetting bind = (KeySetting) current();
-		if (event.isEscape()) {
-			// cancel
-		} else if (event.input() == InputConstants.KEY_BACKSPACE || event.input() == InputConstants.KEY_DELETE) {
+		if (event.isEscape() || event.input() == InputConstants.KEY_BACKSPACE || event.input() == InputConstants.KEY_DELETE) {
+			// Esc unbinds, same as Delete — it used to cancel and keep the old key.
 			bind.set(InputConstants.UNKNOWN);
 		} else {
 			bind.set(InputConstants.getKey(event));
@@ -277,7 +276,7 @@ final class SettingsWindow extends MenuWindow {
 	public List<Hint> hints() {
 		return switch (mode) {
 			case Edit -> List.of(new Hint("type", "value"), new Hint("enter", "apply"), new Hint("esc", "cancel"));
-			case Capture -> List.of(new Hint("any key", "bind"), new Hint("del", "unbind"), new Hint("esc", "cancel"));
+			case Capture -> List.of(new Hint("any key", "bind"), new Hint("esc/del", "unbind"));
 			case Browse -> List.of(new Hint("↑↓", "select"), new Hint("←→", "adjust"), new Hint("⇧/ctrl", "×10/×100"),
 				new Hint("enter", "edit"), new Hint("r", "reset"), new Hint("q", "close"), new Hint("tab", "focus"));
 		};

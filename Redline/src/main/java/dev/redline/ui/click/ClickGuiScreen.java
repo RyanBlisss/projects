@@ -39,7 +39,7 @@ import java.util.Map;
  *   <li>Left-click a module: toggle. Right-click: open its settings inline.</li>
  *   <li>Drag a panel by its title; scroll inside a long panel.</li>
  *   <li>Settings: switches, sliders (drag; scroll for single steps), choices (left/right-click cycles),
- *   text fields and key binds (click, then type / press a key; Delete unbinds).</li>
+ *   text fields and key binds (click, then type / press a key; Esc or Delete unbinds).</li>
  * </ul>
  * Drawn immediate-mode: every frame records clickable regions ({@link Hit}), the next click tests them.
  */
@@ -567,9 +567,10 @@ public final class ClickGuiScreen extends Screen {
 	@Override
 	public boolean keyPressed(KeyEvent event) {
 		if (capturing != null) {
-			if (event.input() == InputConstants.KEY_BACKSPACE || event.input() == InputConstants.KEY_DELETE) {
+			if (event.isEscape() || event.input() == InputConstants.KEY_BACKSPACE || event.input() == InputConstants.KEY_DELETE) {
+				// Esc unbinds, same as Delete — it used to cancel and keep the old key.
 				capturing.set(InputConstants.UNKNOWN);
-			} else if (!event.isEscape()) {
+			} else {
 				capturing.set(InputConstants.getKey(event));
 			}
 			capturing = null;
