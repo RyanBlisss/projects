@@ -43,6 +43,7 @@ public final class Theme {
 	public static final int PACKET = 0xFFA294D4;
 	public static final int WORLD = 0xFFC8AE6B;
 	public static final int CLIENT = 0xFF7E9CC0;
+	public static final int RENDER = 0xFFCF8FB4;
 
 	private Theme() {
 	}
@@ -53,6 +54,7 @@ public final class Theme {
 			case Combat -> COMBAT;
 			case Packet -> PACKET;
 			case World -> WORLD;
+			case Render -> RENDER;
 			case Client -> CLIENT;
 		};
 	}
@@ -72,6 +74,7 @@ public final class Theme {
 			case Combat -> Icons.SWORD;
 			case Packet -> Icons.SWAP;
 			case World -> Icons.CUBE;
+			case Render -> Icons.EYE;
 			case Client -> Icons.MONITOR;
 		};
 	}

@@ -5,6 +5,7 @@ import dev.redline.event.Listener;
 import dev.redline.event.Priority;
 import dev.redline.event.events.MovementPacketEvent;
 import dev.redline.event.events.PacketEvent;
+import dev.redline.event.events.RenderWorldEvent;
 import dev.redline.module.client.Rotations;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.player.LocalPlayer;
@@ -28,6 +29,9 @@ import net.minecraft.util.Mth;
  * attacks and block placements against.
  */
 public final class RotationManager {
+	/** Vanilla {@code Entity.turn} multiplies mouse deltas by this. */
+	private static final double TURN_FACTOR = 0.15;
+
 	private Rotation requested;
 	private int requestedPriority;
 
@@ -42,7 +46,13 @@ public final class RotationManager {
 
 	private volatile Rotation serverRotation;
 
+	/** Camera turn queued by aim modules, spread over the frames until the next tick. */
+	private float pendingYaw;
+	private float pendingPitch;
+	private long lastFrameNanos;
+
 	public void init() {
+		Redline.EVENTS.subscribe(new Listener<>(RenderWorldEvent.class, e -> smoothCameraFrame(), Priority.HIGHEST, "RotationManager"));
 		Redline.EVENTS.subscribe(new Listener<>(MovementPacketEvent.Pre.class, e -> apply(), Priority.LOWEST, "RotationManager"));
 		Redline.EVENTS.subscribe(new Listener<>(MovementPacketEvent.Post.class, e -> restore(), Priority.HIGHEST, "RotationManager"));
 		Redline.EVENTS.subscribe(new Listener<>(PacketEvent.Sent.class, this::track, Priority.NORMAL, "RotationManager"));
@@ -75,6 +85,69 @@ public final class RotationManager {
 		}
 		Rotation from = previousSilent != null ? previousSilent : now;
 		return new Rotation(Mth.rotLerp(partialTick, from.yaw(), now.yaw()), Mth.lerp(partialTick, from.pitch(), now.pitch()));
+	}
+
+	// ---- camera turns (aim modules) -------------------------------------------
+
+	/** Where the camera is headed once queued turns are applied — aim modules plan from here. */
+	public Rotation cameraTarget(LocalPlayer player) {
+		return new Rotation(player.getYRot() + pendingYaw, player.getXRot() + pendingPitch);
+	}
+
+	/**
+	 * Turns the camera by this tick's step. With SmoothCamera on, the step is applied a little every
+	 * frame over the tick (like a real mouse), so the view glides instead of jumping 20 times a second;
+	 * the per-tick totals, which is what the server sees, are unchanged.
+	 */
+	public void turnCamera(LocalPlayer player, float dYaw, float dPitch) {
+		if (!settings().isEnabled() || !settings().smoothCamera()) {
+			player.turn(dYaw / TURN_FACTOR, dPitch / TURN_FACTOR);
+			return;
+		}
+		pendingYaw += dYaw;
+		pendingPitch += dPitch;
+	}
+
+	private void smoothCameraFrame() {
+		long now = System.nanoTime();
+		float dt = lastFrameNanos == 0 ? 0f : Math.min((now - lastFrameNanos) / 1e9f, 0.25f);
+		lastFrameNanos = now;
+		LocalPlayer player = Minecraft.getInstance().player;
+		if (player == null) {
+			pendingYaw = pendingPitch = 0;
+			return;
+		}
+		if (pendingYaw == 0 && pendingPitch == 0) {
+			return;
+		}
+		// The share of the remaining turn that belongs to this frame: all of it after a tick's time.
+		float portion = Math.min(1f, dt / 0.05f);
+		float grid = mouseStep();
+		float yaw = snap(pendingYaw * portion, pendingYaw, grid);
+		float pitch = snap(pendingPitch * portion, pendingPitch, grid);
+		float pitchBefore = player.getXRot();
+		player.turn(yaw / TURN_FACTOR, pitch / TURN_FACTOR);
+		pendingYaw -= yaw;
+		// Pitch is clamped at ±90: whatever didn't apply is dropped, not carried forever.
+		pendingPitch = Math.abs(player.getXRot() - pitchBefore - pitch) > 1e-3 ? 0 : pendingPitch - pitch;
+	}
+
+	/** One frame's turn on the mouse grid; always moves at least one step while any turn is left. */
+	private static float snap(float amount, float remaining, float grid) {
+		if (Math.abs(remaining) < grid) {
+			return remaining; // the last fraction of a step: finish exactly
+		}
+		float steps = Math.round(amount / grid);
+		if (steps == 0) {
+			steps = Math.signum(remaining);
+		}
+		return steps * grid;
+	}
+
+	/** Degrees per mouse count at the current sensitivity (vanilla: (s·0.6+0.2)³ · 8 · 0.15). */
+	private static float mouseStep() {
+		double s = Minecraft.getInstance().options.sensitivity().get() * 0.6 + 0.2;
+		return (float) (s * s * s * 8.0 * 0.15);
 	}
 
 	private static Rotations settings() {

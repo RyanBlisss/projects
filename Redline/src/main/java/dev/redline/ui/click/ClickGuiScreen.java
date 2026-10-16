@@ -2,6 +2,7 @@ package dev.redline.ui.click;
 
 import com.mojang.blaze3d.platform.InputConstants;
 import dev.redline.Redline;
+import dev.redline.config.Presets;
 import dev.redline.module.Category;
 import dev.redline.module.Module;
 import dev.redline.module.client.MenuModule;
@@ -14,6 +15,7 @@ import dev.redline.setting.StringSetting;
 import dev.redline.ui.Anim;
 import dev.redline.ui.Draw;
 import dev.redline.ui.Fonts;
+import dev.redline.ui.Notifications;
 import dev.redline.ui.Text;
 import dev.redline.ui.Theme;
 import dev.redline.ui.menu.MenuScreen;
@@ -430,10 +432,22 @@ public final class ClickGuiScreen extends Screen {
 	}
 
 	private void drawDock(GuiGraphicsExtractor g, int mouseX, int mouseY, float alpha) {
+		int right = width - MARGIN;
+		right = dockButton(g, "Packets", right, mouseX, mouseY, alpha,
+			() -> minecraft.gui.setScreen(new MenuScreen(owner).showPackets()), "Live packet stream and inspector (keyboard)");
+		dockButton(g, "Ghost preset", right - 6, mouseX, mouseY, alpha, () -> {
+			Presets.Result result = Presets.applyGhost();
+			Notifications.info("Ghost preset loaded", result.switchedToGhost() + " to Ghost · " + result.turnedOff() + " blatant off · "
+				+ result.settingsChanged() + " settings");
+		}, "Everything to Ghost with human-like settings; blatant-only modules off");
+	}
+
+	/** A button in the bottom-right dock ending at {@code right}; returns its left edge. */
+	private int dockButton(GuiGraphicsExtractor g, String text, int right, int mouseX, int mouseY, float alpha, Runnable action, String hint) {
 		Font font = minecraft.font;
-		Component label = Text.plain("Packets", Fonts.ui());
+		Component label = Text.plain(text, Fonts.ui());
 		int w = font.width(label) + 16;
-		int x = width - MARGIN - w;
+		int x = right - w;
 		int y = height - MARGIN - 16;
 		boolean hovered = mouseX >= x && mouseX < x + w && mouseY >= y && mouseY < y + 16;
 		Draw.softShadow(g, x, y, w, 16, RADIUS, alpha);
@@ -442,8 +456,8 @@ public final class ClickGuiScreen extends Screen {
 			Draw.roundRect(g, x, y, w, 16, RADIUS, Theme.withAlpha(Glass.HOVER, alpha));
 		}
 		g.text(font, label, x + 8, y + 4, Theme.withAlpha(Glass.TEXT, alpha), false);
-		hits.add(new Hit(x, y, w, 16, (button, mx, my) -> minecraft.gui.setScreen(new MenuScreen(owner).showPackets()),
-			null, null, "Live packet stream and inspector (keyboard)"));
+		hits.add(new Hit(x, y, w, 16, (button, mx, my) -> action.run(), null, null, hint));
+		return x;
 	}
 
 	// ---- state helpers --------------------------------------------------------

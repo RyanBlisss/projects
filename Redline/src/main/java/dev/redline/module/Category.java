@@ -5,6 +5,7 @@ public enum Category {
 	Combat,
 	Packet,
 	World,
+	Render,
 	/** Redline's own UI/meta modules (HUD). */
 	Client
 }

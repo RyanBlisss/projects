@@ -13,14 +13,18 @@ import java.util.concurrent.ThreadLocalRandom;
 
 /**
  * Clicks for you while you hold a mouse button, at a randomized rate. Each click runs vanilla's own
- * click logic (attack, miss, mine, use), so the packets are exactly a real click's.
+ * click logic (attack, miss, mine, use), so the packets are exactly a real click's. By default it only
+ * left-clicks when your crosshair is on an entity — not on blocks (so mining works) or at nothing.
  */
 public final class AutoClicker extends Module {
 	private final NumberSetting minCps = number("MinCPS", "Lowest clicks per second", 9.0, 1.0, 30.0, 0.1);
 	private final NumberSetting maxCps = number("MaxCPS", "Highest clicks per second", 13.0, 1.0, 30.0, 0.1);
 	private final BoolSetting left = bool("Left", "Click the attack button", true);
+	private final BoolSetting onEntities = when(left::isOn, bool("OnEntities", "Left-click while aiming at an entity", true));
+	private final BoolSetting onBlocks = when(left::isOn, bool("OnBlocks", "Left-click while aiming at a block (off = mining works normally)", false));
+	private final BoolSetting onAir = when(left::isOn, bool("OnAir", "Left-click while aiming at nothing", false));
+	private final NumberSetting minCharge = when(left::isOn, number("MinCharge", "Don't click before the attack is charged to this, % (0 = off)", 0, 0, 100, 1));
 	private final BoolSetting right = bool("Right", "Click the use button", false);
-	private final BoolSetting ignoreBlocks = bool("IgnoreBlocks", "Don't left-click while aiming at a block (so mining works)", true);
 
 	private double leftBudget;
 	private double rightBudget;
@@ -31,14 +35,23 @@ public final class AutoClicker extends Module {
 		on(TickEvent.Pre.class, e -> tick());
 	}
 
+	private boolean leftAllowedHere() {
+		HitResult.Type type = mc.hitResult == null ? HitResult.Type.MISS : mc.hitResult.getType();
+		return switch (type) {
+			case ENTITY -> onEntities.isOn();
+			case BLOCK -> onBlocks.isOn();
+			case MISS -> onAir.isOn();
+		};
+	}
+
 	private void tick() {
 		if (mc.gui.screen() != null) {
 			return;
 		}
 		MinecraftAccessor clicks = (MinecraftAccessor) (Object) mc;
 
-		boolean leftHeld = left.isOn() && mc.options.keyAttack.isDown()
-			&& !(ignoreBlocks.isOn() && mc.hitResult != null && mc.hitResult.getType() == HitResult.Type.BLOCK);
+		boolean leftHeld = left.isOn() && mc.options.keyAttack.isDown() && leftAllowedHere()
+			&& mc.player.getAttackStrengthScale(0.5f) * 100 >= minCharge.getDouble();
 		leftBudget = leftHeld ? leftBudget + 1 : 0;
 		while (leftHeld && leftBudget >= interval) {
 			clicks.redline$startAttack();

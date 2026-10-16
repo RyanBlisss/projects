@@ -16,6 +16,7 @@ public final class Rotations extends Module {
 	private final NumberSetting hold = number("Hold", "Ticks to keep the last silent rotation after a module stops asking", 3, 0, 40, 1);
 	private final NumberSetting returnSpeed = number("ReturnSpeed", "Turning back to your camera, degrees per tick", 35, 5, 180, 1);
 	private final BoolSetting showOnModel = bool("ShowOnModel", "Show the silent rotation on your own model (third person)", true);
+	private final BoolSetting smoothCamera = bool("SmoothCamera", "Aim modules turn your camera every frame, not in 20 jumps a second", true);
 
 	public Rotations() {
 		super("Rotations", "Silent rotation hold, return and display", Category.Client, Style.Ghost);
@@ -32,5 +33,9 @@ public final class Rotations extends Module {
 
 	public boolean showOnModel() {
 		return showOnModel.isOn();
+	}
+
+	public boolean smoothCamera() {
+		return smoothCamera.isOn();
 	}
 }
