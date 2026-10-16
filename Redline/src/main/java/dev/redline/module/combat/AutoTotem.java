@@ -25,6 +25,11 @@ import java.util.concurrent.ThreadLocalRandom;
  *   <li><b>Blatant</b>: moves a totem from anywhere in the inventory straight to the offhand with one
  *   inventory click, the tick it's needed, with the inventory closed.</li>
  * </ul>
+ * <b>RefillHotbar</b> keeps a totem in one hotbar slot ({@code RefillSlot}, 1–9), topped up from your
+ * main inventory, so there is always one ready for a quick swap. The offhand always comes first: a
+ * refill never takes a totem the offhand needs that tick. Blatant refills with one closed-inventory
+ * click; Ghost refills while the inventory is open — and only opens it for a refill when you are safe
+ * ({@code CloseHealth}), never mid-fight, since an open inventory stops you moving.
  */
 public final class AutoTotem extends Module {
 	private final NumberSetting health = number("Health", "Only act at or below this health (0 = always keep one)", 0, 0, 40, 0.5);
@@ -33,9 +38,12 @@ public final class AutoTotem extends Module {
 	private final BoolSetting useInventory = ghostOnly(bool("UseInventory", "Open the inventory for totems that aren't in the hotbar", true));
 	private final NumberSetting closeHealth = ghostOnly(when(useInventory::isOn,
 		number("CloseHealth", "Close the inventory once health + absorption is at least this", 12, 0, 40, 0.5)));
+	private final BoolSetting refillHotbar = bool("RefillHotbar", "Keep a totem in one hotbar slot, refilled from your inventory", false);
+	private final NumberSetting refillSlot = when(refillHotbar::isOn,
+		number("RefillSlot", "Hotbar slot to keep a totem in (1–9)", 9, 1, 9, 1));
 
 	/** Ghost steps, one per tick at most, each after {@link #wait}. */
-	private enum Step { Idle, Select, Swap, SelectBack, Open, Click, Close }
+	private enum Step { Idle, Select, Swap, SelectBack, Open, Click, Refill, Close }
 
 	private Step step = Step.Idle;
 	private int wait;
@@ -64,11 +72,50 @@ public final class AutoTotem extends Module {
 			&& (health.getDouble() <= 0 || player.getHealth() + player.getAbsorptionAmount() <= health.getDouble());
 	}
 
+	/** The hotbar index (0–8) to keep a totem in. */
+	private int refillIndex() {
+		return refillSlot.getInt() - 1;
+	}
+
+	/** A totem in the MAIN inventory (9–35), or -1. Never the hotbar: that would only shuffle it. */
+	private static int mainInventoryTotem(LocalPlayer player) {
+		for (int slot = 9; slot < 36; slot++) {
+			if (isTotem(player.getInventory().getItem(slot))) {
+				return slot;
+			}
+		}
+		return -1;
+	}
+
+	private boolean hotbarNeedsRefill(LocalPlayer player) {
+		return refillHotbar.isOn()
+			&& !isTotem(player.getInventory().getItem(refillIndex()))
+			&& mainInventoryTotem(player) >= 0;
+	}
+
+	/** Hover the totem, press the slot's number key — the click the inventory screen itself sends. */
+	private void refill(LocalPlayer player) {
+		int from = mainInventoryTotem(player);
+		if (from >= 0 && !isTotem(player.getInventory().getItem(refillIndex()))) {
+			InventoryUtil.click(InventoryUtil.menuSlot(from), refillIndex(), ContainerInput.SWAP);
+		}
+	}
+
+	private boolean safe(LocalPlayer player) {
+		return player.getHealth() + player.getAbsorptionAmount() >= closeHealth.getDouble();
+	}
+
 	private void tick(LocalPlayer player) {
 		if (style() == Style.Blatant) {
+			if (!InventoryUtil.canClickInventory()) {
+				return;
+			}
 			int slot = InventoryUtil.findAnywhere(AutoTotem::isTotem);
-			if (needsTotem(player) && slot >= 0 && InventoryUtil.canClickInventory()) {
+			if (needsTotem(player) && slot >= 0) {
 				InventoryUtil.click(InventoryUtil.menuSlot(slot), InventoryUtil.OFFHAND_BUTTON, ContainerInput.SWAP);
+			} else if (hotbarNeedsRefill(player)) {
+				// One click per tick, offhand first: the refill waits until the offhand is covered.
+				refill(player);
 			}
 			return;
 		}
@@ -101,6 +148,15 @@ public final class AutoTotem extends Module {
 					step = inventoryOpen ? Step.Click : Step.Idle; // something else opened meanwhile
 				}
 			}
+			case Refill -> {
+				if (!inventoryOpen) {
+					step = Step.Idle; // closed by the player
+					return;
+				}
+				refill(player);
+				step = Step.Close;
+				wait = delay();
+			}
 			case Click -> {
 				if (!inventoryOpen) {
 					step = Step.Idle; // closed by the player
@@ -124,6 +180,11 @@ public final class AutoTotem extends Module {
 					wait = delay();
 					return;
 				}
+				if (hotbarNeedsRefill(player)) {
+					step = Step.Refill; // offhand is covered and the inventory is open: top up the hotbar
+					wait = delay();
+					return;
+				}
 				if (player.getHealth() + player.getAbsorptionAmount() < closeHealth.getDouble()) {
 					return; // not safe yet: keep it open for the next pop
 				}
@@ -137,6 +198,7 @@ public final class AutoTotem extends Module {
 
 	private void start(LocalPlayer player, boolean inventoryOpen) {
 		if (!needsTotem(player)) {
+			startRefill(player, inventoryOpen);
 			return;
 		}
 		int hotbar = InventoryUtil.findHotbar(AutoTotem::isTotem);
@@ -154,6 +216,22 @@ public final class AutoTotem extends Module {
 			step = Step.Click;
 			wait = delay();
 		} else if (mc.gui.screen() == null) {
+			step = Step.Open;
+			wait = delay();
+		}
+	}
+
+	/** Ghost hotbar refill, only when the offhand is already covered. */
+	private void startRefill(LocalPlayer player, boolean inventoryOpen) {
+		if (!hotbarNeedsRefill(player) || mc.gameMode.isServerControlledInventory()) {
+			return;
+		}
+		if (inventoryOpen) {
+			openedByUs = false; // the player's own inventory: refill, but leave it open
+			step = Step.Refill;
+			wait = delay();
+		} else if (useInventory.isOn() && mc.gui.screen() == null && safe(player)) {
+			// Opening the inventory stops you moving, so only when you're safe.
 			step = Step.Open;
 			wait = delay();
 		}

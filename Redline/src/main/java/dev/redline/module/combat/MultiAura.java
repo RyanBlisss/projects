@@ -59,7 +59,9 @@ public final class MultiAura extends Module {
 			current = null;
 			return;
 		}
-		boolean ready = player.getAttackStrengthScale(0.5f) >= cooldown.getFloat() && !player.isUsingItem();
+		boolean ready = player.getAttackStrengthScale(0.5f) >= cooldown.getFloat() && !player.isUsingItem()
+			// Hold while a mace smash is on its way, so the hit lands as the smash.
+			&& !AutoMace.shouldHold(player);
 
 		if (style() == Style.Blatant) {
 			current = inRange.getFirst();

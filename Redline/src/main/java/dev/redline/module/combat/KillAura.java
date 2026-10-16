@@ -229,6 +229,13 @@ public final class KillAura extends Module {
 		if (target == null || !target.isAlive() || player.isUsingItem() || !canHit(player, target)) {
 			return;
 		}
+		if (AutoMace.shouldHold(player)) {
+			// A mace smash is on its way: hold the hit (the cooldown keeps charging meanwhile). In CPS
+			// mode, stop banking clicks too — otherwise releasing would fire the whole backlog at once
+			// instead of one clean smash.
+			clickBudget = Math.min(clickBudget, clickInterval);
+			return;
+		}
 
 		if (timing.is(Timing.Cooldown)) {
 			if (player.getAttackStrengthScale(0.5f) >= cooldown.getFloat()) {

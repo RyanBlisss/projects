@@ -27,6 +27,7 @@ import dev.redline.module.world.FastPlace;
 import dev.redline.module.world.Nuker;
 import dev.redline.module.world.Scaffold;
 import dev.redline.rotation.Rotation;
+import dev.redline.rotation.RotationUtil;
 import dev.redline.setting.Setting;
 import dev.redline.ui.Notifications;
 import dev.redline.ui.click.ClickGuiScreen;
@@ -387,8 +388,59 @@ public final class ModuleTest {
 			add("MultiAura " + style, MultiAura.class, style, 80, zombieAhead, null, ModuleTest::zombieHurt);
 		}
 		add("TriggerBot", TriggerBot.class, null, 60, zombieAhead, null, ModuleTest::zombieHurt);
+		add("TriggerBot Mace", TriggerBot.class, null, 40, c -> {
+			set(module(TriggerBot.class), "Mace", "true");
+			give("mace");
+			summonZombie(0, true); // right below where you'll fall from
+		}, c -> {
+			if (c.tick == 1) {
+				cmd("tp @p " + (X + 0.5) + " " + (Y + 7) + " " + (Z + 0.5) + " -90 90"); // looking straight down
+			}
+		}, ModuleTest::zombieHurt);
 		add("AutoClicker", AutoClicker.class, null, 60, c -> { zombieAhead.accept(c); hold(c, mc().options.keyAttack); }, null, ModuleTest::zombieHurt);
-		add("AimBot", AimBot.class, null, 40, c -> { zombieAhead.accept(c); hold(c, mc().options.keyAttack); }, null, null);
+		// AimBot: a husk ~27° off to the side must end up under the crosshair.
+		Consumer<Ctx> huskOffAxis = c -> {
+			cmd("summon husk " + (X + 3.5) + " " + (Y + 1) + " " + (Z + 2.0) + " {NoAI:1b,PersistenceRequired:1b}");
+			hold(c, mc().options.keyAttack);
+		};
+		add("AimBot", AimBot.class, null, 40, huskOffAxis, null, c -> {
+			Zombie z = zombie();
+			if (z == null) {
+				return "no target";
+			}
+			LocalPlayer p = mc().player;
+			Rotation view = new Rotation(p.getYRot(), p.getXRot());
+			// AimBot aims at the nearest point of the hitbox: what counts is that the crosshair is on it.
+			return RotationUtil.hits(p.getEyePosition(), view, z.getBoundingBox(), 8) ? null
+				: String.format("crosshair not on the target (%.1f° from its center)", RotationUtil.angle(view,
+					RotationUtil.toward(p.getEyePosition(), z.getBoundingBox().getCenter())));
+		});
+		// Predictions: the husk slides sideways (+Z) at 0.25 b/tick; the aim must lead it in that direction.
+		add("AimBot Predictions", AimBot.class, null, 30, c -> {
+			set(module(AimBot.class), "Predictions", "true");
+			set(module(AimBot.class), "PredictTicks", "8.0");
+			set(module(AimBot.class), "Range", "8.0");
+			set(module(AimBot.class), "Speed", "6.0");
+			huskOffAxis.accept(c);
+		}, c -> {
+			// Relative to each husk, not the command source (the server, at spawn).
+			cmd("execute as @e[type=husk,x=" + X + ",y=" + Y + ",z=" + Z + ",distance=..20] at @s run tp @s ~ ~ ~0.15");
+		}, c -> {
+			Zombie z = zombie();
+			if (z == null) {
+				return "no target";
+			}
+			LocalPlayer p = mc().player;
+			Vec3 eye = p.getEyePosition();
+			Vec3 dir = RotationUtil.direction(new Rotation(p.getYRot(), p.getXRot()));
+			if (dir.x <= 0) {
+				return "not looking toward the target";
+			}
+			// Where the crosshair crosses the target's plane: past the front edge of its hitbox (half-width 0.3)
+			// in the direction it moves — only a leading aim gets there.
+			double lead = eye.z + dir.z * (z.getX() - eye.x) / dir.x - z.getZ();
+			return lead > 0.3 ? null : String.format("aim isn't ahead of the target (crosses %.2f blocks from its center)", lead);
+		});
 		add("TPAura", TPAura.class, null, 60, c -> summonZombie(10, true), null, ModuleTest::zombieHurt);
 		add("BowAimbot", BowAimbot.class, null, 60, c -> { give("bow"); give("arrow 16"); zombieAhead.accept(c); hold(c, mc().options.keyUse); }, null, null);
 		add("Reach", Reach.class, null, 40, zombieAhead, null, null);
