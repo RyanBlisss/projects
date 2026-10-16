@@ -10,6 +10,7 @@ public final class Icons {
 	public static final String SWAP = Character.toString(0xF04E1);      // nf-md-swap_horizontal
 	public static final String CUBE = Character.toString(0xF01A7);      // nf-md-cube_outline
 	public static final String MONITOR = Character.toString(0xF0379);   // nf-md-monitor
+	public static final String EYE = Character.toString(0xF0208);       // nf-md-eye
 	public static final String DOT = Character.toString(0xF09DE);       // nf-md-circle_medium
 	public static final String CHEVRON = Character.toString(0xF0142);   // nf-md-chevron_right
 	public static final String COG = Character.toString(0xF0493);       // nf-md-cog

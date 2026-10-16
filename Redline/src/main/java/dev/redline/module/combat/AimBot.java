@@ -1,5 +1,6 @@
 package dev.redline.module.combat;
 
+import dev.redline.Redline;
 import dev.redline.event.events.TickEvent;
 import dev.redline.module.Category;
 import dev.redline.module.Module;
@@ -54,7 +55,7 @@ public final class AimBot extends Module {
 		}
 		var goal = RotationUtil.toward(eye, RotationUtil.closestPoint(best.getBoundingBox().deflate(0.1), eye));
 		if (!vertical.isOn()) {
-			goal = new Rotation(goal.yaw(), player.getXRot());
+			goal = new Rotation(goal.yaw(), Redline.rotations().cameraTarget(player).pitch());
 		}
 		CombatUtil.turnToward(player, goal, speed.getFloat());
 	}

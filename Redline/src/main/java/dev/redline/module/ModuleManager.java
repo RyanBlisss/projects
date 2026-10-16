@@ -8,39 +8,58 @@ import dev.redline.module.client.HudModule;
 import dev.redline.module.client.MenuModule;
 import dev.redline.module.client.Rotations;
 import dev.redline.ui.Notifications;
-import dev.redline.module.combat.Criticals;
-import dev.redline.module.combat.MultiAura;
-import dev.redline.module.combat.TPAura;
 import dev.redline.module.combat.AimBot;
-import dev.redline.module.combat.TriggerBot;
-import dev.redline.module.combat.AutoClicker;
-import dev.redline.module.combat.BowAimbot;
-import dev.redline.module.combat.MaceSmash;
-import dev.redline.module.combat.AutoMace;
-import dev.redline.module.combat.WindJump;
-import dev.redline.module.combat.CrystalAura;
 import dev.redline.module.combat.AnchorAura;
-import dev.redline.module.combat.BedAura;
-import dev.redline.module.combat.TNTAura;
-import dev.redline.module.combat.Surround;
-import dev.redline.module.combat.AutoTrap;
-import dev.redline.module.combat.HoleFill;
-import dev.redline.module.combat.AutoTotem;
+import dev.redline.module.combat.AntiVoid;
 import dev.redline.module.combat.AutoArmor;
+import dev.redline.module.combat.AutoClicker;
+import dev.redline.module.combat.AutoDisconnect;
+import dev.redline.module.combat.AutoLunge;
+import dev.redline.module.combat.AutoMace;
 import dev.redline.module.combat.AutoPot;
 import dev.redline.module.combat.AutoSoup;
-import dev.redline.module.combat.AntiVoid;
+import dev.redline.module.combat.AutoStun;
+import dev.redline.module.combat.AutoTotem;
+import dev.redline.module.combat.AutoTrap;
+import dev.redline.module.combat.AutoWeb;
+import dev.redline.module.combat.AutoXP;
+import dev.redline.module.combat.BedAura;
+import dev.redline.module.combat.BowAimbot;
+import dev.redline.module.combat.Criticals;
+import dev.redline.module.combat.CrystalAura;
 import dev.redline.module.combat.ElytraFly;
-import dev.redline.module.combat.AutoDisconnect;
+import dev.redline.module.combat.HoleFill;
 import dev.redline.module.combat.KillAura;
+import dev.redline.module.combat.MaceSmash;
+import dev.redline.module.combat.ManXP;
+import dev.redline.module.combat.MultiAura;
+import dev.redline.module.combat.PearlCatcher;
+import dev.redline.module.combat.PearlMacro;
 import dev.redline.module.combat.Reach;
+import dev.redline.module.combat.Surround;
+import dev.redline.module.combat.TNTAura;
+import dev.redline.module.combat.TPAura;
+import dev.redline.module.combat.TriggerBot;
 import dev.redline.module.combat.Velocity;
+import dev.redline.module.combat.WindJump;
 import dev.redline.module.movement.AntiAFK;
+import dev.redline.module.movement.SafeWalk;
+import dev.redline.module.movement.Sneak;
+import dev.redline.module.movement.AutoWalk;
+import dev.redline.module.movement.Parkour;
+import dev.redline.module.movement.Spider;
+import dev.redline.module.movement.FastLadder;
+import dev.redline.module.movement.HighJump;
+import dev.redline.module.movement.LongJump;
+import dev.redline.module.movement.Strafe;
+import dev.redline.module.movement.AntiLevitation;
+import dev.redline.module.movement.InvMove;
 import dev.redline.module.movement.Fly;
 import dev.redline.module.movement.Glide;
 import dev.redline.module.movement.NoSlow;
 import dev.redline.module.movement.Phase;
 import dev.redline.module.packet.Blink;
+import dev.redline.module.render.Trajectories;
 import dev.redline.module.packet.ClientBrand;
 import dev.redline.module.packet.PingSpoof;
 import dev.redline.module.packet.PacketLogger;
@@ -81,6 +100,17 @@ public final class ModuleManager {
 		register(new Glide());
 		register(new Phase());
 		register(new AntiAFK());
+		register(new SafeWalk());
+		register(new Sneak());
+		register(new AutoWalk());
+		register(new Parkour());
+		register(new Spider());
+		register(new FastLadder());
+		register(new HighJump());
+		register(new LongJump());
+		register(new Strafe());
+		register(new AntiLevitation());
+		register(new InvMove());
 
 		// Combat — fighting
 		register(new KillAura());
@@ -96,6 +126,13 @@ public final class ModuleManager {
 		// Combat — mace
 		register(new MaceSmash());
 		register(new AutoMace());
+		register(new AutoStun());
+		register(new AutoLunge());
+		register(new AutoWeb());
+		register(new PearlMacro());
+		register(new PearlCatcher());
+		register(new ManXP());
+		register(new AutoXP());
 		register(new WindJump());
 		// Combat — explosives and blocks
 		register(new CrystalAura());
@@ -126,6 +163,9 @@ public final class ModuleManager {
 		register(new FastBreak());
 		register(new FastPlace());
 		register(new Nuker());
+
+		// Render
+		register(new Trajectories());
 
 		// Client
 		register(new HudModule());

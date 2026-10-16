@@ -61,6 +61,10 @@ loom {
 				property "redline.devTest", "true"
 				// `-PdevTestOnly=surround,autotrap`: run only tests whose name contains one of these.
 				property "redline.devTestOnly", project.findProperty("devTestOnly") ?: ""
+				// `-PdevTestDebug`: extra per-tick logging from tests that have it.
+				if (project.hasProperty("devTestDebug")) {
+					property "redline.devTestDebug", "true"
+				}
 			}
 		}
 	}

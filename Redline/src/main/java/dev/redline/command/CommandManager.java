@@ -5,6 +5,7 @@ import dev.redline.command.commands.BindCommand;
 import dev.redline.command.commands.GetCommand;
 import dev.redline.command.commands.HelpCommand;
 import dev.redline.command.commands.ListCommand;
+import dev.redline.command.commands.PresetCommand;
 import dev.redline.command.commands.SetCommand;
 import dev.redline.command.commands.ToggleCommand;
 import dev.redline.event.Listener;
@@ -37,6 +38,7 @@ public final class CommandManager {
 		register(new BindCommand());
 		register(new ListCommand());
 		register(new HelpCommand());
+		register(new PresetCommand());
 	}
 
 	public void init() {

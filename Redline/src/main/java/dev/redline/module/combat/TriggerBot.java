@@ -5,6 +5,7 @@ import dev.redline.module.Category;
 import dev.redline.module.Module;
 import dev.redline.module.Style;
 import dev.redline.setting.BoolSetting;
+import dev.redline.setting.EnumSetting;
 import dev.redline.setting.NumberSetting;
 import dev.redline.util.CombatUtil;
 import dev.redline.util.Targets;
@@ -15,18 +16,25 @@ import net.minecraft.world.phys.EntityHitResult;
 import java.util.concurrent.ThreadLocalRandom;
 
 /**
- * Attacks when your crosshair is on a valid target, after a human-like reaction delay and only
- * once your attack is charged. Your aim is never touched.
+ * Attacks when your crosshair is on a valid target — after a random human delay, once your attack is
+ * charged to {@code Charge}, optionally only while you hold left click and only on crit timing.
+ * Your aim is never touched.
  */
 public final class TriggerBot extends Module {
-	private final NumberSetting cooldown = number("Cooldown", "Attack strength required (1.00 = full)", 0.95, 0.00, 1.00, 0.01);
-	private final NumberSetting reactionMin = number("ReactionMin", "Shortest reaction after the crosshair lands, ticks", 1, 0, 20, 1);
-	private final NumberSetting reactionMax = number("ReactionMax", "Longest reaction, ticks", 3, 0, 20, 1);
-	private final BoolSetting onlyCrits = bool("OnlyCrits", "Wait until you are falling (crit) when airborne", false);
+	public enum CritTiming { Off, WhenAirborne, Only }
+
+	private final NumberSetting charge = number("Charge", "Attack charge required, % (100 = full cooldown)", 95, 0, 100, 1);
+	private final NumberSetting minDelay = number("MinDelay", "Shortest delay after the crosshair lands on a target, ms", 50, 0, 1000, 5);
+	private final NumberSetting maxDelay = number("MaxDelay", "Longest delay, ms", 150, 0, 1000, 5);
+	private final BoolSetting onlyWhileHolding = bool("OnlyWhileHolding", "Only while you hold left click", false);
+	private final EnumSetting<CritTiming> critTiming = choice("CritTiming",
+		"Off: any time. WhenAirborne: in the air, wait until falling. Only: only ever hit while falling", CritTiming.Off);
+	private final NumberSetting hitChance = number("HitChance", "Chance to actually click when ready, % (lower = more human misses)", 100, 1, 100, 1);
+	private final BoolSetting requireWeapon = bool("RequireWeapon", "Only with a sword, axe, mace or spear in hand", false);
 	private final Targets targets = targets(true, true, false);
 
 	private Entity aimedAt;
-	private int reactionLeft;
+	private long attackAt;
 
 	public TriggerBot() {
 		super("TriggerBot", "Attacks when your crosshair is on a target", Category.Combat, Style.Ghost);
@@ -35,31 +43,46 @@ public final class TriggerBot extends Module {
 
 	private void tick(LocalPlayer player) {
 		Entity target = mc.hitResult instanceof EntityHitResult hit ? hit.getEntity() : null;
-		if (target == null || !targets.accepts(player, target) || mc.gui.screen() != null) {
+		if (target == null || !targets.accepts(player, target) || mc.gui.screen() != null
+			|| (onlyWhileHolding.isOn() && !mc.options.keyAttack.isDown())
+			|| (requireWeapon.isOn() && !CombatUtil.isWeapon(player.getMainHandItem()))) {
 			aimedAt = null;
 			return;
 		}
+		long now = System.currentTimeMillis();
 		if (target != aimedAt) {
 			aimedAt = target;
-			int lo = Math.min(reactionMin.getInt(), reactionMax.getInt());
-			int hi = Math.max(reactionMin.getInt(), reactionMax.getInt());
-			reactionLeft = ThreadLocalRandom.current().nextInt(lo, hi + 1);
+			long lo = Math.min(minDelay.getInt(), maxDelay.getInt());
+			long hi = Math.max(minDelay.getInt(), maxDelay.getInt());
+			attackAt = now + ThreadLocalRandom.current().nextLong(lo, hi + 1);
 		}
-		if (reactionLeft > 0) {
-			reactionLeft--;
+		if (now < attackAt || player.getAttackStrengthScale(0.5f) * 100 < charge.getDouble() || player.isUsingItem()) {
 			return;
 		}
-		if (player.getAttackStrengthScale(0.5f) < cooldown.getFloat() || player.isUsingItem()) {
-			return;
+		boolean falling = !player.onGround() && player.getDeltaMovement().y < 0 && player.fallDistance > 0;
+		switch (critTiming.get()) {
+			case WhenAirborne -> {
+				if (!player.onGround() && !falling) {
+					return;
+				}
+			}
+			case Only -> {
+				if (!falling) {
+					return;
+				}
+			}
+			default -> {
+			}
 		}
-		if (onlyCrits.isOn() && !player.onGround() && !(player.getDeltaMovement().y < 0 && player.fallDistance > 0)) {
-			return;
+		if (ThreadLocalRandom.current().nextDouble(100) < hitChance.getDouble()) {
+			CombatUtil.attack(target, true);
 		}
-		CombatUtil.attack(target, true);
+		// Next hit on the same target waits for a fresh delay too.
+		aimedAt = null;
 	}
 
 	@Override
 	public String hudInfo() {
-		return cooldown.display();
+		return charge.getInt() + "%";
 	}
 }

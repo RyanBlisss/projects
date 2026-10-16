@@ -1,33 +1,48 @@
 package dev.redline.dev;
 
+import com.mojang.blaze3d.platform.InputConstants;
 import dev.redline.Redline;
+import dev.redline.config.Presets;
 import dev.redline.event.Listener;
 import dev.redline.event.Priority;
+import dev.redline.event.events.ClientBrandEvent;
+import dev.redline.event.events.KeyInputEvent;
 import dev.redline.event.events.TickEvent;
 import dev.redline.module.Category;
 import dev.redline.module.Module;
 import dev.redline.module.Style;
+import dev.redline.module.client.HudModule;
+import dev.redline.module.client.MenuModule;
+import dev.redline.module.client.Rotations;
 import dev.redline.module.combat.*;
 import dev.redline.module.movement.*;
 import dev.redline.module.packet.Blink;
+import dev.redline.module.packet.ClientBrand;
 import dev.redline.module.packet.PacketLogger;
 import dev.redline.module.packet.PingSpoof;
 import dev.redline.module.packet.Timer;
+import dev.redline.module.render.Trajectories;
 import dev.redline.module.world.FastBreak;
 import dev.redline.module.world.FastPlace;
 import dev.redline.module.world.Nuker;
 import dev.redline.module.world.Scaffold;
+import dev.redline.rotation.Rotation;
 import dev.redline.setting.Setting;
+import dev.redline.ui.Notifications;
+import dev.redline.ui.click.ClickGuiScreen;
 import dev.redline.util.InventoryUtil;
+import dev.redline.util.Trajectory;
 import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.screens.DisconnectedScreen;
+import net.minecraft.client.input.KeyEvent;
 import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.client.server.IntegratedServer;
 import net.minecraft.core.BlockPos;
-import net.minecraft.util.Mth;
 import net.minecraft.network.DisconnectionDetails;
+import net.minecraft.util.Mth;
+import net.minecraft.world.InteractionHand;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.monster.zombie.Zombie;
 import net.minecraft.world.item.Item;
@@ -214,6 +229,15 @@ public final class ModuleTest {
 			: String.format("camera moved (yaw %.1f, pitch %.1f)", p.getYRot(), p.getXRot());
 	}
 
+	private static void trackHighestY(Ctx c) {
+		double y = mc().player.getY();
+		c.data.merge("highest", y, (a, b) -> Math.max((double) a, (double) b));
+	}
+
+	private static double rise(Ctx c) {
+		return (double) c.data.getOrDefault("highest", c.start.y) - c.start.y;
+	}
+
 	private static void trackLowestY(Ctx c) {
 		double y = mc().player.getY();
 		c.data.merge("lowest", y, (a, b) -> Math.min((double) a, (double) b));
@@ -295,6 +319,67 @@ public final class ModuleTest {
 		add("Phase Clip", Phase.class, null, 40, c -> { cmd("fill " + (X + 2) + " " + (Y + 1) + " " + (Z - 1) + " " + (X + 2) + " " + (Y + 2) + " " + (Z + 1) + " stone"); forward.accept(c); }, null, null);
 		add("Phase NoClip", Phase.class, null, 40, c -> { set(module(Phase.class), "Mode", "NoClip"); forward.accept(c); }, null, null);
 		add("AntiAFK", AntiAFK.class, null, 140, c -> set(module(AntiAFK.class), "Interval", "5"), null, null);
+		// A 2-wide, 3-deep trench straight ahead, the far side continuing.
+		Consumer<Ctx> trench = c -> cmd("fill " + (X + 3) + " " + (Y - 2) + " " + (Z - 1) + " " + (X + 4) + " " + Y + " " + (Z + 1) + " air");
+		add("SafeWalk", SafeWalk.class, null, 50, c -> { trench.accept(c); forward.accept(c); }, ModuleTest::trackLowestY,
+			c -> (double) c.data.get("lowest") >= Y + 0.9 ? null : String.format("walked off the edge (lowest y %.1f)", (double) c.data.get("lowest")));
+		add("Sneak", Sneak.class, null, 20, null, null, c -> mc().player.isCrouching() ? null : "not crouching");
+		add("AutoWalk", AutoWalk.class, null, 40, null, null,
+			c -> horizontal(c.start, mc().player.position()) > 3 ? null : String.format("moved only %.1f blocks", horizontal(c.start, mc().player.position())));
+		add("Parkour", Parkour.class, null, 60, c -> { trench.accept(c); forward.accept(c); hold(c, mc().options.keySprint); }, ModuleTest::trackLowestY, c -> {
+			double lowest = (double) c.data.get("lowest");
+			return lowest < Y + 0.5 ? String.format("fell into the trench (lowest y %.1f)", lowest)
+				: mc().player.getX() < X + 6 ? String.format("didn't cross (x %.1f)", mc().player.getX() - X) : null;
+		});
+		add("Spider", Spider.class, null, 40, c -> {
+			cmd("fill " + (X + 2) + " " + (Y + 1) + " " + (Z - 1) + " " + (X + 2) + " " + (Y + 8) + " " + (Z + 1) + " stone");
+			forward.accept(c);
+		}, ModuleTest::trackHighestY, c -> rise(c) >= 4 ? null : String.format("climbed only %.1f", rise(c)));
+		add("FastLadder", FastLadder.class, null, 40, c -> {
+			cmd("fill " + (X + 2) + " " + (Y + 1) + " " + Z + " " + (X + 2) + " " + (Y + 10) + " " + Z + " stone");
+			cmd("fill " + (X + 1) + " " + (Y + 1) + " " + Z + " " + (X + 1) + " " + (Y + 10) + " " + Z + " ladder[facing=west]");
+			forward.accept(c);
+		}, ModuleTest::trackHighestY, c -> rise(c) >= 8.5 ? null : String.format("climbed %.1f in 2 s (vanilla ~6)", rise(c)));
+		add("HighJump", HighJump.class, null, 40, c -> hold(c, mc().options.keyJump), ModuleTest::trackHighestY,
+			c -> rise(c) >= 2.5 ? null : String.format("jumped only %.2f high", rise(c)));
+		add("LongJump", LongJump.class, null, 40, c -> { forward.accept(c); hold(c, mc().options.keySprint); },
+			c -> mc().options.keyJump.setDown(c.tick >= 6 && c.tick < 8),
+			c -> horizontal(c.start, mc().player.position()) > 9 ? null
+				: String.format("went %.1f blocks (walking + sprint-jump ~7)", horizontal(c.start, mc().player.position())));
+		smoke(Strafe.class, null, c -> { forward.accept(c); hold(c, mc().options.keyJump); });
+		add("Strafe AroundTarget", Strafe.class, null, 60, c -> {
+			set(module(Strafe.class), "AroundTarget", "true");
+			set(module(Strafe.class), "RequireSpeed", "false");
+			set(module(Strafe.class), "Hostiles", "true");
+			set(module(Strafe.class), "Radius", "3.0");
+			summonZombie(4, true);
+			forward.accept(c);
+		}, c -> {
+			Zombie z = zombie();
+			if (z == null || c.tick < 15) {
+				return; // let it reach the circle first
+			}
+			double angle = Math.atan2(mc().player.getZ() - z.getZ(), mc().player.getX() - z.getX());
+			if (c.data.containsKey("angle")) {
+				double step = Mth.wrapDegrees(Math.toDegrees(angle - (double) c.data.get("angle")));
+				c.data.merge("swept", Math.abs(step), (a, b) -> (double) a + (double) b);
+			}
+			c.data.put("angle", angle);
+		}, c -> {
+			Zombie z = zombie();
+			if (z == null) {
+				return "target gone";
+			}
+			double distance = horizontal(z.position(), mc().player.position());
+			double swept = (double) c.data.getOrDefault("swept", 0.0);
+			return Math.abs(distance - 3.0) > 0.8 ? String.format("%.1f blocks from the target (wanted 3.0)", distance)
+				: swept < 90 ? String.format("circled only %.0f°", swept) : null;
+		});
+		add("AntiLevitation", AntiLevitation.class, null, 50, c -> cmd("effect give @p levitation 5 2 true"), ModuleTest::trackHighestY,
+			c -> rise(c) < 1 ? null : String.format("levitated %.1f blocks", rise(c)));
+		// InvMove reads the physical keyboard, which the harness can't press: just check it runs.
+		smoke(InvMove.class, Style.Ghost, c -> { });
+		smoke(InvMove.class, Style.Blatant, c -> { });
 
 		// Combat — hitting a zombie
 		for (Style style : Style.values()) {
@@ -328,6 +413,34 @@ public final class ModuleTest {
 			return z == null || !z.isAlive() || z.getHealth() <= z.getMaxHealth() - 12 ? null : "smash too weak (health " + (z == null ? 0 : z.getHealth()) + ")";
 		});
 		smoke(AutoMace.class, null, c -> { give("diamond_sword"); give("mace"); zombieAhead.accept(c); });
+		// Mobs never block with shields, so the stun paths can only be checked for running cleanly.
+		smoke(AutoStun.class, Style.Ghost, c -> { give("diamond_axe"); zombieAhead.accept(c); });
+		smoke(AutoStun.class, Style.Blatant, c -> { give("diamond_axe"); zombieAhead.accept(c); });
+		// AutoLunge: a click at the sky with a sword in hand lunges via the spear (attribute swap).
+		Consumer<Ctx> lungeKit = c -> {
+			give("diamond_sword");
+			give("iron_spear[enchantments={lunge:3}]");
+			cmd("tp @p " + (X + 0.5) + " " + (Y + 1) + " " + (Z + 0.5) + " -90 -20"); // looking a bit up: no block under the crosshair
+		};
+		for (Style style : Style.values()) {
+			add("AutoLunge " + style, AutoLunge.class, style, 40, lungeKit,
+				c -> mc().options.keyAttack.setDown(c.tick >= 5 && c.tick < 7),
+				c -> {
+					double moved = horizontal(c.start, mc().player.position());
+					return moved > 1.5 ? (mc().player.getMainHandItem().is(Items.DIAMOND_SWORD) ? null : "sword not back in hand")
+						: String.format("didn't lunge (moved %.1f)", moved);
+				});
+		}
+		for (Style style : Style.values()) {
+			add("AutoWeb " + style, AutoWeb.class, style, 60, c -> {
+				set(module(AutoWeb.class), "Hostiles", "true");
+				give("cobweb 8");
+				summonZombie(3, true);
+			}, null, c -> {
+				Zombie z = zombie();
+				return z != null && mc().level.getBlockState(z.blockPosition()).is(Blocks.COBWEB) ? null : "no cobweb on the target";
+			});
+		}
 		add("WindJump", WindJump.class, null, 40, c -> {
 			give("mace");
 			give("wind_charge 8");
@@ -400,8 +513,14 @@ public final class ModuleTest {
 		for (Style style : Style.values()) {
 			add("AutoTotem " + style, AutoTotem.class, style, 40, c -> give("totem_of_undying 2"), null,
 				c -> mc().player.getOffhandItem().is(Items.TOTEM_OF_UNDYING) ? null : "no totem in offhand");
-			add("AutoTotem " + style + " Inventory", AutoTotem.class, style, 80, c -> cmd("item replace entity @p container.20 with totem_of_undying 2"), null,
-				c -> !mc().player.getOffhandItem().is(Items.TOTEM_OF_UNDYING) ? "no totem in offhand"
+			add("AutoTotem " + style + " Inventory", AutoTotem.class, style, 80, c -> {
+				give("stone 576"); // fills the hotbar, so the totems land in the main inventory
+				give("totem_of_undying 2");
+			}, null,
+				c -> !mc().player.getOffhandItem().is(Items.TOTEM_OF_UNDYING)
+					? "no totem in offhand (" + count(Items.TOTEM_OF_UNDYING) + " in inventory at slot "
+						+ InventoryUtil.findAnywhere(st -> st.is(Items.TOTEM_OF_UNDYING)) + ", screen "
+						+ (mc().gui.screen() == null ? "none" : mc().gui.screen().getClass().getSimpleName()) + ")"
 					: mc().gui.screen() != null ? "inventory left open (" + mc().gui.screen().getClass().getSimpleName() + ")" : null);
 			add("AutoPot " + style, AutoPot.class, style, 60, c -> {
 				vulnerable();
@@ -482,7 +601,49 @@ public final class ModuleTest {
 			return moved > 8 && sank < 3 ? null : String.format("moved %.1f, sank %.1f in 36 ticks", moved, sank);
 		});
 
+		// Client
+		add("HUD", HudModule.class, null, 40, c -> {
+			companion(c, Speed.class);
+			companion(c, KillAura.class);
+		}, c -> {
+			if (c.tick == 5) {
+				Notifications.toggled(module(Speed.class));
+			}
+		}, null);
+		add("Menu", MenuModule.class, null, 40, null, c -> {
+			if (c.tick == 5 && mc().gui.screen() instanceof ClickGuiScreen gui) {
+				gui.expand(module(KillAura.class));
+				c.data.put("opened", true);
+			}
+			if (c.tick == 25 && mc().gui.screen() != null) {
+				mc().gui.screen().keyPressed(new KeyEvent(InputConstants.KEY_ESCAPE, 27, 0));
+			}
+		}, c -> !c.data.containsKey("opened") ? "click GUI didn't open"
+			: mc().gui.screen() != null ? "Esc didn't close it" : module(MenuModule.class).isEnabled() ? "module still on after closing" : null);
+		add("Rotations", Rotations.class, null, 40, null, c -> {
+			LocalPlayer p = mc().player;
+			Rotation turned = new Rotation(p.getYRot() + 90, 0);
+			if (c.tick <= 5) {
+				Redline.rotations().request(turned, Priority.HIGH); // a module asking for 5 ticks
+			}
+			float off = Math.abs(Mth.wrapDegrees(Redline.rotations().serverRotation().yaw() - p.getYRot()));
+			if (c.tick == 8) {
+				c.data.put("held", off); // Hold (3 ticks): still turned
+			}
+			c.data.put("final", off);
+		}, c -> {
+			float held = (float) c.data.get("held");
+			float last = (float) c.data.get("final");
+			return held < 80 ? String.format("not held after the requests stopped (%.0f° off the camera)", held)
+				: last > 1 ? String.format("didn't turn back to the camera (%.0f° off)", last) : null;
+		});
+
 		// Packet
+		add("ClientBrand", ClientBrand.class, null, 5, c -> set(module(ClientBrand.class), "Brand", "redline-test"), null, c -> {
+			// The brand is only sent when joining; check the swap itself on the event the join posts.
+			String sent = Redline.EVENTS.post(new ClientBrandEvent("fabric")).brand();
+			return sent.equals("redline-test") ? null : "brand sent as '" + sent + "'";
+		});
 		smoke(PacketLogger.class, null, forward);
 		add("Blink Ghost", Blink.class, Style.Ghost, 60, forward, null, null);
 		add("Blink Blatant All", Blink.class, Style.Blatant, 60, forward, null, null);
@@ -521,18 +682,29 @@ public final class ModuleTest {
 		Consumer<Ctx> mineDirt = c -> {
 			give("diamond_shovel");
 			cmd("setblock " + minePos.getX() + " " + minePos.getY() + " " + minePos.getZ() + " dirt");
-			hold(c, mc().options.keyAttack);
 		};
 		Consumer<Ctx> countBreaks = c -> {
-			boolean air = mc().level.getBlockState(minePos).isAir();
-			if (air && !c.data.containsKey("wasAir")) {
-				c.data.merge("breaks", 1, (a, b) -> (int) a + (int) b);
-				cmd("setblock " + minePos.getX() + " " + minePos.getY() + " " + minePos.getZ() + " dirt");
+			if (Boolean.getBoolean("redline.devTestDebug")) {
+				Redline.LOGGER.info("[dbg] t{} block={} hit={} delay={}", c.tick, mc().level.getBlockState(minePos).getBlock(),
+					mc().hitResult == null ? null : mc().hitResult.getType(), ((dev.redline.mixin.MultiPlayerGameModeAccessor) (Object) mc().gameMode).redline$getDestroyDelay());
 			}
-			if (air) {
-				c.data.put("wasAir", true);
-			} else {
-				c.data.remove("wasAir");
+			// Hold-to-mine, done the way vanilla's continueAttack does it: the real key only mines while the
+			// window has the mouse captured, which a long unattended run can't guarantee.
+			if (mc().hitResult instanceof net.minecraft.world.phys.BlockHitResult hit && !mc().level.getBlockState(hit.getBlockPos()).isAir()) {
+				mc().gameMode.continueDestroyBlock(hit.getBlockPos(), hit.getDirection());
+			}
+			boolean air = mc().level.getBlockState(minePos).isAir();
+			int airTicks = air ? (int) c.data.merge("airTicks", 1, (a, b) -> (int) a + (int) b) : 0;
+			if (!air) {
+				c.data.remove("airTicks");
+			}
+			if (airTicks == 1) {
+				c.data.merge("breaks", 1, (a, b) -> (int) a + (int) b);
+			}
+			// Refill a moment later: the break travels as a packet, the command doesn't — refilling at once
+			// could run before the server even broke the block.
+			if (airTicks == 3) {
+				cmd("setblock " + minePos.getX() + " " + minePos.getY() + " " + minePos.getZ() + " dirt");
 			}
 		};
 		add("FastBreak vanilla baseline", null, null, 60, mineDirt, countBreaks, c -> {
@@ -573,6 +745,84 @@ public final class ModuleTest {
 		});
 
 		// Last: this one is supposed to quit the world.
+		// Projectiles and XP.
+		add("Trajectories pearl", Trajectories.class, null, 80, c -> {
+			give("ender_pearl 4");
+			cmd("tp @p " + (X + 0.5) + " " + (Y + 1) + " " + (Z + 0.5) + " -90 5"); // lands ~10 blocks out, on the platform
+		}, c -> {
+			LocalPlayer p = mc().player;
+			if (c.tick == 5) {
+				Trajectory.Path path = Trajectory.simulate(Trajectory.launchPoint(p, Trajectory.Spec.PEARL),
+					Trajectory.launchVelocity(p, new Rotation(p.getYRot(), p.getXRot()), Trajectory.Spec.PEARL),
+					Trajectory.Spec.PEARL, 200, p, Trajectory::hittable);
+				c.data.put("predicted", path.end());
+				mc().gameMode.useItem(p, InteractionHand.MAIN_HAND);
+			}
+		}, c -> {
+			Vec3 predicted = (Vec3) c.data.get("predicted");
+			double miss = horizontal(predicted, mc().player.position());
+			return miss < 2.0 ? null : String.format("landed %.1f blocks from the prediction", miss);
+		});
+		add("PearlMacro", PearlMacro.class, Style.Blatant, 30, c -> {
+			give("diamond_sword");
+			give("ender_pearl 4");
+			set(module(PearlMacro.class), "PearlKey", "key.keyboard.g");
+			c.data.put("count", 4);
+		}, c -> {
+			if (c.tick == 3) {
+				Redline.EVENTS.post(new KeyInputEvent(InputConstants.getKey("key.keyboard.g"), InputConstants.PRESS, false));
+			}
+		}, c -> countDropped(c, Items.ENDER_PEARL) != null ? "no pearl thrown"
+			: mc().player.getMainHandItem().is(Items.DIAMOND_SWORD) ? null : "sword not back in hand");
+		for (Style style : Style.values()) {
+			add("PearlCatcher " + style, PearlCatcher.class, style, 80, c -> {
+				give("ender_pearl 4");
+				give("wind_charge 16");
+				cmd("tp @p " + (X + 0.5) + " " + (Y + 1) + " " + (Z + 0.5) + " -90 -65");
+			}, c -> {
+				if (c.tick == 5) {
+					mc().gameMode.useItem(mc().player, InteractionHand.MAIN_HAND); // the pearl, straight-ish up
+				}
+				trackHighestY(c);
+			}, c -> rise(c) >= 3 ? null : String.format("not caught: rose only %.1f blocks, %d wind charges thrown",
+				rise(c), 16 - count(Items.WIND_CHARGE)));
+		}
+		// Mending armor at ~60% durability, worn.
+		Consumer<Ctx> damagedArmor = c -> {
+			cmd("item replace entity @p armor.chest with diamond_chestplate[damage=210,enchantments={mending:1}]");
+			give("experience_bottle 64");
+		};
+		// 210 damage = 105 XP = ~15 bottles at the 7 XP average; the prediction should stay close to that.
+		Function<Ctx, String> mended = c -> {
+			int damage = mc().player.getItemBySlot(EquipmentSlot.CHEST).getDamageValue();
+			int used = 64 - count(Items.EXPERIENCE_BOTTLE);
+			return damage > 0 ? "armor not fully repaired (damage " + damage + ", " + used + " bottles used)"
+				: used > 20 ? used + " bottles used for 105 XP (expected ~15)" : null;
+		};
+		add("ManXP", ManXP.class, Style.Blatant, 200, c -> {
+			damagedArmor.accept(c);
+			set(module(ManXP.class), "MendKey", "key.keyboard.h");
+		}, c -> {
+			if (c.tick == 3) {
+				Redline.EVENTS.post(new KeyInputEvent(InputConstants.getKey("key.keyboard.h"), InputConstants.PRESS, false));
+			}
+		}, mended);
+		for (Style style : Style.values()) {
+			add("AutoXP " + style, AutoXP.class, style, 200, c -> {
+				damagedArmor.accept(c);
+				set(module(AutoXP.class), "Threshold", "90");
+			}, null, mended);
+		}
+		add("GhostPreset", null, null, 20, c -> {
+			set(module(KillAura.class), "Style", "Blatant");
+			module(Reach.class).setEnabled(true);
+		}, c -> {
+			if (c.tick == 3) {
+				Presets.applyGhost();
+			}
+		}, c -> module(KillAura.class).style() != Style.Ghost ? "KillAura still " + module(KillAura.class).style()
+			: module(Reach.class).isEnabled() ? "Reach (blatant) still on" : null);
+
 		add("AutoDisconnect", AutoDisconnect.class, null, 40, c -> set(module(AutoDisconnect.class), "Health", "40"), null,
 			c -> "did not disconnect");
 	}

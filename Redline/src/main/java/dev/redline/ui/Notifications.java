@@ -13,7 +13,7 @@ import java.util.List;
 /** Toggle cards that slide in at the bottom right, stack upward and slide out after a moment. */
 public final class Notifications {
 	private static final float LIFETIME = 2.2f;
-	private static final int WIDTH = 120;
+	private static final int MIN_WIDTH = 120;
 	private static final int HEIGHT = 26;
 	private static final int GAP = 4;
 	private static final int MARGIN = 6;
@@ -25,20 +25,35 @@ public final class Notifications {
 	}
 
 	private static final class Card {
-		final Module module;
-		final boolean enabled;
+		/** Cards with the same key replace each other (a module's newest toggle, a repeated alert). */
+		final Object key;
+		final String title;
+		final String text;
+		/** Accent bar and text color; 0 = faint gray. */
+		final int accent;
 		float age;
 		float slot; // animated stack position
 
-		Card(Module module, boolean enabled) {
-			this.module = module;
-			this.enabled = enabled;
+		Card(Object key, String title, String text, int accent) {
+			this.key = key;
+			this.title = title;
+			this.text = text;
+			this.accent = accent;
 		}
 	}
 
 	public static void toggled(Module module) {
-		cards.removeIf(card -> card.module == module); // newest state replaces the old card
-		cards.add(new Card(module, module.isEnabled()));
+		push(new Card(module, module.name(), module.isEnabled() ? "Enabled" : "Disabled", module.isEnabled() ? Glass.style(module.style()) : 0));
+	}
+
+	/** A general alert card, e.g. "Armor at 34% — hold V to mend". */
+	public static void info(String title, String text) {
+		push(new Card(title, title, text, Glass.ACCENT));
+	}
+
+	private static void push(Card card) {
+		cards.removeIf(c -> c.key.equals(card.key));
+		cards.add(card);
 		while (cards.size() > MAX) {
 			cards.removeFirst();
 		}
@@ -58,23 +73,30 @@ public final class Notifications {
 			float in = Anim.easeOutCubic(Math.min(1f, card.age / 0.25f));
 			float out = card.age > LIFETIME ? Anim.easeOutCubic(Math.min(1f, (card.age - LIFETIME) / 0.4f)) : 0f;
 			float shown = in * (1f - out);
-			int x = g.guiWidth() - MARGIN - WIDTH + Math.round((1f - shown) * (WIDTH + MARGIN));
+			int width = width(font, card);
+			int x = g.guiWidth() - MARGIN - width + Math.round((1f - shown) * (width + MARGIN));
 			int y = g.guiHeight() - MARGIN - HEIGHT - Math.round(card.slot * (HEIGHT + GAP));
-			draw(g, font, card, x, y, shown);
+			draw(g, font, card, x, y, width, shown);
 		}
 	}
 
-	private static void draw(GuiGraphicsExtractor g, Font font, Card card, int x, int y, float alpha) {
-		int accent = card.enabled ? Glass.style(card.module.style()) : Glass.TEXT_FAINT;
-		Draw.softShadow(g, x, y, WIDTH, HEIGHT, 2, alpha);
-		Draw.roundRect(g, x, y, WIDTH, HEIGHT, 2, Theme.withAlpha(Glass.PANEL, alpha));
+	/** Wide enough for the longer of the two lines. */
+	private static int width(Font font, Card card) {
+		int text = Math.max(font.width(Text.plain(card.title, Fonts.uiBold())), font.width(Text.plain(card.text, Fonts.ui())));
+		return Math.max(MIN_WIDTH, text + 24);
+	}
+
+	private static void draw(GuiGraphicsExtractor g, Font font, Card card, int x, int y, int width, float alpha) {
+		int accent = card.accent != 0 ? card.accent : Glass.TEXT_FAINT;
+		Draw.softShadow(g, x, y, width, HEIGHT, 2, alpha);
+		Draw.roundRect(g, x, y, width, HEIGHT, 2, Theme.withAlpha(Glass.PANEL, alpha));
 		Draw.roundRect(g, x + 6, y + 7, 3, HEIGHT - 14, 1, Theme.withAlpha(accent, alpha));
-		Component title = Text.plain(card.module.name(), Fonts.uiBold());
-		Component state = Text.plain(card.enabled ? "Enabled" : "Disabled", Fonts.ui());
+		Component title = Text.plain(card.title, Fonts.uiBold());
+		Component state = Text.plain(card.text, Fonts.ui());
 		g.text(font, title, x + 14, y + 4, Theme.withAlpha(Glass.CARD_TITLE, alpha), false);
-		g.text(font, state, x + 14, y + 14, Theme.withAlpha(card.enabled ? accent : Glass.TEXT_OFF, alpha), false);
+		g.text(font, state, x + 14, y + 14, Theme.withAlpha(card.accent != 0 ? accent : Glass.TEXT_OFF, alpha), false);
 		// Time left.
 		float left = Math.max(0f, 1f - card.age / LIFETIME);
-		g.fill(x + 4, y + HEIGHT - 2, x + 4 + Math.round((WIDTH - 8) * left), y + HEIGHT - 1, Theme.withAlpha(accent, 0.5f * alpha));
+		g.fill(x + 4, y + HEIGHT - 2, x + 4 + Math.round((width - 8) * left), y + HEIGHT - 1, Theme.withAlpha(accent, 0.5f * alpha));
 	}
 }
