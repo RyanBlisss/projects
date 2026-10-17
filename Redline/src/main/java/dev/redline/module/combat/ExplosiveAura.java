@@ -36,6 +36,7 @@ public abstract class ExplosiveAura extends Module {
 	protected final NumberSetting minDamage = blatantOnly(number("MinDamage", "Minimum damage to the target (before armor)", 6.0, 0.0, 36.0, 0.5));
 	protected final NumberSetting maxSelfDamage = blatantOnly(number("MaxSelfDamage", "Maximum damage to yourself (before armor)", 8.0, 0.0, 36.0, 0.5));
 	private final NumberSetting delay = blatantOnly(number("Delay", "Ticks between actions", 2, 0, 40, 1));
+	private final NumberSetting searchRadius = blatantOnly(number("SearchRadius", "Look for spots this many blocks around the target", 2, 1, 5, 1));
 	protected final BoolSetting swing = bool("Swing", "Play the swing animation (client-side only)", true);
 	protected final Targets targets = targets(true, false, false);
 
@@ -118,7 +119,8 @@ public abstract class ExplosiveAura extends Module {
 		BlockPos best = null;
 		float bestDamage = 0;
 		boolean bestPlaced = false;
-		for (BlockPos pos : BlockPos.betweenClosed(feet.offset(-2, -1, -2), feet.offset(2, 2, 2))) {
+		int r = searchRadius.getInt();
+		for (BlockPos pos : BlockPos.betweenClosed(feet.offset(-r, -1, -r), feet.offset(r, 2, r))) {
 			if (Vec3.atCenterOf(pos).distanceTo(eye) > range.getDouble() || !isSpot(pos)) {
 				continue;
 			}

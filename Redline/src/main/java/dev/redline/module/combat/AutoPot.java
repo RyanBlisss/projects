@@ -29,6 +29,8 @@ import net.minecraft.world.item.alchemy.PotionContents;
 public final class AutoPot extends Module {
 	private final NumberSetting health = number("Health", "Throw at or below this health", 10, 1, 40, 0.5);
 	private final NumberSetting cooldown = number("Cooldown", "Ticks between potions", 20, 0, 100, 1);
+	private final NumberSetting throwPitch = number("ThrowPitch", "Look this far down to throw (server-side), degrees", 90, 45, 90, 1);
+	private final NumberSetting pitchTolerance = ghostOnly(number("PitchTolerance", "Ghost: throw once within this many degrees of ThrowPitch", 5, 0, 30, 1));
 	private final NumberSetting turnSpeed = ghostOnly(number("TurnSpeed", "Head turn per tick when looking down (server-side), degrees", 30, 5, 90, 1));
 
 	private int wait;
@@ -61,8 +63,8 @@ public final class AutoPot extends Module {
 	private void tick(LocalPlayer player) {
 		// Ghost: mid-throw — keep turning down, throw when there.
 		if (potionSlot >= 0) {
-			Rotation aim = CombatUtil.silentTurn(new Rotation(player.getYRot(), 90), turnSpeed.getFloat());
-			if (aim.pitch() >= 85) {
+			Rotation aim = CombatUtil.silentTurn(new Rotation(player.getYRot(), throwPitch.getFloat()), turnSpeed.getFloat());
+			if (aim.pitch() >= throwPitch.getDouble() - pitchTolerance.getDouble()) {
 				CombatUtil.withRotation(aim, () -> mc.gameMode.useItem(player, InteractionHand.MAIN_HAND));
 				InventoryUtil.selectSlot(previousSlot);
 				potionSlot = -1;
@@ -81,7 +83,7 @@ public final class AutoPot extends Module {
 		InventoryUtil.selectSlot(slot);
 
 		if (style() == Style.Blatant) {
-			Rotation down = new Rotation(player.getYRot(), 90);
+			Rotation down = new Rotation(player.getYRot(), throwPitch.getFloat());
 			CombatUtil.silentRotate(down);
 			// The use packet carries a rotation too (the potion is thrown along it): make it match.
 			CombatUtil.withRotation(down, () -> mc.gameMode.useItem(player, InteractionHand.MAIN_HAND));

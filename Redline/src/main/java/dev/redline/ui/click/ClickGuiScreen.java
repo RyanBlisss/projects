@@ -464,6 +464,11 @@ public final class ClickGuiScreen extends Screen {
 
 	private final Map<Module, Boolean> expandedModules = new IdentityHashMap<>();
 
+	/** Whether a text field or key bind is waiting for keyboard input (movement keys must not walk then). */
+	public boolean isTyping() {
+		return editing != null || capturing != null;
+	}
+
 	/** Opens a module's settings, as a right-click would. */
 	public void expand(Module module) {
 		setExpanded(module, true);

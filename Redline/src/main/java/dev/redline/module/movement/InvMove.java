@@ -6,6 +6,7 @@ import dev.redline.module.Category;
 import dev.redline.module.Module;
 import dev.redline.module.Style;
 import dev.redline.setting.BoolSetting;
+import dev.redline.ui.click.ClickGuiScreen;
 import net.minecraft.client.KeyMapping;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
@@ -21,10 +22,12 @@ import java.util.List;
  *   <li><b>Ghost</b>: only your own inventory.</li>
  *   <li><b>Blatant</b>: any container (chests, furnaces, ...).</li>
  * </ul>
+ * {@code ClickGui}: also in Redline's own menu (both styles — the server never sees it).
  */
 public final class InvMove extends Module {
 	private final BoolSetting jump = bool("Jump", "Also allow jumping", true);
 	private final BoolSetting sprint = bool("Sprint", "Also allow sprinting", true);
+	private final BoolSetting clickGui = bool("ClickGui", "Also walk while Redline's menu (Right Shift) is open, unless you're typing in it", true);
 
 	private boolean active;
 
@@ -53,6 +56,9 @@ public final class InvMove extends Module {
 	}
 
 	private boolean allowed(Screen screen) {
+		if (screen instanceof ClickGuiScreen gui) {
+			return clickGui.isOn() && !gui.isTyping(); // Redline's own menu: invisible to the server
+		}
 		return style() == Style.Ghost ? screen instanceof InventoryScreen : screen instanceof AbstractContainerScreen<?>;
 	}
 

@@ -42,6 +42,7 @@ public final class Trajectories extends Module {
 	private final BoolSetting inFlight = bool("InFlight", "Remaining path of your projectiles already in the air", true);
 	private final BoolSetting onlyPearls = when(inFlight::isOn, bool("OnlyPearls", "In flight: only ender pearls", false));
 	private final BoolSetting landing = bool("Landing", "Mark the spot it will land", true);
+	private final NumberSetting lineWidth = number("LineWidth", "Thickness of the path and landing marker", 2.0, 0.5, 6.0, 0.5);
 	private final NumberSetting maxTicks = number("MaxTicks", "How far ahead to simulate, ticks", 200, 20, 600, 10);
 
 	public Trajectories() {
@@ -97,17 +98,17 @@ public final class Trajectories extends Module {
 	private void draw(Trajectory.Path path, int color) {
 		List<Vec3> points = path.points();
 		for (int i = 1; i < points.size(); i++) {
-			Gizmos.line(points.get(i - 1), points.get(i), color, 2f);
+			Gizmos.line(points.get(i - 1), points.get(i), color, lineWidth.getFloat());
 		}
 		if (!landing.isOn() || path.hit() == null) {
 			return;
 		}
 		HitResult hit = path.hit();
 		if (hit instanceof BlockHitResult block) {
-			Gizmos.cuboid(block.getBlockPos(), 0.02f, GizmoStyle.stroke(color, 2f));
+			Gizmos.cuboid(block.getBlockPos(), 0.02f, GizmoStyle.stroke(color, lineWidth.getFloat()));
 		} else if (hit instanceof EntityHitResult entityHit) {
 			AABB box = entityHit.getEntity().getBoundingBox();
-			Gizmos.cuboid(box, GizmoStyle.stroke(color, 2f));
+			Gizmos.cuboid(box, GizmoStyle.stroke(color, lineWidth.getFloat()));
 		}
 	}
 
