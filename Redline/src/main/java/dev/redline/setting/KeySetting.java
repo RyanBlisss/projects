@@ -60,7 +60,7 @@ public final class KeySetting extends Setting<InputConstants.Key> {
 
 	@Override
 	public JsonElement toJson() {
-		return new JsonPrimitive(get().getName());
+		return new JsonPrimitive(raw().getName());
 	}
 
 	@Override

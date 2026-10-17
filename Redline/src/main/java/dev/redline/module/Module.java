@@ -52,6 +52,8 @@ public abstract class Module {
 	private final Style fixedStyle;
 	private final EnumSetting<Style> styleSetting;
 	private boolean enabled;
+	/** On, but held off by the selected anti-cheat target (no listeners, onEnable not run). */
+	private boolean suspended;
 
 	/**
 	 * @param styles the styles this module supports: {@code Style.Ghost}, {@code Style.Blatant}, or both.
@@ -105,6 +107,16 @@ public abstract class Module {
 		}
 		this.enabled = enabled;
 
+		if (suspended) {
+			suspended = false; // was never really running: nothing to start or stop
+			if (!enabled) {
+				return;
+			}
+		}
+		if (enabled && Redline.antiCheats() != null && !Redline.antiCheats().allows(this)) {
+			suspended = true; // stays on in your config; runs once the target allows it
+			return;
+		}
 		if (enabled) {
 			try {
 				onEnable();
@@ -125,6 +137,24 @@ public abstract class Module {
 		}
 	}
 
+	/** Re-checks the anti-cheat target: starts a held-off module it now allows, holds off one it doesn't. */
+	public final void refreshAllowed() {
+		boolean allowed = Redline.antiCheats() == null || Redline.antiCheats().allows(this);
+		if (enabled && suspended && allowed) {
+			setEnabled(false);
+			setEnabled(true);
+		} else if (enabled && !suspended && !allowed) {
+			setEnabled(false);
+			this.enabled = true;
+			suspended = true;
+		}
+	}
+
+	/** On in your config, but held off by the selected anti-cheat target. */
+	public final boolean isSuspended() {
+		return suspended;
+	}
+
 	// ---- declaration helpers for subclasses ------------------------------
 
 	protected final <E> void on(Class<E> type, Consumer<E> handler) {
@@ -140,6 +170,7 @@ public abstract class Module {
 			throw new IllegalStateException(name + " already has a setting named " + setting.name());
 		}
 		settings.add(setting);
+		setting.setOwner(this.name);
 		return setting;
 	}
 

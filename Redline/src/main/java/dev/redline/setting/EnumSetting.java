@@ -52,7 +52,7 @@ public final class EnumSetting<E extends Enum<E>> extends Setting<E> {
 
 	@Override
 	public JsonElement toJson() {
-		return new JsonPrimitive(get().name());
+		return new JsonPrimitive(raw().name());
 	}
 
 	@Override

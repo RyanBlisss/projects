@@ -21,6 +21,22 @@ public abstract class Setting<T> {
 	private volatile T value;
 	private final List<Consumer<T>> changeListeners = new ArrayList<>();
 	private BooleanSupplier visibility = () -> true;
+	/** "Module.Setting", set when a module adds it; what AC limits are keyed by. */
+	private String key;
+
+	/**
+	 * Caps values while an anti-cheat target is selected (see {@code AntiCheats}): applied when a value is
+	 * read, never stored — the config keeps your own values, and they're back once the target is off.
+	 */
+	public interface Limiter {
+		<T> T limit(Setting<T> setting, T value);
+	}
+
+	private static volatile Limiter limiter;
+
+	public static void setLimiter(Limiter newLimiter) {
+		limiter = newLimiter;
+	}
 
 	protected Setting(String name, String description, T defaultValue) {
 		this.name = name;
@@ -37,8 +53,30 @@ public abstract class Setting<T> {
 		return description;
 	}
 
+	/** The value in effect: your value, capped by the selected anti-cheat target's limits. */
 	public T get() {
+		Limiter l = limiter;
+		return l == null ? value : l.limit(this, value);
+	}
+
+	/** Your own value, ignoring limits (what the config saves). */
+	public T raw() {
 		return value;
+	}
+
+	/** Whether a limit is lowering this setting right now. */
+	public boolean isLimited() {
+		Limiter l = limiter;
+		return l != null && !java.util.Objects.equals(l.limit(this, value), value);
+	}
+
+	/** Called once by the owning module. */
+	public void setOwner(String module) {
+		this.key = module + "." + name;
+	}
+
+	public String key() {
+		return key == null ? name : key;
 	}
 
 	public T defaultValue() {

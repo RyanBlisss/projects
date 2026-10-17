@@ -4,6 +4,7 @@ import dev.redline.Redline;
 import dev.redline.event.Priority;
 import dev.redline.event.events.RenderWorldEvent;
 import dev.redline.event.events.TickEvent;
+import dev.redline.event.events.UseItemEvent;
 import dev.redline.module.Category;
 import dev.redline.module.Module;
 import dev.redline.module.Style;
@@ -26,6 +27,8 @@ import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.decoration.ArmorStand;
 import net.minecraft.world.entity.monster.Enemy;
 import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.phys.AABB;
 import net.minecraft.world.phys.Vec3;
 
@@ -40,6 +43,14 @@ import java.util.concurrent.ThreadLocalRandom;
  *   <li><b>Blatant</b>: 360°, silent rotations (or none), instant snaps, through walls, and a choice of
  *   attacking before or after the tick's movement packet.</li>
  * </ul>
+ * Timing: {@code MinDelay}–{@code MaxDelay} adds a random wait (re-rolled every hit) once the attack is
+ * ready, so hits never land on a fixed rhythm. {@code Mace} ignores the attack cooldown while you fall
+ * (a smash doesn't need it) and paces hits by its own, shorter delay.
+ * <p>
+ * {@code ThrowTurn}: when you throw a pearl or wind charge while the aura holds your head on a target,
+ * the throw waits until the head has turned to where you're looking, then goes out and the aura turns
+ * back — instead of the server seeing your head snap to the throw and back in one tick.
+ * <p>
  * Each attack reproduces a 26.3 vanilla click: {@code ServerboundAttackPacket}, then
  * {@code ServerboundPunchPacket} (the swing itself is client-side only now).
  */
@@ -69,6 +80,25 @@ public final class KillAura extends Module {
 		number("MinCPS", "Lowest clicks per second (randomized per click)", 8.0, 0.1, 40.0, 0.1));
 	private final NumberSetting maxCps = when(() -> timing.is(Timing.CPS),
 		number("MaxCPS", "Highest clicks per second", 12.0, 0.1, 40.0, 0.1));
+	private final NumberSetting minDelay = when(() -> timing.is(Timing.Cooldown),
+		number("MinDelay", "Shortest random wait after the attack is ready, ms (re-rolled every hit)", 0, 0, 100, 5));
+	private final NumberSetting maxDelay = when(() -> timing.is(Timing.Cooldown),
+		number("MaxDelay", "Longest random wait after the attack is ready, ms", 50, 0, 100, 5));
+	private final BoolSetting mace = bool("Mace", "Ignore the attack cooldown while falling, pace hits by MaceMin/MaxDelay", false);
+	private final NumberSetting maceMinDelay = when(mace::isOn, number("MaceMinDelay", "Mace: shortest wait between hits, ms", 0, 0, 40, 5));
+	private final NumberSetting maceMaxDelay = when(mace::isOn, number("MaceMaxDelay", "Mace: longest wait between hits, ms", 40, 0, 40, 5));
+	private final NumberSetting maceMinFall = when(mace::isOn, number("MaceMinFall", "Mace: only after falling this far, blocks (a smash needs more than 1.5)", 1.5, 0.0, 20.0, 0.5));
+	private final BoolSetting maceOncePerFall = when(mace::isOn, bool("MaceOncePerFall", "Mace: one hit per fall (only the first one smashes)", true));
+	private final BoolSetting maceOnly = when(mace::isOn, bool("MaceOnly", "Mace: only with a mace in hand", true));
+
+	// Throwing while the aura aims
+	private final BoolSetting throwTurn = bool("ThrowTurn", "Pearls/wind charges you throw wait until your head turned to where you look, then the aura turns back", true);
+	private final NumberSetting throwTurnSpeed = when(throwTurn::isOn,
+		number("ThrowTurnSpeed", "Head turn per tick toward your view before the throw (server-side), degrees", 45, 5, 180, 1));
+	private final NumberSetting throwTolerance = when(throwTurn::isOn,
+		number("ThrowTolerance", "Throw once the head is this close to your view, degrees", 3.0, 0.5, 20.0, 0.5));
+	private final BoolSetting throwAll = when(throwTurn::isOn,
+		bool("ThrowAll", "Also snowballs, eggs, splash potions and XP bottles, not just pearls and wind charges", false));
 
 	// Ghost
 	private final NumberSetting fov = ghostOnly(number("FOV", "Only target entities within this view cone, degrees", 70, 1, 360, 1));
@@ -98,6 +128,15 @@ public final class KillAura extends Module {
 	private Rotation aim;
 	private double clickBudget;
 	private double clickInterval;
+	/** Cooldown timing: when the attack became ready (0 = not yet), and the random wait for this hit. */
+	private long readySince;
+	private long extraDelay;
+	/** Mace: when the next hit may go out, and whether this fall already had its hit. */
+	private long maceNextAt;
+	private boolean maceHitThisFall;
+	/** A throw of yours the aura is turning for: the hotbar slot, and ticks waited. */
+	private int throwSlot = -1;
+	private int throwAge;
 
 	public KillAura() {
 		super("KillAura", "Automatically attacks entities in range", Category.Combat, Style.Ghost, Style.Blatant);
@@ -108,6 +147,7 @@ public final class KillAura extends Module {
 			}
 		});
 		on(RenderWorldEvent.class, e -> drawTarget());
+		on(UseItemEvent.class, this::onUseItem);
 	}
 
 	@Override
@@ -115,6 +155,11 @@ public final class KillAura extends Module {
 		target = null;
 		clickBudget = 0;
 		clickInterval = nextClickInterval();
+		readySince = 0;
+		extraDelay = nextExtraDelay();
+		maceNextAt = 0;
+		maceHitThisFall = false;
+		throwSlot = -1;
 	}
 
 	private boolean isBlatant() {
@@ -123,8 +168,15 @@ public final class KillAura extends Module {
 
 	private void onTickStart() {
 		LocalPlayer player = mc.player;
-		target = findTarget(player);
 		aim = null;
+		if (player.onGround()) {
+			maceHitThisFall = false;
+		}
+		if (throwSlot >= 0) {
+			turnAndThrow(player);
+			return; // no aiming or attacking while turning for a throw
+		}
+		target = findTarget(player);
 		if (target == null) {
 			clickBudget = 0;
 			return;
@@ -176,7 +228,7 @@ public final class KillAura extends Module {
 			return false;
 		}
 		if (entity instanceof Player) {
-			if (!players.isOn() || (!teammates.isOn() && player.isAlliedTo(entity))) {
+			if (!players.isOn() || (!teammates.isOn() && player.isAlliedTo(entity)) || AntiBot.isBot(entity)) {
 				return false;
 			}
 		} else if (entity instanceof Enemy ? !hostiles.isOn() : !passives.isOn()) {
@@ -233,9 +285,28 @@ public final class KillAura extends Module {
 			return;
 		}
 
-		if (timing.is(Timing.Cooldown)) {
-			if (player.getAttackStrengthScale(0.5f) >= cooldown.getFloat()) {
+		long now = System.currentTimeMillis();
+		if (maceActive(player)) {
+			if (now >= maceNextAt) {
 				attack(player, target);
+				maceHitThisFall = true;
+				maceNextAt = now + random(maceMinDelay.getInt(), maceMaxDelay.getInt());
+			}
+			return;
+		}
+
+		if (timing.is(Timing.Cooldown)) {
+			if (player.getAttackStrengthScale(0.5f) < cooldown.getFloat()) {
+				readySince = 0;
+				return;
+			}
+			if (readySince == 0) {
+				readySince = now;
+			}
+			if (now - readySince >= extraDelay) {
+				attack(player, target);
+				readySince = 0;
+				extraDelay = nextExtraDelay();
 			}
 			return;
 		}
@@ -279,6 +350,72 @@ public final class KillAura extends Module {
 		}
 	}
 
+	/** Mace hits go out now: falling far enough with a mace, and this fall's hit not used yet. */
+	private boolean maceActive(LocalPlayer player) {
+		return mace.isOn() && !player.onGround() && player.getDeltaMovement().y < 0
+			&& player.fallDistance >= maceMinFall.getDouble()
+			&& (!maceOncePerFall.isOn() || !maceHitThisFall)
+			&& (!maceOnly.isOn() || player.getMainHandItem().is(Items.MACE));
+	}
+
+	private long nextExtraDelay() {
+		return random(minDelay.getInt(), maxDelay.getInt());
+	}
+
+	private static long random(int a, int b) {
+		int lo = Math.min(a, b);
+		int hi = Math.max(a, b);
+		return lo == hi ? lo : ThreadLocalRandom.current().nextInt(lo, hi + 1);
+	}
+
+	// ---- throwing while aiming ------------------------------------------------
+
+	/** Your right click: if it throws while the head is turned away from your view, hold it and turn first. */
+	private void onUseItem(UseItemEvent event) {
+		LocalPlayer player = mc.player;
+		if (!throwTurn.isOn() || player == null || mc.gui.screen() != null) {
+			return;
+		}
+		if (throwSlot >= 0) {
+			event.cancel(); // already turning for one
+			return;
+		}
+		ItemStack held = player.getMainHandItem();
+		int slot = player.getInventory().getSelectedSlot();
+		if (!throwable(held) || player.getCooldowns().isOnCooldown(held)) {
+			return;
+		}
+		Rotation camera = new Rotation(player.getYRot(), player.getXRot());
+		if (RotationUtil.angle(Redline.rotations().serverRotation(), camera) <= throwTolerance.getDouble()) {
+			return; // already looking there: a normal throw
+		}
+		event.cancel();
+		throwSlot = slot;
+		throwAge = 0;
+	}
+
+	private boolean throwable(ItemStack stack) {
+		if (stack.is(Items.ENDER_PEARL) || stack.is(Items.WIND_CHARGE)) {
+			return true;
+		}
+		return throwAll.isOn() && (stack.is(Items.SNOWBALL) || stack.is(Items.EGG) || stack.is(Items.BLUE_EGG) || stack.is(Items.BROWN_EGG)
+			|| stack.is(Items.SPLASH_POTION) || stack.is(Items.LINGERING_POTION) || stack.is(Items.EXPERIENCE_BOTTLE));
+	}
+
+	/** Turns the head toward your view; throws once it's there. Gives up after 2 s (e.g. the item is gone). */
+	private void turnAndThrow(LocalPlayer player) {
+		if (++throwAge > 40 || !throwable(player.getInventory().getItem(throwSlot))) {
+			throwSlot = -1;
+			return;
+		}
+		Rotation camera = new Rotation(player.getYRot(), player.getXRot());
+		Rotation head = CombatUtil.silentTurn(camera, throwTurnSpeed.getFloat());
+		if (RotationUtil.angle(head, camera) <= throwTolerance.getDouble()) {
+			CombatUtil.throwFromSlot(throwSlot, head);
+			throwSlot = -1;
+		}
+	}
+
 	/** Ticks between clicks for a random CPS in [MinCPS, MaxCPS]. */
 	private double nextClickInterval() {
 		double lo = Math.min(minCps.getDouble(), maxCps.getDouble());
@@ -297,6 +434,6 @@ public final class KillAura extends Module {
 	@Override
 	public String hudInfo() {
 		String rate = timing.is(Timing.CPS) ? minCps.display() + "-" + maxCps.display() + " cps" : "cd " + cooldown.display();
-		return range.display() + " · " + rate;
+		return range.display() + " · " + rate + (mace.isOn() ? " · mace" : "");
 	}
 }

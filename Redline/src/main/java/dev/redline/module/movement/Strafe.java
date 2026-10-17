@@ -1,24 +1,28 @@
 package dev.redline.module.movement;
 
 import dev.redline.Redline;
+import dev.redline.event.events.AttackEvent;
 import dev.redline.event.events.PlayerMoveEvent;
+import dev.redline.event.events.TickEvent;
 import dev.redline.event.events.RenderWorldEvent;
 import dev.redline.module.Category;
 import dev.redline.module.Module;
 import dev.redline.module.Style;
 import dev.redline.setting.BoolSetting;
 import dev.redline.setting.NumberSetting;
+import dev.redline.ui.WorldDraw;
 import dev.redline.ui.click.Glass;
+import dev.redline.util.KeyUtil;
 import dev.redline.util.MoveUtil;
 import dev.redline.util.Targets;
 import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.core.BlockPos;
-import net.minecraft.gizmos.GizmoStyle;
-import net.minecraft.gizmos.Gizmos;
 import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.phys.Vec3;
 
 import java.util.List;
+import java.util.concurrent.ThreadLocalRandom;
 
 /**
  * Full air control: your current speed is turned toward the keys you're holding, instantly, instead of
@@ -27,10 +31,23 @@ import java.util.List;
  * {@code AroundTarget} ("target strafe"): while you hold a movement key near a target, you circle it at
  * exactly {@code Radius} blocks, at whatever speed you're moving (best with Speed or Fly). Left/right
  * choose the direction; it flips when you hit a wall or, with {@code AvoidEdges}, before a drop.
+ * <p>
+ * {@code WTap} works alongside either (or alone, with {@code AirControl} off): every time you hit something
+ * while holding forward, forward is let go for a moment and pressed again — the sprint resets, so the
+ * next hit deals sprint knockback again.
  */
 public final class Strafe extends Module {
-	private final NumberSetting strength = number("Strength", "0 = vanilla air steering, 1 = instant direction changes", 1.00, 0.00, 1.00, 0.05);
-	private final BoolSetting onGround = bool("OnGround", "Also on the ground (instant turns while walking)", false);
+	private final BoolSetting airControl = bool("AirControl", "Turn your speed toward the keys you hold (off: only AroundTarget/WTap)", true);
+	private final NumberSetting strength = when(airControl::isOn, number("Strength", "0 = vanilla air steering, 1 = instant direction changes", 1.00, 0.00, 1.00, 0.05));
+	private final BoolSetting onGround = when(airControl::isOn, bool("OnGround", "Also on the ground (instant turns while walking)", false));
+
+	private final BoolSetting wTap = bool("WTap", "On every hit, let go of forward for a moment and press it again (sprint reset)", false);
+	private final NumberSetting wTapMin = when(wTap::isOn, number("WTapMinTicks", "Shortest time forward stays released, ticks", 1, 1, 10, 1));
+	private final NumberSetting wTapMax = when(wTap::isOn, number("WTapMaxTicks", "Longest time forward stays released, ticks", 2, 1, 10, 1));
+	private final NumberSetting wTapDelay = when(wTap::isOn, number("WTapDelay", "Ticks after the hit before letting go", 0, 0, 5, 1));
+	private final NumberSetting wTapChance = when(wTap::isOn, number("WTapChance", "% of hits that get a W-tap", 100, 1, 100, 1));
+	private final BoolSetting wTapPlayersOnly = when(wTap::isOn, bool("WTapPlayersOnly", "Only when hitting players", true));
+	private final BoolSetting wTapSprinting = when(wTap::isOn, bool("WTapOnlySprinting", "Only while sprinting (no sprint, nothing to reset)", true));
 
 	private final BoolSetting aroundTarget = bool("AroundTarget", "Circle around the nearest target at a fixed distance", false);
 	private final NumberSetting radius = when(aroundTarget::isOn, number("Radius", "Distance to keep from the target, blocks", 3.0, 0.5, 8.0, 0.1));
@@ -40,21 +57,32 @@ public final class Strafe extends Module {
 	private final NumberSetting edgeDepth = when(() -> aroundTarget.isOn() && avoidEdges.isOn(),
 		number("EdgeDepth", "AvoidEdges: a drop deeper than this counts as an edge, blocks", 3, 1, 16, 1));
 	private final BoolSetting showCircle = when(aroundTarget::isOn, bool("ShowCircle", "Draw the circle around the target", true));
+	private final NumberSetting circleSegments = when(() -> aroundTarget.isOn() && showCircle.isOn(),
+		number("CircleSegments", "Smoothness of the ring: line segments around it", 64, 12, 256, 4));
+	private final NumberSetting circleWidth = when(() -> aroundTarget.isOn() && showCircle.isOn(),
+		number("CircleWidth", "Ring line thickness", 2.0, 0.5, 6.0, 0.5));
 	private final Targets targets = targets(true, false, false);
 
 	/** +1 or -1: which way around the circle. */
 	private int direction = 1;
 	private int flipCooldown;
 	private LivingEntity circling;
+	/** W-tap: ticks until forward is released (-1 = none pending), then ticks it stays released. */
+	private int wTapIn = -1;
+	private int wTapRelease;
 
 	public Strafe() {
-		super("Strafe", "Instant air control, or circle around a target", Category.Movement, Style.Blatant);
+		super("Strafe", "Instant air control, circle around a target, W-tap", Category.Movement, Style.Blatant);
 		targets.settings().forEach(s -> s.visibleWhen(aroundTarget::isOn));
 		on(PlayerMoveEvent.class, this::onMove);
+		on(AttackEvent.Post.class, this::onHit);
+		on(TickEvent.Pre.class, e -> tickWTap());
 		on(RenderWorldEvent.class, e -> {
 			LivingEntity target = circling;
 			if (target != null && showCircle.isOn()) {
-				Gizmos.circle(target.position().add(0, 0.05, 0), radius.getFloat(), GizmoStyle.stroke(Glass.ACCENT, 2f));
+				// The target's position for this frame (between ticks), so the ring glides with it.
+				Vec3 at = target.getPosition(e.partialTick()).add(0, 0.05, 0);
+				WorldDraw.circle(at, radius.getDouble(), Glass.ACCENT, circleWidth.getFloat(), circleSegments.getInt());
 			}
 		});
 	}
@@ -63,6 +91,50 @@ public final class Strafe extends Module {
 	protected void onEnable() {
 		circling = null;
 		flipCooldown = 0;
+		wTapIn = -1;
+		wTapRelease = 0;
+	}
+
+	@Override
+	protected void onDisable() {
+		if (wTapRelease > 0) {
+			wTapRelease = 0;
+			KeyUtil.restore(mc.options.keyUp);
+		}
+	}
+
+	// ---- W-tap --------------------------------------------------------------
+
+	private void onHit(AttackEvent.Post event) {
+		LocalPlayer player = mc.player;
+		if (!wTap.isOn() || wTapIn >= 0 || wTapRelease > 0 || (wTapPlayersOnly.isOn() && !(event.target() instanceof Player))
+			|| (wTapSprinting.isOn() && !player.isSprinting()) || !KeyUtil.physicallyDown(mc.options.keyUp)
+			|| ThreadLocalRandom.current().nextDouble(100) >= wTapChance.getDouble()) {
+			return;
+		}
+		wTapIn = wTapDelay.getInt();
+		if (wTapIn == 0) {
+			tickWTap(); // let go right away, this tick's movement already sees it
+		}
+	}
+
+	private void tickWTap() {
+		if (wTapIn > 0 && --wTapIn > 0) {
+			return;
+		}
+		if (wTapIn == 0) {
+			wTapIn = -1;
+			int lo = Math.min(wTapMin.getInt(), wTapMax.getInt());
+			int hi = Math.max(wTapMin.getInt(), wTapMax.getInt());
+			wTapRelease = ThreadLocalRandom.current().nextInt(lo, hi + 1) + 1; // +1: this tick counts
+		}
+		if (wTapRelease > 0) {
+			if (--wTapRelease == 0) {
+				KeyUtil.restore(mc.options.keyUp); // pressed again, if you still hold it
+			} else {
+				mc.options.keyUp.setDown(false);
+			}
+		}
 	}
 
 	private void onMove(PlayerMoveEvent event) {
@@ -78,7 +150,7 @@ public final class Strafe extends Module {
 				return;
 			}
 		}
-		if (player.onGround() && !onGround.isOn()) {
+		if (!airControl.isOn() || player.onGround() && !onGround.isOn()) {
 			return;
 		}
 		Vec3 m = event.movement();
@@ -151,6 +223,7 @@ public final class Strafe extends Module {
 
 	@Override
 	public String hudInfo() {
-		return aroundTarget.isOn() ? "Circle " + radius.display() : strength.display();
+		String info = aroundTarget.isOn() ? "Circle " + radius.display() : airControl.isOn() ? strength.display() : null;
+		return wTap.isOn() ? (info == null ? "WTap" : info + " · WTap") : info;
 	}
 }

@@ -43,11 +43,11 @@ public final class NumberSetting extends Setting<Double> {
 	public void parse(String input) {
 		String trimmed = input.trim();
 		if (trimmed.equals("++")) {
-			set(get() + step);
+			set(raw() + step);
 			return;
 		}
 		if (trimmed.equals("--")) {
-			set(get() - step);
+			set(raw() - step);
 			return;
 		}
 
@@ -103,7 +103,7 @@ public final class NumberSetting extends Setting<Double> {
 
 	@Override
 	public JsonElement toJson() {
-		return new JsonPrimitive(get());
+		return new JsonPrimitive(raw());
 	}
 
 	@Override

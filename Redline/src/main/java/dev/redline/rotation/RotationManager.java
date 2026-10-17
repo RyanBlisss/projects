@@ -34,6 +34,8 @@ public final class RotationManager {
 
 	private Rotation requested;
 	private int requestedPriority;
+	/** This tick's request is the last one: no Hold / ReturnSpeed afterwards (the module turned back itself). */
+	private boolean noHold;
 
 	/** What we swapped in this tick and last tick; null while the camera's own rotation is being sent. */
 	private Rotation silent;
@@ -64,6 +66,14 @@ public final class RotationManager {
 			requested = rotation;
 			requestedPriority = priority;
 		}
+	}
+
+	/**
+	 * Marks this tick's request as the end of a module's own turn back to the camera: when it stops, the
+	 * head is released at once instead of being held for {@code Hold} ticks and eased back.
+	 */
+	public void releaseAfterThisTick() {
+		noHold = true;
 	}
 
 	/** The rotation the server last received (falls back to the player's own rotation). */
@@ -176,7 +186,7 @@ public final class RotationManager {
 	private Rotation next(Rotation camera) {
 		Rotations settings = settings();
 		if (requested != null) {
-			holdLeft = settings.isEnabled() ? settings.hold() : 0;
+			holdLeft = settings.isEnabled() && !noHold ? settings.hold() : 0;
 			// Yaw continuous with what was sent last, like real mouse movement (no 360° jumps).
 			return RotationUtil.step(silent != null ? silent : camera, requested, 0);
 		}
@@ -198,6 +208,7 @@ public final class RotationManager {
 		}
 		swapped = false;
 		requested = null;
+		noHold = false;
 	}
 
 	private void track(PacketEvent.Sent event) {

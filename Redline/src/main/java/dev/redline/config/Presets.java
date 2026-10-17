@@ -51,7 +51,7 @@ public final class Presets {
 		entry("PearlCatcher", Map.of("AimSpeed", "45")),
 		entry("PearlMacro", Map.of("SwitchBackDelay", "2")),
 		entry("AutoStun", Map.of("SwitchBackDelay", "2")),
-		entry("AutoMace", Map.of("SwitchBackDelay", "2")),
+		entry("AutoMace", Map.of("MinSwitchBack", "3", "MaxSwitchBack", "7", "TurnSpeed", "30")),
 		entry("ManXP", Map.of("Interval", "3")),
 		entry("AutoXP", Map.of("Interval", "3")),
 		// Movement and world: barely past vanilla.

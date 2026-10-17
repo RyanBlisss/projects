@@ -12,6 +12,9 @@ import dev.redline.setting.NumberSetting;
 import dev.redline.ui.click.Glass;
 import dev.redline.util.CombatUtil;
 import dev.redline.util.InventoryUtil;
+import dev.redline.util.SlotSwitch;
+import dev.redline.setting.BoolSetting;
+import net.minecraft.world.InteractionHand;
 import dev.redline.util.Trajectory;
 import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.gizmos.GizmoStyle;
@@ -44,6 +47,9 @@ import java.util.Set;
  *   <li>{@code CatchAt} Apex: at the pearl's highest point (most height). Earliest: as soon as possible.</li>
  *   <li><b>Ghost</b>: the head turns to the aim point at {@code AimSpeed} (silently) and only throws once
  *   it's there in time. <b>Blatant</b>: instant aim.</li>
+ *   <li>The wind charge is taken out of your hotbar visibly (like its number key) as soon as there's a
+ *   catch to make, thrown from your hand, and your item comes back {@code MinSwitchBack}–{@code MaxSwitchBack}
+ *   ticks later. Blatant {@code SilentSwitch} does all of it within one tick instead.</li>
  * </ul>
  */
 public final class PearlCatcher extends Module {
@@ -63,6 +69,14 @@ public final class PearlCatcher extends Module {
 		number("ApexWindow", "Apex: throw once the catch is within this many ticks of the highest point", 3, 0, 20, 1));
 	private final NumberSetting aimSpeed = ghostOnly(number("AimSpeed", "Head turn per tick toward the aim point (server-side), degrees", 60, 5, 180, 1));
 	private final NumberSetting aimTolerance = ghostOnly(number("AimTolerance", "Throw once the head is this close to the aim, degrees", 2.0, 0.5, 10.0, 0.5));
+	private final BoolSetting silentSwitch = blatantOnly(bool("SilentSwitch", "Switch to the wind charge and back within one tick (never visible)", false));
+	private final NumberSetting minSwitchDelay = number("MinSwitchDelay", "After taking the wind charge out, wait at least this before throwing, ticks", 0, 0, 5, 1);
+	private final NumberSetting maxSwitchDelay = number("MaxSwitchDelay", "... and at most this, ticks", 1, 0, 5, 1);
+	private final NumberSetting minSwitchBack = number("MinSwitchBack", "Shortest wait before your item comes back, ticks", 3, 0, 40, 1);
+	private final NumberSetting maxSwitchBack = number("MaxSwitchBack", "Longest wait before your item comes back, ticks", 6, 0, 40, 1);
+
+	private final SlotSwitch slots = new SlotSwitch();
+	private int switchWait;
 
 	private final Set<Integer> handled = new HashSet<>();
 	/**
@@ -84,6 +98,19 @@ public final class PearlCatcher extends Module {
 	}
 	private Vec3 plannedMeet;
 
+	/**
+	 * Pearls of yours that appear before this time (ms) are left alone — PearlFollow's throws, which
+	 * should land next to the enemy, not get caught.
+	 */
+	private static volatile long skipUntil;
+	private static volatile int skipCount;
+
+	/** The next pearl you throw (within 2 s) isn't caught. */
+	public static void skipNextPearl() {
+		skipCount = 1;
+		skipUntil = System.currentTimeMillis() + 2000;
+	}
+
 	public PearlCatcher() {
 		super("PearlCatcher", "Catches your pearl mid-air with a wind charge", Category.Combat, Style.Ghost, Style.Blatant);
 		on(TickEvent.Pre.class, e -> tick(mc.player));
@@ -100,6 +127,12 @@ public final class PearlCatcher extends Module {
 		handled.clear();
 		launches.clear();
 		plannedMeet = null;
+		slots.reset();
+	}
+
+	@Override
+	protected void onDisable() {
+		slots.backNow();
 	}
 
 	/** One possible catch: aim along {@code aim} now and meet the pearl at {@code meet}. */
@@ -107,26 +140,65 @@ public final class PearlCatcher extends Module {
 	}
 
 	private void tick(LocalPlayer player) {
+		slots.tick();
 		plannedMeet = null;
 		trackLaunches(player);
 		ThrownEnderpearl pearl = ownPearl(player);
 		int windCharge = InventoryUtil.findHotbar(stack -> stack.is(Items.WIND_CHARGE));
 		if (pearl == null || windCharge < 0 || CombatUtil.onCooldown(windCharge) || mc.gui.screen() != null) {
+			releaseIfHolding();
 			return;
 		}
+		boolean visible = !(style() == Style.Blatant && silentSwitch.isOn());
+		if (visible && !slots.holding()) {
+			// Out as soon as there's a pearl to catch: the turn (Ghost) or the plan's wait hides the delay.
+			boolean already = player.getInventory().getSelectedSlot() == windCharge;
+			slots.hold(windCharge);
+			switchWait = already ? 0 : random(minSwitchDelay.getInt(), maxSwitchDelay.getInt());
+		}
 		Plan plan = plan(player, pearl);
+		if (switchWait > 0) {
+			switchWait--;
+		}
 		if (plan == null) {
 			return;
 		}
 		plannedMeet = plan.meet();
+		Rotation aim = plan.aim();
 		if (style() == Style.Ghost) {
-			Rotation head = CombatUtil.silentTurn(plan.aim(), aimSpeed.getFloat());
-			if (RotationUtil.angle(head, plan.aim()) > aimTolerance.getDouble()) {
+			aim = CombatUtil.silentTurn(plan.aim(), aimSpeed.getFloat());
+			if (RotationUtil.angle(aim, plan.aim()) > aimTolerance.getDouble()) {
 				return; // still turning; the plan is recomputed next tick
 			}
 		}
-		CombatUtil.throwFromSlot(windCharge, plan.aim());
+		if (!visible) {
+			CombatUtil.throwFromSlot(windCharge, plan.aim());
+		} else {
+			if (switchWait > 0) {
+				return;
+			}
+			if (!player.getMainHandItem().is(Items.WIND_CHARGE)) {
+				slots.hold(windCharge); // you switched away: take it out again
+				return;
+			}
+			Rotation throwAlong = aim;
+			CombatUtil.silentRotate(throwAlong);
+			CombatUtil.withRotation(throwAlong, () -> mc.gameMode.useItem(player, InteractionHand.MAIN_HAND));
+			slots.releaseAfter(minSwitchBack.getInt(), maxSwitchBack.getInt());
+		}
 		handled.add(pearl.getId());
+	}
+
+	private void releaseIfHolding() {
+		if (slots.holding()) {
+			slots.releaseAfter(minSwitchBack.getInt(), maxSwitchBack.getInt());
+		}
+	}
+
+	private static int random(int a, int b) {
+		int lo = Math.min(a, b);
+		int hi = Math.max(a, b);
+		return lo == hi ? lo : java.util.concurrent.ThreadLocalRandom.current().nextInt(lo, hi + 1);
 	}
 
 	/** Remember new pearls' spawn state, age the rest, forget the ones that landed. */
@@ -138,6 +210,10 @@ public final class PearlCatcher extends Module {
 				Launch launch = launches.get(pearl.getId());
 				if (launch == null) {
 					launches.put(pearl.getId(), new Launch(pearl.position(), pearl.getDeltaMovement()));
+					if (skipCount > 0 && System.currentTimeMillis() <= skipUntil) {
+						skipCount--;
+						handled.add(pearl.getId()); // a PearlFollow throw
+					}
 				} else {
 					launch.age++;
 				}

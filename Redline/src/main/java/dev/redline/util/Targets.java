@@ -1,5 +1,6 @@
 package dev.redline.util;
 
+import dev.redline.module.combat.AntiBot;
 import dev.redline.setting.BoolSetting;
 import dev.redline.setting.Setting;
 import net.minecraft.client.Minecraft;
@@ -46,7 +47,7 @@ public final class Targets {
 			return false;
 		}
 		if (entity instanceof Player) {
-			return players.isOn() && (teammates.isOn() || !player.isAlliedTo(entity));
+			return players.isOn() && (teammates.isOn() || !player.isAlliedTo(entity)) && !AntiBot.isBot(entity);
 		}
 		return entity instanceof Enemy ? hostiles.isOn() : passives.isOn();
 	}

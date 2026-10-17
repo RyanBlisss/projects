@@ -75,7 +75,6 @@ public final class InvMove extends Module {
 	}
 
 	private static boolean physicallyDown(KeyMapping mapping) {
-		InputConstants.Key key = InputConstants.getKey(mapping.saveString());
-		return key.getType() == InputConstants.Type.KEYBOARD && key.getValue() >= 0 && InputConstants.isKeyDown(key.getValue());
+		return dev.redline.util.KeyUtil.physicallyDown(mapping);
 	}
 }

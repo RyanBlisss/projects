@@ -1,6 +1,7 @@
 package dev.redline.module.combat;
 
 import dev.redline.Redline;
+import dev.redline.event.events.RenderWorldEvent;
 import dev.redline.event.events.TickEvent;
 import dev.redline.module.Category;
 import dev.redline.module.Module;
@@ -14,6 +15,7 @@ import dev.redline.setting.NumberSetting;
 import dev.redline.util.CombatUtil;
 import dev.redline.util.Targets;
 import net.minecraft.client.player.LocalPlayer;
+import net.minecraft.util.Mth;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.phys.AABB;
 import net.minecraft.world.phys.Vec3;
@@ -23,8 +25,14 @@ import java.util.List;
 import java.util.concurrent.ThreadLocalRandom;
 
 /**
- * Aim assist: pulls your camera toward a target through the same path as mouse input (on your
- * sensitivity's grid, smoothed every frame). You still click yourself — or let TriggerBot.
+ * Moves your camera onto a target. You still click yourself — or let TriggerBot.
+ * <ul>
+ *   <li><b>Lock</b>: an aimbot. Every frame the camera is put on the aim spot (following the target as it's
+ *   drawn, between ticks); {@code LockStrength} below 100% closes that share of the gap per tick-time
+ *   instead, for a quick but not instant pull. Turns stay on your sensitivity's mouse grid.</li>
+ *   <li><b>Assist</b>: aim assist. A limited pull per tick through the same path as mouse input,
+ *   with the speed, smoothing and StopOnTarget settings below.</li>
+ * </ul>
  * <ul>
  *   <li>Where: {@code AimAt} (Best = the spot inside the hitbox closest to your crosshair, the smallest
  *   turn), kept {@code Margin} inside the hitbox; {@code Predictions} lead a moving target.</li>
@@ -34,12 +42,17 @@ import java.util.concurrent.ThreadLocalRandom;
  * </ul>
  */
 public final class AimBot extends Module {
+	public enum Mode { Lock, Assist }
+
 	public enum Activation { Clicking, Always }
 
 	public enum Sort { Angle, Distance, Health }
 
 	public enum Smoothing { Linear, EaseOut }
 
+	private final EnumSetting<Mode> mode = choice("Mode", "Lock: stays on the target (aimbot). Assist: a limited pull toward it", Mode.Lock);
+	private final NumberSetting lockStrength = when(() -> mode.is(Mode.Lock),
+		number("LockStrength", "Lock: share of the gap closed per tick-time, % (100 = right on it every frame)", 100, 5, 100, 1));
 	// When and at whom
 	private final EnumSetting<Activation> activation = choice("Activation", "Clicking: while the attack key is held. Always: whenever a target is in view", Activation.Clicking);
 	private final NumberSetting range = number("Range", "Max distance to a target's hitbox, blocks", 4.5, 1.0, 8.0, 0.1);
@@ -57,12 +70,12 @@ public final class AimBot extends Module {
 	private final NumberSetting predictTicks = when(predictions::isOn, number("PredictTicks", "How far ahead to aim, ticks", 2.0, 0.5, 10.0, 0.5));
 	private final BoolSetting predictSelf = when(predictions::isOn, bool("PredictSelf", "Also account for your own movement (falling, strafing)", true));
 	// How fast
-	private final NumberSetting minSpeed = number("MinSpeed", "Slowest turn per tick per axis, degrees", 2.5, 0.1, 45.0, 0.1);
-	private final NumberSetting maxSpeed = number("MaxSpeed", "Fastest turn per tick per axis, degrees", 4.0, 0.1, 45.0, 0.1);
-	private final EnumSetting<Smoothing> smoothing = choice("Smoothing", "Linear: constant speed. EaseOut: slows down as it nears the target", Smoothing.EaseOut);
-	private final NumberSetting easeStrength = when(() -> smoothing.is(Smoothing.EaseOut),
+	private final NumberSetting minSpeed = assist(number("MinSpeed", "Slowest turn per tick per axis, degrees", 2.5, 0.1, 45.0, 0.1));
+	private final NumberSetting maxSpeed = assist(number("MaxSpeed", "Fastest turn per tick per axis, degrees", 4.0, 0.1, 45.0, 0.1));
+	private final EnumSetting<Smoothing> smoothing = assist(choice("Smoothing", "Linear: constant speed. EaseOut: slows down as it nears the target", Smoothing.EaseOut));
+	private final NumberSetting easeStrength = when(() -> mode.is(Mode.Assist) && smoothing.is(Smoothing.EaseOut),
 		number("EaseStrength", "EaseOut: share of the remaining angle turned per tick, % (never slower than MinSpeed)", 35, 5, 100, 1));
-	private final BoolSetting stopOnTarget = bool("StopOnTarget", "Don't turn while the crosshair is already on the hitbox", true);
+	private final BoolSetting stopOnTarget = assist(bool("StopOnTarget", "Don't turn while the crosshair is already on the hitbox", true));
 	// How human
 	private final NumberSetting jitterYaw = number("JitterYaw", "Random horizontal offset of the aim spot, degrees", 0.0, 0.0, 5.0, 0.05);
 	private final NumberSetting jitterPitch = number("JitterPitch", "Random vertical offset of the aim spot, degrees", 0.0, 0.0, 5.0, 0.05);
@@ -73,10 +86,16 @@ public final class AimBot extends Module {
 	private int ticksOnCurrent;
 	private Rotation jitter = new Rotation(0, 0);
 	private int jitterAge;
+	private long lastFrameNanos;
 
 	public AimBot() {
-		super("AimBot", "Assists your aim toward targets", Category.Combat, Style.Ghost);
+		super("AimBot", "Locks or pulls your aim onto targets", Category.Combat, Style.Ghost);
 		on(TickEvent.Pre.class, e -> tick(mc.player));
+		on(RenderWorldEvent.class, this::lockFrame);
+	}
+
+	private <S extends dev.redline.setting.Setting<?>> S assist(S setting) {
+		return when(() -> mode.is(Mode.Assist), setting);
 	}
 
 	@Override
@@ -84,15 +103,20 @@ public final class AimBot extends Module {
 		current = null;
 	}
 
+	private boolean active(LocalPlayer player) {
+		return !(activation.is(Activation.Clicking) && !mc.options.keyAttack.isDown()) && mc.gui.screen() == null
+			&& !(requireWeapon.isOn() && !CombatUtil.isWeapon(player.getMainHandItem()));
+	}
+
 	private void tick(LocalPlayer player) {
-		if ((activation.is(Activation.Clicking) && !mc.options.keyAttack.isDown()) || mc.gui.screen() != null
-			|| (requireWeapon.isOn() && !CombatUtil.isWeapon(player.getMainHandItem()))) {
+		if (!active(player)) {
 			current = null;
 			return;
 		}
 		LivingEntity target = pickTarget(player);
-		if (target == null) {
-			return;
+		jitter();
+		if (target == null || mode.is(Mode.Lock)) {
+			return; // Lock aims every frame instead
 		}
 
 		Vec3 eye = player.getEyePosition();
@@ -112,7 +136,7 @@ public final class AimBot extends Module {
 		}
 
 		Rotation goal = RotationUtil.toward(eye, aimAt.get().on(box, eye, view, margin.getDouble()));
-		Rotation offset = jitter();
+		Rotation offset = jitter;
 		goal = new Rotation(goal.yaw() + offset.yaw(), goal.pitch() + offset.pitch());
 		if (!horizontal.isOn()) {
 			goal = new Rotation(view.yaw(), goal.pitch());
@@ -121,6 +145,47 @@ public final class AimBot extends Module {
 			goal = new Rotation(goal.yaw(), view.pitch());
 		}
 		CombatUtil.turnToward(player, goal, stepFor(view, goal));
+	}
+
+	/**
+	 * Lock: put the camera on the aim spot this frame, using where the target and you are drawn right now
+	 * (between ticks), so the view sticks to the target instead of stepping 20 times a second.
+	 */
+	private void lockFrame(RenderWorldEvent event) {
+		LocalPlayer player = mc.player;
+		LivingEntity target = current;
+		if (player == null || target == null || !mode.is(Mode.Lock) || !target.isAlive() || !active(player)) {
+			lastFrameNanos = 0;
+			return;
+		}
+		long now = System.nanoTime();
+		double dt = lastFrameNanos == 0 ? 0.05 : Math.min((now - lastFrameNanos) / 1e9, 0.25);
+		lastFrameNanos = now;
+
+		float pt = event.partialTick();
+		Vec3 eye = player.getEyePosition(pt);
+		AABB box = target.getBoundingBox().move(target.getPosition(pt).subtract(target.position()));
+		if (predictions.isOn()) {
+			double ticks = predictTicks.getDouble();
+			Vec3 targetMotion = new Vec3(target.getX() - target.xo, target.getY() - target.yo, target.getZ() - target.zo);
+			box = box.move(targetMotion.scale(ticks));
+			if (predictSelf.isOn()) {
+				eye = eye.add(player.getDeltaMovement().scale(ticks));
+			}
+		}
+		Rotation view = new Rotation(player.getYRot(), player.getXRot());
+		Rotation goal = RotationUtil.toward(eye, aimAt.get().on(box, eye, view, margin.getDouble()));
+		Rotation offset = jitter;
+		float dYaw = horizontal.isOn() ? Mth.wrapDegrees(goal.yaw() + offset.yaw() - view.yaw()) : 0;
+		float dPitch = vertical.isOn() ? goal.pitch() + offset.pitch() - view.pitch() : 0;
+		// LockStrength is per tick-time: the same pull at any frame rate.
+		double share = 1 - Math.pow(1 - lockStrength.getDouble() / 100, Math.min(1, dt / 0.05));
+		Rotation next = RotationUtil.snapToMouseGrid(view, new Rotation(view.yaw() + (float) (dYaw * share), view.pitch() + (float) (dPitch * share)));
+		float turnYaw = next.yaw() - view.yaw();
+		float turnPitch = next.pitch() - view.pitch();
+		if (turnYaw != 0 || turnPitch != 0) {
+			player.turn(turnYaw / 0.15, turnPitch / 0.15);
+		}
 	}
 
 	/** The target to assist toward: keeps the current one for {@code SwitchDelay} ticks, else the best by {@code Sort}. */
@@ -174,6 +239,6 @@ public final class AimBot extends Module {
 
 	@Override
 	public String hudInfo() {
-		return aimAt.display() + (predictions.isOn() ? " +" + predictTicks.display() : "");
+		return mode.display() + " " + aimAt.display() + (predictions.isOn() ? " +" + predictTicks.display() : "");
 	}
 }
