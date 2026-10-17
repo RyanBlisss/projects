@@ -25,7 +25,10 @@ public final class AntiAFK extends Module {
 	private final NumberSetting jitter = number("Jitter", "Random variation of the interval, %", 30, 0, 100, 1);
 	private final BoolSetting walk = bool("Walk", "Take a couple of steps forward or back", true);
 	private final BoolSetting jump = bool("Jump", "Jump", true);
+	private final NumberSetting walkTicks = when(walk::isOn, number("WalkTicks", "Longest step, ticks (each step is random up to this)", 9, 1, 40, 1));
 	private final BoolSetting look = bool("Look", "Glance around a little", true);
+	private final NumberSetting lookYaw = when(look::isOn, number("LookYaw", "Largest sideways glance, degrees", 30, 1, 180, 1));
+	private final NumberSetting lookPitch = when(look::isOn, number("LookPitch", "Largest up/down glance, degrees", 6, 0, 90, 1));
 	private final BoolSetting swing = bool("Swing", "Swing at the air (only when not aiming at anything)", false);
 
 	private int untilNext;
@@ -71,13 +74,16 @@ public final class AntiAFK extends Module {
 
 		List<Runnable> actions = new ArrayList<>();
 		if (walk.isOn()) {
-			actions.add(() -> press(ThreadLocalRandom.current().nextBoolean() ? mc.options.keyUp : mc.options.keyDown, 4 + ThreadLocalRandom.current().nextInt(6)));
+			actions.add(() -> press(ThreadLocalRandom.current().nextBoolean() ? mc.options.keyUp : mc.options.keyDown,
+				1 + ThreadLocalRandom.current().nextInt(walkTicks.getInt())));
 		}
 		if (jump.isOn()) {
 			actions.add(() -> press(mc.options.keyJump, 2));
 		}
 		if (look.isOn()) {
-			actions.add(() -> player.turn(ThreadLocalRandom.current().nextDouble(-200, 200), ThreadLocalRandom.current().nextDouble(-40, 40)));
+			// Entity.turn takes mouse units: 0.15 degrees each.
+			actions.add(() -> player.turn(ThreadLocalRandom.current().nextDouble(-1, 1) * lookYaw.getDouble() / 0.15,
+				ThreadLocalRandom.current().nextDouble(-1, 1) * lookPitch.getDouble() / 0.15));
 		}
 		if (swing.isOn() && mc.hitResult != null && mc.hitResult.getType() == HitResult.Type.MISS) {
 			actions.add(() -> ((MinecraftAccessor) (Object) mc).redline$startAttack());

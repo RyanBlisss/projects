@@ -28,7 +28,8 @@ public final class Presets {
 		// Aiming and clicking: slow turns, human reaction times and click rates.
 		entry("KillAura", Map.of("Range", "3.00", "FOV", "60", "AimSpeed", "5.0", "Timing", "Cooldown", "Cooldown", "0.95")),
 		entry("MultiAura", Map.of("AimSpeed", "5.0", "Cooldown", "0.95")),
-		entry("AimBot", Map.of("FOV", "60", "Speed", "4", "OnlyClicking", "true")),
+		entry("AimBot", Map.of("FOV", "60", "MinSpeed", "2.0", "MaxSpeed", "3.5", "Activation", "Clicking", "AimAt", "Best",
+			"Smoothing", "EaseOut", "JitterYaw", "0.30", "JitterPitch", "0.20")),
 		entry("BowAimbot", Map.of("FOV", "45", "Speed", "4")),
 		entry("TriggerBot", Map.of("Charge", "95", "MinDelay", "90", "MaxDelay", "190", "HitChance", "90", "CritTiming", "Off")),
 		entry("AutoClicker", Map.of("MinCPS", "8.0", "MaxCPS", "11.0", "OnEntities", "true", "OnBlocks", "false", "OnAir", "false")),

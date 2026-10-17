@@ -48,6 +48,12 @@ public final class AutoXP extends Module {
 	private final NumberSetting settle = number("Settle",
 		"Ticks to wait after a batch until its bottles are visible before predicting again (raise with high ping)", 3, 0, 20, 1);
 	private final NumberSetting bottleXp = number("BottleXp", "XP assumed per bottle (vanilla 3–11, average 7; higher = less waste, more top-ups)", 7, 3, 11, 0.5);
+	private final NumberSetting mendPitch = number("MendPitch", "Look this far down when throwing bottles (server-side), degrees", 90, 30, 90, 1);
+	private final NumberSetting cooldown = number("Cooldown", "Wait after a mending run before checking again, ticks", 20, 0, 200, 1);
+	private final NumberSetting searchYaw = blatantOnly(when(pearlAway::isOn,
+		number("SearchYaw", "Pearl-away: try throws up to this far left/right of straight away from the enemy, degrees", 60, 0, 180, 5)));
+	private final NumberSetting pearlTimeout = blatantOnly(when(pearlAway::isOn,
+		number("PearlTimeout", "Pearl-away: start mending after this long even if the pearl hasn't landed, ticks", 80, 10, 200, 5)));
 	private final Targets targets = targets(true, false, false);
 
 	private Stage stage = Stage.Idle;
@@ -92,7 +98,7 @@ public final class AutoXP extends Module {
 				boolean threatened = enemy != null && style() == Style.Ghost;
 				if (lowest >= 1.0 || bottles < 0 || threatened) {
 					stage = Stage.Idle;
-					timer = 20;
+					timer = cooldown.getInt();
 					return;
 				}
 				if (timer-- > 0) {
@@ -107,7 +113,7 @@ public final class AutoXP extends Module {
 					if (slot < 0) {
 						break;
 					}
-					CombatUtil.throwFromSlot(slot, new Rotation(player.getYRot(), 90));
+					CombatUtil.throwFromSlot(slot, new Rotation(player.getYRot(), mendPitch.getFloat()));
 				}
 				// Thrown bottles show up a tick or two later: don't count them as missing in the meantime.
 				timer = Math.max(style() == Style.Ghost ? interval.getInt() - 1 : 0, settle.getInt());
@@ -138,7 +144,7 @@ public final class AutoXP extends Module {
 		float away = RotationUtil.toward(enemy.getEyePosition(), player.getEyePosition()).yaw();
 		Rotation best = null;
 		double bestDistance = minDistance.getDouble();
-		for (float dYaw : new float[] {0, 20, -20, 40, -40, 60, -60}) {
+		for (float dYaw = 0; dYaw <= searchYaw.getFloat(); dYaw = dYaw <= 0 ? -dYaw + 20 : -dYaw) {
 			for (float pitch : new float[] {-40, -30, -20, -10, 0}) {
 				Rotation rotation = new Rotation(away + dYaw, pitch);
 				Trajectory.Path path = Trajectory.simulate(Trajectory.launchPoint(player, Trajectory.Spec.PEARL),
@@ -156,7 +162,7 @@ public final class AutoXP extends Module {
 		if (best != null) {
 			CombatUtil.throwFromSlot(pearl, best);
 			stage = Stage.Pearling;
-			timer = 80;
+			timer = pearlTimeout.getInt();
 		}
 	}
 

@@ -37,6 +37,8 @@ public final class Strafe extends Module {
 	private final NumberSetting range = when(aroundTarget::isOn, number("Range", "Start circling targets within this distance, blocks", 6.0, 1.0, 16.0, 0.5));
 	private final BoolSetting requireSpeed = when(aroundTarget::isOn, bool("RequireSpeed", "Only circle while Speed or Fly is on", true));
 	private final BoolSetting avoidEdges = when(aroundTarget::isOn, bool("AvoidEdges", "Turn around instead of circling off a drop", true));
+	private final NumberSetting edgeDepth = when(() -> aroundTarget.isOn() && avoidEdges.isOn(),
+		number("EdgeDepth", "AvoidEdges: a drop deeper than this counts as an edge, blocks", 3, 1, 16, 1));
 	private final BoolSetting showCircle = when(aroundTarget::isOn, bool("ShowCircle", "Draw the circle around the target", true));
 	private final Targets targets = targets(true, false, false);
 
@@ -128,9 +130,9 @@ public final class Strafe extends Module {
 		return new Vec3(target.getX() + Math.cos(next) * r, player.getY(), target.getZ() + Math.sin(next) * r);
 	}
 
-	/** No solid block within 3 blocks under {@code pos}. */
+	/** No solid block within {@code EdgeDepth} blocks under {@code pos}. */
 	private boolean overDrop(Vec3 pos) {
-		for (int dy = 1; dy <= 3; dy++) {
+		for (int dy = 1; dy <= edgeDepth.getInt(); dy++) {
 			BlockPos below = BlockPos.containing(pos.x, pos.y - dy, pos.z);
 			if (!mc.level.getBlockState(below).getCollisionShape(mc.level, below).isEmpty()) {
 				return false;

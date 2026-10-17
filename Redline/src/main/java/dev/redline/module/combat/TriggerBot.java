@@ -35,6 +35,8 @@ public final class TriggerBot extends Module {
 		"Off: any time. WhenAirborne: in the air, wait until falling. Only: only ever hit while falling", CritTiming.Off);
 	private final NumberSetting hitChance = number("HitChance", "Chance to actually click when ready, % (lower = more human misses)", 100, 1, 100, 1);
 	private final BoolSetting requireWeapon = bool("RequireWeapon", "Only with a sword, axe, mace or spear in hand", false);
+	private final NumberSetting grace = number("Grace",
+		"Ticks the crosshair may slip off a target without restarting the delay (smooths out aim assist)", 3, 0, 20, 1);
 	private final BoolSetting mace = bool("Mace", "In the air: click instantly when the crosshair is on a target", false);
 	private final NumberSetting maceMinFall = when(mace::isOn, number("MaceMinFall", "Only after falling this far, blocks (a smash needs more than 1.5)", 0.0, 0.0, 20.0, 0.5));
 	private final BoolSetting maceOnly = when(mace::isOn, bool("MaceOnly", "Only with a mace in hand", true));
@@ -42,6 +44,7 @@ public final class TriggerBot extends Module {
 
 	private Entity aimedAt;
 	private long attackAt;
+	private int offTargetTicks;
 	/** Mace mode: already hit during this fall (only the first hit of a fall smashes). */
 	private boolean hitThisFall;
 
@@ -52,12 +55,19 @@ public final class TriggerBot extends Module {
 
 	private void tick(LocalPlayer player) {
 		Entity target = mc.hitResult instanceof EntityHitResult hit ? hit.getEntity() : null;
-		if (target == null || !targets.accepts(player, target) || mc.gui.screen() != null
-			|| (onlyWhileHolding.isOn() && !mc.options.keyAttack.isDown())
+		if (mc.gui.screen() != null || (onlyWhileHolding.isOn() && !mc.options.keyAttack.isDown())
 			|| (requireWeapon.isOn() && !CombatUtil.isWeapon(player.getMainHandItem()))) {
 			aimedAt = null;
 			return;
 		}
+		if (target == null || !targets.accepts(player, target)) {
+			// A brief slip off the target (aim assist, a strafe) keeps the pending delay.
+			if (++offTargetTicks > grace.getInt()) {
+				aimedAt = null;
+			}
+			return;
+		}
+		offTargetTicks = 0;
 		if (player.onGround()) {
 			hitThisFall = false;
 		}

@@ -415,31 +415,36 @@ public final class ModuleTest {
 				: String.format("crosshair not on the target (%.1f° from its center)", RotationUtil.angle(view,
 					RotationUtil.toward(p.getEyePosition(), z.getBoundingBox().getCenter())));
 		});
-		// Predictions: the husk slides sideways (+Z) at 0.25 b/tick; the aim must lead it in that direction.
+		// Predictions: the husk crosses in front of you (+Z, across your line of sight) at 0.1 b/tick; the aim
+		// must be on where it will be in 8 ticks (0.8 blocks ahead), not on where it is.
 		add("AimBot Predictions", AimBot.class, null, 30, c -> {
 			set(module(AimBot.class), "Predictions", "true");
 			set(module(AimBot.class), "PredictTicks", "8.0");
 			set(module(AimBot.class), "Range", "8.0");
-			set(module(AimBot.class), "Speed", "6.0");
-			huskOffAxis.accept(c);
+			set(module(AimBot.class), "MinSpeed", "6.0");
+			set(module(AimBot.class), "MaxSpeed", "6.0");
+			cmd("summon husk " + (X + 4.5) + " " + (Y + 1) + " " + (Z - 1.0) + " {NoAI:1b,PersistenceRequired:1b}");
+			hold(c, mc().options.keyAttack);
 		}, c -> {
 			// Relative to each husk, not the command source (the server, at spawn).
-			cmd("execute as @e[type=husk,x=" + X + ",y=" + Y + ",z=" + Z + ",distance=..20] at @s run tp @s ~ ~ ~0.15");
+			cmd("execute as @e[type=husk,x=" + X + ",y=" + Y + ",z=" + Z + ",distance=..20] at @s run tp @s ~ ~ ~0.1");
 		}, c -> {
 			Zombie z = zombie();
 			if (z == null) {
 				return "no target";
 			}
 			LocalPlayer p = mc().player;
+			// The crosshair's yaw must be clearly ahead of the target's center toward where it'll be in
+			// PredictTicks (8) ticks — a leading aim. A plain aim trails behind the center (measured: -66%;
+			// with predictions and AimAt Best, which sits on the near edge of the predicted hitbox: ~+40%).
 			Vec3 eye = p.getEyePosition();
-			Vec3 dir = RotationUtil.direction(new Rotation(p.getYRot(), p.getXRot()));
-			if (dir.x <= 0) {
-				return "not looking toward the target";
-			}
-			// Where the crosshair crosses the target's plane: past the front edge of its hitbox (half-width 0.3)
-			// in the direction it moves — only a leading aim gets there.
-			double lead = eye.z + dir.z * (z.getX() - eye.x) / dir.x - z.getZ();
-			return lead > 0.3 ? null : String.format("aim isn't ahead of the target (crosses %.2f blocks from its center)", lead);
+			Vec3 center = z.getBoundingBox().getCenter();
+			float yawNow = RotationUtil.toward(eye, center).yaw();
+			float yawAhead = RotationUtil.toward(eye, center.add(0, 0, 0.1 * 8)).yaw();
+			float span = Mth.wrapDegrees(yawAhead - yawNow);
+			float aimed = Mth.wrapDegrees(p.getYRot() - yawNow);
+			float share = aimed / span;
+			return share > 0.2 ? null : String.format("aim not leading the target (%.0f%% of the way to where it'll be)", share * 100);
 		});
 		add("TPAura", TPAura.class, null, 60, c -> summonZombie(10, true), null, ModuleTest::zombieHurt);
 		add("BowAimbot", BowAimbot.class, null, 60, c -> { give("bow"); give("arrow 16"); zombieAhead.accept(c); hold(c, mc().options.keyUse); }, null, null);

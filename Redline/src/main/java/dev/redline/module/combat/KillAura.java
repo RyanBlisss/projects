@@ -7,6 +7,7 @@ import dev.redline.event.events.TickEvent;
 import dev.redline.module.Category;
 import dev.redline.module.Module;
 import dev.redline.module.Style;
+import dev.redline.rotation.AimPoint;
 import dev.redline.rotation.Rotation;
 import dev.redline.rotation.RotationUtil;
 import dev.redline.setting.BoolSetting;
@@ -47,8 +48,6 @@ public final class KillAura extends Module {
 
 	public enum Rotations { Silent, None }
 
-	public enum AimPoint { Nearest, Center, Head }
-
 	public enum Sort { Distance, Health, Angle }
 
 	public enum Phase { Pre, Post }
@@ -80,7 +79,9 @@ public final class KillAura extends Module {
 		"Silent: the server and your model aim, your camera doesn't. None: no aiming", Rotations.Silent));
 	private final NumberSetting turnSpeed = blatantOnly(number("TurnSpeed", "Max degrees per tick per axis (0 = instant snap)", 0, 0, 180, 1));
 	private final BoolSetting mouseGrid = blatantOnly(bool("MouseGrid", "Snap rotation changes to your sensitivity's mouse step", true));
-	private final EnumSetting<AimPoint> aimPoint = blatantOnly(choice("AimPoint", "Where on the hitbox to aim", AimPoint.Nearest));
+	private final EnumSetting<AimPoint> aimPoint = choice("AimPoint",
+		"Where on the hitbox to aim (Best: the spot closest to the current aim, the smallest turn)", AimPoint.Nearest);
+	private final NumberSetting aimMargin = number("AimMargin", "Aim this far inside the hitbox edge, blocks", 0.10, 0.00, 0.40, 0.01);
 	private final BoolSetting requireAim = blatantOnly(bool("RequireAim",
 		"Only attack when the rotation the server has actually points at the target", true));
 	private final BoolSetting throughWalls = blatantOnly(bool("ThroughWalls", "Target entities without line of sight", false));
@@ -192,7 +193,7 @@ public final class KillAura extends Module {
 	/** Silent, mouse-like turn toward the target: speed-limited, on the sensitivity grid. */
 	private void aimGhost(LocalPlayer player, LivingEntity target) {
 		Vec3 eye = player.getEyePosition();
-		Rotation goal = RotationUtil.toward(eye, RotationUtil.closestPoint(target.getBoundingBox().deflate(0.1), eye));
+		Rotation goal = RotationUtil.toward(eye, aimPoint.get().on(target.getBoundingBox(), eye, Redline.rotations().serverRotation(), aimMargin.getDouble()));
 		aim = CombatUtil.silentTurn(goal, aimSpeed.getFloat());
 	}
 
@@ -214,12 +215,7 @@ public final class KillAura extends Module {
 	}
 
 	private Vec3 aimPoint(AABB box, Vec3 eye) {
-		return switch (aimPoint.get()) {
-			case Center -> box.getCenter();
-			case Head -> new Vec3((box.minX + box.maxX) / 2, box.maxY - 0.15, (box.minZ + box.maxZ) / 2);
-			// Nearest point, pulled slightly inside so the ray can't graze past the edge.
-			case Nearest -> RotationUtil.closestPoint(box.deflate(0.05), eye);
-		};
+		return aimPoint.get().on(box, eye, Redline.rotations().serverRotation(), aimMargin.getDouble());
 	}
 
 	// ---- attacking ----------------------------------------------------------

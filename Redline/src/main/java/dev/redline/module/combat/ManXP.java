@@ -36,6 +36,8 @@ public final class ManXP extends Module {
 	private final NumberSetting perTick = blatantOnly(number("PerTick", "Bottles per tick", 3, 1, 10, 1));
 	private final NumberSetting settle = number("Settle",
 		"Ticks to wait after a batch until its bottles are visible before predicting again (raise with high ping)", 3, 0, 20, 1);
+	private final NumberSetting mendPitch = number("MendPitch", "Look this far down when throwing bottles (server-side), degrees", 90, 30, 90, 1);
+	private final NumberSetting alertReset = when(alert::isOn, number("AlertReset", "Alert again only after armor recovers this far above Threshold, %", 5, 0, 50, 1));
 	private final NumberSetting bottleXp = number("BottleXp", "XP assumed per bottle (vanilla 3–11, average 7; higher = less waste, more top-ups)", 7, 3, 11, 0.5);
 
 	private boolean keyHeld;
@@ -64,7 +66,7 @@ public final class ManXP extends Module {
 			String key = mendKey.isBound() ? mendKey.display() : "your MendKey";
 			Notifications.info("Armor at " + Math.round(lowest * 100) + "%", "Hold " + key + " to mend");
 			alerted = true;
-		} else if (lowest * 100 >= threshold.getDouble() + 5) {
+		} else if (lowest * 100 >= threshold.getDouble() + alertReset.getDouble()) {
 			alerted = false;
 		}
 		if (!keyHeld || lowest >= 1.0 || mc.gui.screen() != null || wait-- > 0) {
@@ -79,7 +81,7 @@ public final class ManXP extends Module {
 			if (bottles < 0) {
 				return;
 			}
-			CombatUtil.throwFromSlot(bottles, new Rotation(player.getYRot(), 90));
+			CombatUtil.throwFromSlot(bottles, new Rotation(player.getYRot(), mendPitch.getFloat()));
 		}
 		// Thrown bottles show up a tick or two later: don't count them as missing in the meantime.
 		wait = Math.max(style() == Style.Ghost ? interval.getInt() - 1 : 0, settle.getInt());

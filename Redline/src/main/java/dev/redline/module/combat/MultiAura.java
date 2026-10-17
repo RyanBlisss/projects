@@ -1,12 +1,15 @@
 package dev.redline.module.combat;
 
+import dev.redline.Redline;
 import dev.redline.event.events.RenderWorldEvent;
 import dev.redline.event.events.TickEvent;
 import dev.redline.module.Category;
 import dev.redline.module.Module;
 import dev.redline.module.Style;
+import dev.redline.rotation.AimPoint;
 import dev.redline.rotation.Rotation;
 import dev.redline.rotation.RotationUtil;
+import dev.redline.setting.EnumSetting;
 import dev.redline.setting.NumberSetting;
 import dev.redline.ui.Theme;
 import dev.redline.util.CombatUtil;
@@ -32,7 +35,9 @@ public final class MultiAura extends Module {
 	private final NumberSetting range = number("Range", "Attack range, eyes to hitbox", 3.0, 1.0, 6.0, 0.01);
 	private final NumberSetting cooldown = number("Cooldown", "Attack strength required (1.00 = full)", 1.00, 0.00, 1.00, 0.01);
 	private final NumberSetting switchDelay = ghostOnly(number("SwitchDelay", "Ticks before moving to the next target", 8, 1, 40, 1));
-	private final NumberSetting aimSpeed = ghostOnly(number("AimSpeed", "Max camera turn per tick per axis, degrees", 8.0, 0.5, 90.0, 0.5));
+	private final NumberSetting aimSpeed = ghostOnly(number("AimSpeed", "Max head turn per tick per axis (server-side), degrees", 8.0, 0.5, 90.0, 0.5));
+	private final EnumSetting<AimPoint> aimPoint = ghostOnly(choice("AimPoint", "Where on the hitbox to aim (Best: the smallest turn)", AimPoint.Best));
+	private final NumberSetting aimMargin = ghostOnly(number("AimMargin", "Aim this far inside the hitbox edge, blocks", 0.10, 0.00, 0.40, 0.01));
 	private final NumberSetting maxTargets = blatantOnly(number("MaxTargets", "Entities hit per attack", 3, 2, 10, 1));
 	private final Targets targets = targets(true, true, false);
 
@@ -82,7 +87,8 @@ public final class MultiAura extends Module {
 			current = inRange.get(index);
 		}
 		Vec3 eye = player.getEyePosition();
-		Rotation aim = CombatUtil.silentTurn(RotationUtil.toward(eye, RotationUtil.closestPoint(current.getBoundingBox().deflate(0.1), eye)), aimSpeed.getFloat());
+		Rotation aim = CombatUtil.silentTurn(RotationUtil.toward(eye,
+			aimPoint.get().on(current.getBoundingBox(), eye, Redline.rotations().serverRotation(), aimMargin.getDouble())), aimSpeed.getFloat());
 		if (ready && RotationUtil.hits(eye, aim, current.getBoundingBox(), player.entityInteractionRange())) {
 			CombatUtil.attack(current, true);
 		}

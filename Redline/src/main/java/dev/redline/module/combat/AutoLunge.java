@@ -51,6 +51,8 @@ public final class AutoLunge extends Module {
 		number("Range", "Targets within this distance pick the direction, blocks", 8.0, 1.0, 16.0, 0.1)));
 	private final NumberSetting aimTolerance = blatantOnly(when(() -> !direction.is(Direction.View),
 		number("AimTolerance", "Lunge once the server's yaw is this close to the direction, degrees", 10, 1, 45, 1)));
+	private final NumberSetting aimTimeout = blatantOnly(when(() -> !direction.is(Direction.View),
+		number("AimTimeout", "Give up a lunge if the head isn't turned in time, ticks", 6, 1, 40, 1)));
 	private final Targets targets = targets(true, false, false);
 
 	private boolean attackWasDown;
@@ -103,7 +105,7 @@ public final class AutoLunge extends Module {
 		if (aim != null) {
 			CombatUtil.silentRotate(aim);
 			if (wanted) {
-				pending = 6;
+				pending = aimTimeout.getInt();
 			}
 			Rotation server = Redline.rotations().serverRotation();
 			if (RotationUtil.angle(new Rotation(server.yaw(), 0), aim) > aimTolerance.getDouble()) {

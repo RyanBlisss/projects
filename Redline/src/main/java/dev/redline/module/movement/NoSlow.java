@@ -18,10 +18,9 @@ import dev.redline.setting.NumberSetting;
  * </ul>
  */
 public final class NoSlow extends Module {
-	private static final float GHOST_CAP = 0.40f;
-
 	private final NumberSetting itemSpeed = number("ItemSpeed",
 		"Movement while using an item, fraction of normal (vanilla 0.20; Ghost caps it at 0.40)", 0.30, 0.20, 1.00, 0.01);
+	private final NumberSetting ghostCap = ghostOnly(number("GhostCap", "Ghost: never faster than this while using an item (vanilla 0.20)", 0.40, 0.20, 1.00, 0.01));
 	private final BoolSetting keepSprint = blatantOnly(bool("KeepSprint", "Keep sprinting while using an item", true));
 	private final BoolSetting webs = blatantOnly(bool("Webs", "Don't get stuck in cobwebs, berry bushes and powder snow", true));
 	private final BoolSetting soulSand = blatantOnly(bool("SoulSand", "Full speed on soul sand and honey", true));
@@ -48,7 +47,7 @@ public final class NoSlow extends Module {
 	}
 
 	private float effectiveSpeed() {
-		return style() == Style.Ghost ? Math.min(itemSpeed.getFloat(), GHOST_CAP) : itemSpeed.getFloat();
+		return style() == Style.Ghost ? Math.min(itemSpeed.getFloat(), ghostCap.getFloat()) : itemSpeed.getFloat();
 	}
 
 	@Override
