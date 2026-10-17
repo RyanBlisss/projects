@@ -21,9 +21,16 @@ import dev.redline.module.packet.ClientBrand;
 import dev.redline.module.packet.PacketLogger;
 import dev.redline.module.packet.PingSpoof;
 import dev.redline.module.packet.Timer;
+import dev.redline.module.render.Breadcrumbs;
+import dev.redline.module.render.ESP;
+import dev.redline.module.render.Fullbright;
+import dev.redline.module.render.NameTags;
+import dev.redline.module.render.NoHurtCam;
+import dev.redline.module.render.Tracers;
 import dev.redline.module.render.Trajectories;
 import dev.redline.module.world.FastBreak;
 import dev.redline.module.world.FastPlace;
+import dev.redline.module.world.InvManager;
 import dev.redline.module.world.Nuker;
 import dev.redline.module.world.Scaffold;
 import dev.redline.rotation.Rotation;
@@ -32,6 +39,19 @@ import dev.redline.setting.Setting;
 import dev.redline.ui.Notifications;
 import dev.redline.ui.click.ClickGuiScreen;
 import dev.redline.util.InventoryUtil;
+import dev.redline.util.KeyUtil;
+import dev.redline.event.Listener;
+import dev.redline.event.Priority;
+import dev.redline.event.events.AttackEvent;
+import dev.redline.event.events.PacketEvent;
+import dev.redline.mixin.MinecraftAccessor;
+import dev.redline.module.combat.AutoDrain;
+import dev.redline.module.combat.AutoMace;
+import dev.redline.module.combat.Backtrack;
+import dev.redline.module.combat.LookHit;
+import dev.redline.module.combat.PearlFollow;
+import dev.redline.module.combat.WindChargeAura;
+import net.minecraft.network.protocol.game.ServerboundUseItemPacket;
 import dev.redline.util.Trajectory;
 import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.client.KeyMapping;
@@ -88,6 +108,7 @@ public final class ModuleTest {
 		final Map<String, Object> data = new HashMap<>();
 		final List<KeyMapping> held = new ArrayList<>();
 		final List<Module> companions = new ArrayList<>();
+		final List<Listener<?>> listeners = new ArrayList<>();
 	}
 
 	private enum Stage { WaitWorld, WorldSetup, Reset, Setup, Run, Done }
@@ -172,6 +193,18 @@ public final class ModuleTest {
 			throw new IllegalArgumentException(module.name() + " has no setting " + setting);
 		}
 		s.parse(value);
+	}
+
+	/** Subscribes {@code handler} for this test only (removed when the test ends). */
+	private static <E> void listen(Ctx c, Class<E> type, Consumer<E> handler) {
+		Listener<E> listener = new Listener<>(type, handler, Priority.NORMAL, "ModuleTest");
+		Redline.EVENTS.subscribe(listener);
+		c.listeners.add(listener);
+	}
+
+	@SuppressWarnings("unchecked")
+	private static List<Integer> attackTicks(Ctx c) {
+		return (List<Integer>) c.data.computeIfAbsent("attackTicks", k -> new ArrayList<Integer>());
 	}
 
 	private static void companion(Ctx c, Class<? extends Module> type, String... settings) {
@@ -803,6 +836,25 @@ public final class ModuleTest {
 
 		// Last: this one is supposed to quit the world.
 		// Projectiles and XP.
+		// Render
+		add("ESP Glow", ESP.class, null, 20, c -> {
+			set(module(ESP.class), "Mode", "Glow");
+			set(module(ESP.class), "Hostiles", "true");
+			summonZombie(3, true);
+		}, null, c -> {
+			Zombie z = zombie();
+			return z != null && mc().shouldEntityAppearGlowing(z) ? null : "husk not glowing";
+		});
+		smoke(ESP.class, null, c -> { set(module(ESP.class), "Hostiles", "true"); summonZombie(3, true); });
+		smoke(Tracers.class, null, c -> { set(module(Tracers.class), "Hostiles", "true"); summonZombie(3, true); });
+		smoke(NameTags.class, null, c -> { });
+		smoke(Breadcrumbs.class, null, forward);
+		smoke(Fullbright.class, null, c -> { });
+		add("NoHurtCam", NoHurtCam.class, null, 20, c -> vulnerable(), c -> {
+			if (c.tick == 3) {
+				cmd("damage @p 1 minecraft:generic");
+			}
+		}, null);
 		add("Trajectories pearl", Trajectories.class, null, 80, c -> {
 			give("ender_pearl 4");
 			cmd("tp @p " + (X + 0.5) + " " + (Y + 1) + " " + (Z + 0.5) + " -90 5"); // lands ~10 blocks out, on the platform
@@ -840,9 +892,13 @@ public final class ModuleTest {
 				if (c.tick == 5) {
 					mc().gameMode.useItem(mc().player, InteractionHand.MAIN_HAND); // the pearl, straight-ish up
 				}
+				if (mc().player.getMainHandItem().is(Items.WIND_CHARGE)) {
+					c.data.merge("windInHand", 1, (a, b) -> (int) a + (int) b); // ticks it was visibly held
+				}
 				trackHighestY(c);
-			}, c -> rise(c) >= 3 ? null : String.format("not caught: rose only %.1f blocks, %d wind charges thrown",
-				rise(c), 16 - count(Items.WIND_CHARGE)));
+			}, c -> rise(c) < 3 ? String.format("not caught: rose only %.1f blocks, %d wind charges thrown", rise(c), 16 - count(Items.WIND_CHARGE))
+				: (int) c.data.getOrDefault("windInHand", 0) < 2 ? "wind charge never visibly in hand"
+				: mc().player.getMainHandItem().is(Items.ENDER_PEARL) ? null : "pearl slot not reselected");
 		}
 		// Mending armor at ~60% durability, worn.
 		Consumer<Ctx> damagedArmor = c -> {
@@ -870,6 +926,39 @@ public final class ModuleTest {
 				set(module(AutoXP.class), "Threshold", "90");
 			}, null, mended);
 		}
+		// InvManager: the hotbar is full of dirt, so the sword, pearls and junk land in the main inventory.
+		for (Style style : Style.values()) {
+			add("InvManager " + style, InvManager.class, style, 120, c -> {
+				give("dirt 576");
+				give("diamond_sword");
+				give("ender_pearl 16");
+				give("rotten_flesh 5");
+			}, null, c -> {
+				var inv = mc().player.getInventory();
+				return !inv.getItem(0).is(Items.DIAMOND_SWORD) ? "slot 1 holds " + inv.getItem(0).getItem()
+					: !inv.getItem(2).is(Items.ENDER_PEARL) ? "slot 3 holds " + inv.getItem(2).getItem()
+					: count(Items.ROTTEN_FLESH) > 0 ? "junk not dropped"
+					: mc().gui.screen() != null ? "inventory left open" : null;
+			});
+		}
+		// Profiles: save, change, load back, switch back (in memory: the harness keeps the file read-only).
+		add("Profiles", null, null, 10, null, c -> {
+			if (c.tick != 2) {
+				return;
+			}
+			var config = Redline.config();
+			String home = config.activeProfile();
+			set(module(Speed.class), "Multiplier", "1.50");
+			config.saveAs("redline-test");
+			set(module(Speed.class), "Multiplier", "2.00");
+			config.switchProfile("redline-test");
+			c.data.put("loaded", module(Speed.class).getSetting("Multiplier").display());
+			config.switchProfile(home);
+			c.data.put("back", module(Speed.class).getSetting("Multiplier").display());
+			c.data.put("deleted", config.deleteProfile("redline-test"));
+		}, c -> !"1.50".equals(c.data.get("loaded")) ? "loading the profile gave Multiplier " + c.data.get("loaded")
+			: !"2.00".equals(c.data.get("back")) ? "switching back gave Multiplier " + c.data.get("back")
+			: !Boolean.TRUE.equals(c.data.get("deleted")) ? "profile not deleted" : null);
 		add("GhostPreset", null, null, 20, c -> {
 			set(module(KillAura.class), "Style", "Blatant");
 			module(Reach.class).setEnabled(true);
@@ -880,6 +969,255 @@ public final class ModuleTest {
 		}, c -> module(KillAura.class).style() != Style.Ghost ? "KillAura still " + module(KillAura.class).style()
 			: module(Reach.class).isEnabled() ? "Reach (blatant) still on" : null);
 
+		// ---- velocity jump reset, KillAura timing/mace/throws, W-tap, LookHit, wind charges, drain, backtrack, AC ----
+
+		// Ghost Velocity presses the real jump key after a hit (the input packet must say "jump").
+		add("Velocity Ghost JumpReset", Velocity.class, Style.Ghost, 140, c -> {
+			vulnerable();
+			summonZombie(1.5, false);
+		}, c -> {
+			LocalPlayer p = mc().player;
+			if (p.hurtTime > 0 && p.input.keyPresses.jump()) {
+				c.data.put("jumped", true);
+			}
+			if (p.hurtTime == 9) {
+				c.data.merge("hits", 1, (a, b) -> (int) a + (int) b);
+			}
+		}, c -> c.data.containsKey("jumped") ? null
+			: c.data.containsKey("hits") ? "no jump key after " + c.data.get("hits") + " hits" : "never got hit");
+		// KillAura's random extra delay: with 0-100 ms on top of the cooldown, the gaps between hits vary.
+		add("KillAura RandomDelay", KillAura.class, Style.Blatant, 120, c -> {
+			set(module(KillAura.class), "MinDelay", "0");
+			set(module(KillAura.class), "MaxDelay", "100");
+			zombieAhead.accept(c);
+			listen(c, AttackEvent.Post.class, e -> attackTicks(c).add(c.tick));
+		}, null, c -> {
+			List<Integer> ticks = attackTicks(c);
+			java.util.Set<Integer> gaps = new java.util.TreeSet<>();
+			for (int i = 1; i < ticks.size(); i++) {
+				if (ticks.get(i - 1) > 0) {
+					gaps.add(ticks.get(i) - ticks.get(i - 1)); // not the hits during setup (tick 0)
+				}
+			}
+			return ticks.size() < 6 ? "only " + ticks.size() + " hits" : gaps.size() >= 2 ? null : "every gap was " + gaps + " ticks";
+		});
+		// KillAura Mace: hits mid-fall although the attack isn't charged (the cooldown is reset at the top).
+		add("KillAura Mace", KillAura.class, Style.Blatant, 50, c -> {
+			set(module(KillAura.class), "Mace", "true");
+			give("mace");
+			summonZombie(0, true);
+			listen(c, AttackEvent.Pre.class, e -> {
+				LocalPlayer p = mc().player;
+				if (!p.onGround() && p.fallDistance >= 1.5 && p.getAttackStrengthScale(0.5f) < 0.9f) {
+					c.data.put("airHit", p.getAttackStrengthScale(0.5f));
+				}
+			});
+		}, c -> {
+			if (c.tick == 1) {
+				cmd("tp @p " + (X + 0.5) + " " + (Y + 7) + " " + (Z + 0.5) + " -90 90");
+			}
+			if (c.tick == 3) {
+				mc().player.resetAttackStrengthTicker();
+			}
+		}, c -> c.data.containsKey("airHit") ? null : "no uncharged hit while falling");
+		// KillAura ThrowTurn: the head holds the zombie (+X), you look -Z and right-click a pearl. The use
+		// packet must not come right after a rotation 90° away (a snap): the head turns to your view first.
+		add("KillAura ThrowTurn", KillAura.class, Style.Blatant, 40, c -> {
+			give("ender_pearl 4");
+			zombieAhead.accept(c);
+			listen(c, PacketEvent.Sent.class, e -> {
+				if (e.packet() instanceof ServerboundUseItemPacket use) {
+					c.data.put("snap", RotationUtil.angle(Redline.rotations().serverRotation(), new Rotation(use.yRot(), use.xRot())));
+				}
+			});
+		}, c -> {
+			if (c.tick == 1) {
+				cmd("tp @p " + (X + 0.5) + " " + (Y + 1) + " " + (Z + 0.5) + " 180 -20");
+			}
+			if (c.tick == 10) {
+				((MinecraftAccessor) mc()).redline$startUseItem();
+			}
+		}, c -> {
+			Float snap = (Float) c.data.get("snap");
+			return snap == null ? "no pearl thrown" : snap <= 50 ? null : String.format("head snapped %.0f° for the throw", snap);
+		});
+		// W-tap: hitting while walking forward lets go of forward briefly, then presses it again.
+		add("Strafe WTap", Strafe.class, null, 60, c -> {
+			set(module(Strafe.class), "AirControl", "false");
+			set(module(Strafe.class), "WTap", "true");
+			set(module(Strafe.class), "WTapPlayersOnly", "false");
+			set(module(Strafe.class), "WTapOnlySprinting", "false");
+			forward.accept(c);
+			companion(c, KillAura.class, "Style", "Blatant");
+			zombieAhead.accept(c);
+		}, c -> {
+			if (!mc().options.keyUp.isDown()) {
+				c.data.put("released", true);
+			} else if (c.data.containsKey("released")) {
+				c.data.put("pressedAgain", true);
+			}
+		}, c -> !c.data.containsKey("released") ? "forward never let go" : c.data.containsKey("pressedAgain") ? null : "forward not pressed again");
+		// LookHit: one key turns (silently) to a husk off to the side, hits it, turns back; the camera stays.
+		add("LookHit", LookHit.class, null, 30, c -> {
+			cmd("summon husk " + (X + 3.0) + " " + (Y + 1) + " " + (Z + 1.5) + " {NoAI:1b,PersistenceRequired:1b}");
+			set(module(LookHit.class), "HitKey", "key.keyboard.j");
+		}, c -> {
+			if (c.tick == 3) {
+				c.data.put("yaw", mc().player.getYRot());
+				Redline.EVENTS.post(new KeyInputEvent(InputConstants.getKey("key.keyboard.j"), InputConstants.PRESS, false));
+			}
+		}, c -> {
+			String hurt = zombieHurt(c);
+			float moved = Math.abs(Mth.wrapDegrees(mc().player.getYRot() - (float) c.data.getOrDefault("yaw", 0f)));
+			return hurt != null ? hurt : moved > 0.01f ? String.format("camera moved %.1f°", moved) : null;
+		});
+		// WindChargeAura: a wind charge flies at you from the side (+X); hit, it must fly where you look (-Z).
+		add("WindChargeAura", WindChargeAura.class, Style.Blatant, 40, null, c -> {
+			if (c.tick == 1) {
+				cmd("tp @p " + (X + 0.5) + " " + (Y + 1) + " " + (Z + 0.5) + " 180 0");
+			}
+			if (c.tick == 4) {
+				cmd("summon wind_charge " + (X + 7.5) + " " + (Y + 2.6) + " " + (Z + 0.5) + " {Motion:[-0.5d,0d,0d],acceleration_power:0d}");
+			}
+			for (var charge : mc().level.getEntitiesOfClass(net.minecraft.world.entity.projectile.hurtingprojectile.windcharge.WindCharge.class,
+				new AABB(X - 20, Y - 5, Z - 20, X + 20, Y + 20, Z + 20))) {
+				if (charge.getDeltaMovement().z < -0.3) {
+					c.data.put("deflected", true);
+				}
+			}
+		}, c -> c.data.containsKey("deflected") ? null : "the charge wasn't sent where you look");
+		// AutoDrain: water sits on a cobweb (in the floor, so it can't spread): scoop it, or web it over.
+		Consumer<Ctx> wetWeb = c -> {
+			set(module(AutoDrain.class), "Where", "Anywhere");
+			cmd("setblock " + (X + 2) + " " + (Y - 1) + " " + Z + " cobweb");
+			cmd("setblock " + (X + 2) + " " + Y + " " + Z + " water");
+		};
+		for (Style style : Style.values()) {
+			add("AutoDrain " + style, AutoDrain.class, style, 40, c -> { give("bucket"); wetWeb.accept(c); }, null, c -> {
+				boolean drained = mc().level.getFluidState(new BlockPos(X + 2, Y, Z)).isEmpty();
+				cmd("setblock " + (X + 2) + " " + (Y - 1) + " " + Z + " stone");
+				return !drained ? "water still there" : count(Items.WATER_BUCKET) == 0 ? "no water bucket" : null;
+			});
+		}
+		add("AutoDrain PlaceWeb", AutoDrain.class, Style.Blatant, 40, c -> { give("cobweb 4"); wetWeb.accept(c); }, null, c -> {
+			boolean webbed = mc().level.getBlockState(new BlockPos(X + 2, Y, Z)).is(Blocks.COBWEB);
+			cmd("setblock " + (X + 2) + " " + (Y - 1) + " " + Z + " stone");
+			return webbed ? null : "no cobweb placed into the water";
+		});
+		// PearlFollow needs another player's pearl, which singleplayer can't make: just check it runs.
+		smoke(PearlFollow.class, Style.Ghost, c -> give("ender_pearl 4"));
+		// Backtrack: a husk walks +Z at 0.1 b/tick; with 300 ms held, the client copy trails the server's.
+		add("Backtrack", Backtrack.class, null, 50, c -> {
+			set(module(Backtrack.class), "MinDelay", "300");
+			set(module(Backtrack.class), "MaxDelay", "300");
+			set(module(Backtrack.class), "OnlyWhileFighting", "false");
+			set(module(Backtrack.class), "Hostiles", "true");
+			summonZombie(2, true);
+		}, c -> {
+			cmd("execute as @e[type=husk,x=" + X + ",y=" + Y + ",z=" + Z + ",distance=..20] at @s run tp @s ~ ~ ~0.1");
+			Zombie z = zombie();
+			IntegratedServer server = mc().getSingleplayerServer();
+			if (c.tick > 20 && z != null && server != null) {
+				var real = server.overworld().getEntity(z.getUUID());
+				if (real != null) {
+					c.data.merge("lag", real.getZ() - z.getZ(), (a, b) -> (double) a + (double) b);
+					c.data.merge("n", 1, (a, b) -> (int) a + (int) b);
+				}
+			}
+		}, c -> {
+			if (!c.data.containsKey("n")) {
+				return "no samples";
+			}
+			double lag = (double) c.data.get("lag") / (int) c.data.get("n");
+			return lag > 0.35 ? null : String.format("client copy only %.2f blocks behind", lag);
+		});
+		// AC target: caps a number and Style on read, holds off blatant-only modules, and restores both.
+		add("AntiCheat target", null, null, 10, null, c -> {
+			if (c.tick != 2) {
+				return;
+			}
+			var acs = Redline.antiCheats();
+			Module aura = module(KillAura.class);
+			set(aura, "Range", "4.50");
+			set(aura, "Style", "Blatant");
+			acs.create("redline-test").limits().put("KillAura.Range", 3.0);
+			acs.select("redline-test");
+			module(Strafe.class).setEnabled(true);
+			c.data.put("limited", aura.getSetting("Range").display() + " " + aura.style() + " " + module(Strafe.class).isSuspended());
+			acs.select("");
+			c.data.put("restored", aura.getSetting("Range").display() + " " + aura.style() + " " + module(Strafe.class).isSuspended());
+			module(Strafe.class).setEnabled(false);
+			acs.delete("redline-test");
+			aura.settings().forEach(Setting::reset);
+		}, c -> !"3.00 Ghost true".equals(c.data.get("limited")) ? "with the target: " + c.data.get("limited")
+			: !"4.50 Blatant false".equals(c.data.get("restored")) ? "after: " + c.data.get("restored") : null);
+		smoke(AimBot.class, null, c -> set(module(AimBot.class), "Mode", "Assist"));
+
+		// AutoMace KillHit: a 4-health husk in front; AutoMace hits it with the mace by itself (you hold a sword).
+		for (Style style : Style.values()) {
+			add("AutoMace KillHit " + style, AutoMace.class, style, 80, c -> {
+				give("diamond_sword");
+				give("mace");
+				cmd("summon husk " + (X + 2.5) + " " + (Y + 1) + " " + (Z + 0.5) + " {NoAI:1b,PersistenceRequired:1b,Health:4f}");
+			}, c -> {
+				if (c.tick == 1) {
+					set(module(AutoMace.class), "KillHit", "true"); // only now, so the hit happens while it's watched
+					set(module(AutoMace.class), "WaitForCharge", "true"); // a 4-health husk needs the charged hit
+				}
+				if (mc().player.getMainHandItem().is(Items.MACE)) {
+					c.data.merge("maceInHand", 1, (a, b) -> (int) a + (int) b);
+				}
+			}, c -> {
+				Zombie z = zombie();
+				return z != null && z.isAlive() ? "husk still alive (health " + z.getHealth() + ")"
+					: (int) c.data.getOrDefault("maceInHand", 0) < 2 ? "mace never visibly in hand"
+					: mc().player.getMainHandItem().is(Items.DIAMOND_SWORD) ? null : "sword not reselected";
+			});
+		}
+		// AutoMace ElytraSwap: gliding in a dive at a husk, the chestplate goes on before reaching it, the mace
+		// hits, the elytra comes back.
+		add("AutoMace ElytraSwap", AutoMace.class, Style.Blatant, 80, c -> {
+			set(module(AutoMace.class), "ElytraSwap", "true");
+			set(module(AutoMace.class), "Reglide", "false");
+			set(module(AutoMace.class), "SwapAhead", "10");
+			cmd("item replace entity @p armor.chest with elytra");
+			give("mace");
+			give("diamond_chestplate");
+			cmd("summon husk " + (X + 3.0) + " " + (Y + 1) + " " + (Z + 0.5) + " {NoAI:1b,PersistenceRequired:1b}");
+		}, c -> {
+			LocalPlayer p = mc().player;
+			if (c.tick == 1) {
+				cmd("tp @p " + (X + 0.5) + " " + (Y + 16) + " " + (Z + 0.5) + " -90 65");
+			}
+			if (c.tick == 4 && p.tryToStartFallFlying()) {
+				mc().getConnection().send(new net.minecraft.network.protocol.game.ServerboundPlayerCommandPacket(p,
+					net.minecraft.network.protocol.game.ServerboundPlayerCommandPacket.Action.START_FALL_FLYING));
+			}
+			if (p.isFallFlying()) {
+				c.data.put("glided", true);
+				Zombie z = zombie();
+				if (z != null) {
+					double d = Math.sqrt(z.getBoundingBox().distanceToSqr(p.getEyePosition()));
+					if (d < (double) c.data.getOrDefault("closest", 99.0)) {
+						c.data.put("closest", d);
+						c.data.put("at", String.format("tick %d, vy %.2f, pos %.1f %.1f", c.tick, p.getDeltaMovement().y, p.getX() - X, p.getY() - Y));
+					}
+				}
+			}
+			if (c.data.containsKey("glided") && p.getItemBySlot(EquipmentSlot.CHEST).is(Items.DIAMOND_CHESTPLATE)) {
+				c.data.put("swapped", true);
+			}
+		}, c -> {
+			if (!c.data.containsKey("glided")) {
+				return "never glided";
+			}
+			if (!c.data.containsKey("swapped")) {
+				return String.format("chestplate never put on (closest %.1f at %s)", (double) c.data.getOrDefault("closest", 99.0), c.data.get("at"));
+			}
+			String hurt = zombieHurt(c);
+			return hurt != null ? "swapped, but " + hurt
+				: !mc().player.getItemBySlot(EquipmentSlot.CHEST).is(Items.ELYTRA) ? "elytra not back on" : null;
+		});
 		add("AutoDisconnect", AutoDisconnect.class, null, 40, c -> set(module(AutoDisconnect.class), "Health", "40"), null,
 			c -> "did not disconnect");
 	}
@@ -957,6 +1295,9 @@ public final class ModuleTest {
 		cmd("kill @e[type=!player,x=" + X + ",y=" + Y + ",z=" + Z + ",distance=..60]");
 		buildPlatform();
 		cmd("clear @p");
+		if (mc().player != null && mc().player.getInventory().getSelectedSlot() != 0) {
+			InventoryUtil.selectSlot(0); // a module may have left another slot selected
+		}
 		cmd("effect clear @p");
 		cmd("effect give @p instant_health 1 10 true");
 		cmd("effect give @p saturation 1 10 true");
@@ -1010,7 +1351,7 @@ public final class ModuleTest {
 		misplaced = 0;
 		ctx.start = player.position();
 		ctx.startHealth = player.getHealth();
-		ctx.held.forEach(k -> k.setDown(true));
+		ctx.held.forEach(k -> { k.setDown(true); KeyUtil.simulateHeld(k, true); });
 		runStartNanos = System.nanoTime();
 		phase = Stage.Run;
 	}
@@ -1040,6 +1381,8 @@ public final class ModuleTest {
 
 	private static void finishTestEarly(Test test, String failure) {
 		misplaced = 0;
+		ctx.listeners.forEach(Redline.EVENTS::unsubscribe);
+		ctx.held.forEach(k -> { k.setDown(false); KeyUtil.simulateHeld(k, false); });
 		ctx.companions.forEach(m -> m.setEnabled(false));
 		if (test.module() != null) {
 			module(test.module()).setEnabled(false);
@@ -1049,7 +1392,8 @@ public final class ModuleTest {
 	}
 
 	private static void finishTest(Test test, String failure) {
-		ctx.held.forEach(k -> k.setDown(false));
+		ctx.held.forEach(k -> { k.setDown(false); KeyUtil.simulateHeld(k, false); });
+		ctx.listeners.forEach(Redline.EVENTS::unsubscribe);
 		if (test.module() != null) {
 			Module module = module(test.module());
 			module.setEnabled(false);
@@ -1084,7 +1428,7 @@ public final class ModuleTest {
 		if (phase == Stage.Run || phase == Stage.Setup || phase == Stage.Reset) {
 			Test test = tests.get(index);
 			if (ctx != null) {
-				ctx.held.forEach(k -> k.setDown(false));
+				ctx.held.forEach(k -> { k.setDown(false); KeyUtil.simulateHeld(k, false); });
 			}
 			Redline.modules().all().forEach(m -> {
 				if (m.category() != Category.Client) {
@@ -1115,7 +1459,7 @@ public final class ModuleTest {
 		}
 		if (phase == Stage.Run || phase == Stage.Setup || phase == Stage.Reset) {
 			Test test = tests.get(index);
-			ctx.held.forEach(k -> k.setDown(false));
+			ctx.held.forEach(k -> { k.setDown(false); KeyUtil.simulateHeld(k, false); });
 			Redline.modules().all().forEach(m -> {
 				if (m.category() != Category.Client) {
 					m.setEnabled(false);
@@ -1160,5 +1504,7 @@ public final class ModuleTest {
 		} catch (IOException e) {
 			Redline.LOGGER.error("[DevTest] could not write report", e);
 		}
+		// Close the game so the gradle run ends (and nobody has to close a window that looks stuck).
+		mc().execute(() -> mc().stop());
 	}
 }

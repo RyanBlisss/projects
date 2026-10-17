@@ -31,7 +31,7 @@ public final class StringSetting extends Setting<String> {
 
 	@Override
 	public JsonElement toJson() {
-		return new JsonPrimitive(get());
+		return new JsonPrimitive(raw());
 	}
 
 	@Override

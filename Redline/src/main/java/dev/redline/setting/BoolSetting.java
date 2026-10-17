@@ -31,7 +31,7 @@ public final class BoolSetting extends Setting<Boolean> {
 
 	@Override
 	public JsonElement toJson() {
-		return new JsonPrimitive(get());
+		return new JsonPrimitive(raw());
 	}
 
 	@Override

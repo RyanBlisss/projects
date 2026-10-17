@@ -7,6 +7,9 @@ import dev.redline.event.Priority;
 import dev.redline.event.events.TickEvent;
 import dev.redline.module.Module;
 import dev.redline.module.client.MenuModule;
+import dev.redline.module.render.Breadcrumbs;
+import dev.redline.module.render.ESP;
+import dev.redline.module.render.Tracers;
 import dev.redline.ui.Notifications;
 import dev.redline.ui.click.ClickGuiScreen;
 import dev.redline.ui.menu.MenuScreen;
@@ -32,7 +35,7 @@ import java.util.Map;
  */
 public final class DevCapture {
 	private static final List<Class<? extends Module>> SHOWCASE = List.of(
-		Sprint.class, Speed.class, Step.class, KillAura.class, Reach.class, Velocity.class);
+		Sprint.class, Speed.class, Step.class, KillAura.class, Reach.class, Velocity.class, ESP.class, Tracers.class, Breadcrumbs.class);
 
 	private static int ticks;
 	private static final Map<Module, Boolean> saved = new HashMap<>();
@@ -53,6 +56,15 @@ public final class DevCapture {
 			return; // wait until the loading screen is gone
 		}
 		switch (++ticks) {
+			case 35 -> {
+				// Something for ESP and Tracers to show: a still husk a few blocks ahead.
+				var server = mc.getSingleplayerServer();
+				if (server != null && mc.player != null) {
+					var p = mc.player.position();
+					String summon = String.format(java.util.Locale.ROOT, "summon husk %.1f %.1f %.1f {NoAI:1b}", p.x + 4, p.y, p.z + 1);
+					server.execute(() -> server.getCommands().performPrefixedCommand(server.createCommandSourceStack(), summon));
+				}
+			}
 			case 40 -> SHOWCASE.forEach(type -> {
 				Module module = Redline.modules().get(type);
 				saved.put(module, module.isEnabled());

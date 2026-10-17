@@ -154,7 +154,7 @@ public final class HudModule extends Module {
 			if (module.category() == Category.Client) {
 				continue; // HUD, menu: UI, not cheats
 			}
-			float target = module.isEnabled() ? 1f : 0f;
+			float target = module.isEnabled() && !module.isSuspended() ? 1f : 0f;
 			Float current = visibility.get(module);
 			if (current == null) {
 				if (target == 0f) {

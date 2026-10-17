@@ -4,15 +4,23 @@ import dev.redline.Redline;
 import dev.redline.event.Listener;
 import dev.redline.event.Priority;
 import dev.redline.event.events.KeyInputEvent;
+import net.minecraft.client.Minecraft;
+import net.minecraft.client.gui.components.EditBox;
 import dev.redline.module.client.HudModule;
 import dev.redline.module.client.MenuModule;
 import dev.redline.module.client.Rotations;
 import dev.redline.ui.Notifications;
 import dev.redline.module.combat.AimBot;
 import dev.redline.module.combat.AnchorAura;
+import dev.redline.module.combat.AntiBot;
 import dev.redline.module.combat.AntiVoid;
 import dev.redline.module.combat.AutoArmor;
 import dev.redline.module.combat.AutoClicker;
+import dev.redline.module.combat.AutoDrain;
+import dev.redline.module.combat.Backtrack;
+import dev.redline.module.combat.LookHit;
+import dev.redline.module.combat.PearlFollow;
+import dev.redline.module.combat.WindChargeAura;
 import dev.redline.module.combat.AutoDisconnect;
 import dev.redline.module.combat.AutoLunge;
 import dev.redline.module.combat.AutoMace;
@@ -59,6 +67,12 @@ import dev.redline.module.movement.Glide;
 import dev.redline.module.movement.NoSlow;
 import dev.redline.module.movement.Phase;
 import dev.redline.module.packet.Blink;
+import dev.redline.module.render.Breadcrumbs;
+import dev.redline.module.render.ESP;
+import dev.redline.module.render.Fullbright;
+import dev.redline.module.render.NameTags;
+import dev.redline.module.render.NoHurtCam;
+import dev.redline.module.render.Tracers;
 import dev.redline.module.render.Trajectories;
 import dev.redline.module.packet.ClientBrand;
 import dev.redline.module.packet.PingSpoof;
@@ -66,6 +80,7 @@ import dev.redline.module.packet.PacketLogger;
 import dev.redline.module.packet.Timer;
 import dev.redline.module.world.FastBreak;
 import dev.redline.module.world.FastPlace;
+import dev.redline.module.world.InvManager;
 import dev.redline.module.world.Nuker;
 import dev.redline.module.world.Scaffold;
 import dev.redline.module.movement.Jesus;
@@ -118,6 +133,8 @@ public final class ModuleManager {
 		register(new TPAura());
 		register(new AimBot());
 		register(new TriggerBot());
+		register(new LookHit());
+		register(new Backtrack());
 		register(new AutoClicker());
 		register(new BowAimbot());
 		register(new Reach());
@@ -126,11 +143,15 @@ public final class ModuleManager {
 		// Combat — mace
 		register(new MaceSmash());
 		register(new AutoMace());
+		register(new AntiBot());
 		register(new AutoStun());
 		register(new AutoLunge());
 		register(new AutoWeb());
+		register(new AutoDrain());
 		register(new PearlMacro());
 		register(new PearlCatcher());
+		register(new PearlFollow());
+		register(new WindChargeAura());
 		register(new ManXP());
 		register(new AutoXP());
 		register(new WindJump());
@@ -163,9 +184,16 @@ public final class ModuleManager {
 		register(new FastBreak());
 		register(new FastPlace());
 		register(new Nuker());
+		register(new InvManager());
 
 		// Render
 		register(new Trajectories());
+		register(new ESP());
+		register(new Tracers());
+		register(new NameTags());
+		register(new Breadcrumbs());
+		register(new Fullbright());
+		register(new NoHurtCam());
 
 		// Client
 		register(new HudModule());
@@ -189,7 +217,17 @@ public final class ModuleManager {
 	}
 
 	private void onKey(KeyInputEvent event) {
-		if (!event.isPress() || event.screenOpen()) {
+		if (!event.isPress()) {
+			return;
+		}
+		if (event.screenOpen()) {
+			// Outside a world (title screen, server list...) the menu key still opens the menu, unless
+			// you're typing into a text box.
+			MenuModule menu = get(MenuModule.class);
+			if (Minecraft.getInstance().level == null && !menu.isEnabled() && menu.bind().matches(event.key())
+				&& !(Minecraft.getInstance().gui.screen().getFocused() instanceof EditBox)) {
+				menu.setEnabled(true);
+			}
 			return;
 		}
 

@@ -22,13 +22,16 @@ public final class MenuModule extends Module {
 	@Override
 	protected void onEnable() {
 		if (!(mc.gui.screen() instanceof ClickGuiScreen)) {
-			mc.gui.setScreen(new ClickGuiScreen(this));
+			// Outside a world, closing the menu goes back to the screen it was opened from (title, server list).
+			mc.gui.setScreen(new ClickGuiScreen(this, mc.level == null ? mc.gui.screen() : null));
 		}
 	}
 
 	@Override
 	protected void onDisable() {
-		if (!closingFromScreen && (mc.gui.screen() instanceof ClickGuiScreen || mc.gui.screen() instanceof MenuScreen)) {
+		if (!closingFromScreen && mc.gui.screen() instanceof ClickGuiScreen gui) {
+			gui.onClose();
+		} else if (!closingFromScreen && mc.gui.screen() instanceof MenuScreen) {
 			mc.gui.setScreen(null);
 		}
 	}

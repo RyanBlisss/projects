@@ -30,6 +30,11 @@ public final class Redline implements ClientModInitializer {
 	private static RotationManager rotations;
 	private static PacketCapture packets;
 
+	/** The anti-cheat targets (null until the config exists, very early in startup). */
+	public static dev.redline.config.AntiCheats antiCheats() {
+		return config == null ? null : config.antiCheats();
+	}
+
 	@Override
 	public void onInitializeClient() {
 		rotations = new RotationManager();

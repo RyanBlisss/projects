@@ -6,6 +6,8 @@ import dev.redline.command.commands.GetCommand;
 import dev.redline.command.commands.HelpCommand;
 import dev.redline.command.commands.ListCommand;
 import dev.redline.command.commands.PresetCommand;
+import dev.redline.command.commands.AntiCheatCommand;
+import dev.redline.command.commands.ProfileCommand;
 import dev.redline.command.commands.SetCommand;
 import dev.redline.command.commands.ToggleCommand;
 import dev.redline.event.Listener;
@@ -39,6 +41,8 @@ public final class CommandManager {
 		register(new ListCommand());
 		register(new HelpCommand());
 		register(new PresetCommand());
+		register(new ProfileCommand());
+		register(new AntiCheatCommand());
 	}
 
 	public void init() {
