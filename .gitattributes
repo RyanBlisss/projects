@@ -1,3 +1,5 @@
 /GuestMode/build/CMakeFiles/GuestMode.dir/cmake_pch_arm64.hxx.pch filter=lfs diff=lfs merge=lfs -text
 /GuestMode/build/CMakeFiles/GuestMode.dir/cmake_pch_x86_64.hxx.pch filter=lfs diff=lfs merge=lfs -text
 /GuestMode/build/bindings/libGeodeBindings.a filter=lfs diff=lfs merge=lfs -text
+/flatline-server/cache/mojang_26.3.jar filter=lfs diff=lfs merge=lfs -text
+/flatline-server/paper-26.3-203.jar filter=lfs diff=lfs merge=lfs -text

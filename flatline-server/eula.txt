@@ -1,0 +1,2 @@
+# Accepted by the server owner for this local test server: https://aka.ms/MinecraftEULA
+eula=true

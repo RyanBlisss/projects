@@ -1,0 +1,60 @@
+[21:02:15] [ServerMain/INFO]: [bootstrap] Running Java 25 (OpenJDK 64-Bit Server VM 25.0.4.1+1-LTS; Eclipse Adoptium Temurin-25.0.4.1+1) on Mac OS X 26.6.2 (aarch64)
+[21:02:15] [ServerMain/INFO]: [bootstrap] Loading Paper 26.3-203-main@1b443e0 (2026-10-17T18:18:29Z) for Minecraft 26.3
+[21:02:15] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[21:02:15] [ServerMain/INFO]: [PluginInitializerManager] Initialized 1 plugin
+[21:02:15] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (1):
+ - Flatline (2.3.74-43850df)
+[21:02:17] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[21:02:18] [ServerMain/INFO]: [com.destroystokyo.paper.profile.PaperServicesDiscoveryService] Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[21:02:18] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 335,7ms
+[21:02:19] [Worker-Main-1/INFO]: Loaded 1866 advancements
+[21:02:19] [Server thread/INFO]: Starting minecraft server version 26.3
+[21:02:19] [Server thread/INFO]: Loading properties
+[21:02:19] [Server thread/INFO]: This server is running Paper version 26.3-203-main@1b443e0 (2026-10-17T18:18:29Z) (Implementing API version 26.3.build.203-stable)
+[21:02:19] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[21:02:19] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[21:02:19] [Server thread/INFO]: Using 4 threads for Netty based IO
+[21:02:19] [Server thread/INFO]: [MoonriseCommon] Paper is using 2 worker threads, 1 I/O threads
+[21:02:20] [Server thread/INFO]: Default game type: SURVIVAL
+[21:02:20] [Server thread/INFO]: Generating keypair
+[21:02:20] [Server thread/INFO]: Starting Minecraft server on 127.0.0.1:25565
+[21:02:20] [Server thread/INFO]: Paper: Using libdeflate (macOS ARM64 / Apple Silicon) compression from Velocity.
+[21:02:20] [Server thread/INFO]: Paper: Using native (macOS ARM64 / Apple Silicon) cipher from Velocity.
+[21:02:20] [Server thread/INFO]: [Flatline] Loading server plugin Flatline v2.3.74-43850df
+[21:02:20] [Server thread/INFO]: [Flatline] Loading PacketEvents...
+[21:02:21] [Server thread/INFO]: [packetevents] Loading packetevents...
+[21:02:21] [Server thread/INFO]: [packetevents] Loading block mappings for V_26_3/23...
+[21:02:22] [Server thread/INFO]: [packetevents] Finished loading block mappings for V_26_3/23 in 343.394041ms
+[21:02:22] [Server thread/INFO]: [packetevents] Loaded packetevents v2.14.1+8895934d1-SNAPSHOT for Flatline
+[21:02:22] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[21:02:22] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[21:02:22] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[21:02:22] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[21:02:22] [Server thread/INFO]: Preparing level "world"
+[21:02:22] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:overworld'...
+[21:02:22] [Server thread/INFO]: Prepared spawn area in 0 ms
+[21:02:22] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_nether'...
+[21:02:22] [Server thread/INFO]: Prepared spawn area in 0 ms
+[21:02:22] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_end'...
+[21:02:22] [Server thread/INFO]: Prepared spawn area in 0 ms
+[21:02:22] [Server thread/INFO]: Done preparing level "world" (0.234s)
+[21:02:22] [Server thread/INFO]: [Flatline] Enabling Flatline v2.3.74-43850df
+[21:02:22] [Server thread/INFO]: [Flatline] Registering packets...
+[21:02:22] [Server thread/INFO]: [Flatline] Registering tick schedulers...
+[21:02:23] [Server thread/INFO]: Flatline Version: 2.3.74-43850df
+[21:02:23] [Server thread/INFO]: [flatline-datastore] [flatline-datastore] SQLite engine 3.49.1 — using modern dialect
+[21:02:23] [Server thread/INFO]: [flatline-datastore] [v2-bootstrap] flatline:flatline_players (players): 0 migration(s)
+[21:02:23] [Server thread/INFO]: [flatline-datastore] [v2-bootstrap] flatline:flatline_violations (violations): 0 migration(s)
+[21:02:23] [Server thread/INFO]: [flatline-datastore] [v2-bootstrap] flatline:flatline_checks (checks): 0 migration(s)
+[21:02:23] [Server thread/INFO]: [flatline-datastore] [v2-bootstrap] flatline:flatline_sessions (sessions): 0 migration(s)
+[21:02:23] [Server thread/INFO]: [flatline-datastore] [v2-bootstrap] flatline:flatline_settings (settings): 0 migration(s)
+[21:02:23] [Server thread/INFO]: [flatline-datastore] [v2-bootstrap] flatline:server_startups (server_startups): 0 migration(s)
+[21:02:23] [Server thread/INFO]: [flatline-datastore] [flatline-datastore] v2 cutover complete: 1 v2 backend(s), dev.flatline.internal.storage.core.V2Routes@5dd8440f routes installed, 0 legacy backends
+[21:02:23] [Server thread/INFO]: [flatline-datastore] [flatline-datastore] storage startup claimed: serverName='ChangeMe' instanceId=d0cb10f3-9c3c-4f5f-84a5-3a02be17a026 startupId=4e2dc2b2-96ce-40ad-8bfe-cc45d2f03089 fence=6983243a-f343-4239-8a5c-f0fc0e88f364.
+[21:02:23] [Server thread/INFO]: [Flatline] Registering singular bukkit event... (PistonEvent)
+[21:02:23] [Server thread/INFO]: [spark] Starting background profiler...
+[21:02:24] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[21:02:24] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[21:02:24] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[21:02:24] [Server thread/INFO]: Running delayed init tasks
+[21:02:24] [Server thread/INFO]: Done (9.487s)! For help, type "help"
