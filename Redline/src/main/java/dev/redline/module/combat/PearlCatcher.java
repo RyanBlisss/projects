@@ -77,6 +77,8 @@ public final class PearlCatcher extends Module {
 	private final NumberSetting apexWindow = when(() -> catchAt.is(CatchAt.Apex),
 		number("ApexWindow", "Apex: throw once the catch is within this many ticks of the highest point", 3, 0, 20, 1));
 	private final NumberSetting aimSpeed = number("AimSpeed", "Head turn per tick toward the aim point (server-side), degrees; 0 = snap to it at once", 60, 0, 180, 1);
+	private final NumberSetting minPearlAge = number("MinPearlAge",
+		"Wait until your pearl has been in flight this many ticks before throwing (catches in its first tick have no margin for client/server timing)", 2, 0, 10, 1);
 	private final NumberSetting aimTolerance = number("AimTolerance", "Throw once the head is this close to the aim, degrees", 2.0, 0.5, 10.0, 0.5);
 	private final NumberSetting minSwitchDelay = number("MinSwitchDelay", "After taking the wind charge out, wait at least this before throwing, ticks", 0, 0, 5, 1);
 	private final NumberSetting maxSwitchDelay = number("MaxSwitchDelay", "... and at most this, ticks", 1, 0, 5, 1);
@@ -219,6 +221,10 @@ public final class PearlCatcher extends Module {
 			boolean already = player.getInventory().getSelectedSlot() == windCharge;
 			slots.hold(windCharge);
 			switchWait = already ? 0 : random(minSwitchDelay.getInt(), maxSwitchDelay.getInt());
+		}
+		Launch launch = launches.get(pearl.getId());
+		if (launch != null && launch.age < minPearlAge.getInt()) {
+			return; // too fresh: the client's view of it lags the server's by up to a tick
 		}
 		Plan plan = plan(player, pearl);
 		if (switchWait > 0) {
