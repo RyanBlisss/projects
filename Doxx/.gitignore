@@ -1,0 +1,16 @@
+/.idea
+/target
+/docs_internal
+mcp-reimagined
+
+GuestMode/build/
+flatline-server/cache/
+flatline-server/paper-*.jar
+
+GuestMode/build/
+flatline-server/cache/
+flatline-server/paper-*.jar
+
+GuestMode/build/
+flatline-server/cache/
+flatline-server/paper-*.jar

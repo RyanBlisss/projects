@@ -1,0 +1,163 @@
+//! UI-agnostic core shared by the GUI and the TUI front-ends.
+//!
+//! Both front-ends own an [`InjectorApp`], drive it, and only render its
+//! state. Injection runs on a worker thread so neither front-end blocks.
+
+use std::path::PathBuf;
+use std::sync::mpsc::{self, Receiver, TryRecvError};
+use std::thread;
+
+use crate::inject;
+use crate::platform::{find_minecraft_processes, InjectError, ProcessInfo};
+
+/// Where an injection attempt currently stands.
+#[derive(Debug, Clone)]
+pub enum InjectionStatus {
+    /// Idle and ready.
+    Idle,
+    /// A process scan is running.
+    Scanning,
+    /// An injection into the given pid is in progress.
+    Injecting(u32),
+    /// The last injection into the given pid succeeded.
+    Done(u32),
+    /// The last action failed, with a human-readable reason.
+    Failed(String),
+}
+
+impl InjectionStatus {
+    /// Short human-readable line suitable for a status bar.
+    pub fn message(&self) -> String {
+        match self {
+            InjectionStatus::Idle => "Ready.".to_string(),
+            InjectionStatus::Scanning => "Scanning for Minecraft…".to_string(),
+            InjectionStatus::Injecting(pid) => format!("Injecting into process {pid}…"),
+            InjectionStatus::Done(pid) => format!("Injected into process {pid}."),
+            InjectionStatus::Failed(reason) => format!("Error: {reason}"),
+        }
+    }
+}
+
+/// Front-end-independent injector state machine.
+pub struct InjectorApp {
+    processes: Vec<ProcessInfo>,
+    selected_pid: Option<u32>,
+    /// Path of the jar to load, as typed — resolved at injection time.
+    jar: String,
+    status: InjectionStatus,
+    /// Result channel of an in-flight injection, with its target pid.
+    pending: Option<(u32, Receiver<Result<(), InjectError>>)>,
+}
+
+impl InjectorApp {
+    /// Creates an idle app with no scan results, targeting `jar`.
+    pub fn new(jar: String) -> Self {
+        Self {
+            processes: Vec::new(),
+            selected_pid: None,
+            jar,
+            status: InjectionStatus::Idle,
+            pending: None,
+        }
+    }
+
+    /// The processes found by the last [`scan`](Self::scan).
+    pub fn processes(&self) -> &[ProcessInfo] {
+        &self.processes
+    }
+
+    /// The currently selected process id, if any.
+    pub fn selected_pid(&self) -> Option<u32> {
+        self.selected_pid
+    }
+
+    /// The jar path, editable by the GUI.
+    pub fn jar_mut(&mut self) -> &mut String {
+        &mut self.jar
+    }
+
+    /// The jar path as shown to the user.
+    pub fn jar(&self) -> &str {
+        &self.jar
+    }
+
+    /// The current status.
+    pub fn status(&self) -> &InjectionStatus {
+        &self.status
+    }
+
+    /// Whether an injection is currently running.
+    pub fn is_busy(&self) -> bool {
+        self.pending.is_some()
+    }
+
+    /// Selects a process by pid, if it is in the current list.
+    pub fn select(&mut self, pid: u32) {
+        if self.processes.iter().any(|p| p.pid == pid) {
+            self.selected_pid = Some(pid);
+        }
+    }
+
+    /// Rescans for Minecraft processes. Keeps the current selection if it is
+    /// still present, otherwise selects the first result.
+    pub fn scan(&mut self) {
+        if self.is_busy() {
+            return;
+        }
+        self.status = InjectionStatus::Scanning;
+        self.processes = find_minecraft_processes();
+
+        let kept = self
+            .selected_pid
+            .is_some_and(|pid| self.processes.iter().any(|p| p.pid == pid));
+        if !kept {
+            self.selected_pid = self.processes.first().map(|p| p.pid);
+        }
+        self.status = InjectionStatus::Idle;
+    }
+
+    /// Starts injecting into the selected process on a worker thread. A no-op
+    /// when nothing is selected or an injection is already running.
+    pub fn start_injection(&mut self) {
+        if self.is_busy() {
+            return;
+        }
+        let Some(pid) = self.selected_pid else {
+            return;
+        };
+
+        let jar = PathBuf::from(self.jar.trim());
+        let (tx, rx) = mpsc::channel();
+        thread::spawn(move || {
+            let _ = tx.send(inject::inject(pid, &jar));
+        });
+        self.pending = Some((pid, rx));
+        self.status = InjectionStatus::Injecting(pid);
+    }
+
+    /// Polls the injection worker. Front-ends call this once per frame/loop;
+    /// returns `true` when the status changed so the GUI knows to repaint.
+    pub fn poll(&mut self) -> bool {
+        let Some((pid, rx)) = &self.pending else {
+            return false;
+        };
+        let pid = *pid;
+        match rx.try_recv() {
+            Ok(result) => {
+                self.status = match result {
+                    Ok(()) => InjectionStatus::Done(pid),
+                    Err(e) => InjectionStatus::Failed(e.to_string()),
+                };
+                self.pending = None;
+                true
+            }
+            Err(TryRecvError::Empty) => false,
+            Err(TryRecvError::Disconnected) => {
+                self.status =
+                    InjectionStatus::Failed("injection worker stopped unexpectedly".to_string());
+                self.pending = None;
+                true
+            }
+        }
+    }
+}
