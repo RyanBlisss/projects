@@ -6,6 +6,8 @@ import dev.redline.module.Category;
 import dev.redline.module.Module;
 import dev.redline.module.Style;
 import dev.redline.setting.BoolSetting;
+import dev.redline.setting.NumberSetting;
+import dev.redline.util.ModuleInventory;
 import dev.redline.ui.click.ClickGuiScreen;
 import net.minecraft.client.KeyMapping;
 import net.minecraft.client.gui.screens.Screen;
@@ -19,7 +21,9 @@ import java.util.List;
  * Walk while an inventory is open: movement keys are read straight from the keyboard, since vanilla
  * ignores them behind screens.
  * <ul>
- *   <li><b>Ghost</b>: only your own inventory.</li>
+ *   <li><b>Ghost</b>: only your own inventory, and with {@code StopWhileHandling} you stop walking while you
+ *   click or drag items in it (mouse button held) and while AutoTotem or InvManager work in it, resuming
+ *   {@code ResumeDelay} ticks after the last click — like hands busy with items, not feet.</li>
  *   <li><b>Blatant</b>: any container (chests, furnaces, ...).</li>
  * </ul>
  * {@code ClickGui}: also in Redline's own menu (both styles — the server never sees it).
@@ -29,7 +33,14 @@ public final class InvMove extends Module {
 	private final BoolSetting sprint = bool("Sprint", "Also allow sprinting", true);
 	private final BoolSetting clickGui = bool("ClickGui", "Also walk while Redline's menu (Right Shift) is open, unless you're typing in it", true);
 
+	private final BoolSetting stopWhileHandling = ghostOnly(bool("StopWhileHandling",
+		"Stop moving while you click or drag items in the inventory, and while AutoTotem/InvManager work in it", true));
+	private final NumberSetting resumeDelay = ghostOnly(when(stopWhileHandling::isOn,
+		number("ResumeDelay", "Ticks to wait after the last click, drag or module action before moving again", 3, 0, 20, 1)));
+
 	private boolean active;
+	/** Ticks of "hands busy" left: movement keys stay released while above 0. */
+	private int quiet;
 
 	public InvMove() {
 		super("InvMove", "Walk with inventories open", Category.Movement, Style.Ghost, Style.Blatant);
@@ -65,9 +76,17 @@ public final class InvMove extends Module {
 	private void tick() {
 		Screen screen = mc.gui.screen();
 		if (screen != null && allowed(screen)) {
-			keys().forEach(k -> k.setDown(physicallyDown(k)));
+			boolean checkHands = style() == Style.Ghost && stopWhileHandling.isOn() && !(screen instanceof ClickGuiScreen);
+			if (checkHands && (mc.mouseHandler.isLeftPressed() || mc.mouseHandler.isRightPressed() || ModuleInventory.isWorking())) {
+				quiet = resumeDelay.getInt() + 1; // a click or drag in progress, or a module at work
+			} else if (quiet > 0) {
+				quiet--;
+			}
+			boolean paused = checkHands && quiet > 0;
+			keys().forEach(k -> k.setDown(!paused && physicallyDown(k)));
 			active = true;
 		} else if (active) {
+			quiet = 0;
 			// Screen closed: hand the keys back in their real state.
 			keys().forEach(k -> k.setDown(screen == null && physicallyDown(k)));
 			active = false;

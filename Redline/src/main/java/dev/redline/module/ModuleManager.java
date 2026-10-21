@@ -68,6 +68,7 @@ import dev.redline.module.movement.Glide;
 import dev.redline.module.movement.NoSlow;
 import dev.redline.module.movement.Phase;
 import dev.redline.module.packet.Blink;
+import dev.redline.module.render.AntiVanish;
 import dev.redline.module.render.Breadcrumbs;
 import dev.redline.module.render.ESP;
 import dev.redline.module.render.Fullbright;
@@ -192,6 +193,7 @@ public final class ModuleManager {
 		register(new Trajectories());
 		register(new ESP());
 		register(new Tracers());
+		register(new AntiVanish());
 		register(new NameTags());
 		register(new Breadcrumbs());
 		register(new Fullbright());

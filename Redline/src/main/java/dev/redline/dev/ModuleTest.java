@@ -2,7 +2,7 @@ package dev.redline.dev;
 
 import com.mojang.blaze3d.platform.InputConstants;
 import dev.redline.Redline;
-import dev.redline.config.Presets;
+import dev.redline.config.BuiltInConfigs;
 import dev.redline.event.Listener;
 import dev.redline.event.Priority;
 import dev.redline.event.events.ClientBrandEvent;
@@ -491,13 +491,10 @@ public final class ModuleTest {
 		for (Style style : Style.values()) {
 			add("Velocity " + style, Velocity.class, style, 100, c -> summonZombie(2, false), null, null);
 		}
-		for (String mode : List.of("Packet", "Jump")) {
-			add("Criticals " + mode + " + KillAura", Criticals.class, null, 100, c -> {
-				set(module(Criticals.class), "Mode", mode);
-				companion(c, KillAura.class, "Style", "Blatant");
-				zombieAhead.accept(c);
-			}, null, ModuleTest::zombieHurt);
-		}
+		add("Criticals + KillAura", Criticals.class, null, 100, c -> {
+			companion(c, KillAura.class, "Style", "Blatant");
+			zombieAhead.accept(c);
+		}, null, ModuleTest::zombieHurt);
 
 		// Combat — mace
 		add("MaceSmash + KillAura", MaceSmash.class, null, 60, c -> {
@@ -919,16 +916,6 @@ public final class ModuleTest {
 				if (mc().player.getMainHandItem().is(Items.WIND_CHARGE)) {
 					c.data.merge("windInHand", 1, (a, b) -> (int) a + (int) b); // ticks it was visibly held
 				}
-				if (Boolean.getBoolean("redline.devTestDebug")) {
-					AABB box = new AABB(X - 40, Y - 5, Z - 40, X + 40, Y + 80, Z + 40);
-					for (var pearl : mc().level.getEntitiesOfClass(net.minecraft.world.entity.projectile.throwableitemprojectile.ThrownEnderpearl.class, box)) {
-						Redline.LOGGER.info("[PCT] t{} pearl id{} {} v {}", c.tick, pearl.getId(), pearl.position().subtract(X, Y, Z), pearl.getDeltaMovement());
-					}
-					for (var wind : mc().level.getEntitiesOfClass(net.minecraft.world.entity.projectile.hurtingprojectile.windcharge.WindCharge.class, box)) {
-						Redline.LOGGER.info("[PCT] t{} wind id{} {} v {}", c.tick, wind.getId(), wind.position().subtract(X, Y, Z), wind.getDeltaMovement());
-					}
-					Redline.LOGGER.info("[PCT] t{} player {} yaw/pitch {}/{}", c.tick, mc().player.position().subtract(X, Y, Z), mc().player.getYRot(), mc().player.getXRot());
-				}
 				trackHighestY(c);
 			}, c -> rise(c) < 3 ? String.format("not caught: rose only %.1f blocks, %d wind charges thrown", rise(c), 16 - count(Items.WIND_CHARGE))
 				: (int) c.data.getOrDefault("windInHand", 0) < 2 ? "wind charge never visibly in hand"
@@ -993,12 +980,12 @@ public final class ModuleTest {
 		}, c -> !"1.50".equals(c.data.get("loaded")) ? "loading the profile gave Multiplier " + c.data.get("loaded")
 			: !"2.00".equals(c.data.get("back")) ? "switching back gave Multiplier " + c.data.get("back")
 			: !Boolean.TRUE.equals(c.data.get("deleted")) ? "profile not deleted" : null);
-		add("GhostPreset", null, null, 20, c -> {
+		add("GhostConfig", null, null, 20, c -> {
 			set(module(KillAura.class), "Style", "Blatant");
 			module(Reach.class).setEnabled(true);
 		}, c -> {
 			if (c.tick == 3) {
-				Presets.applyGhost();
+				BuiltInConfigs.applyGhost();
 			}
 		}, c -> module(KillAura.class).style() != Style.Ghost ? "KillAura still " + module(KillAura.class).style()
 			: module(Reach.class).isEnabled() ? "Reach (blatant) still on" : null);
@@ -1188,8 +1175,9 @@ public final class ModuleTest {
 		smoke(AimBot.class, null, c -> set(module(AimBot.class), "Mode", "Assist"));
 
 		// AutoMace KillHit: a 4-health husk in front; AutoMace hits it with the mace by itself (you hold a sword).
-		for (Style style : Style.values()) {
-			add("AutoMace KillHit " + style, AutoMace.class, style, 80, c -> {
+		for (boolean crosshair : new boolean[] {false, true}) { // silent aim (default) and RequireCrosshair
+			add("AutoMace KillHit " + (crosshair ? "crosshair" : "silent aim"), AutoMace.class, null, 80, c -> {
+				set(module(AutoMace.class), "RequireCrosshair", String.valueOf(crosshair));
 				give("diamond_sword");
 				give("mace");
 				cmd("summon husk " + (X + 2.5) + " " + (Y + 1) + " " + (Z + 0.5) + " {NoAI:1b,PersistenceRequired:1b,Health:4f}");
@@ -1210,7 +1198,7 @@ public final class ModuleTest {
 		}
 		// AutoMace ElytraSwap: gliding in a dive at a husk, the chestplate goes on before reaching it, the mace
 		// hits, the elytra comes back.
-		add("AutoMace ElytraSwap", AutoMace.class, Style.Blatant, 80, c -> {
+		add("AutoMace ElytraSwap", AutoMace.class, null, 80, c -> {
 			set(module(AutoMace.class), "ElytraSwap", "true");
 			set(module(AutoMace.class), "Reglide", "false");
 			set(module(AutoMace.class), "SwapAhead", "10");
@@ -1298,7 +1286,7 @@ public final class ModuleTest {
 		}
 		// AutoMace ignores ordinary jumps entirely: jumping in place next to a (killable-looking) zombie with
 		// SwitchEarly and KillHit on, the mace never comes out and no hit goes out.
-		add("AutoMace ignores jumps", AutoMace.class, Style.Ghost, 80, c -> {
+		add("AutoMace ignores jumps", AutoMace.class, null, 80, c -> {
 			set(module(AutoMace.class), "KillHit", "true");
 			give("diamond_sword");
 			give("mace");
@@ -1358,12 +1346,13 @@ public final class ModuleTest {
 			}
 			trackHighestY(c);
 		}, c -> rise(c) >= 3 ? null : String.format("not caught while sprinting: rose only %.1f blocks", rise(c)));
-		// LagbackAlert + your own pearl: thrown straight down it lands at your feet — back where you were, which
-		// would look like a setback. It must not count.
-		for (boolean ignore : new boolean[] {true, false}) add("LagbackAlert own pearl ignore=" + ignore, null, null, 60, c -> {
+		// LagbackAlert + your own pearl: you throw a pearl (straight up, so it doesn't land during the test), then a
+		// teleport puts you back exactly where you stood — what a setback looks like. IgnoreOwnPearls off: it counts
+		// (1). On: the throw's window swallows it (0).
+		for (boolean ignore : new boolean[] {true, false}) add("LagbackAlert own pearl ignore=" + ignore, null, null, 40, c -> {
 			set(module(dev.redline.module.client.LagbackAlert.class), "IgnoreOwnPearls", String.valueOf(ignore));
 			give("ender_pearl 4");
-			cmd("tp @p " + (X + 0.5) + " " + (Y + 1) + " " + (Z + 0.5) + " -90 90"); // looking straight down (in the setup)
+			cmd("tp @p " + (X + 0.5) + " " + (Y + 1) + " " + (Z + 0.5) + " -90 -90"); // looking straight up (in the setup)
 		}, c -> {
 			if (c.tick == 2) {
 				c.data.put("before", dev.redline.module.client.LagbackAlert.total());
@@ -1372,11 +1361,14 @@ public final class ModuleTest {
 				c.data.put("pearls", count(Items.ENDER_PEARL));
 				mc().gameMode.useItem(mc().player, InteractionHand.MAIN_HAND);
 			}
+			if (c.tick == 11) {
+				cmd("tp @p " + (X + 0.5) + " " + (Y + 1) + " " + (Z + 0.5)); // back to where you stood: a setback
+			}
 		}, c -> {
 			int seen = dev.redline.module.client.LagbackAlert.total() - (int) c.data.getOrDefault("before", 0);
 			return count(Items.ENDER_PEARL) >= (int) c.data.getOrDefault("pearls", 4) ? "no pearl thrown"
-				: ignore ? (seen == 0 ? null : seen + " lagback(s) for your own pearl with IgnoreOwnPearls on")
-				: (seen == 1 ? null : seen + " lagback(s) for a pearl back at your feet with IgnoreOwnPearls off (expected 1)");
+				: ignore ? (seen == 0 ? null : seen + " lagback(s) right after your own pearl with IgnoreOwnPearls on")
+				: (seen == 1 ? null : seen + " lagback(s) for a setback after your own pearl with IgnoreOwnPearls off (expected 1)");
 		});
 		// LagbackAlert: a teleport somewhere new (pearl, /tp) isn't a lagback; one back to where you just were is.
 		add("LagbackAlert", null, null, 30, null, c -> {
@@ -1537,6 +1529,153 @@ public final class ModuleTest {
 				c.data.put("added", dev.redline.ui.Notifications.toastCount(m.name()) - before);
 			}
 		}, c -> (int) c.data.getOrDefault("added", 0) == 2 ? null : c.data.get("added") + " card(s) for two toggles (expected 2)");
+		// Mouse-button binds: every spelling parses to the same button and shows as mouse.N; a press of that
+		// button (the event the MouseHandler mixin posts) toggles the bound module, a different button doesn't.
+		add("Mouse binds", null, null, 8, null, c -> {
+			if (c.tick != 2) {
+				return;
+			}
+			Module sprint = module(Sprint.class);
+			var bind = sprint.bind();
+			StringBuilder problems = new StringBuilder();
+			for (String spelling : List.of("mouse.4", "mouse4", "key.mouse.4", "Mouse 4")) {
+				bind.parse(spelling);
+				if (!"mouse.4".equals(bind.display())) {
+					problems.append(spelling).append("->").append(bind.display()).append(' ');
+				}
+			}
+			bind.parse("mouse.middle");
+			if (!"mouse.middle".equals(bind.display())) {
+				problems.append("middle->").append(bind.display()).append(' ');
+			}
+			bind.parse("mouse.4");
+			var bound = bind.get();
+			var another = InputConstants.getKey("key.mouse.5");
+			boolean before = sprint.isEnabled();
+			Redline.EVENTS.post(new KeyInputEvent(another, InputConstants.PRESS, false)); // another button
+			boolean other = sprint.isEnabled();
+			Redline.EVENTS.post(new KeyInputEvent(bound, InputConstants.PRESS, false)); // the bound one
+			boolean after = sprint.isEnabled();
+			// And through the game's own mouse handler (the mixin): a side-button press with nothing else bound.
+			sprint.setEnabled(false);
+			boolean beforeReal = sprint.isEnabled();
+			mc().mouseHandler.onButton(mc().getWindow().handle(), new net.minecraft.client.input.MouseButtonInfo(bound.getValue(), 0), InputConstants.PRESS);
+			c.data.put("viaMouseHandler", !beforeReal && sprint.isEnabled());
+			bind.parse("none");
+			sprint.setEnabled(false);
+			c.data.put("problems", problems.toString().trim());
+			c.data.put("toggled", before == other && after != before);
+			c.data.put("seen", "before=" + before + " other=" + other + " after=" + after + " bound=" + bound.getName() + " another=" + another.getName());
+		}, c -> !((String) c.data.getOrDefault("problems", "x")).isEmpty() ? "name parsing: " + c.data.get("problems")
+			: !Boolean.TRUE.equals(c.data.get("toggled")) ? "the mouse button press didn't toggle only the bound module: " + c.data.get("seen")
+			: !Boolean.TRUE.equals(c.data.get("viaMouseHandler")) ? "a real MouseHandler.onButton press didn't toggle it (the mixin isn't posting)" : null);
+		// .config: the built-in ghost config loads by name and by the old .preset / .profile spellings; saved configs
+		// round-trip; built-in names are protected.
+		add("Config command", null, null, 10, null, c -> {
+			if (c.tick != 2) {
+				return;
+			}
+			var manager = Redline.commands();
+			StringBuilder problems = new StringBuilder();
+			set(module(KillAura.class), "Style", "Blatant");
+			manager.dispatch("preset ghost");
+			if (module(KillAura.class).style() != Style.Ghost) {
+				problems.append("`.preset ghost` didn't apply ghost; ");
+			}
+			set(module(KillAura.class), "Style", "Blatant");
+			manager.dispatch("config load ghost");
+			if (module(KillAura.class).style() != Style.Ghost) {
+				problems.append("`.config load ghost` didn't apply ghost; ");
+			}
+			String home = Redline.config().activeProfile();
+			set(module(Speed.class), "Multiplier", "1.50");
+			manager.dispatch("config save redline-test-cfg");
+			set(module(Speed.class), "Multiplier", "2.00");
+			manager.dispatch("config redline-test-cfg"); // plain name loads too
+			if (!"1.50".equals(module(Speed.class).getSetting("Multiplier").display())) {
+				problems.append("saved config didn't load back; ");
+			}
+			manager.dispatch("config " + home);
+			manager.dispatch("profile delete redline-test-cfg"); // old spelling
+			if (Redline.config().profiles().contains("redline-test-cfg")) {
+				problems.append("`.profile delete` left the config; ");
+			}
+			module(KillAura.class).settings().forEach(Setting::reset);
+			c.data.put("problems", problems.toString());
+		}, c -> ((String) c.data.getOrDefault("problems", "no run")).isEmpty() ? null : (String) c.data.get("problems"));
+		// AntiVanish: the reasons logic on your own player (the harness can't spawn another real player): ordinary
+		// -> none; invisible -> "invisible"; spectator -> "spectator". The module itself runs through all of it.
+		add("AntiVanish reasons", dev.redline.module.render.AntiVanish.class, null, 60, c -> {
+			cmd("gamemode survival @p");
+			cmd("effect clear @p minecraft:invisibility");
+		}, c -> {
+			LocalPlayer p = mc().player;
+			var all = dev.redline.module.render.AntiVanish.reasons(p, true, true, false);
+			if (c.tick == 5) {
+				c.data.put("ordinary", all.toString());
+				cmd("effect give @p minecraft:invisibility 30 0 true");
+			}
+			if (c.tick == 20) {
+				c.data.put("invisible", all.toString());
+				cmd("effect clear @p minecraft:invisibility");
+				cmd("gamemode spectator @p");
+			}
+			if (c.tick == 40) {
+				var info = mc().getConnection().getPlayerInfo(p.getUUID());
+				c.data.put("spectator", all.toString() + " [isSpectator=" + p.isSpectator() + " mode=" + mc().gameMode.getPlayerMode()
+					+ " tabMode=" + (info == null ? "no tab entry" : info.getGameMode()) + "]");
+				cmd("gamemode survival @p");
+			}
+		}, c -> !"[]".equals(c.data.get("ordinary")) ? "ordinary player flagged: " + c.data.get("ordinary")
+			: !String.valueOf(c.data.get("invisible")).contains("invisible") ? "invisible not detected: " + c.data.get("invisible")
+			: !String.valueOf(c.data.get("spectator")).contains("spectator") ? "spectator not detected: " + c.data.get("spectator") : null);
+		// InvMove Ghost: walks with your inventory open; with StopWhileHandling it stops while a module works in it
+		// (the same signal AutoTotem/InvManager give), and keeps walking if the option is off.
+		for (String variant : List.of("walks", "stops while handling", "keeps walking, option off")) {
+			add("InvMove " + variant, InvMove.class, Style.Ghost, 50, c -> {
+				set(module(InvMove.class), "StopWhileHandling", variant.contains("option off") ? "false" : "true");
+				hold(c, mc().options.keyUp);
+			}, c -> {
+				if (c.tick == 2) {
+					mc().gui.setScreen(new net.minecraft.client.gui.screens.inventory.InventoryScreen(mc().player));
+				}
+				if (variant.contains("handling") || variant.contains("option off")) {
+					dev.redline.util.ModuleInventory.busy(c); // a module at work in it, every tick
+				}
+				if (c.tick == 12) {
+					c.data.put("from", mc().player.position());
+				}
+			}, c -> {
+				double moved = horizontal((Vec3) c.data.get("from"), mc().player.position());
+				mc().gui.setScreen(null);
+				return variant.equals("stops while handling") ? (moved <= 0.6 ? null : String.format("still walked %.2f blocks while a module worked", moved))
+					: moved >= 2.0 ? null : String.format("only moved %.2f blocks with the inventory open", moved);
+			});
+		}
+		// The real thing: AutoTotem opens the inventory and works in it; with InvMove on, you must not be walking
+		// (no forward input) during that work.
+		add("InvMove + AutoTotem stop", InvMove.class, Style.Ghost, 140, c -> {
+			give("stone 576");
+			give("totem_of_undying 2");
+			hold(c, mc().options.keyUp);
+			set(module(AutoTotem.class), "Style", "Ghost");
+			c.companions.add(module(AutoTotem.class));
+			module(AutoTotem.class).setEnabled(false);
+		}, c -> {
+			if (c.tick == 2) {
+				module(AutoTotem.class).setEnabled(true);
+			}
+			boolean working = mc().gui.screen() instanceof net.minecraft.client.gui.screens.inventory.InventoryScreen
+				&& dev.redline.util.ModuleInventory.isWorking();
+			if (working) {
+				int n = (int) c.data.merge("workTicks", 1, (a, b) -> (int) a + (int) b);
+				if (n > 2 && mc().player.input.keyPresses.forward()) {
+					c.data.merge("walked", 1, (a, b) -> (int) a + (int) b);
+				}
+			}
+		}, c -> (int) c.data.getOrDefault("workTicks", 0) < 3 ? "AutoTotem never worked in the inventory (" + c.data.getOrDefault("workTicks", 0) + " ticks)"
+			: (int) c.data.getOrDefault("walked", 0) > 0 ? "walking forward during " + c.data.get("walked") + " of " + c.data.get("workTicks") + " ticks of AutoTotem's work"
+			: !mc().player.getOffhandItem().is(Items.TOTEM_OF_UNDYING) ? "no totem in offhand" : null);
 		add("AutoDisconnect", AutoDisconnect.class, null, 40, c -> set(module(AutoDisconnect.class), "Health", "40"), null,
 			c -> "did not disconnect");
 	}

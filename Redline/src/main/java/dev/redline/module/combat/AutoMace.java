@@ -59,10 +59,9 @@ import net.minecraft.world.phys.shapes.VoxelShape;
  * from your hotbar is put on (right-click, which swaps it with the elytra) {@code SwapAhead} ticks before
  * you reach them — the glide stops, the fall keeps counting — then the mace hits and the elytra goes
  * back on ({@code Reglide} opens it again with a jump press).
- * <ul>
- *   <li><b>Ghost</b>: these hits only go out with your crosshair on the target. <b>Blatant</b>: the head
- *   turns silently to the target for them.</li>
- * </ul>
+ * One style: the head turns silently to the target for these hits at {@code TurnSpeed} (0 = instant), no
+ * crosshair needed — that is what passed Flatline. {@code RequireCrosshair} limits them to your own aim, and
+ * {@code SilentSwitch} makes its switches invisible (switch and switch back within one tick).
  * <p>
  * <b>Smash timing for the attack modules.</b> A smash only happens if the hit lands while you are
  * falling more than 1.5 blocks. KillAura, MultiAura and TriggerBot hit as soon as their cooldown is
@@ -86,8 +85,8 @@ public final class AutoMace extends Module {
 	private final BoolSetting switchBack = bool("SwitchBack", "Reselect your previous item afterwards", true);
 	private final NumberSetting minSwitchBack = when(switchBack::isOn, number("MinSwitchBack", "Shortest wait before your item comes back, ticks", 4, 0, 40, 1));
 	private final NumberSetting maxSwitchBack = when(switchBack::isOn, number("MaxSwitchBack", "Longest wait before your item comes back, ticks", 8, 0, 40, 1));
-	private final BoolSetting silentSwitch = blatantOnly(bool("SilentSwitch",
-		"Switch and switch back within one tick for its own actions (never visible)", false));
+	private final BoolSetting silentSwitch = bool("SilentSwitch",
+		"Switch and switch back within one tick for its own actions (never visible)", false);
 
 	// Its own hits
 	private final BoolSetting killHit = bool("KillHit", "Hit on its own, any timing, whenever a mace hit would kill a target", false);
@@ -102,10 +101,10 @@ public final class AutoMace extends Module {
 		number("SwapTimeout", "Elytra back on after this many ticks without a hit", 15, 3, 60, 1));
 	private final BoolSetting reglide = when(elytraSwap::isOn, bool("Reglide", "Open the elytra again after the hit (a jump press)", true));
 	private final NumberSetting reach = number("Reach", "KillHit/ElytraSwap: hit range, blocks (vanilla 3.00)", 3.0, 1.0, 6.0, 0.05);
-	private final BoolSetting requireCrosshair = ghostOnly(bool("RequireCrosshair",
-		"Its own hits only with your crosshair on the target (off: the head turns silently at TurnSpeed)", true));
-	private final NumberSetting turnSpeed = when(() -> style() == Style.Blatant || !requireCrosshair.isOn(),
-		number("TurnSpeed", "Smoothness: head turn per tick toward the target (server-side), degrees; 0 = instant", 35, 0, 180, 1));
+	private final BoolSetting requireCrosshair = bool("RequireCrosshair",
+		"Its own hits only with your crosshair on the target (off: the head turns silently at TurnSpeed)", false);
+	private final NumberSetting turnSpeed = number("TurnSpeed",
+		"Smoothness: head turn per tick toward the target (server-side), degrees; 0 = instant", 35, 0, 180, 1);
 	private final Targets targets = targets(true, true, false);
 
 	/** StunSlam: the shield is down, smash this target with the mace next window (null = none). */
@@ -124,7 +123,7 @@ public final class AutoMace extends Module {
 	private int killWait;
 
 	public AutoMace() {
-		super("AutoMace", "Mace swaps, kill hits, elytra-to-chestplate smashes", Category.Combat, Style.Ghost, Style.Blatant);
+		super("AutoMace", "Mace swaps, kill hits, elytra-to-chestplate smashes", Category.Combat, Style.Ghost);
 		on(AttackEvent.Pre.class, e -> beforeAttack(mc.player, e.target()));
 		on(TickEvent.Pre.class, e -> {
 			slots.tick();
@@ -160,7 +159,7 @@ public final class AutoMace extends Module {
 	}
 
 	private boolean silent() {
-		return style() == Style.Blatant && silentSwitch.isOn();
+		return silentSwitch.isOn();
 	}
 
 	private int switchDelay() {
@@ -326,9 +325,9 @@ public final class AutoMace extends Module {
 		finishHit(player);
 	}
 
-	/** Head on the target? Crosshair (Ghost default), or a silent turn at TurnSpeed. */
+	/** Head on the target? A silent turn at TurnSpeed (the default), or only with your crosshair on it. */
 	private boolean aim(LocalPlayer player, LivingEntity target) {
-		if (style() == Style.Ghost && requireCrosshair.isOn()) {
+		if (requireCrosshair.isOn()) {
 			return mc.hitResult instanceof EntityHitResult hit && hit.getEntity() == target;
 		}
 		Vec3 eye = player.getEyePosition();
