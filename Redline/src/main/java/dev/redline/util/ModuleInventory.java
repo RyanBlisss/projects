@@ -28,6 +28,10 @@ public final class ModuleInventory {
 	private static Screen owned;
 	private static final Map<Object, Integer> lastBusy = new IdentityHashMap<>();
 	private static int tick;
+	/** Ticks in a row with no movement input (no movement key, sprint or sneak): what the server has seen. */
+	private static int idleTicks;
+	/** Ticks spent waiting for idle before closing a module-opened screen. */
+	private static int closeWaited;
 	private static int quietTicks;
 	private static int grace = GRACE_MIN;
 
@@ -44,6 +48,15 @@ public final class ModuleInventory {
 		mc.gui.setScreen(new InventoryScreen(mc.player));
 		owned = mc.gui.screen();
 		busy(module);
+	}
+
+	/**
+	 * Whether you've had no movement input for {@code ticks} ticks in a row. The server learns about input at the END
+	 * of a tick, so a click in the tick you stopped still arrives while it thinks you're moving — and Flatline's
+	 * MultiActionsC/D flag inventory clicks and closes while moving. Modules wait for this before clicking.
+	 */
+	public static boolean inputIdle(int ticks) {
+		return idleTicks >= ticks;
 	}
 
 	/** The module still has work in the open inventory this tick. */
@@ -68,6 +81,12 @@ public final class ModuleInventory {
 	private static void check() {
 		tick++;
 		Minecraft mc = Minecraft.getInstance();
+		var player = mc.player;
+		if (player != null) {
+			var keys = player.input.keyPresses;
+			boolean moving = keys.forward() || keys.backward() || keys.left() || keys.right() || keys.shift() || player.isSprinting();
+			idleTicks = moving ? 0 : idleTicks + 1;
+		}
 		if (!isOwned()) {
 			owned = null;
 			quietTicks = 0;
@@ -80,6 +99,10 @@ public final class ModuleInventory {
 			return;
 		}
 		if (++quietTicks >= grace) {
+			if (!inputIdle(2) && closeWaited++ < 10) {
+				return; // closing while the server thinks you're moving is MultiActionsD: wait for it to see you idle
+			}
+			closeWaited = 0;
 			owned = null;
 			quietTicks = 0;
 			mc.gui.screen().onClose(); // same as Esc

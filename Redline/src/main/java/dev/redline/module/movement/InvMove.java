@@ -82,7 +82,8 @@ public final class InvMove extends Module {
 			} else if (quiet > 0) {
 				quiet--;
 			}
-			boolean paused = checkHands && quiet > 0;
+			// Paused too for as long as a module's own screen is open: it closes only once you're idle (see ModuleInventory).
+			boolean paused = checkHands && (quiet > 0 || ModuleInventory.isOwned());
 			keys().forEach(k -> k.setDown(!paused && physicallyDown(k)));
 			active = true;
 		} else if (active) {

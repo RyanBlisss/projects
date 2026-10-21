@@ -238,6 +238,32 @@ public final class FlatlineProbe {
 			List.of(zombieAhead(2.5, true)), 300, none, null);
 		// Falling onto a zombie again and again, sword in hand: AutoMace takes the mace out (SwitchEarly), the hit
 		// smashes, the sword comes back — every switch has to keep vanilla's packet order (PacketOrderE).
+		// AutoTotem while walking with InvMove on (keys read through the screen): it must stop you while it works.
+		add("AutoTotem walking + InvMove", List.of(on(dev.redline.module.combat.AutoTotem.class, Style.Ghost, "MinDelay", "0", "MaxDelay", "1"),
+			on(dev.redline.module.movement.InvMove.class, Style.Ghost)),
+			List.of("give @s stone 576", "give @s diamond_sword"), 240, List.of(o.keyUp), c -> {
+				if (c.tick % 30 == 5) {
+					cmd("item replace entity @s weapon.offhand with air");
+					cmd("give @s totem_of_undying");
+				}
+			});
+		// AutoTotem: a pop every 1.5 s (offhand cleared, a fresh totem handed over), for the default and the fast options.
+		for (String how : List.of("default", "OneTick", "ClickWithoutOpening")) {
+			List<String> settings = new ArrayList<>(List.of("MinDelay", "0", "MaxDelay", "1"));
+			if (how.equals("OneTick")) {
+				settings.addAll(List.of("OneTick", "true"));
+			}
+			if (how.equals("ClickWithoutOpening")) {
+				settings.addAll(List.of("ClickWithoutOpening", "true"));
+			}
+			add("AutoTotem " + how, List.of(on(dev.redline.module.combat.AutoTotem.class, Style.Ghost, settings.toArray(new String[0]))),
+				List.of("give @s stone 576", "give @s diamond_sword"), 240, List.of(o.keyUp), c -> {
+					if (c.tick % 30 == 5) {
+						cmd("item replace entity @s weapon.offhand with air");
+						cmd("give @s totem_of_undying"); // lands in the hotbar or the inventory, like a restock
+					}
+				});
+		}
 		add("AutoMace swaps+KillAura", List.of(on(AutoMace.class, null), on(KillAura.class, Style.Ghost, "FOV", "360", "AimSpeed", "40")),
 			List.of("give @s diamond_sword", "give @s mace", "summon zombie " + at(1.5, 1, 0.5) + " {NoAI:1b,PersistenceRequired:1b,Health:1000f,attributes:[{id:\"minecraft:max_health\",base:1000}]}"),
 			240, none, c -> {
@@ -469,7 +495,8 @@ public final class FlatlineProbe {
 		ctx.tick++;
 		// Keys a module let go of (W-tap, jump reset) come back next tick, like a player still holding them.
 		s.held().forEach(k -> {
-			if (!k.isDown() && KeyUtil.physicallyDown(k) && ctx.tick % 3 == 0) {
+			// (Not behind an open screen: vanilla doesn't re-read held keys there — only InvMove does.)
+			if (!k.isDown() && KeyUtil.physicallyDown(k) && ctx.tick % 3 == 0 && mc().gui.screen() == null) {
 				k.setDown(true);
 			}
 		});

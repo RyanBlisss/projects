@@ -53,6 +53,8 @@ public final class InvManager extends Module {
 		text("Slot8", "Hotbar slot 8", ""),
 		text("Slot9", "Hotbar slot 9", "totem"),
 	};
+	private final NumberSetting idleWait = ghostOnly(number("IdleWait",
+		"Before a click, wait at most this many ticks for your movement to stop (the server flags inventory clicks while you move; 0 = don't wait)", 8, 0, 40, 1));
 	private final BoolSetting dropJunk = bool("DropJunk", "Drop the items in Junk", true);
 	private final StringSetting junk = when(dropJunk::isOn, text("Junk", "Items to drop, comma-separated",
 		"rotten_flesh, poisonous_potato, spider_eye, dead_bush"));
@@ -67,6 +69,8 @@ public final class InvManager extends Module {
 	private int wait;
 	/** Ticks left in which the open inventory counts as in use (covers the pause between clicks). */
 	private int hold;
+	/** Ticks spent waiting for your movement to settle before the current click. */
+	private int idleWaited;
 
 	public InvManager() {
 		super("InvManager", "Drops junk, keeps your hotbar layout, sorts", Category.World, Style.Ghost, Style.Blatant);
@@ -109,6 +113,11 @@ public final class InvManager extends Module {
 			}
 			return;
 		}
+		if (idleWait.getInt() > 0 && !ModuleInventory.inputIdle(2) && idleWaited++ < idleWait.getInt()) {
+			ModuleInventory.busy(this); // waiting for the server to see you stop
+			return;
+		}
+		idleWaited = 0;
 		action.run();
 		wait = ghostDelay();
 		hold = wait + 2;
