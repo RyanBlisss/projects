@@ -54,7 +54,7 @@ public final class Backtrack extends Module {
 	private final EnumSetting<Mode> mode = blatantOnly(choice("Mode",
 		"Entity: hold only the target's movement. All: hold every incoming packet (looks like lag)", Mode.Entity));
 	private final NumberSetting minDelay = number("MinDelay", "Shortest hold, ms (rolled each time a hold starts)", 100, 0, 1000, 10);
-	private final NumberSetting maxDelay = number("MaxDelay", "Longest hold, ms", 200, 0, 1000, 10);
+	private final NumberSetting maxDelay = number("MaxDelay", "Longest hold, ms", 200, 0, 10000, 50);
 	private final NumberSetting range = number("Range", "Hold while the target is within this distance, blocks", 6.0, 2.0, 12.0, 0.5);
 	private final BoolSetting onlyWhileFighting = bool("OnlyWhileFighting", "Only shortly after you hit something", true);
 	private final NumberSetting fightWindow = when(onlyWhileFighting::isOn,
