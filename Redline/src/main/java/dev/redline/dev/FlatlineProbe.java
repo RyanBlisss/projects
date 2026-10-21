@@ -185,6 +185,37 @@ public final class FlatlineProbe {
 		add("KillAura Ghost retreating", List.of(on(KillAura.class, Style.Ghost, "FOV", "360", "AimSpeed", "15")),
 			List.of("effect clear @s minecraft:resistance", "effect give @s minecraft:resistance infinite 2 true",
 				"summon husk " + at(-1.5, 1, 0.5) + " {PersistenceRequired:1b}"), 200, List.of(o.keyUp, o.keyShift), null); // husk: doesn't burn; sneaking: it keeps up
+		// Fighting while jumping: held jump (bunny-hopping on the spot), and "ground, then jump again" (jump pressed for
+		// a few ticks, released, pressed again) — the situation that flagged PacketOrderO / GroundSpoof / Timer.
+		add("KillAura Ghost jump held", List.of(on(KillAura.class, Style.Ghost, "FOV", "360")),
+			List.of("effect clear @s minecraft:resistance", zombieAhead(1.5, true)), 240, List.of(o.keyJump), null);
+		add("KillAura Ghost jump taps", List.of(on(KillAura.class, Style.Ghost, "FOV", "360")),
+			List.of("effect clear @s minecraft:resistance", zombieAhead(1.5, true)), 240, none, c -> {
+				boolean down = c.tick % 30 < 3; // a jump every 1.5 s: lands, stands, jumps again
+				mc().options.keyJump.setDown(down);
+				KeyUtil.simulateHeld(mc().options.keyJump, down);
+			});
+		add("KillAura Ghost jump taps walking", List.of(on(KillAura.class, Style.Ghost, "FOV", "360")),
+			List.of("effect clear @s minecraft:resistance", zombieAhead(1.5, true)), 240, List.of(o.keyUp), c -> {
+				boolean down = c.tick % 30 < 3;
+				mc().options.keyJump.setDown(down);
+				KeyUtil.simulateHeld(mc().options.keyJump, down);
+			});
+		// The same with CritTiming WhenAirborne: the hit is held while you rise and goes out on the fall / on the ground.
+		add("KillAura Ghost crit jump held", List.of(on(KillAura.class, Style.Ghost, "FOV", "360", "CritTiming", "WhenAirborne")),
+			List.of("effect clear @s minecraft:resistance", zombieAhead(1.5, true)), 240, List.of(o.keyJump), null);
+		add("KillAura Ghost crit jump taps", List.of(on(KillAura.class, Style.Ghost, "FOV", "360", "CritTiming", "WhenAirborne")),
+			List.of("effect clear @s minecraft:resistance", zombieAhead(1.5, true)), 240, none, c -> {
+				boolean down = c.tick % 30 < 3;
+				mc().options.keyJump.setDown(down);
+				KeyUtil.simulateHeld(mc().options.keyJump, down);
+			});
+		add("KillAura Ghost crit jump taps walking", List.of(on(KillAura.class, Style.Ghost, "FOV", "360", "CritTiming", "WhenAirborne")),
+			List.of("effect clear @s minecraft:resistance", zombieAhead(1.5, true)), 240, List.of(o.keyUp, o.keySprint), c -> {
+				boolean down = c.tick % 30 < 3;
+				mc().options.keyJump.setDown(down);
+				KeyUtil.simulateHeld(mc().options.keyJump, down);
+			});
 		add("KillAura Ghost CPS", List.of(on(KillAura.class, Style.Ghost, "Timing", "CPS", "MinCPS", "7", "MaxCPS", "11")),
 			List.of(zombieAhead(2, false)), 200, none, null);
 		for (Style style : Style.values()) {
@@ -196,7 +227,9 @@ public final class FlatlineProbe {
 		add("AimBot+TriggerBot", List.of(on(AimBot.class, null, "Activation", "Always", "Mode", "Assist"), on(TriggerBot.class, null),
 			on(dev.redline.module.client.Rotations.class, null, "SmoothCamera", "false")),
 			List.of("summon zombie " + at(2.5, 1, 1.3) + " {NoAI:1b,PersistenceRequired:1b}"), 200, none, null);
-		add("Criticals+KillAura", List.of(on(Criticals.class, null), on(KillAura.class, Style.Ghost)), List.of(zombieAhead(2, false)), 200, none, null);
+		// Blatant-only: its fake hop packets are expected to flag (this is the one that flagged Timer/GroundSpoof/Simulation).
+		add("Criticals (blatant only)+KillAura", List.of(on(Criticals.class, null), on(KillAura.class, Style.Ghost)),
+			List.of(zombieAhead(2, false)), 200, none, null);
 		add("WTap+KillAura", List.of(on(Strafe.class, null, "AirControl", "false", "WTap", "true", "WTapPlayersOnly", "false"),
 			on(KillAura.class, Style.Ghost)), List.of(zombieAhead(3, false)), 200, walk, null);
 		add("Backtrack Ghost+KillAura", List.of(on(Backtrack.class, Style.Ghost, "Hostiles", "true"), on(KillAura.class, Style.Ghost)),
@@ -205,7 +238,7 @@ public final class FlatlineProbe {
 			List.of(zombieAhead(2.5, true)), 300, none, null);
 		// Falling onto a zombie again and again, sword in hand: AutoMace takes the mace out (SwitchEarly), the hit
 		// smashes, the sword comes back — every switch has to keep vanilla's packet order (PacketOrderE).
-		add("AutoMace swaps+KillAura", List.of(on(AutoMace.class, Style.Ghost), on(KillAura.class, Style.Ghost, "FOV", "360", "AimSpeed", "40")),
+		add("AutoMace swaps+KillAura", List.of(on(AutoMace.class, null), on(KillAura.class, Style.Ghost, "FOV", "360", "AimSpeed", "40")),
 			List.of("give @s diamond_sword", "give @s mace", "summon zombie " + at(1.5, 1, 0.5) + " {NoAI:1b,PersistenceRequired:1b,Health:1000f,attributes:[{id:\"minecraft:max_health\",base:1000}]}"),
 			240, none, c -> {
 				if (c.tick % 40 == 1) {
@@ -236,7 +269,7 @@ public final class FlatlineProbe {
 				}
 			});
 		// AutoMace ElytraSwap on a real dive: chestplate on, smash, elytra back (right-clicks while aiming).
-		add("AutoMace ElytraSwap", List.of(on(AutoMace.class, Style.Blatant, "ElytraSwap", "true", "Reglide", "false", "SwapAhead", "10")),
+		add("AutoMace ElytraSwap", List.of(on(AutoMace.class, null, "ElytraSwap", "true", "Reglide", "false", "SwapAhead", "10")),
 			List.of("item replace entity @s armor.chest with elytra", "give @s mace", "give @s diamond_chestplate",
 				"summon husk " + at(3.0, 1, 0.5) + " {NoAI:1b,PersistenceRequired:1b}"), 80, none, c -> {
 				if (c.tick == 1) {
@@ -273,7 +306,7 @@ public final class FlatlineProbe {
 					((MinecraftAccessor) mc()).redline$startUseItem(); // a pearl throw, looking straight ahead
 				}
 			});
-		add("AutoMace KillHit", List.of(on(AutoMace.class, Style.Ghost, "KillHit", "true")),
+		add("AutoMace KillHit", List.of(on(AutoMace.class, null, "KillHit", "true")),
 			List.of("give @s diamond_sword", "give @s mace", "summon zombie " + at(2.5, 1, 0.5) + " {NoAI:1b,PersistenceRequired:1b,Health:4f}"),
 			100, none, null);
 

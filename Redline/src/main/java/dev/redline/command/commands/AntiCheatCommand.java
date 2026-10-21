@@ -16,19 +16,19 @@ import java.util.Map;
  * Anti-cheat targets for testing several anti-cheats (see {@link AntiCheats}):
  * <pre>
  * .ac list                          targets, and which one is selected
- * .ac use &lt;name&gt; | .ac off           select one (loads its profile, applies its limits) / none
- * .ac new &lt;name&gt; [profile]           create one, optionally loading a profile when selected
+ * .ac use &lt;name&gt; | .ac off           select one (loads its config, applies its limits) / none
+ * .ac new &lt;name&gt; [profile]           create one, optionally loading a config when selected
  * .ac delete &lt;name&gt;
- * .ac show [name]                   its profile, blatant rule and limits
+ * .ac show [name]                   its config, blatant rule and limits
  * .ac blatant &lt;on|off&gt;              allow blatant on the selected target
  * .ac limit &lt;module&gt; &lt;setting&gt; &lt;max|none&gt;   cap a number setting on the selected target
- * .ac profile &lt;profile|none&gt;         the profile the selected target loads
+ * .ac config &lt;config|none&gt;           the config the selected target loads
  * </pre>
  */
 public final class AntiCheatCommand extends Command {
 	public AntiCheatCommand() {
-		super("ac", "list | use <name> | off | new <name> [profile] | delete <name> | show [name] | blatant <on|off> | limit <module> <setting> <max|none> | profile <name|none>",
-			"Anti-cheat targets: per-AC profile and setting limits", "anticheat");
+		super("ac", "list | use <name> | off | new <name> [config] | delete <name> | show [name] | blatant <on|off> | limit <module> <setting> <max|none> | config <name|none>",
+			"Anti-cheat targets: per-AC config and setting limits", "anticheat");
 	}
 
 	@Override
@@ -76,7 +76,7 @@ public final class AntiCheatCommand extends Command {
 				for (Map.Entry<String, Double> limit : target.limits().entrySet()) {
 					limits.append(limits.isEmpty() ? "" : ", ").append(limit.getKey()).append(" ≤ ").append(limit.getValue());
 				}
-				ChatUtil.info(name + ": profile " + (target.profile().isEmpty() ? "-" : target.profile()) + ", blatant "
+				ChatUtil.info(name + ": config " + (target.profile().isEmpty() ? "-" : target.profile()) + ", blatant "
 					+ (target.allowBlatant() ? "allowed" : "off") + ", limits: " + (limits.isEmpty() ? "none" : limits));
 			}
 			case "blatant" -> {
@@ -109,10 +109,10 @@ public final class AntiCheatCommand extends Command {
 				}
 				acs.refresh();
 			}
-			case "profile" -> {
+			case "config", "profile" -> {
 				requireArgs(args, 2);
 				setProfile(selected(acs), args[1]);
-				ChatUtil.info("'" + acs.activeName() + "' now loads profile " + (args[1].equalsIgnoreCase("none") ? "-" : args[1]) + ".");
+				ChatUtil.info("'" + acs.activeName() + "' now loads config " + (args[1].equalsIgnoreCase("none") ? "-" : args[1]) + ".");
 			}
 			default -> throw new CommandException("Unknown action '" + action + "' (" + usage() + ")");
 		}
@@ -133,7 +133,7 @@ public final class AntiCheatCommand extends Command {
 			return;
 		}
 		if (!Redline.config().profiles().contains(profile)) {
-			throw new CommandException("No profile named '" + profile + "' (.profile save " + profile + " first).");
+			throw new CommandException("No config named '" + profile + "' (.config save " + profile + " first).");
 		}
 		target.profile = profile;
 	}

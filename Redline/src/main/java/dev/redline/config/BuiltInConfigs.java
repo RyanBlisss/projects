@@ -11,7 +11,7 @@ import java.util.Map;
 import static java.util.Map.entry;
 
 /**
- * Built-in presets. {@link #applyGhost()} is the "preferred ghost" config — built to look human:
+ * Built-in configs. {@link #applyGhost()} is the "preferred ghost" config — built to look human:
  * <ul>
  *   <li>every module that can be Ghost is switched to Ghost,</li>
  *   <li>Blatant-only modules that are on are turned off (nothing is turned on),</li>
@@ -20,8 +20,8 @@ import static java.util.Map.entry;
  * </ul>
  * Your binds and module on/off states (apart from blatant ones) are kept.
  */
-public final class Presets {
-	private Presets() {
+public final class BuiltInConfigs {
+	private BuiltInConfigs() {
 	}
 
 	private static final Map<String, Map<String, String>> GHOST = Map.ofEntries(
@@ -65,7 +65,7 @@ public final class Presets {
 		entry("ClientBrand", Map.of("Brand", "vanilla"))
 	);
 
-	/** What applying a preset changed. */
+	/** What applying a built-in config changed. */
 	public record Result(int switchedToGhost, int turnedOff, int settingsChanged) {
 	}
 
@@ -93,7 +93,7 @@ public final class Presets {
 						changed++;
 					}
 				} catch (IllegalArgumentException e) {
-					Redline.LOGGER.warn("Ghost preset: {}.{} = {} rejected: {}", module.name(), value.getKey(), value.getValue(), e.getMessage());
+					Redline.LOGGER.warn("Ghost config: {}.{} = {} rejected: {}", module.name(), value.getKey(), value.getValue(), e.getMessage());
 				}
 			}
 		}

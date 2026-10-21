@@ -52,6 +52,14 @@ public final class ModuleInventory {
 		quietTicks = 0;
 	}
 
+	/**
+	 * Whether any module is working in the open inventory right now (busy this tick or the last two, so the order
+	 * in which modules tick doesn't matter). InvMove uses it to stop you from walking while items are handled.
+	 */
+	public static boolean isWorking() {
+		return lastBusy.values().stream().anyMatch(t -> tick - t <= 2);
+	}
+
 	/** Whether the open screen was opened by a module (and so will be closed by one). */
 	public static boolean isOwned() {
 		return owned != null && owned == Minecraft.getInstance().gui.screen();

@@ -2,7 +2,7 @@ package dev.redline.ui.click;
 
 import com.mojang.blaze3d.platform.InputConstants;
 import dev.redline.Redline;
-import dev.redline.config.Presets;
+import dev.redline.config.BuiltInConfigs;
 import dev.redline.module.Category;
 import dev.redline.module.Module;
 import dev.redline.module.client.MenuModule;
@@ -404,7 +404,7 @@ public final class ClickGuiScreen extends Screen {
 				scroll = amount -> choice.cycle(amount > 0 ? -1 : 1);
 			}
 			case KeySetting key -> {
-				String text = key == capturing ? "press a key…" : key.isBound() ? key.display() : "none";
+				String text = key == capturing ? "press a key or mouse button…" : key.isBound() ? key.display() : "none";
 				Component value = Text.plain(text, Fonts.mono());
 				g.text(font, value, right - font.width(value), y + 3,
 					Theme.withAlpha(key == capturing ? accent : Glass.TEXT, alpha), false);
@@ -439,9 +439,9 @@ public final class ClickGuiScreen extends Screen {
 		int right = width - MARGIN;
 		right = dockButton(g, "Packets", right, mouseX, mouseY, alpha,
 			button -> minecraft.gui.setScreen(new MenuScreen(owner).showPackets()), "Live packet stream and inspector (keyboard)");
-		right = dockButton(g, "Ghost preset", right - 6, mouseX, mouseY, alpha, button -> {
-			Presets.Result result = Presets.applyGhost();
-			Notifications.info("Ghost preset loaded", result.switchedToGhost() + " to Ghost · " + result.turnedOff() + " blatant off · "
+		right = dockButton(g, "Ghost config", right - 6, mouseX, mouseY, alpha, button -> {
+			BuiltInConfigs.Result result = BuiltInConfigs.applyGhost();
+			Notifications.info("Ghost config loaded", result.switchedToGhost() + " to Ghost · " + result.turnedOff() + " blatant off · "
 				+ result.settingsChanged() + " settings");
 		}, "Everything to Ghost with human-like settings; blatant-only modules off");
 		right = dockButton(g, "AC: " + (Redline.antiCheats().activeName().isEmpty() ? "none" : Redline.antiCheats().activeName()), right - 6, mouseX, mouseY, alpha, button -> {
@@ -457,19 +457,19 @@ public final class ClickGuiScreen extends Screen {
 			Redline.antiCheats().select(next);
 			Redline.config().persist();
 			Notifications.info("Anti-cheat target", next.isEmpty() ? "none: your own values" : next);
-		}, "Which anti-cheat you're testing: its profile and limits. Left: next · right: previous · .ac to edit");
-		dockButton(g, "Profile: " + Redline.config().activeProfile(), right - 6, mouseX, mouseY, alpha, button -> {
+		}, "Which anti-cheat you're testing: its config and limits. Left: next · right: previous · .ac to edit");
+		dockButton(g, "Config: " + Redline.config().activeProfile(), right - 6, mouseX, mouseY, alpha, button -> {
 			java.util.List<String> names = Redline.config().profiles();
 			if (names.size() < 2) {
-				Notifications.info("Only one profile", "Make more with .profile save <name>");
+				Notifications.info("Only one config", "Make more with .config save <name>");
 				return;
 			}
 			int at = Math.max(0, names.indexOf(Redline.config().activeProfile()));
 			int step = button == InputConstants.MOUSE_BUTTON_RIGHT ? -1 : 1;
 			String next = names.get(Math.floorMod(at + step, names.size()));
 			Redline.config().switchProfile(next);
-			Notifications.info("Profile loaded", next);
-		}, "Left-click: next profile · right-click: previous · new ones with .profile save <name>");
+			Notifications.info("Config loaded", next);
+		}, "Left-click: next config · right-click: previous · new ones with .config save <name>");
 	}
 
 	/** A button in the bottom-right dock ending at {@code right}; returns its left edge. */
@@ -560,6 +560,13 @@ public final class ClickGuiScreen extends Screen {
 		Hit hit = hitAt(event.x(), event.y());
 		if (editing != null && (hit == null || hit.click() == null)) {
 			stopEditing();
+		}
+		if (capturing != null && event.button() != InputConstants.MOUSE_BUTTON_LEFT && event.button() != InputConstants.MOUSE_BUTTON_RIGHT) {
+			// Middle and side buttons bind (left and right click cancel, as before).
+			capturing.set(InputConstants.Type.MOUSE.getOrCreate(event.button()));
+			capturing = null;
+			closeKeyArmed = false;
+			return true;
 		}
 		capturing = null;
 		if (hit != null && hit.click() != null) {

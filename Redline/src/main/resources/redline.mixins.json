@@ -21,6 +21,7 @@
 		"LocalPlayerMixin",
 		"MinecraftAccessor",
 		"MinecraftMixin",
+		"MouseHandlerMixin",
 		"MultiPlayerGameModeAccessor",
 		"MultiPlayerGameModeMixin",
 		"PlayerMixin"

@@ -8,7 +8,7 @@ import dev.redline.util.ChatUtil;
 
 public final class BindCommand extends Command {
 	public BindCommand() {
-		super("bind", "<module> <key|none>", "Binds a key that toggles the module (e.g. g, f6, right.shift)", "b");
+		super("bind", "<module> <key|none>", "Binds a key or mouse button that toggles the module (e.g. g, f6, right.shift, mouse.4)", "b");
 	}
 
 	@Override
