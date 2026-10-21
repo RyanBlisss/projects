@@ -906,8 +906,9 @@ public final class ModuleTest {
 			}
 		}, c -> countDropped(c, Items.ENDER_PEARL) != null ? "no pearl thrown"
 			: mc().player.getMainHandItem().is(Items.DIAMOND_SWORD) ? null : "sword not back in hand");
-		for (Style style : Style.values()) {
-			add("PearlCatcher " + style, PearlCatcher.class, style, 80, c -> {
+		for (int speed : new int[] {60, 0}) { // AimSpeed: the default turn rate, and 0 = snap at once
+			add("PearlCatcher AimSpeed" + speed, PearlCatcher.class, null, 80, c -> {
+				set(module(PearlCatcher.class), "AimSpeed", String.valueOf(speed));
 				give("ender_pearl 4");
 				give("wind_charge 16");
 				cmd("tp @p " + (X + 0.5) + " " + (Y + 1) + " " + (Z + 0.5) + " -90 -65");
@@ -917,6 +918,16 @@ public final class ModuleTest {
 				}
 				if (mc().player.getMainHandItem().is(Items.WIND_CHARGE)) {
 					c.data.merge("windInHand", 1, (a, b) -> (int) a + (int) b); // ticks it was visibly held
+				}
+				if (Boolean.getBoolean("redline.devTestDebug")) {
+					AABB box = new AABB(X - 40, Y - 5, Z - 40, X + 40, Y + 80, Z + 40);
+					for (var pearl : mc().level.getEntitiesOfClass(net.minecraft.world.entity.projectile.throwableitemprojectile.ThrownEnderpearl.class, box)) {
+						Redline.LOGGER.info("[PCT] t{} pearl id{} {} v {}", c.tick, pearl.getId(), pearl.position().subtract(X, Y, Z), pearl.getDeltaMovement());
+					}
+					for (var wind : mc().level.getEntitiesOfClass(net.minecraft.world.entity.projectile.hurtingprojectile.windcharge.WindCharge.class, box)) {
+						Redline.LOGGER.info("[PCT] t{} wind id{} {} v {}", c.tick, wind.getId(), wind.position().subtract(X, Y, Z), wind.getDeltaMovement());
+					}
+					Redline.LOGGER.info("[PCT] t{} player {} yaw/pitch {}/{}", c.tick, mc().player.position().subtract(X, Y, Z), mc().player.getYRot(), mc().player.getXRot());
 				}
 				trackHighestY(c);
 			}, c -> rise(c) < 3 ? String.format("not caught: rose only %.1f blocks, %d wind charges thrown", rise(c), 16 - count(Items.WIND_CHARGE))
@@ -1314,7 +1325,7 @@ public final class ModuleTest {
 			: !Boolean.TRUE.equals(c.data.get("thrownOnGround")) ? "thrown after leaving the ground"
 			: rise(c) > 1.6 ? null : String.format("rose only %.2f blocks (a plain jump is 1.25)", rise(c)));
 		// PearlCatcher UpOnly: you throw while looking ahead; the pearl goes straight up and gets caught.
-		add("PearlCatcher UpOnly", PearlCatcher.class, Style.Blatant, 80, c -> {
+		add("PearlCatcher UpOnly", PearlCatcher.class, null, 80, c -> {
 			set(module(PearlCatcher.class), "UpOnly", "true");
 			give("ender_pearl 4");
 			give("wind_charge 16");
@@ -1333,7 +1344,7 @@ public final class ModuleTest {
 				: rise(c) >= 3 ? null : String.format("not caught: rose only %.1f blocks", rise(c));
 		});
 		// PearlCatcher at speed: sprinting, the wind charge inherits your movement — the catch must still land.
-		add("PearlCatcher sprinting", PearlCatcher.class, Style.Blatant, 80, c -> {
+		add("PearlCatcher sprinting", PearlCatcher.class, null, 80, c -> {
 			give("ender_pearl 4");
 			give("wind_charge 16");
 			forward.accept(c);
@@ -1347,6 +1358,26 @@ public final class ModuleTest {
 			}
 			trackHighestY(c);
 		}, c -> rise(c) >= 3 ? null : String.format("not caught while sprinting: rose only %.1f blocks", rise(c)));
+		// LagbackAlert + your own pearl: thrown straight down it lands at your feet — back where you were, which
+		// would look like a setback. It must not count.
+		for (boolean ignore : new boolean[] {true, false}) add("LagbackAlert own pearl ignore=" + ignore, null, null, 60, c -> {
+			set(module(dev.redline.module.client.LagbackAlert.class), "IgnoreOwnPearls", String.valueOf(ignore));
+			give("ender_pearl 4");
+			cmd("tp @p " + (X + 0.5) + " " + (Y + 1) + " " + (Z + 0.5) + " -90 90"); // looking straight down (in the setup)
+		}, c -> {
+			if (c.tick == 2) {
+				c.data.put("before", dev.redline.module.client.LagbackAlert.total());
+			}
+			if (c.tick == 8) {
+				c.data.put("pearls", count(Items.ENDER_PEARL));
+				mc().gameMode.useItem(mc().player, InteractionHand.MAIN_HAND);
+			}
+		}, c -> {
+			int seen = dev.redline.module.client.LagbackAlert.total() - (int) c.data.getOrDefault("before", 0);
+			return count(Items.ENDER_PEARL) >= (int) c.data.getOrDefault("pearls", 4) ? "no pearl thrown"
+				: ignore ? (seen == 0 ? null : seen + " lagback(s) for your own pearl with IgnoreOwnPearls on")
+				: (seen == 1 ? null : seen + " lagback(s) for a pearl back at your feet with IgnoreOwnPearls off (expected 1)");
+		});
 		// LagbackAlert: a teleport somewhere new (pearl, /tp) isn't a lagback; one back to where you just were is.
 		add("LagbackAlert", null, null, 30, null, c -> {
 			if (c.tick == 2) {
@@ -1428,6 +1459,84 @@ public final class ModuleTest {
 			return ticks < 1 ? "the Breach mace never came out" : hits > 0 && ticks > hits * 2 ? "the mace stayed out too long: " + ticks + " ticks for " + hits + " hits"
 				: !mc().player.getMainHandItem().is(Items.DIAMOND_SWORD) ? "sword not back" : null;
 		});
+		// AutoTotem under lag: F is only a packet, so the server's answer arrives late (PingSpoof, 600 ms). The
+		// module must press F once and wait; a second F would swap the totem back out of the offhand.
+		add("AutoTotem lag Ghost", AutoTotem.class, Style.Ghost, 100, c -> {
+			give("diamond_sword");
+			give("totem_of_undying"); // hotbar slot 2
+			companion(c, PingSpoof.class, "Style", "Blatant", "Packets", "All", "Delay", "600");
+			listen(c, PacketEvent.Send.class, e -> {
+				if (e.packet() instanceof net.minecraft.network.protocol.game.ServerboundPlayerActionPacket a
+					&& a.getAction() == net.minecraft.network.protocol.game.ServerboundPlayerActionPacket.Action.SWAP_ITEM_WITH_OFFHAND) {
+					c.data.merge("swaps", 1, (x, y) -> (int) x + (int) y);
+				}
+			});
+		}, null, c -> {
+			int swaps = (int) c.data.getOrDefault("swaps", 0);
+			return swaps != 1 ? swaps + " F presses (expected exactly 1)"
+				: !mc().player.getOffhandItem().is(Items.TOTEM_OF_UNDYING) ? "the totem isn't in the offhand at the end" : null;
+		});
+		// The inventory a module opened gets closed again. (1) AutoTotem at low health (below CloseHealth) used to
+		// wait for the next pop forever; KeepOpen limits that. (2) Two modules sharing one open screen: it stays
+		// until both are done, then closes (neither used to close a screen the other had opened).
+		add("AutoTotem low health closes", AutoTotem.class, Style.Ghost, 160, c -> {
+			vulnerable();
+			set(module(AutoTotem.class), "KeepOpen", "20");
+			set(module(AutoTotem.class), "CloseHealth", "40"); // never "safe": only KeepOpen can close it
+			give("stone 576");
+			give("totem_of_undying 2");
+			module(AutoTotem.class).setEnabled(false); // switched on at tick 2, so the work happens in the run
+		}, c -> {
+			if (c.tick == 2) {
+				cmd("damage @p 12 minecraft:generic"); // health 8: below CloseHealth (12)
+				module(AutoTotem.class).setEnabled(true);
+			}
+			if (mc().gui.screen() != null) {
+				c.data.put("wasOpen", true);
+			}
+		}, c -> !mc().player.getOffhandItem().is(Items.TOTEM_OF_UNDYING) ? "no totem in offhand"
+			: !c.data.containsKey("wasOpen") ? "the inventory never opened (the test needs it to)"
+			: mc().gui.screen() != null ? "inventory still open at low health" : null);
+		add("Inventory shared by AutoTotem+InvManager", InvManager.class, Style.Ghost, 220, c -> {
+			give("stone 576");
+			give("totem_of_undying 2");
+			give("rotten_flesh 5");
+			set(module(AutoTotem.class), "Style", "Ghost");
+			c.companions.add(module(AutoTotem.class)); // switched off and reset at the end
+			module(InvManager.class).setEnabled(false);
+			c.data.put("wasOpen", false);
+		}, c -> {
+			if (c.tick == 2) {
+				module(AutoTotem.class).setEnabled(true);
+				module(InvManager.class).setEnabled(true);
+			}
+			if (mc().gui.screen() != null) {
+				c.data.put("wasOpen", true);
+			}
+		}, c -> !mc().player.getOffhandItem().is(Items.TOTEM_OF_UNDYING) ? "no totem in offhand"
+			: count(Items.ROTTEN_FLESH) > 0 ? "junk not dropped"
+			: !Boolean.TRUE.equals(c.data.get("wasOpen")) ? "the inventory never opened"
+			: mc().gui.screen() != null ? "inventory left open" : null);
+		// PearlCatcher AimSpeed 0 (instant) tells the user: the HUD says so, and a notification appears.
+		add("PearlCatcher instant notice", PearlCatcher.class, null, 10, c -> set(module(PearlCatcher.class), "AimSpeed", "5"), c -> {
+			if (c.tick == 2) {
+				set(module(PearlCatcher.class), "AimSpeed", "0");
+			}
+		}, c -> !String.valueOf(module(PearlCatcher.class).hudInfo()).startsWith("instant") ? "the HUD doesn't say instant: " + module(PearlCatcher.class).hudInfo()
+			: dev.redline.ui.Notifications.toastCount("PearlCatcher: instant aim") < 1 ? "no notification for AimSpeed 0" : null);
+		// Notifications are independent: turning a module on and off quickly leaves both cards (each with its
+		// own timer) instead of the second replacing the first.
+		add("Notifications both toggles", null, null, 6, null, c -> {
+			if (c.tick == 2) {
+				Module m = module(Sprint.class);
+				int before = dev.redline.ui.Notifications.toastCount(m.name());
+				m.setEnabled(true);
+				dev.redline.ui.Notifications.toggled(m);
+				m.setEnabled(false);
+				dev.redline.ui.Notifications.toggled(m);
+				c.data.put("added", dev.redline.ui.Notifications.toastCount(m.name()) - before);
+			}
+		}, c -> (int) c.data.getOrDefault("added", 0) == 2 ? null : c.data.get("added") + " card(s) for two toggles (expected 2)");
 		add("AutoDisconnect", AutoDisconnect.class, null, 40, c -> set(module(AutoDisconnect.class), "Health", "40"), null,
 			c -> "did not disconnect");
 	}

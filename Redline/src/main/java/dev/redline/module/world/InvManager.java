@@ -9,6 +9,7 @@ import dev.redline.setting.EnumSetting;
 import dev.redline.setting.NumberSetting;
 import dev.redline.setting.StringSetting;
 import dev.redline.util.InventoryUtil;
+import dev.redline.util.ModuleInventory;
 import dev.redline.util.ItemFilter;
 import dev.redline.util.MoveUtil;
 import net.minecraft.client.gui.screens.inventory.InventoryScreen;
@@ -64,7 +65,8 @@ public final class InvManager extends Module {
 	private final NumberSetting delay = blatantOnly(number("Delay", "Ticks between clicks", 1, 0, 20, 1));
 
 	private int wait;
-	private boolean openedByUs;
+	/** Ticks left in which the open inventory counts as in use (covers the pause between clicks). */
+	private int hold;
 
 	public InvManager() {
 		super("InvManager", "Drops junk, keeps your hotbar layout, sorts", Category.World, Style.Ghost, Style.Blatant);
@@ -74,16 +76,21 @@ public final class InvManager extends Module {
 	@Override
 	protected void onEnable() {
 		wait = 0;
-		openedByUs = false;
 	}
 
 	private void tick(LocalPlayer player) {
+		boolean inventoryOpen = mc.gui.screen() instanceof InventoryScreen;
+		if (hold-- > 0 && inventoryOpen) {
+			ModuleInventory.busy(this); // between two of its clicks: the screen stays
+		}
 		if (wait-- > 0) {
 			return;
 		}
-		boolean inventoryOpen = mc.gui.screen() instanceof InventoryScreen;
 		Runnable action = (onlyWhenStill.isOn() && MoveUtil.hasMovementInput(player)) || player.isUsingItem() ? null : nextAction(player);
 
+		if (action != null && inventoryOpen) {
+			ModuleInventory.busy(this); // work to do in the open inventory: it stays open until we're all done
+		}
 		if (style() == Style.Blatant) {
 			if (action != null && InventoryUtil.canClickInventory() && (mc.gui.screen() == null || inventoryOpen)) {
 				action.run();
@@ -93,22 +100,18 @@ public final class InvManager extends Module {
 		}
 		// Ghost: only through the inventory screen.
 		if (action == null) {
-			if (openedByUs && inventoryOpen) {
-				mc.gui.screen().onClose(); // done
-			}
-			openedByUs = false;
-			return;
+			return; // done: ModuleInventory closes the screen once no module needs it (if a module opened it)
 		}
 		if (!inventoryOpen) {
 			if (ghostMode.is(GhostMode.OpenItself) && mc.gui.screen() == null && !mc.gameMode.isServerControlledInventory()) {
-				mc.gui.setScreen(new InventoryScreen(player));
-				openedByUs = true;
+				ModuleInventory.open(this);
 				wait = ghostDelay();
 			}
 			return;
 		}
 		action.run();
 		wait = ghostDelay();
+		hold = wait + 2;
 	}
 
 	private int ghostDelay() {

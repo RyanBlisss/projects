@@ -10,7 +10,12 @@ import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
 
-/** Toggle cards that slide in at the bottom right, stack upward and slide out after a moment. */
+/**
+ * Toggle cards that slide in at the bottom right, stack upward and slide out after a moment. Every
+ * notification is its own card with its own timer: switching a module on and off quickly shows both
+ * "Enabled" and "Disabled", each leaving when its own time is up (at most {@link #MAX} at once; the oldest
+ * goes first).
+ */
 public final class Notifications {
 	private static final float LIFETIME = 2.2f;
 	private static final int MIN_WIDTH = 120;
@@ -25,7 +30,7 @@ public final class Notifications {
 	}
 
 	private static final class Card {
-		/** Cards with the same key replace each other (a module's newest toggle, a repeated alert). */
+		/** Who it's about (a module, an alert's title). */
 		final Object key;
 		final String title;
 		final String text;
@@ -51,8 +56,12 @@ public final class Notifications {
 		push(new Card(title, title, text, Glass.ACCENT));
 	}
 
+	/** How many cards with this title are showing (tests). */
+	public static int toastCount(String title) {
+		return (int) cards.stream().filter(c -> c.title.equals(title)).count();
+	}
+
 	private static void push(Card card) {
-		cards.removeIf(c -> c.key.equals(card.key));
 		cards.add(card);
 		while (cards.size() > MAX) {
 			cards.removeFirst();

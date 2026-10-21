@@ -7,6 +7,7 @@ import dev.redline.module.Style;
 import dev.redline.setting.BoolSetting;
 import dev.redline.setting.NumberSetting;
 import dev.redline.util.InventoryUtil;
+import dev.redline.util.ModuleInventory;
 import net.minecraft.client.gui.screens.inventory.InventoryScreen;
 import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.world.inventory.ContainerInput;
@@ -38,19 +39,26 @@ public final class AutoTotem extends Module {
 	private final BoolSetting useInventory = ghostOnly(bool("UseInventory", "Open the inventory for totems that aren't in the hotbar", true));
 	private final NumberSetting closeHealth = ghostOnly(when(useInventory::isOn,
 		number("CloseHealth", "Close the inventory once health + absorption is at least this", 12, 0, 40, 0.5)));
+	private final NumberSetting keepOpen = ghostOnly(when(useInventory::isOn,
+		number("KeepOpen", "While not safe, keep the inventory open for the next pop at most this long, ticks (it closes after)", 60, 0, 400, 5)));
 	private final BoolSetting refillHotbar = bool("RefillHotbar", "Keep a totem in one hotbar slot, refilled from your inventory", false);
 	private final NumberSetting refillSlot = when(refillHotbar::isOn,
 		number("RefillSlot", "Hotbar slot to keep a totem in (1–9)", 9, 1, 9, 1));
 
 	/** Ghost steps, one per tick at most, each after {@link #wait}. */
-	private enum Step { Idle, Select, Swap, SelectBack, Open, Click, Refill, Close }
+	private enum Step { Idle, Select, Swap, SelectBack, Confirm, Open, Click, Refill, Close }
+
+	/** How long to wait for the server to confirm an offhand swap before trying again (about 2 s). */
+	private static final int CONFIRM_TICKS = 40;
 
 	private Step step = Step.Idle;
 	private int wait;
+	/** Confirm: ticks left to wait for the server to show the totem in your offhand. */
+	private int confirmLeft;
 	private int previousSlot;
 	private int totemSlot;
-	/** Whether we opened the inventory (one the player opened themselves is left open). */
-	private boolean openedByUs;
+	/** Close: ticks spent waiting (unsafe) for the next pop with nothing left to do. */
+	private int keptOpen;
 
 	public AutoTotem() {
 		super("AutoTotem", "Keeps a totem in your offhand", Category.Combat, Style.Ghost, Style.Blatant);
@@ -61,6 +69,8 @@ public final class AutoTotem extends Module {
 	protected void onEnable() {
 		step = Step.Idle;
 		wait = 0;
+		confirmLeft = 0;
+		keptOpen = 0;
 	}
 
 	private static boolean isTotem(ItemStack stack) {
@@ -119,10 +129,13 @@ public final class AutoTotem extends Module {
 			}
 			return;
 		}
+		boolean inventoryOpen = mc.gui.screen() instanceof InventoryScreen;
+		if (inventoryOpen && (step == Step.Open || step == Step.Click || step == Step.Refill || step == Step.Close)) {
+			ModuleInventory.busy(this); // work in the open inventory (also between steps): it stays until every module is done
+		}
 		if (wait-- > 0) {
 			return;
 		}
-		boolean inventoryOpen = mc.gui.screen() instanceof InventoryScreen;
 		switch (step) {
 			case Idle -> start(player, inventoryOpen);
 			case Select -> {
@@ -131,17 +144,32 @@ public final class AutoTotem extends Module {
 				step = Step.Swap;
 			}
 			case Swap -> {
-				InventoryUtil.swapOffhandLegit();
+				// F only swaps hand and offhand, and only when it's the right way round: a totem in hand and
+				// none in the offhand. If the picture changed since the Select step (the server's answer to an
+				// earlier swap arrived, or the totem moved), pressing F would swap a totem back OUT of the
+				// offhand — the flip-flop.
+				if (isTotem(player.getMainHandItem()) && !isTotem(player.getOffhandItem())) {
+					InventoryUtil.swapOffhandLegit();
+					confirmLeft = CONFIRM_TICKS;
+				}
 				step = Step.SelectBack;
 			}
 			case SelectBack -> {
 				InventoryUtil.selectSlot(previousSlot);
-				step = Step.Idle;
+				// F is just a packet: the offhand changes on the client only when the server answers, which on a
+				// real connection is after this tick. Starting another round before that would swap the totem
+				// back out, so wait for the answer (or give up after CONFIRM_TICKS).
+				step = confirmLeft > 0 ? Step.Confirm : Step.Idle;
+			}
+			case Confirm -> {
+				if (isTotem(player.getOffhandItem()) || --confirmLeft <= 0) {
+					confirmLeft = 0;
+					step = Step.Idle;
+				}
 			}
 			case Open -> {
 				if (mc.gui.screen() == null) {
-					mc.gui.setScreen(new InventoryScreen(player));
-					openedByUs = true;
+					ModuleInventory.open(this);
 					step = Step.Click;
 					wait = delay();
 				} else {
@@ -185,13 +213,11 @@ public final class AutoTotem extends Module {
 					wait = delay();
 					return;
 				}
-				if (player.getHealth() + player.getAbsorptionAmount() < closeHealth.getDouble()) {
-					return; // not safe yet: keep it open for the next pop
+				if (player.getHealth() + player.getAbsorptionAmount() < closeHealth.getDouble() && keptOpen++ < keepOpen.getInt()) {
+					return; // not safe yet: keep it open for the next pop — but not forever
 				}
-				if (openedByUs) {
-					mc.gui.screen().onClose(); // same as Esc
-				}
-				step = Step.Idle;
+				keptOpen = 0;
+				step = Step.Idle; // done: ModuleInventory closes the screen once no module needs it (if it opened it)
 			}
 		}
 	}
@@ -212,7 +238,6 @@ public final class AutoTotem extends Module {
 			return;
 		}
 		if (inventoryOpen) {
-			openedByUs = false;
 			step = Step.Click;
 			wait = delay();
 		} else if (mc.gui.screen() == null) {
@@ -227,8 +252,8 @@ public final class AutoTotem extends Module {
 			return;
 		}
 		if (inventoryOpen) {
-			openedByUs = false; // the player's own inventory: refill, but leave it open
-			step = Step.Refill;
+			step = Step.Refill; // an open inventory (yours, or a module's): refill; whoever opened it closes it
+			ModuleInventory.busy(this);
 			wait = delay();
 		} else if (useInventory.isOn() && mc.gui.screen() == null && safe(player)) {
 			// Opening the inventory stops you moving, so only when you're safe.

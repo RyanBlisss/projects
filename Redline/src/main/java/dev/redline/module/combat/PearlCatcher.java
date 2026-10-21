@@ -13,6 +13,7 @@ import dev.redline.rotation.Rotation;
 import dev.redline.rotation.RotationUtil;
 import dev.redline.setting.EnumSetting;
 import dev.redline.setting.NumberSetting;
+import dev.redline.ui.Notifications;
 import dev.redline.ui.click.Glass;
 import dev.redline.util.CombatUtil;
 import dev.redline.util.InventoryUtil;
@@ -49,15 +50,15 @@ import java.util.Set;
  * up to ~40 blocks (a steep throw's apex is 25–35 away) still land; {@code MaxDistance} skips farther ones.
  * <ul>
  *   <li>{@code CatchAt} Apex: at the pearl's highest point (most height). Earliest: as soon as possible.</li>
- *   <li><b>Ghost</b>: the head turns to the aim point at {@code AimSpeed} (silently) and only throws once
- *   it's there in time. <b>Blatant</b>: instant aim.</li>
+ *   <li>The head turns to the aim point at {@code AimSpeed} (silently; 0 = at once) and the throw only goes
+ *   out once it's within {@code AimTolerance} — a slow turn can miss a catch a fast one makes.</li>
  *   <li>{@code UpOnly}: a pearl you throw goes straight up instead of where you look (your throw is held, the
  *   head turns up silently, then it goes) — and the wind charge catches it on the way up.</li>
  *   <li>Your speed counts: the wind charge inherits your motion the way the server computes it (last tick's
  *   movement), so catches work while flying an elytra, boosting or being knocked around.</li>
  *   <li>The wind charge is taken out of your hotbar visibly (like its number key) as soon as there's a
  *   catch to make, thrown from your hand, and your item comes back {@code MinSwitchBack}–{@code MaxSwitchBack}
- *   ticks later. Blatant {@code SilentSwitch} does all of it within one tick instead.</li>
+ *   ticks later.</li>
  * </ul>
  */
 public final class PearlCatcher extends Module {
@@ -75,9 +76,8 @@ public final class PearlCatcher extends Module {
 		"Don't try catches farther than this, blocks (vanilla's random spread grows with distance)", 40, 5, 64, 1);
 	private final NumberSetting apexWindow = when(() -> catchAt.is(CatchAt.Apex),
 		number("ApexWindow", "Apex: throw once the catch is within this many ticks of the highest point", 3, 0, 20, 1));
-	private final NumberSetting aimSpeed = ghostOnly(number("AimSpeed", "Head turn per tick toward the aim point (server-side), degrees", 60, 5, 180, 1));
-	private final NumberSetting aimTolerance = ghostOnly(number("AimTolerance", "Throw once the head is this close to the aim, degrees", 2.0, 0.5, 10.0, 0.5));
-	private final BoolSetting silentSwitch = blatantOnly(bool("SilentSwitch", "Switch to the wind charge and back within one tick (never visible)", false));
+	private final NumberSetting aimSpeed = number("AimSpeed", "Head turn per tick toward the aim point (server-side), degrees; 0 = snap to it at once", 60, 0, 180, 1);
+	private final NumberSetting aimTolerance = number("AimTolerance", "Throw once the head is this close to the aim, degrees", 2.0, 0.5, 10.0, 0.5);
 	private final NumberSetting minSwitchDelay = number("MinSwitchDelay", "After taking the wind charge out, wait at least this before throwing, ticks", 0, 0, 5, 1);
 	private final NumberSetting maxSwitchDelay = number("MaxSwitchDelay", "... and at most this, ticks", 1, 0, 5, 1);
 	private final NumberSetting minSwitchBack = number("MinSwitchBack", "Shortest wait before your item comes back, ticks", 3, 0, 40, 1);
@@ -125,8 +125,13 @@ public final class PearlCatcher extends Module {
 	}
 
 	public PearlCatcher() {
-		super("PearlCatcher", "Catches your pearl mid-air with a wind charge", Category.Combat, Style.Ghost, Style.Blatant);
+		super("PearlCatcher", "Catches your pearl mid-air with a wind charge", Category.Combat, Style.Ghost);
 		on(TickEvent.Pre.class, e -> tick(mc.player));
+		aimSpeed.onChange(speed -> {
+			if (speed == 0 && mc.player != null) {
+				instantNotice();
+			}
+		});
 		// Before KillAura's ThrowTurn (normal priority), which then leaves this throw alone.
 		on(UseItemEvent.class, this::onUseItem, Priority.HIGH);
 		on(RenderWorldEvent.class, e -> {
@@ -139,6 +144,9 @@ public final class PearlCatcher extends Module {
 
 	@Override
 	protected void onEnable() {
+		if (aimSpeed.getInt() == 0 && mc.player != null) {
+			instantNotice(); // turned on while set to instant
+		}
 		handled.clear();
 		launches.clear();
 		plannedMeet = null;
@@ -182,13 +190,11 @@ public final class PearlCatcher extends Module {
 		}
 		Rotation up = new Rotation(player.getYRot(), -90f);
 		Rotation head = up;
-		if (style() == Style.Ghost) {
-			Rotation from = Redline.rotations().serverRotation();
-			head = RotationUtil.snapToMouseGrid(from, RotationUtil.step(from, up, aimSpeed.getFloat()));
-			Redline.rotations().request(head, Priority.HIGHEST);
-			if (RotationUtil.angle(head, up) > aimTolerance.getDouble()) {
-				return; // still turning up
-			}
+		Rotation from = Redline.rotations().serverRotation();
+		head = RotationUtil.snapToMouseGrid(from, RotationUtil.step(from, up, aimSpeed.getFloat()));
+		Redline.rotations().request(head, Priority.HIGHEST);
+		if (RotationUtil.angle(head, up) > aimTolerance.getDouble()) {
+			return; // still turning up
 		}
 		CombatUtil.throwFromSlot(upSlot, head);
 		upSlot = -1;
@@ -208,8 +214,7 @@ public final class PearlCatcher extends Module {
 			releaseIfHolding();
 			return;
 		}
-		boolean visible = !(style() == Style.Blatant && silentSwitch.isOn());
-		if (visible && !slots.holding()) {
+		if (!slots.holding()) {
 			// Out as soon as there's a pearl to catch: the turn (Ghost) or the plan's wait hides the delay.
 			boolean already = player.getInventory().getSelectedSlot() == windCharge;
 			slots.hold(windCharge);
@@ -223,28 +228,20 @@ public final class PearlCatcher extends Module {
 			return;
 		}
 		plannedMeet = plan.meet();
-		Rotation aim = plan.aim();
-		if (style() == Style.Ghost) {
-			aim = CombatUtil.silentTurn(plan.aim(), aimSpeed.getFloat());
-			if (RotationUtil.angle(aim, plan.aim()) > aimTolerance.getDouble()) {
-				return; // still turning; the plan is recomputed next tick
-			}
+		Rotation aim = CombatUtil.silentTurn(plan.aim(), aimSpeed.getFloat());
+		if (RotationUtil.angle(aim, plan.aim()) > aimTolerance.getDouble()) {
+			return; // still turning; the plan is recomputed next tick
 		}
-		if (!visible) {
-			CombatUtil.throwFromSlot(windCharge, plan.aim());
-		} else {
-			if (switchWait > 0) {
-				return;
-			}
-			if (!player.getMainHandItem().is(Items.WIND_CHARGE)) {
-				slots.hold(windCharge); // you switched away: take it out again
-				return;
-			}
-			Rotation throwAlong = aim;
-			CombatUtil.silentRotate(throwAlong);
-			CombatUtil.withRotation(throwAlong, () -> mc.gameMode.useItem(player, InteractionHand.MAIN_HAND));
-			slots.releaseAfter(minSwitchBack.getInt(), maxSwitchBack.getInt());
+		if (switchWait > 0) {
+			return;
 		}
+		if (!player.getMainHandItem().is(Items.WIND_CHARGE)) {
+			slots.hold(windCharge); // you switched away: take it out again
+			return;
+		}
+		CombatUtil.silentRotate(aim);
+		CombatUtil.withRotation(aim, () -> mc.gameMode.useItem(player, InteractionHand.MAIN_HAND));
+		slots.releaseAfter(minSwitchBack.getInt(), maxSwitchBack.getInt());
 		handled.add(pearl.getId());
 	}
 
@@ -398,8 +395,13 @@ public final class PearlCatcher extends Module {
 		return null;
 	}
 
+	/** AimSpeed 0 makes the head jump to the aim point in one tick: worth knowing, it's the one setting that looks inhuman. */
+	private static void instantNotice() {
+		Notifications.info("PearlCatcher: instant aim", "AimSpeed is 0: the head snaps to the aim point at once");
+	}
+
 	@Override
 	public String hudInfo() {
-		return catchAt.display();
+		return aimSpeed.getInt() == 0 ? "instant · " + catchAt.display() : catchAt.display();
 	}
 }

@@ -40,6 +40,7 @@ public final class Redline implements ClientModInitializer {
 		rotations = new RotationManager();
 		rotations.init();
 		dev.redline.util.PacketOrder.init();
+		dev.redline.util.ModuleInventory.init();
 
 		packets = new PacketCapture();
 		packets.init();
