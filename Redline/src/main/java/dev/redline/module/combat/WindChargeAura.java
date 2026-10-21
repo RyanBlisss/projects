@@ -33,8 +33,9 @@ import java.util.concurrent.ThreadLocalRandom;
  *   once the rotation is on the charge. <b>Blatant</b>: any direction, instant.</li>
  * </ul>
  * The charge moves ~1.5 blocks a tick, so its position is led by {@code Lead} ticks. The hit goes out at
- * the end of the tick, right after the movement packet carrying the rotation — the server deflects along
- * the rotation it has when the hit arrives.
+ * the start of the next tick: by then the movement packet carrying the rotation is in, so the server deflects
+ * along it — and the hit still comes before that tick's movement packet, like a real click (hits sent after the
+ * movement packet are what "Post" checks flag).
  */
 public final class WindChargeAura extends Module {
 	public enum Direction { Camera, AtCharge }
@@ -53,19 +54,20 @@ public final class WindChargeAura extends Module {
 
 	private Entity spotted;
 	private long hitAt;
-	/** Hit at the end of this tick, after the rotation went out. */
+	/** Hit at the start of the next tick, after the rotation went out. */
 	private Entity pendingHit;
 
 	public WindChargeAura() {
 		super("WindChargeAura", "Hits other players' wind charges where you look", Category.Combat, Style.Ghost, Style.Blatant);
 		on(TickEvent.Pre.class, e -> tick(mc.player), Priority.HIGH);
-		on(TickEvent.Post.class, e -> {
+		// Highest: the hit goes out before this tick's own aiming (which would plan a new one).
+		on(TickEvent.Pre.class, e -> {
 			Entity charge = pendingHit;
 			pendingHit = null;
 			if (charge != null && charge.isAlive()) {
 				CombatUtil.attack(charge, swing.isOn());
 			}
-		});
+		}, Priority.HIGHEST);
 	}
 
 	@Override

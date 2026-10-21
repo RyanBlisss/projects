@@ -14,6 +14,8 @@ import dev.redline.setting.KeySetting;
 import dev.redline.setting.NumberSetting;
 import dev.redline.util.CombatUtil;
 import dev.redline.util.InventoryUtil;
+import dev.redline.util.PacketOrder;
+import dev.redline.util.SlotSwitch;
 import dev.redline.util.Targets;
 import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.core.component.DataComponents;
@@ -44,6 +46,8 @@ public final class AutoLunge extends Module {
 
 	public enum Direction { View, ToTarget, AwayFromTarget }
 
+	public enum Swap { Visible, Attribute }
+
 	private final EnumSetting<Trigger> trigger = choice("Trigger", "Click: left-click at air. Key: the LungeKey", Trigger.Click);
 	private final KeySetting lungeKey = when(() -> trigger.is(Trigger.Key), add(new KeySetting("LungeKey", "Key that lunges (hold to keep lunging)", InputConstants.UNKNOWN)));
 	private final EnumSetting<Direction> direction = blatantOnly(choice("Direction", "Where to lunge: where you look, at the nearest target, or away from it", Direction.View));
@@ -53,8 +57,12 @@ public final class AutoLunge extends Module {
 		number("AimTolerance", "Lunge once the server's yaw is this close to the direction, degrees", 10, 1, 45, 1)));
 	private final NumberSetting aimTimeout = blatantOnly(when(() -> !direction.is(Direction.View),
 		number("AimTimeout", "Give up a lunge if the head isn't turned in time, ticks", 6, 1, 40, 1)));
+	private final EnumSetting<Swap> swap = choice("Swap", "Visible: the spear shows in your hand for a moment. Attribute: only the server sees it, your hand stays", Swap.Visible);
+	private final NumberSetting minSwitchBack = when(() -> swap.is(Swap.Visible), number("MinSwitchBack", "Visible: shortest time the spear stays out, ticks (1 = the shortest possible)", 1, 1, 10, 1));
+	private final NumberSetting maxSwitchBack = when(() -> swap.is(Swap.Visible), number("MaxSwitchBack", "Visible: longest time the spear stays out, ticks", 1, 1, 10, 1));
 	private final Targets targets = targets(true, false, false);
 
+	private final SlotSwitch slots = new SlotSwitch();
 	private boolean attackWasDown;
 	private boolean keyHeld;
 	/** Blatant aiming: ticks left to finish turning toward the lunge direction. */
@@ -68,13 +76,22 @@ public final class AutoLunge extends Module {
 				keyHeld = e.isPress() && !e.screenOpen();
 			}
 		});
-		on(TickEvent.Pre.class, e -> tick(mc.player));
+		on(TickEvent.Pre.class, e -> {
+			slots.tick();
+			tick(mc.player);
+		});
 	}
 
 	@Override
 	protected void onEnable() {
 		keyHeld = false;
 		pending = 0;
+		slots.reset();
+	}
+
+	@Override
+	protected void onDisable() {
+		slots.backNow();
 	}
 
 	private void tick(LocalPlayer player) {
@@ -125,13 +142,28 @@ public final class AutoLunge extends Module {
 		return clicked && (mc.hitResult == null || mc.hitResult.getType() == HitResult.Type.MISS);
 	}
 
-	/** Select the spear, jab, select back — all in this tick, so the carrier's attack speed counts. */
+	/**
+	 * The jab with the spear's attributes. Visible (default): the spear is selected for the jab and your item
+	 * returns {@code MinSwitchBack}–{@code MaxSwitchBack} ticks later (1 = shown for one tick, the shortest
+	 * there is — the switch back can't share the jab's tick, vanilla never sends a slot change after a click
+	 * in the same tick, which PacketOrderE flags). Attribute: only the server is told "spear" and your hand
+	 * never changes; its "back" packet goes out first thing next tick. Either way, if a click already went out
+	 * this tick the lunge waits for the next one.
+	 */
 	private void lunge(LocalPlayer player, int spear, Rotation aim) {
-		int previous = player.getInventory().getSelectedSlot();
-		if (previous != spear) {
-			InventoryUtil.selectSlot(spear);
+		int own = player.getInventory().getSelectedSlot();
+		boolean visible = swap.is(Swap.Visible);
+		if (own != spear) {
+			if (visible) {
+				if (PacketOrder.slotChangeWouldConflict()) {
+					return;
+				}
+				slots.hold(spear);
+			} else if (!PacketOrder.beginAttributeSwap(spear)) {
+				return;
+			}
 		}
-		ItemStack held = player.getMainHandItem();
+		ItemStack held = player.getInventory().getItem(spear);
 		PiercingWeapon weapon = held.get(DataComponents.PIERCING_WEAPON);
 		if (weapon != null) {
 			if (aim == null) {
@@ -143,8 +175,8 @@ public final class AutoLunge extends Module {
 				});
 			}
 		}
-		if (previous != spear) {
-			InventoryUtil.selectSlot(previous);
+		if (visible && own != spear) {
+			slots.releaseAfter(minSwitchBack.getInt(), maxSwitchBack.getInt());
 		}
 	}
 

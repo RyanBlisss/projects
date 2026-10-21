@@ -39,6 +39,7 @@ public final class Redline implements ClientModInitializer {
 	public void onInitializeClient() {
 		rotations = new RotationManager();
 		rotations.init();
+		dev.redline.util.PacketOrder.init();
 
 		packets = new PacketCapture();
 		packets.init();
@@ -56,6 +57,7 @@ public final class Redline implements ClientModInitializer {
 
 		DevCapture.installIfRequested();
 		ModuleTest.installIfRequested();
+		dev.redline.dev.FlatlineProbe.installIfRequested();
 
 		if (Boolean.getBoolean("redline.auditMixins")) {
 			// Dev aid (set by `./gradlew runClient`): force-apply every mixin once the game loop starts,

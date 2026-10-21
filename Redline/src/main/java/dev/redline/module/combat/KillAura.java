@@ -15,6 +15,7 @@ import dev.redline.setting.BoolSetting;
 import dev.redline.setting.EnumSetting;
 import dev.redline.setting.NumberSetting;
 import dev.redline.util.CombatUtil;
+import dev.redline.util.CritTiming;
 import dev.redline.ui.Theme;
 import dev.redline.util.PacketUtil;
 import net.minecraft.client.player.LocalPlayer;
@@ -84,6 +85,7 @@ public final class KillAura extends Module {
 		number("MinDelay", "Shortest random wait after the attack is ready, ms (re-rolled every hit)", 0, 0, 100, 5));
 	private final NumberSetting maxDelay = when(() -> timing.is(Timing.Cooldown),
 		number("MaxDelay", "Longest random wait after the attack is ready, ms", 50, 0, 100, 5));
+	private final EnumSetting<CritTiming> critTiming = choice("CritTiming", CritTiming.DESCRIPTION, CritTiming.Off);
 	private final BoolSetting mace = bool("Mace", "Ignore the attack cooldown while falling, pace hits by MaceMin/MaxDelay", false);
 	private final NumberSetting maceMinDelay = when(mace::isOn, number("MaceMinDelay", "Mace: shortest wait between hits, ms", 0, 0, 40, 5));
 	private final NumberSetting maceMaxDelay = when(mace::isOn, number("MaceMaxDelay", "Mace: longest wait between hits, ms", 40, 0, 40, 5));
@@ -234,7 +236,8 @@ public final class KillAura extends Module {
 		} else if (entity instanceof Enemy ? !hostiles.isOn() : !passives.isOn()) {
 			return false;
 		}
-		if (!isBlatant() && RotationUtil.angle(view, RotationUtil.toward(eye, entity.getBoundingBox().getCenter())) > fov.getDouble() / 2) {
+		// FOV 360 means all around: angle() mixes yaw and pitch, so a target right behind you measures over 180.
+		if (!isBlatant() && fov.getDouble() < 360 && RotationUtil.angle(view, RotationUtil.toward(eye, entity.getBoundingBox().getCenter())) > fov.getDouble() / 2) {
 			return false;
 		}
 		return (isBlatant() && throughWalls.isOn()) || player.hasLineOfSight(entity);
@@ -286,6 +289,12 @@ public final class KillAura extends Module {
 		}
 
 		long now = System.currentTimeMillis();
+		if (!maceActive(player) && !critTiming.get().allows(player)) {
+			// On the way up: hold the hit for the fall (a crit). In CPS mode, don't bank clicks meanwhile —
+			// releasing would fire the backlog at once.
+			clickBudget = Math.min(clickBudget, clickInterval);
+			return;
+		}
 		if (maceActive(player)) {
 			if (now >= maceNextAt) {
 				attack(player, target);
@@ -373,7 +382,7 @@ public final class KillAura extends Module {
 	/** Your right click: if it throws while the head is turned away from your view, hold it and turn first. */
 	private void onUseItem(UseItemEvent event) {
 		LocalPlayer player = mc.player;
-		if (!throwTurn.isOn() || player == null || mc.gui.screen() != null) {
+		if (event.isCancelled() || !throwTurn.isOn() || player == null || mc.gui.screen() != null) {
 			return;
 		}
 		if (throwSlot >= 0) {
@@ -429,6 +438,11 @@ public final class KillAura extends Module {
 		if (targetBox.isOn() && current != null && current.isAlive()) {
 			Gizmos.cuboid(current.getBoundingBox(), GizmoStyle.stroke(Theme.style(style()), 1.5f));
 		}
+	}
+
+	/** The entity being attacked right now, or null. */
+	public LivingEntity target() {
+		return target;
 	}
 
 	@Override

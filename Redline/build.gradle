@@ -56,6 +56,28 @@ loom {
 			if (project.hasProperty("devCapture")) {
 				property "redline.devCapture", "true"
 			}
+			// `./gradlew runClient -PflatlineProbe [-PprobeOnly=killaura,velocity]`: run modules against the local
+			// Flatline server (localhost:25565, as Symlinks); see FlatlineProbe.java and scripts/flatline_report.py.
+			if (project.hasProperty("flatlineProbe")) {
+				property "redline.flatlineProbe", "true"
+				property "redline.probeOnly", project.findProperty("probeOnly") ?: ""
+				if (project.hasProperty("probeDebug")) {
+					property "redline.probeDebug", "true"
+				}
+				programArgs "--quickPlayMultiplayer", "localhost:25565", "--username", "Symlinks"
+			}
+			// `-PnoPacketOrder` (probe or tests): control run without the slot-order guard (see PacketOrder.java).
+			if (project.hasProperty("noPacketOrder")) {
+				property "redline.noPacketOrder", "true"
+			}
+			// `-PnoUseSync`: control run without syncing the movement rotation to item-use packets (RotationManager).
+			if (project.hasProperty("noUseSync")) {
+				property "redline.noUseSync", "true"
+			}
+			// `-PnoPhysicsPitch`: control run with MoveFix's old yaw-only physics (no pitch, only with keys held).
+			if (project.hasProperty("noPhysicsPitch")) {
+				property "redline.noPhysicsPitch", "true"
+			}
 			// `./gradlew runClient -PdevTest`: automated module tests in world "Redline Test" (see ModuleTest.java).
 			if (project.hasProperty("devTest")) {
 				property "redline.devTest", "true"

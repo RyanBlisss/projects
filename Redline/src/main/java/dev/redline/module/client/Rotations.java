@@ -17,6 +17,8 @@ public final class Rotations extends Module {
 	private final NumberSetting returnSpeed = number("ReturnSpeed", "Turning back to your camera, degrees per tick", 35, 5, 180, 1);
 	private final BoolSetting showOnModel = bool("ShowOnModel", "Show the silent rotation on your own model (third person)", true);
 	private final BoolSetting smoothCamera = bool("SmoothCamera", "Aim modules turn your camera every frame, not in 20 jumps a second", true);
+	private final BoolSetting moveFix = bool("MoveFix",
+		"While the head is turned silently, pick your movement keys relative to it, so keys, head and movement agree (movement prediction checks)", true);
 
 	public Rotations() {
 		super("Rotations", "Silent rotation hold, return and display", Category.Client, Style.Ghost);
@@ -33,6 +35,10 @@ public final class Rotations extends Module {
 
 	public boolean showOnModel() {
 		return showOnModel.isOn();
+	}
+
+	public boolean moveFix() {
+		return moveFix.isOn();
 	}
 
 	public boolean smoothCamera() {

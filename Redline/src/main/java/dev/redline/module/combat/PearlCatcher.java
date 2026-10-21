@@ -2,6 +2,10 @@ package dev.redline.module.combat;
 
 import dev.redline.event.events.RenderWorldEvent;
 import dev.redline.event.events.TickEvent;
+import net.minecraft.world.item.ItemStack;
+import dev.redline.event.events.UseItemEvent;
+import dev.redline.event.Priority;
+import dev.redline.Redline;
 import dev.redline.module.Category;
 import dev.redline.module.Module;
 import dev.redline.module.Style;
@@ -47,6 +51,10 @@ import java.util.Set;
  *   <li>{@code CatchAt} Apex: at the pearl's highest point (most height). Earliest: as soon as possible.</li>
  *   <li><b>Ghost</b>: the head turns to the aim point at {@code AimSpeed} (silently) and only throws once
  *   it's there in time. <b>Blatant</b>: instant aim.</li>
+ *   <li>{@code UpOnly}: a pearl you throw goes straight up instead of where you look (your throw is held, the
+ *   head turns up silently, then it goes) — and the wind charge catches it on the way up.</li>
+ *   <li>Your speed counts: the wind charge inherits your motion the way the server computes it (last tick's
+ *   movement), so catches work while flying an elytra, boosting or being knocked around.</li>
  *   <li>The wind charge is taken out of your hotbar visibly (like its number key) as soon as there's a
  *   catch to make, thrown from your hand, and your item comes back {@code MinSwitchBack}–{@code MaxSwitchBack}
  *   ticks later. Blatant {@code SilentSwitch} does all of it within one tick instead.</li>
@@ -75,7 +83,12 @@ public final class PearlCatcher extends Module {
 	private final NumberSetting minSwitchBack = number("MinSwitchBack", "Shortest wait before your item comes back, ticks", 3, 0, 40, 1);
 	private final NumberSetting maxSwitchBack = number("MaxSwitchBack", "Longest wait before your item comes back, ticks", 6, 0, 40, 1);
 
+	private final BoolSetting upOnly = bool("UpOnly", "Pearls you throw go straight up (then get caught), not where you look", false);
+
 	private final SlotSwitch slots = new SlotSwitch();
+	/** UpOnly: the hotbar slot of a pearl throw being turned up for (-1 = none), and ticks waited. */
+	private int upSlot = -1;
+	private int upAge;
 	private int switchWait;
 
 	private final Set<Integer> handled = new HashSet<>();
@@ -114,6 +127,8 @@ public final class PearlCatcher extends Module {
 	public PearlCatcher() {
 		super("PearlCatcher", "Catches your pearl mid-air with a wind charge", Category.Combat, Style.Ghost, Style.Blatant);
 		on(TickEvent.Pre.class, e -> tick(mc.player));
+		// Before KillAura's ThrowTurn (normal priority), which then leaves this throw alone.
+		on(UseItemEvent.class, this::onUseItem, Priority.HIGH);
 		on(RenderWorldEvent.class, e -> {
 			Vec3 meet = plannedMeet;
 			if (meet != null) {
@@ -128,6 +143,7 @@ public final class PearlCatcher extends Module {
 		launches.clear();
 		plannedMeet = null;
 		slots.reset();
+		upSlot = -1;
 	}
 
 	@Override
@@ -139,8 +155,51 @@ public final class PearlCatcher extends Module {
 	private record Plan(Rotation aim, Vec3 meet) {
 	}
 
+	/** UpOnly: hold your pearl throw; it goes out straight up from {@link #throwUp}. */
+	private void onUseItem(UseItemEvent event) {
+		LocalPlayer player = mc.player;
+		if (!upOnly.isOn() || player == null || mc.gui.screen() != null || event.isCancelled()) {
+			return;
+		}
+		if (upSlot >= 0) {
+			event.cancel(); // already turning up for one
+			return;
+		}
+		ItemStack held = player.getMainHandItem();
+		if (!held.is(Items.ENDER_PEARL) || player.getCooldowns().isOnCooldown(held)) {
+			return;
+		}
+		event.cancel();
+		upSlot = player.getInventory().getSelectedSlot();
+		upAge = 0;
+	}
+
+	/** Turns the head straight up (Ghost: at AimSpeed) and throws the pearl along it. Gives up after 2 s. */
+	private void throwUp(LocalPlayer player) {
+		if (++upAge > 40 || !player.getInventory().getItem(upSlot).is(Items.ENDER_PEARL)) {
+			upSlot = -1;
+			return;
+		}
+		Rotation up = new Rotation(player.getYRot(), -90f);
+		Rotation head = up;
+		if (style() == Style.Ghost) {
+			Rotation from = Redline.rotations().serverRotation();
+			head = RotationUtil.snapToMouseGrid(from, RotationUtil.step(from, up, aimSpeed.getFloat()));
+			Redline.rotations().request(head, Priority.HIGHEST);
+			if (RotationUtil.angle(head, up) > aimTolerance.getDouble()) {
+				return; // still turning up
+			}
+		}
+		CombatUtil.throwFromSlot(upSlot, head);
+		upSlot = -1;
+	}
+
 	private void tick(LocalPlayer player) {
 		slots.tick();
+		if (upSlot >= 0) {
+			throwUp(player);
+			return;
+		}
 		plannedMeet = null;
 		trackLaunches(player);
 		ThrownEnderpearl pearl = ownPearl(player);
@@ -250,7 +309,9 @@ public final class PearlCatcher extends Module {
 		Trajectory.Path path = Trajectory.simulate(launch.position, launch.velocity, Trajectory.Spec.PEARL, 200, pearl, e -> false);
 		List<Vec3> points = path.points();
 		Vec3 start = Trajectory.launchPoint(player, Trajectory.Spec.WIND_CHARGE);
-		Vec3 own = player.getDeltaMovement();
+		// What the wind charge inherits: the server's "known movement" (last tick's position change), which is
+		// what counts at speed — elytra, rockets, knockback — not the client's velocity.
+		Vec3 own = Trajectory.knownMovement(player);
 		Vec3 motion = new Vec3(own.x, player.onGround() ? 0 : own.y, own.z);
 		int offset = launch.age + lead.getInt(); // the server pearl's index on its path right now
 

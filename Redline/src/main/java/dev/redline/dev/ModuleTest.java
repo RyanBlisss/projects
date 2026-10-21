@@ -47,6 +47,9 @@ import dev.redline.event.events.PacketEvent;
 import dev.redline.mixin.MinecraftAccessor;
 import dev.redline.module.combat.AutoDrain;
 import dev.redline.module.combat.AutoMace;
+import dev.redline.module.combat.BreachSwap;
+import dev.redline.module.combat.WindJump;
+import dev.redline.module.combat.PearlCatcher;
 import dev.redline.module.combat.Backtrack;
 import dev.redline.module.combat.LookHit;
 import dev.redline.module.combat.PearlFollow;
@@ -207,6 +210,11 @@ public final class ModuleTest {
 		return (List<Integer>) c.data.computeIfAbsent("attackTicks", k -> new ArrayList<Integer>());
 	}
 
+	@SuppressWarnings("unchecked")
+	private static List<String> packetLog(Ctx c) {
+		return (List<String>) c.data.computeIfAbsent("packetLog", k -> new ArrayList<String>());
+	}
+
 	private static void companion(Ctx c, Class<? extends Module> type, String... settings) {
 		Module m = module(type);
 		for (int i = 0; i + 1 < settings.length; i += 2) {
@@ -342,11 +350,9 @@ public final class ModuleTest {
 			c -> c.start.y - mc().player.getY() < 4 ? null : "fell " + String.format("%.1f", c.start.y - mc().player.getY()) + " blocks");
 		// NoSlow: eating (golden apples can always be eaten) slows vanilla walking to 0.20; cobwebs to ~0.05.
 		Consumer<Ctx> eatWhileWalking = c -> { give("golden_apple 16"); forward.accept(c); hold(c, mc().options.keyUse); };
-		add("NoSlow Ghost", NoSlow.class, Style.Ghost, 40, c -> { set(module(NoSlow.class), "ItemSpeed", "0.40"); eatWhileWalking.accept(c); },
-			ModuleTest::markAt10, c -> speedSince10(c, 40) > 0.30 ? null : String.format("eating speed %.2f of walking (vanilla 0.20)", speedSince10(c, 40)));
-		add("NoSlow Blatant Item", NoSlow.class, Style.Blatant, 40, c -> { set(module(NoSlow.class), "ItemSpeed", "1.00"); eatWhileWalking.accept(c); },
+		add("NoSlow Item", NoSlow.class, null, 40, c -> { set(module(NoSlow.class), "ItemSpeed", "1.00"); eatWhileWalking.accept(c); },
 			ModuleTest::markAt10, c -> speedSince10(c, 40) > 0.80 ? null : String.format("eating speed %.2f of walking", speedSince10(c, 40)));
-		add("NoSlow Blatant Webs", NoSlow.class, Style.Blatant, 40, c -> {
+		add("NoSlow Webs", NoSlow.class, null, 40, c -> {
 			cmd("fill " + (X + 1) + " " + (Y + 1) + " " + (Z - 1) + " " + (X + 14) + " " + (Y + 2) + " " + (Z + 1) + " cobweb");
 			forward.accept(c);
 		}, ModuleTest::markAt10, c -> speedSince10(c, 40) > 0.80 ? null : String.format("speed in cobwebs %.2f of walking", speedSince10(c, 40)));
@@ -514,13 +520,30 @@ public final class ModuleTest {
 		};
 		for (Style style : Style.values()) {
 			add("AutoLunge " + style, AutoLunge.class, style, 40, lungeKit,
-				c -> mc().options.keyAttack.setDown(c.tick >= 5 && c.tick < 7),
+				c -> {
+					mc().options.keyAttack.setDown(c.tick >= 5 && c.tick < 7);
+					if (mc().player.getMainHandItem().is(Items.IRON_SPEAR)) {
+						c.data.merge("spearTicks", 1, (a, b) -> (int) a + (int) b); // visibly in hand
+					}
+				},
 				c -> {
 					double moved = horizontal(c.start, mc().player.position());
-					return moved > 1.5 ? (mc().player.getMainHandItem().is(Items.DIAMOND_SWORD) ? null : "sword not back in hand")
-						: String.format("didn't lunge (moved %.1f)", moved);
+					int shown = (int) c.data.getOrDefault("spearTicks", 0);
+					return moved <= 1.5 ? String.format("didn't lunge (moved %.1f)", moved)
+						: !mc().player.getMainHandItem().is(Items.DIAMOND_SWORD) ? "sword not back in hand"
+						: shown < 1 ? "the spear never showed in your hand" : shown > 3 ? "the spear stayed out " + shown + " ticks" : null;
 				});
 		}
+		add("AutoLunge attribute", AutoLunge.class, Style.Ghost, 40, c -> {
+			set(module(AutoLunge.class), "Swap", "Attribute");
+			lungeKit.accept(c);
+		}, c -> {
+			mc().options.keyAttack.setDown(c.tick >= 5 && c.tick < 7);
+			if (mc().player.getMainHandItem().is(Items.IRON_SPEAR)) {
+				c.data.put("spearShown", true);
+			}
+		}, c -> horizontal(c.start, mc().player.position()) <= 1.5 ? "didn't lunge"
+			: c.data.containsKey("spearShown") ? "the spear showed in your hand in Attribute mode" : null);
 		for (Style style : Style.values()) {
 			add("AutoWeb " + style, AutoWeb.class, style, 60, c -> {
 				set(module(AutoWeb.class), "Hostiles", "true");
@@ -1189,7 +1212,7 @@ public final class ModuleTest {
 			if (c.tick == 1) {
 				cmd("tp @p " + (X + 0.5) + " " + (Y + 16) + " " + (Z + 0.5) + " -90 65");
 			}
-			if (c.tick == 4 && p.tryToStartFallFlying()) {
+			if (c.tick >= 4 && c.tick <= 12 && !p.isFallFlying() && !c.data.containsKey("glided") && p.tryToStartFallFlying()) {
 				mc().getConnection().send(new net.minecraft.network.protocol.game.ServerboundPlayerCommandPacket(p,
 					net.minecraft.network.protocol.game.ServerboundPlayerCommandPacket.Action.START_FALL_FLYING));
 			}
@@ -1217,6 +1240,193 @@ public final class ModuleTest {
 			String hurt = zombieHurt(c);
 			return hurt != null ? "swapped, but " + hurt
 				: !mc().player.getItemBySlot(EquipmentSlot.CHEST).is(Items.ELYTRA) ? "elytra not back on" : null;
+		});
+		// KillAura Ghost while walking past a zombie off to the side (MoveFix keeps keys and silent head consistent).
+		for (String fix : List.of("true", "false")) {
+			add("KillAura Ghost walking MoveFix" + fix, KillAura.class, Style.Ghost, 80, c -> {
+				set(module(KillAura.class), "FOV", "180");
+				companion(c, Rotations.class, "MoveFix", fix);
+				cmd("summon husk " + (X + 5.5) + " " + (Y + 1) + " " + (Z + 2.0) + " {NoAI:1b,PersistenceRequired:1b}");
+				forward.accept(c);
+				hold(c, mc().options.keySprint);
+				listen(c, AttackEvent.Post.class, e -> c.data.merge("hits", 1, (a, b) -> (int) a + (int) b));
+			}, c -> {
+				if (Boolean.getBoolean("redline.devTestDebug") && c.tick % 2 == 0) {
+					LocalPlayer p = mc().player;
+					Redline.LOGGER.info("[DevTest] t{} pos {} {} cam {} head {} keys {} sprint {}", c.tick,
+						String.format("%.2f", p.getX() - X), String.format("%.2f", p.getZ() - Z), String.format("%.0f", p.getYRot()),
+						String.format("%.0f", Redline.rotations().serverRotation().yaw()), p.input.keyPresses, p.isSprinting());
+				}
+			}, c -> c.data.containsKey("hits") ? null : "no hits while walking past");
+		}
+		// CritTiming WhenAirborne: jumping in place in front of a zombie, every hit lands on the ground or while
+		// falling — none on the way up — and some land in the air (it waits for the fall, not just the ground).
+		for (Class<? extends Module> type : List.<Class<? extends Module>>of(KillAura.class, TriggerBot.class)) {
+			add(type.getSimpleName() + " CritTiming", type, type == KillAura.class ? Style.Blatant : null, 120, c -> {
+				set(module(type), "CritTiming", "WhenAirborne");
+				zombieAhead.accept(c);
+				// Looking a bit down: the crosshair stays on the zombie through the whole jump (TriggerBot needs it).
+				cmd("tp @p " + (X + 0.5) + " " + (Y + 1) + " " + (Z + 0.5) + " -90 25");
+				hold(c, mc().options.keyJump);
+				listen(c, AttackEvent.Pre.class, e -> {
+					LocalPlayer p = mc().player;
+					c.data.merge("hits", 1, (a, b) -> (int) a + (int) b);
+					if (!p.onGround() && p.getDeltaMovement().y >= 0) {
+						c.data.merge("rising", 1, (a, b) -> (int) a + (int) b);
+					} else if (!p.onGround()) {
+						c.data.merge("falling", 1, (a, b) -> (int) a + (int) b);
+					}
+				});
+			}, null, c -> {
+				int hits = (int) c.data.getOrDefault("hits", 0);
+				int rising = (int) c.data.getOrDefault("rising", 0);
+				int falling = (int) c.data.getOrDefault("falling", 0);
+				return hits < 2 ? "only " + hits + " hits" : rising > 0 ? rising + " of " + hits + " hits on the way up"
+					: falling == 0 ? "no hit while falling (" + hits + " hits)" : null;
+			});
+		}
+		// AutoMace ignores ordinary jumps entirely: jumping in place next to a (killable-looking) zombie with
+		// SwitchEarly and KillHit on, the mace never comes out and no hit goes out.
+		add("AutoMace ignores jumps", AutoMace.class, Style.Ghost, 80, c -> {
+			set(module(AutoMace.class), "KillHit", "true");
+			give("diamond_sword");
+			give("mace");
+			summonZombie(2, true);
+			hold(c, mc().options.keyJump);
+			listen(c, AttackEvent.Pre.class, e -> c.data.merge("hits", 1, (a, b) -> (int) a + (int) b));
+		}, c -> {
+			if (!mc().player.onGround() && mc().player.getMainHandItem().is(Items.MACE)) {
+				c.data.put("maceOut", true);
+			}
+		}, c -> c.data.containsKey("maceOut") ? "the mace came out on a normal jump"
+			: c.data.containsKey("hits") ? c.data.get("hits") + " hits on normal jumps" : null);
+		// WindJump SameTick: the wind charge goes out while still on the ground, in the jump's own tick.
+		add("WindJump SameTick", WindJump.class, null, 40, c -> {
+			give("mace");
+			give("wind_charge 8");
+			hold(c, mc().options.keyJump);
+			listen(c, PacketEvent.Sent.class, e -> {
+				if (e.packet() instanceof ServerboundUseItemPacket) {
+					c.data.putIfAbsent("thrownOnGround", mc().player.onGround());
+				}
+			});
+		}, ModuleTest::trackHighestY, c -> !c.data.containsKey("thrownOnGround") ? "no wind charge thrown"
+			: !Boolean.TRUE.equals(c.data.get("thrownOnGround")) ? "thrown after leaving the ground"
+			: rise(c) > 1.6 ? null : String.format("rose only %.2f blocks (a plain jump is 1.25)", rise(c)));
+		// PearlCatcher UpOnly: you throw while looking ahead; the pearl goes straight up and gets caught.
+		add("PearlCatcher UpOnly", PearlCatcher.class, Style.Blatant, 80, c -> {
+			set(module(PearlCatcher.class), "UpOnly", "true");
+			give("ender_pearl 4");
+			give("wind_charge 16");
+		}, c -> {
+			if (c.tick == 5) {
+				((MinecraftAccessor) mc()).redline$startUseItem(); // your right click, looking straight ahead
+			}
+			for (var pearl : mc().level.getEntitiesOfClass(net.minecraft.world.entity.projectile.throwableitemprojectile.ThrownEnderpearl.class,
+				new AABB(X - 20, Y - 5, Z - 20, X + 20, Y + 60, Z + 20))) {
+				c.data.putIfAbsent("pearlVelocity", pearl.getDeltaMovement());
+			}
+			trackHighestY(c);
+		}, c -> {
+			Vec3 v = (Vec3) c.data.get("pearlVelocity");
+			return v == null ? "no pearl thrown" : v.horizontalDistance() > 0.3 ? String.format("pearl not thrown up (horizontal %.2f)", v.horizontalDistance())
+				: rise(c) >= 3 ? null : String.format("not caught: rose only %.1f blocks", rise(c));
+		});
+		// PearlCatcher at speed: sprinting, the wind charge inherits your movement — the catch must still land.
+		add("PearlCatcher sprinting", PearlCatcher.class, Style.Blatant, 80, c -> {
+			give("ender_pearl 4");
+			give("wind_charge 16");
+			forward.accept(c);
+			hold(c, mc().options.keySprint);
+		}, c -> {
+			if (c.tick == 1) {
+				cmd("tp @p " + (X + 0.5) + " " + (Y + 1) + " " + (Z + 0.5) + " -90 -65");
+			}
+			if (c.tick == 12) {
+				mc().gameMode.useItem(mc().player, InteractionHand.MAIN_HAND);
+			}
+			trackHighestY(c);
+		}, c -> rise(c) >= 3 ? null : String.format("not caught while sprinting: rose only %.1f blocks", rise(c)));
+		// LagbackAlert: a teleport somewhere new (pearl, /tp) isn't a lagback; one back to where you just were is.
+		add("LagbackAlert", null, null, 30, null, c -> {
+			if (c.tick == 2) {
+				c.data.put("before", dev.redline.module.client.LagbackAlert.total());
+			}
+			if (c.tick == 4) {
+				cmd("tp @p " + (X + 2.5) + " " + (Y + 1) + " " + (Z + 0.5)); // somewhere new
+			}
+			if (c.tick == 14) {
+				cmd("tp @p " + (X + 0.5) + " " + (Y + 1) + " " + (Z + 0.5)); // back where you were: a setback
+			}
+		}, c -> {
+			int seen = dev.redline.module.client.LagbackAlert.total() - (int) c.data.getOrDefault("before", 0);
+			return seen == 1 ? null : seen + " lagbacks seen (expected 1: only the teleport back)";
+		});
+		// BreachSwap (attribute swap): sword in hand, KillAura hits an armored husk. The packets must go
+		// "mace slot" -> attack -> (a movement or tick-end packet) -> "sword slot", your own hand must never show the mace,
+		// and the swap must not happen against a bare husk.
+		for (boolean armored : new boolean[] {true, false}) {
+			add("BreachSwap attribute " + (armored ? "armored" : "bare"), BreachSwap.class, null, 60, c -> {
+				set(module(BreachSwap.class), "Swap", "Attribute");
+				give("diamond_sword");
+				give("mace[enchantments={breach:4}]");
+				cmd("summon husk " + (X + 2.5) + " " + (Y + 1) + " " + (Z + 0.5) + " {NoAI:1b,PersistenceRequired:1b}");
+				if (armored) {
+					cmd("item replace entity @e[type=husk,x=" + X + ",y=" + Y + ",z=" + Z + ",distance=..10,limit=1] armor.chest with diamond_chestplate");
+				}
+				companion(c, KillAura.class, "Style", "Blatant");
+				listen(c, PacketEvent.Send.class, e -> {
+					var packet = e.packet();
+					List<String> seq = packetLog(c);
+					if (packet instanceof net.minecraft.network.protocol.game.ServerboundSetCarriedItemPacket slot) {
+						seq.add("S" + slot.getSlot());
+					} else if (packet instanceof net.minecraft.network.protocol.game.ServerboundAttackPacket) {
+						seq.add("A");
+					} else if (packet instanceof net.minecraft.network.protocol.game.ServerboundMovePlayerPacket
+						|| packet instanceof net.minecraft.network.protocol.game.ServerboundClientTickEndPacket) {
+						seq.add("M"); // a window boundary: a movement packet, or tick-end when standing still
+					}
+				});
+			}, c -> {
+				if (mc().player.getMainHandItem().is(Items.MACE)) {
+					c.data.put("maceInHand", true);
+				}
+			}, c -> {
+				String log = String.join(" ", packetLog(c));
+				if (c.data.containsKey("maceInHand")) {
+					return "your hand showed the mace";
+				}
+				if (!armored) {
+					return log.contains("S1") ? "swapped against a bare target: " + log : null;
+				}
+				// The first swap: S1 before the first attack, S0 only after a movement packet.
+				String firstSwap = log.contains("S1") ? log.substring(log.indexOf("S1")) : "";
+				String afterAttack = firstSwap.contains(" A") ? firstSwap.substring(firstSwap.indexOf(" A")) : "";
+				int back = afterAttack.indexOf("S0");
+				boolean backAfterMovement = back > 0 && afterAttack.substring(0, back).contains("M");
+				return !log.contains("S1") ? "no swap to the mace slot: " + log
+					: !backAfterMovement ? "swap back not after a movement packet: " + firstSwap
+					: null;
+			});
+		}
+		// The visible variant: the mace really comes out for the hit and the sword returns.
+		add("BreachSwap visible", BreachSwap.class, null, 60, c -> {
+			give("diamond_sword");
+			give("mace[enchantments={breach:4}]");
+			cmd("summon husk " + (X + 2.5) + " " + (Y + 1) + " " + (Z + 0.5) + " {NoAI:1b,PersistenceRequired:1b}");
+			cmd("item replace entity @e[type=husk,x=" + X + ",y=" + Y + ",z=" + Z + ",distance=..10,limit=1] armor.chest with diamond_chestplate");
+			companion(c, KillAura.class, "Style", "Blatant");
+			listen(c, AttackEvent.Pre.class, e -> c.data.merge("hits", 1, (a, b) -> (int) a + (int) b));
+		}, c -> {
+			if (mc().player.getMainHandItem().is(Items.MACE)) {
+				c.data.merge("maceInHand", 1, (a, b) -> (int) a + (int) b);
+			}
+		}, c -> {
+			// Out for exactly one tick per hit: seen in hand, never for long stretches.
+			int ticks = (int) c.data.getOrDefault("maceInHand", 0);
+			int hits = (int) c.data.getOrDefault("hits", 0);
+			return ticks < 1 ? "the Breach mace never came out" : hits > 0 && ticks > hits * 2 ? "the mace stayed out too long: " + ticks + " ticks for " + hits + " hits"
+				: !mc().player.getMainHandItem().is(Items.DIAMOND_SWORD) ? "sword not back" : null;
 		});
 		add("AutoDisconnect", AutoDisconnect.class, null, 40, c -> set(module(AutoDisconnect.class), "Health", "40"), null,
 			c -> "did not disconnect");

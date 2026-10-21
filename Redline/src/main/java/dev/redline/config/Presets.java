@@ -56,7 +56,6 @@ public final class Presets {
 		entry("AutoXP", Map.of("Interval", "3")),
 		// Movement and world: barely past vanilla.
 		entry("Speed", Map.of("AirBoost", "1.00")),
-		entry("NoSlow", Map.of("ItemSpeed", "0.25")),
 		entry("Scaffold", Map.of("Eagle", "true", "AimSpeed", "22", "MinDelay", "2", "MaxDelay", "4")),
 		entry("FastPlace", Map.of("Delay", "3")),
 		entry("FastBreak", Map.of("BreakDelay", "3")),

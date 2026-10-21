@@ -24,6 +24,7 @@ import dev.redline.module.combat.WindChargeAura;
 import dev.redline.module.combat.AutoDisconnect;
 import dev.redline.module.combat.AutoLunge;
 import dev.redline.module.combat.AutoMace;
+import dev.redline.module.combat.BreachSwap;
 import dev.redline.module.combat.AutoPot;
 import dev.redline.module.combat.AutoSoup;
 import dev.redline.module.combat.AutoStun;
@@ -143,6 +144,7 @@ public final class ModuleManager {
 		// Combat — mace
 		register(new MaceSmash());
 		register(new AutoMace());
+		register(new BreachSwap());
 		register(new AntiBot());
 		register(new AutoStun());
 		register(new AutoLunge());
@@ -199,6 +201,7 @@ public final class ModuleManager {
 		register(new HudModule());
 		register(new MenuModule());
 		register(new Rotations());
+		register(new dev.redline.module.client.LagbackAlert());
 	}
 
 	public void init() {
@@ -211,6 +214,7 @@ public final class ModuleManager {
 		if (byName.containsKey(key)) {
 			throw new IllegalStateException("Duplicate module name: " + module.name());
 		}
+		module.markDefaultEnabled();
 		modules.add(module);
 		byName.put(key, module);
 		byClass.put(module.getClass(), module);

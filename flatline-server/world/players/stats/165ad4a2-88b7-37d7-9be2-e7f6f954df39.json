@@ -1,0 +1,50 @@
+{
+  "stats": {
+    "minecraft:mined": {
+      "minecraft:dirt": 6
+    },
+    "minecraft:picked_up": {
+      "minecraft:dirt": 6,
+      "minecraft:rotten_flesh": 26
+    },
+    "minecraft:killed_by": {
+      "minecraft:zombie": 38
+    },
+    "minecraft:used": {
+      "minecraft:stone": 96,
+      "minecraft:golden_apple": 6,
+      "minecraft:wind_charge": 71,
+      "minecraft:diamond_pickaxe": 4,
+      "minecraft:diamond_sword": 14,
+      "minecraft:ender_pearl": 74,
+      "minecraft:mace": 10
+    },
+    "minecraft:custom": {
+      "minecraft:damage_resisted": 11360,
+      "minecraft:time_since_rest": 2158,
+      "minecraft:walk_one_cm": 74655,
+      "minecraft:leave_game": 34,
+      "minecraft:mob_kills": 84,
+      "minecraft:walk_under_water_one_cm": 15380,
+      "minecraft:damage_taken": 13860,
+      "minecraft:damage_dealt": 8620,
+      "minecraft:play_time": 89512,
+      "minecraft:jump": 154,
+      "minecraft:time_since_death": 2157,
+      "minecraft:aviate_one_cm": 122837,
+      "minecraft:sprint_one_cm": 155122,
+      "minecraft:fall_one_cm": 80525,
+      "minecraft:swim_one_cm": 1713,
+      "minecraft:total_world_time": 89512,
+      "minecraft:fly_one_cm": 29539,
+      "minecraft:walk_on_water_one_cm": 290,
+      "minecraft:crouch_one_cm": 2610,
+      "minecraft:sneak_time": 478,
+      "minecraft:deaths": 38
+    },
+    "minecraft:killed": {
+      "minecraft:zombie": 12
+    }
+  },
+  "DataVersion": 5023
+}

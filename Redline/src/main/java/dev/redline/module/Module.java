@@ -52,6 +52,8 @@ public abstract class Module {
 	private final Style fixedStyle;
 	private final EnumSetting<Style> styleSetting;
 	private boolean enabled;
+	/** On or off when created (some, like the HUD, start on): what a profile without this module gets. */
+	private boolean defaultEnabled;
 	/** On, but held off by the selected anti-cheat target (no listeners, onEnable not run). */
 	private boolean suspended;
 
@@ -148,6 +150,15 @@ public abstract class Module {
 			this.enabled = true;
 			suspended = true;
 		}
+	}
+
+	/** Remembers the current on/off state as this module's default (called once, when registered). */
+	public final void markDefaultEnabled() {
+		defaultEnabled = enabled;
+	}
+
+	public final boolean defaultEnabled() {
+		return defaultEnabled;
 	}
 
 	/** On in your config, but held off by the selected anti-cheat target. */

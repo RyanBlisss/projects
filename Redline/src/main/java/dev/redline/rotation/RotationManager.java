@@ -10,7 +10,13 @@ import dev.redline.module.client.Rotations;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.network.protocol.game.ServerboundMovePlayerPacket;
+import net.minecraft.network.protocol.game.ServerboundUseItemPacket;
+import dev.redline.event.events.MovementInputEvent;
+import dev.redline.event.events.PhysicsEvent;
+import dev.redline.mixin.ClientInputAccessor;
 import net.minecraft.util.Mth;
+import net.minecraft.world.entity.player.Input;
+import net.minecraft.world.phys.Vec2;
 
 /**
  * Silent rotations, shared by all modules.
@@ -57,7 +63,23 @@ public final class RotationManager {
 		Redline.EVENTS.subscribe(new Listener<>(RenderWorldEvent.class, e -> smoothCameraFrame(), Priority.HIGHEST, "RotationManager"));
 		Redline.EVENTS.subscribe(new Listener<>(MovementPacketEvent.Pre.class, e -> apply(), Priority.LOWEST, "RotationManager"));
 		Redline.EVENTS.subscribe(new Listener<>(MovementPacketEvent.Post.class, e -> restore(), Priority.HIGHEST, "RotationManager"));
-		Redline.EVENTS.subscribe(new Listener<>(PacketEvent.Sent.class, this::track, Priority.NORMAL, "RotationManager"));
+		Redline.EVENTS.subscribe(new Listener<>(PacketEvent.Send.class, e -> {
+			if (!e.isCancelled()) {
+				track(e.packet());
+			}
+		}, Priority.LOWEST, "RotationManager"));
+		// Send, not Sent: Send runs on the game thread the moment the item is used, before this tick's movement
+		// packet. Sent can come later from the network thread (on a real server), a tick too late.
+		Redline.EVENTS.subscribe(new Listener<>(PacketEvent.Send.class, e -> {
+			if (!e.isCancelled() && e.packet() instanceof ServerboundUseItemPacket use && !Boolean.getBoolean("redline.noUseSync")) {
+				usedWith = new Rotation(use.yRot(), use.xRot());
+			}
+		}, Priority.LOWEST, "RotationManager"));
+		Redline.EVENTS.subscribe(new Listener<>(MovementInputEvent.class, this::fixMovement, Priority.LOWEST, "RotationManager"));
+		// MoveFix, part two: the physics step turns keys into motion with getYRot(), so it runs with the
+		// head's yaw (restored right after, the camera never renders it).
+		Redline.EVENTS.subscribe(new Listener<>(PhysicsEvent.Pre.class, e -> physicsYaw(true), Priority.LOWEST, "RotationManager"));
+		Redline.EVENTS.subscribe(new Listener<>(PhysicsEvent.Post.class, e -> physicsYaw(false), Priority.HIGHEST, "RotationManager"));
 	}
 
 	/** Ask for the server to see {@code rotation} this tick. */
@@ -169,7 +191,14 @@ public final class RotationManager {
 		if (player == null) {
 			return;
 		}
-		Rotation next = next(new Rotation(player.getYRot(), player.getXRot()));
+		Rotation camera = new Rotation(player.getYRot(), player.getXRot());
+		Rotation next = next(camera);
+		Rotation use = usedWith;
+		usedWith = null;
+		if (use != null) {
+			// An item went out with this rotation: the movement packet must say exactly the same (BadPacketsJ).
+			next = use.yaw() == camera.yaw() && use.pitch() == camera.pitch() ? null : use;
+		}
 		previousSilent = silent;
 		silent = next;
 		if (next == null) {
@@ -200,6 +229,118 @@ public final class RotationManager {
 		Rotation back = RotationUtil.step(silent, camera, settings.returnSpeed());
 		return RotationUtil.angle(back, camera) < 0.5f ? null : back;
 	}
+	/**
+	 * The rotation an item-use packet carried this tick (null = none). Vanilla's use-item packet holds the
+	 * rotation it was used with, and anti-cheats require the tick's movement packet to match it exactly
+	 * (Flatline's BadPacketsJ) — a throw with your camera's rotation while a module turns the head silently
+	 * would break that. So whatever an item was used with wins this tick's rotation.
+	 */
+	private volatile Rotation usedWith;
+
+	/** What {@link #next} will return this tick, without its side effects (for MoveFix, earlier in the tick). */
+	private Rotation upcoming(Rotation camera) {
+		Rotation use = usedWith;
+		if (use != null) {
+			return use.yaw() == camera.yaw() && use.pitch() == camera.pitch() ? null : use;
+		}
+		Rotations settings = settings();
+		if (requested != null) {
+			return RotationUtil.step(silent != null ? silent : camera, requested, 0);
+		}
+		if (silent == null || !settings.isEnabled()) {
+			return null;
+		}
+		if (holdLeft > 0) {
+			return silent;
+		}
+		Rotation back = RotationUtil.step(silent, camera, settings.returnSpeed());
+		return RotationUtil.angle(back, camera) < 0.5f ? null : back;
+	}
+
+	/**
+	 * MoveFix. A movement prediction (Flatline's Simulation) moves you by your keys <em>relative to the yaw
+	 * you sent</em>. With the head turned silently, W pressed toward the camera's front is "W" toward the
+	 * silent yaw's front — a different direction than you actually go, so every tick mismatches. Here the
+	 * keys are re-picked among the 8 combinations relative to the silent yaw, taking the one closest to the
+	 * direction you meant: then keys, head and movement agree (and sprint, which needs "forward", stops by
+	 * itself when the closest is sideways or back).
+	 */
+	private void fixMovement(MovementInputEvent event) {
+		LocalPlayer player = Minecraft.getInstance().player;
+		Rotations settings = settings();
+		physicsRotation = null;
+		if (player == null || !settings.isEnabled() || !settings.moveFix()) {
+			return;
+		}
+		Rotation head = upcoming(new Rotation(player.getYRot(), player.getXRot()));
+		if (head == null) {
+			return;
+		}
+		float offset = Mth.wrapDegrees(head.yaw() - player.getYRot());
+		boolean pitchMatters = !Boolean.getBoolean("redline.noPhysicsPitch");
+		if (Math.abs(offset) >= 1f || pitchMatters && head.pitch() != player.getXRot()) {
+			// The server simulates this tick with the head's rotation — yaw for walking, pitch too for gliding
+			// and swimming — even with no keys held (an elytra glides without any).
+			physicsRotation = pitchMatters ? head : new Rotation(head.yaw(), player.getXRot());
+		}
+		Input keys = event.input().keyPresses;
+		float forward = (keys.forward() ? 1 : 0) - (keys.backward() ? 1 : 0);
+		float strafe = (keys.left() ? 1 : 0) - (keys.right() ? 1 : 0);
+		if (forward == 0 && strafe == 0 || Math.abs(offset) < 1f) {
+			return;
+		}
+		// The direction you meant, as an angle relative to the camera; then relative to the head.
+		// (Vanilla: world = (strafe·cos − forward·sin, forward·cos + strafe·sin) of the yaw, so turning the
+		// reference yaw by +offset turns the local angle atan2(strafe, forward) by +offset too.)
+		double wanted = Math.atan2(strafe, forward) + Math.toRadians(offset);
+		int bestF = 0;
+		int bestS = 0;
+		double bestDot = -2;
+		for (int f = -1; f <= 1; f++) {
+			for (int s = -1; s <= 1; s++) {
+				if (f == 0 && s == 0) {
+					continue;
+				}
+				double dot = Math.cos(Math.atan2(s, f) - wanted);
+				if (dot > bestDot + 1e-6) {
+					bestDot = dot;
+					bestF = f;
+					bestS = s;
+				}
+			}
+		}
+		event.input().keyPresses = new Input(bestF > 0, bestF < 0, bestS > 0, bestS < 0, keys.jump(), keys.shift(), keys.sprint());
+		((ClientInputAccessor) event.input()).redline$setMoveVector(new Vec2(bestS, bestF).normalized());
+	}
+
+	/** The head's rotation for this tick's physics step (null = the camera's), and the camera's to restore. */
+	private Rotation physicsRotation;
+	private float physicsCameraYaw;
+	private float physicsCameraPitch;
+	private boolean physicsSwapped;
+
+	private void physicsYaw(boolean before) {
+		LocalPlayer player = Minecraft.getInstance().player;
+		if (player == null) {
+			return;
+		}
+		if (before) {
+			Rotation head = physicsRotation;
+			if (head != null) {
+				physicsCameraYaw = player.getYRot();
+				physicsCameraPitch = player.getXRot();
+				player.setYRot(head.yaw());
+				player.setXRot(head.pitch());
+				physicsSwapped = true;
+			}
+		} else if (physicsSwapped) {
+			player.setYRot(physicsCameraYaw);
+			player.setXRot(physicsCameraPitch);
+			physicsSwapped = false;
+			physicsRotation = null;
+		}
+	}
+
 	private void restore() {
 		LocalPlayer player = Minecraft.getInstance().player;
 		if (swapped && player != null) {
@@ -211,8 +352,8 @@ public final class RotationManager {
 		noHold = false;
 	}
 
-	private void track(PacketEvent.Sent event) {
-		if (event.packet() instanceof ServerboundMovePlayerPacket move && move.hasRotation()) {
+	private void track(net.minecraft.network.protocol.Packet<?> packet) {
+		if (packet instanceof ServerboundMovePlayerPacket move && move.hasRotation()) {
 			serverRotation = new Rotation(move.getYRot(0), move.getXRot(0));
 		}
 	}

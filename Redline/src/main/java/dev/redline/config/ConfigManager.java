@@ -142,7 +142,8 @@ public final class ConfigManager {
 		}
 		// Enable last, so onEnable sees the loaded settings.
 		if (module.persistsEnabled()) {
-			module.setEnabled(json.has("enabled") && json.get("enabled").getAsBoolean());
+			// Not in this profile (e.g. a module added since it was saved): its default, like a fresh config.
+			module.setEnabled(json.has("enabled") ? json.get("enabled").getAsBoolean() : module.defaultEnabled());
 		}
 	}
 
