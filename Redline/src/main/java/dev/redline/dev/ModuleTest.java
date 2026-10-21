@@ -1676,6 +1676,39 @@ public final class ModuleTest {
 		}, c -> (int) c.data.getOrDefault("workTicks", 0) < 3 ? "AutoTotem never worked in the inventory (" + c.data.getOrDefault("workTicks", 0) + " ticks)"
 			: (int) c.data.getOrDefault("walked", 0) > 0 ? "walking forward during " + c.data.get("walked") + " of " + c.data.get("workTicks") + " ticks of AutoTotem's work"
 			: !mc().player.getOffhandItem().is(Items.TOTEM_OF_UNDYING) ? "no totem in offhand" : null);
+		// AutoTotem speed: with no reaction delay the totem must be in the offhand within a few ticks of the module
+		// turning on (tick 2) — OneTick for a hotbar totem, ClickWithoutOpening for one in the inventory (no screen).
+		for (boolean closedClick : new boolean[] {false, true}) {
+			add("AutoTotem fast " + (closedClick ? "ClickWithoutOpening" : "OneTick"), AutoTotem.class, Style.Ghost, 60, c -> {
+				set(module(AutoTotem.class), "MinDelay", "0");
+				set(module(AutoTotem.class), "MaxDelay", "0");
+				if (closedClick) {
+					set(module(AutoTotem.class), "ClickWithoutOpening", "true");
+					give("stone 576"); // fills the hotbar: the totems land in the main inventory
+				} else {
+					set(module(AutoTotem.class), "OneTick", "true");
+					give("diamond_sword");
+				}
+				give("totem_of_undying 2");
+				module(AutoTotem.class).setEnabled(false);
+			}, c -> {
+				if (c.tick == 2) {
+					module(AutoTotem.class).setEnabled(true);
+				}
+				if (mc().gui.screen() != null) {
+					c.data.put("screenOpened", true);
+				}
+				if (!c.data.containsKey("at") && mc().player.getOffhandItem().is(Items.TOTEM_OF_UNDYING)) {
+					c.data.put("at", c.tick);
+				}
+			}, c -> {
+				Integer at = (Integer) c.data.get("at");
+				return at == null ? "no totem in offhand"
+					: at - 2 > 5 ? "took " + (at - 2) + " ticks with no reaction delay (expected ≤ 5)"
+					: closedClick && c.data.containsKey("screenOpened") ? "the inventory opened (ClickWithoutOpening should not)"
+					: !closedClick && !mc().player.getMainHandItem().is(Items.DIAMOND_SWORD) && mc().player.getInventory().getSelectedSlot() != 0 ? "selected slot not restored" : null;
+			});
+		}
 		add("AutoDisconnect", AutoDisconnect.class, null, 40, c -> set(module(AutoDisconnect.class), "Health", "40"), null,
 			c -> "did not disconnect");
 	}
