@@ -42,13 +42,17 @@ import java.util.concurrent.ThreadLocalRandom;
  *   <li>{@code OnlyWhileFighting}: only within {@code FightWindow} ms of your last hit. Released at once
  *   when the target leaves {@code Range}, you get hurt ({@code FlushOnHurt}), or the module turns off.</li>
  * </ul>
+ * <b>Ghost</b> always holds everything ({@code All}): an anti-cheat that pings you (transactions) then sees
+ * you acknowledge the target's new position only when you'd also have received it — you look laggy, not
+ * like you hit somewhere you'd been told it had left. <b>Blatant</b> lets you pick.
+ * <p>
  * Held packets are released in arrival order, on the game thread.
  */
 public final class Backtrack extends Module {
 	public enum Mode { Entity, All }
 
-	private final EnumSetting<Mode> mode = choice("Mode",
-		"Entity: hold only the target's movement. All: hold every incoming packet (looks like lag)", Mode.Entity);
+	private final EnumSetting<Mode> mode = blatantOnly(choice("Mode",
+		"Entity: hold only the target's movement. All: hold every incoming packet (looks like lag)", Mode.Entity));
 	private final NumberSetting minDelay = number("MinDelay", "Shortest hold, ms (rolled each time a hold starts)", 100, 0, 1000, 10);
 	private final NumberSetting maxDelay = number("MaxDelay", "Longest hold, ms", 200, 0, 1000, 10);
 	private final NumberSetting range = number("Range", "Hold while the target is within this distance, blocks", 6.0, 2.0, 12.0, 0.5);
@@ -144,11 +148,15 @@ public final class Backtrack extends Module {
 			return;
 		}
 		Packet<?> packet = event.packet();
-		if (mode.is(Mode.Entity) && entityOf(packet) != targetId) {
+		if (effectiveMode() == Mode.Entity && entityOf(packet) != targetId) {
 			return;
 		}
 		event.cancel();
 		queue.add(new Held(packet, System.currentTimeMillis() + delay));
+	}
+
+	private Mode effectiveMode() {
+		return style() == Style.Ghost ? Mode.All : mode.get();
 	}
 
 	/** The entity a movement packet moves, or -1 for any other packet. */
@@ -188,6 +196,6 @@ public final class Backtrack extends Module {
 
 	@Override
 	public String hudInfo() {
-		return mode.display() + " " + minDelay.getInt() + "-" + maxDelay.getInt() + "ms";
+		return effectiveMode().name() + " " + minDelay.getInt() + "-" + maxDelay.getInt() + "ms";
 	}
 }

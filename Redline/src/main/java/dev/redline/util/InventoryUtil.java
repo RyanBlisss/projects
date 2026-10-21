@@ -72,10 +72,20 @@ public final class InventoryUtil {
 		return inventorySlot < Inventory.SELECTION_SIZE ? 36 + inventorySlot : inventorySlot;
 	}
 
-	/** Selects a hotbar slot and tells the server right away, like pressing a number key. */
-	public static void selectSlot(int hotbarSlot) {
+	/**
+	 * Selects a hotbar slot and tells the server, like pressing a number key. If a click or other action already
+	 * went out since the last movement packet, the switch waits for the next one (see {@link PacketOrder}) —
+	 * vanilla never sends a slot change after a click in the same tick. Returns whether it happened now.
+	 */
+	public static boolean selectSlot(int hotbarSlot) {
+		if (PacketOrder.slotChangeWouldConflict()) {
+			PacketOrder.defer(hotbarSlot);
+			return false;
+		}
+		PacketOrder.clearPending();
 		mc().player.getInventory().setSelectedSlot(hotbarSlot);
 		((MultiPlayerGameModeAccessor) (Object) mc().gameMode).redline$syncSelectedSlot();
+		return true;
 	}
 
 	/** The F key: swap the selected hotbar item with the offhand. */

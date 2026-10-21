@@ -4,6 +4,8 @@ import com.llamalad7.mixinextras.injector.wrapmethod.WrapMethod;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import dev.redline.Redline;
 import dev.redline.event.events.ItemSlowdownEvent;
+import dev.redline.event.events.MovementInputEvent;
+import dev.redline.event.events.PhysicsEvent;
 import dev.redline.event.events.MovementPacketEvent;
 import dev.redline.event.events.PlayerMoveEvent;
 import dev.redline.event.events.PlayerUpdateEvent;
@@ -25,6 +27,21 @@ public abstract class LocalPlayerMixin {
 	)
 	private void redline$beforePhysics(CallbackInfo ci) {
 		Redline.EVENTS.post(PlayerUpdateEvent.INSTANCE);
+		Redline.EVENTS.post(PhysicsEvent.Pre.INSTANCE);
+	}
+
+	@Inject(
+		method = "aiStep",
+		at = @At(value = "INVOKE", target = "Lnet/minecraft/client/player/AbstractClientPlayer;aiStep()V", shift = At.Shift.AFTER)
+	)
+	private void redline$afterPhysics(CallbackInfo ci) {
+		Redline.EVENTS.post(PhysicsEvent.Post.INSTANCE);
+	}
+
+	/** Keys → this tick's movement input; before sprint logic, physics and the input packet use it. */
+	@Inject(method = "aiStep", at = @At(value = "INVOKE", target = "Lnet/minecraft/client/player/ClientInput;tick()V", shift = At.Shift.AFTER))
+	private void redline$afterInput(CallbackInfo ci) {
+		Redline.EVENTS.post(new MovementInputEvent(((LocalPlayer) (Object) this).input));
 	}
 
 	/** {@code sendChanges} builds the tick's movement packet; it runs from {@code Minecraft.tick} after all entities ticked. */

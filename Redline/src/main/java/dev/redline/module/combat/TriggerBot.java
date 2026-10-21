@@ -8,6 +8,7 @@ import dev.redline.setting.BoolSetting;
 import dev.redline.setting.EnumSetting;
 import dev.redline.setting.NumberSetting;
 import dev.redline.util.CombatUtil;
+import dev.redline.util.CritTiming;
 import dev.redline.util.Targets;
 import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.world.entity.Entity;
@@ -25,14 +26,11 @@ import java.util.concurrent.ThreadLocalRandom;
  * crosshair is on a target — no charge, delay or crit timing; a smash doesn't need them. Once per fall.
  */
 public final class TriggerBot extends Module {
-	public enum CritTiming { Off, WhenAirborne, Only }
-
 	private final NumberSetting charge = number("Charge", "Attack charge required, % (100 = full cooldown)", 95, 0, 100, 1);
 	private final NumberSetting minDelay = number("MinDelay", "Shortest delay after the crosshair lands on a target, ms", 50, 0, 1000, 5);
 	private final NumberSetting maxDelay = number("MaxDelay", "Longest delay, ms", 150, 0, 1000, 5);
 	private final BoolSetting onlyWhileHolding = bool("OnlyWhileHolding", "Only while you hold left click", false);
-	private final EnumSetting<CritTiming> critTiming = choice("CritTiming",
-		"Off: any time. WhenAirborne: in the air, wait until falling. Only: only ever hit while falling", CritTiming.Off);
+	private final EnumSetting<CritTiming> critTiming = choice("CritTiming", CritTiming.DESCRIPTION, CritTiming.Off);
 	private final NumberSetting hitChance = number("HitChance", "Chance to actually click when ready, % (lower = more human misses)", 100, 1, 100, 1);
 	private final BoolSetting requireWeapon = bool("RequireWeapon", "Only with a sword, axe, mace or spear in hand", false);
 	private final NumberSetting grace = number("Grace",
@@ -93,20 +91,8 @@ public final class TriggerBot extends Module {
 			// keeps the human delay already served, so it fires the instant MinFall is reached.
 			return;
 		}
-		boolean falling = !player.onGround() && player.getDeltaMovement().y < 0 && player.fallDistance > 0;
-		switch (critTiming.get()) {
-			case WhenAirborne -> {
-				if (!player.onGround() && !falling) {
-					return;
-				}
-			}
-			case Only -> {
-				if (!falling) {
-					return;
-				}
-			}
-			default -> {
-			}
+		if (!critTiming.get().allows(player)) {
+			return; // on the way up: wait for the fall (the delay already served is kept)
 		}
 		if (ThreadLocalRandom.current().nextDouble(100) < hitChance.getDouble()) {
 			CombatUtil.attack(target, true);

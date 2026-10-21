@@ -18,6 +18,7 @@ import dev.redline.rotation.AimPoint;
 import dev.redline.rotation.Rotation;
 import dev.redline.rotation.RotationUtil;
 import dev.redline.util.KeyUtil;
+import dev.redline.util.PacketOrder;
 import dev.redline.util.SlotSwitch;
 import net.minecraft.world.InteractionHand;
 import dev.redline.util.Targets;
@@ -44,8 +45,9 @@ import net.minecraft.world.phys.shapes.VoxelShape;
  * just before the hit (a number-key press), then your previous item comes back after {@code SwitchBack}
  * ticks. Lets you carry a sword and still land mace smashes.
  * <p>
- * {@code StunSlam}: if the target is blocking with a shield, your axe hits first and the mace right
- * after, in the same tick — the axe disables the shield, so the smash lands.
+ * {@code StunSlam}: if the target is blocking with a shield, your hit goes out with the axe (disabling the
+ * shield for 5 s) and the mace smash follows right after the next movement packet, while you're still falling.
+ * (Not in the same tick: a slot change after a hit in one tick is impossible for vanilla — PacketOrderE.)
  * <p>
  * {@code KillHit}: AutoMace clicks by itself, whatever the timing (charge, crit, your clicks), the moment a
  * mace hit would kill a target in reach: the damage is worked out like vanilla — the mace's damage scaled
@@ -73,7 +75,7 @@ public final class AutoMace extends Module {
 	private enum Step { Idle, EquipChest, Hit, EquipElytra }
 
 	private final NumberSetting minFall = number("MinFall", "Only swap when falling at least this far (smash needs > 1.5)", 2.0, 1.6, 20.0, 0.1);
-	private final BoolSetting stunSlam = bool("StunSlam", "Against a shield: hit with your axe first, then the mace, in the same tick", true);
+	private final BoolSetting stunSlam = bool("StunSlam", "Against a shield: hit with your axe first (disables it), then smash with the mace next tick", true);
 
 	// Switching (what you see in your hand)
 	private final BoolSetting switchEarly = bool("SwitchEarly", "Falling toward a target: take the mace out before the hit, like pressing its key", true);
@@ -106,8 +108,8 @@ public final class AutoMace extends Module {
 		number("TurnSpeed", "Smoothness: head turn per tick toward the target (server-side), degrees; 0 = instant", 35, 0, 180, 1));
 	private final Targets targets = targets(true, true, false);
 
-	/** Set while the axe hit of a stun slam is being sent (it goes through attack() again). */
-	private boolean stunning;
+	/** StunSlam: the shield is down, smash this target with the mace next window (null = none). */
+	private Entity slamTarget;
 
 	private final SlotSwitch slots = new SlotSwitch();
 	private Step step = Step.Idle;
@@ -126,6 +128,7 @@ public final class AutoMace extends Module {
 		on(AttackEvent.Pre.class, e -> beforeAttack(mc.player, e.target()));
 		on(TickEvent.Pre.class, e -> {
 			slots.tick();
+			slamTick(mc.player);
 			tickAuto(mc.player);
 		});
 		on(TickEvent.Post.class, e -> {
@@ -227,8 +230,11 @@ public final class AutoMace extends Module {
 	}
 
 	private void idle(LocalPlayer player, int mace) {
-		if (mace < 0) {
-			return;
+		if (mace < 0 || smallJump(player)) {
+			if (slots.holding() && player.onGround()) {
+				release();
+			}
+			return; // a normal jump: AutoMace stays out of it entirely
 		}
 		if (elytraSwap.isOn() && player.isFallFlying() && wearingElytra(player)) {
 			int chest = bestChestplate(player);
@@ -275,6 +281,9 @@ public final class AutoMace extends Module {
 	/** Its own mace hit: turn (or wait for the crosshair), wait out the switch delay, click. */
 	private void tickHit(LocalPlayer player, int mace) {
 		swappedFor++;
+		if (PacketOrder.hasPending()) {
+			return; // the mace switch waits for the next packet window; don't ask (and restart the delay) again
+		}
 		boolean elytra = elytraSlot >= 0;
 		if (mace < 0 || (elytra && (player.onGround() || swappedFor > swapTimeout.getInt())) || (!elytra && swappedFor > (waitForCharge.isOn() ? 50 : 20))) {
 			finishHit(player);
@@ -287,7 +296,9 @@ public final class AutoMace extends Module {
 			}
 			return;
 		}
-		boolean aimed = aim(player, target);
+		// No aiming while still gliding: with an elytra the head's pitch steers the flight (server-side, and with
+		// MoveFix client-side too), so a silent aim would bend the dive off the target.
+		boolean aimed = !player.isFallFlying() && aim(player, target);
 		if (stepWait > 0) {
 			stepWait--;
 			return;
@@ -456,7 +467,7 @@ public final class AutoMace extends Module {
 	}
 
 	private void beforeAttack(LocalPlayer player, Entity target) {
-		if (stunning || player.fallDistance < minFall.getDouble() || player.isFallFlying()) {
+		if (player.fallDistance < minFall.getDouble() || player.isFallFlying() || smallJump(player)) {
 			return;
 		}
 		int mace = InventoryUtil.findHotbar(stack -> stack.is(Items.MACE));
@@ -465,25 +476,42 @@ public final class AutoMace extends Module {
 		}
 		boolean slam = stunSlam.isOn() && AutoStun.isBlocking(target);
 		int axe = slam ? InventoryUtil.findHotbar(CombatUtil::disablesShields) : -1;
-		if (player.getMainHandItem().is(Items.MACE) && axe < 0) {
+		if (axe >= 0) {
+			// This hit becomes the axe stun; the smash follows next window (see slamTick).
+			slots.hold(axe);
+			slamTarget = target;
+			return;
+		}
+		if (player.getMainHandItem().is(Items.MACE)) {
 			if (step == Step.Idle && slots.active()) {
 				release(); // SwitchEarly's mace just landed its hit
 			}
 			return;
 		}
-		if (axe >= 0) {
-			stunning = true;
-			try {
-				slots.hold(axe);
-				mc.gameMode.attack(player, target); // the stun: disables the shield
-			} finally {
-				stunning = false;
-			}
-		}
-		slots.hold(mace); // the attack in progress becomes the smash
+		slots.hold(mace); // the attack in progress becomes the smash (switch first, then the hit: vanilla order)
 		if (step == Step.Idle) {
 			release();
 		}
+	}
+
+	/** StunSlam, part two: the mace smash, first thing in the window after the axe hit. */
+	private void slamTick(LocalPlayer player) {
+		Entity target = slamTarget;
+		if (target == null) {
+			return;
+		}
+		slamTarget = null;
+		int mace = InventoryUtil.findHotbar(stack -> stack.is(Items.MACE));
+		if (mace < 0 || !target.isAlive() || player.onGround() || player.fallDistance < minFall.getDouble()
+			|| target.getBoundingBox().distanceToSqr(player.getEyePosition()) > reach.getDouble() * reach.getDouble()) {
+			release();
+			return;
+		}
+		slots.hold(mace);
+		if (player.getMainHandItem().is(Items.MACE)) {
+			CombatUtil.attack(target, true);
+		}
+		release();
 	}
 
 	/**
@@ -498,6 +526,19 @@ public final class AutoMace extends Module {
 	public static boolean shouldHold(LocalPlayer player) {
 		AutoMace self = Redline.modules().get(AutoMace.class);
 		return self != null && self.isEnabled() && self.smashComing(player);
+	}
+
+	/**
+	 * In the air on a fall that won't reach {@code MinFall} — an ordinary jump (peaks around 1.25 blocks) or a
+	 * small drop. AutoMace ignores these completely: no swaps, no KillHit.
+	 */
+	private boolean smallJump(LocalPlayer player) {
+		if (player.onGround() || player.isFallFlying() || player.isInWater() || player.isInLava()
+			|| player.onClimbable() || player.isPassenger() || player.getAbilities().flying) {
+			return false;
+		}
+		double need = minFall.getDouble();
+		return player.fallDistance < need && expectedFall(player) < need;
 	}
 
 	private boolean smashComing(LocalPlayer player) {

@@ -15,6 +15,7 @@ import dev.redline.setting.EnumSetting;
 import dev.redline.setting.NumberSetting;
 import dev.redline.util.BlockUtil;
 import dev.redline.util.CombatUtil;
+import dev.redline.util.KeyUtil;
 import dev.redline.util.MoveUtil;
 import dev.redline.util.Placer;
 import net.minecraft.client.player.LocalPlayer;
@@ -75,13 +76,20 @@ public final class Scaffold extends Module {
 
 	private int cooldown;
 	private BlockUtil.Placement pending;
+	/** Ghost Eagle is holding the sneak key for you. */
+	private boolean sneaking;
 
 	public Scaffold() {
 		super("Scaffold", "Places blocks under you", Category.World, Style.Ghost, Style.Blatant);
 		on(PlayerUpdateEvent.class, e -> beforePhysics(mc.player));
-		on(TickEvent.Pre.class, e -> plan(mc.player));
-		// Post: after this tick's movement packet carried the rotation, like a click on the next frame.
-		on(TickEvent.Post.class, e -> place(mc.player));
+		// Click first, with the rotation last tick's movement packet already carried (a click on the next
+		// frame, before this tick's movement packet — vanilla order; clicking after it is what Post checks
+		// catch), then plan and turn toward the next placement.
+		on(TickEvent.Pre.class, e -> {
+			eagle(mc.player);
+			place(mc.player);
+			plan(mc.player);
+		});
 		on(EdgeSafetyEvent.class, e -> {
 			if (style() == Style.Blatant && safeWalk.isOn()) {
 				e.setSafe(true);
@@ -93,17 +101,38 @@ public final class Scaffold extends Module {
 	protected void onEnable() {
 		cooldown = 0;
 		pending = null;
+		sneaking = false;
+	}
+
+	@Override
+	protected void onDisable() {
+		if (sneaking) {
+			sneaking = false;
+			KeyUtil.restore(mc.options.keyShift);
+		}
+	}
+
+	/**
+	 * Ghost Eagle: the real sneak key goes down at an edge and up when there's a block under you again —
+	 * before the tick reads your input, so the movement is a true sneak (slowed, and what the server's
+	 * movement prediction expects), not just the sneak flag.
+	 */
+	private void eagle(LocalPlayer player) {
+		boolean want = style() == Style.Ghost && eagle.isOn() && player.onGround() && overEdge(player);
+		if (want && !sneaking) {
+			mc.options.keyShift.setDown(true);
+			sneaking = true;
+		} else if (!want && sneaking) {
+			KeyUtil.restore(mc.options.keyShift);
+			sneaking = false;
+		}
 	}
 
 	// ---- ghost --------------------------------------------------------------
 
 	private void beforePhysics(LocalPlayer player) {
 		if (style() == Style.Ghost) {
-			if (eagle.isOn() && player.onGround() && overEdge(player)) {
-				Input keys = player.input.keyPresses;
-				player.input.keyPresses = new Input(keys.forward(), keys.backward(), keys.left(), keys.right(), keys.jump(), true, keys.sprint());
-			}
-			return;
+			return; // Eagle presses the sneak key at tick start instead
 		}
 
 		if (!keepSprint.isOn() && pending != null) {
@@ -172,10 +201,11 @@ public final class Scaffold extends Module {
 			return;
 		}
 
-		if (pending == null) {
-			return;
+		if (pending == null || !BlockUtil.isReplaceable(mc.level, pending.hitResult().getBlockPos().relative(pending.hitResult().getDirection()))
+			|| pending.hitVec().distanceTo(player.getEyePosition()) > player.blockInteractionRange()) {
+			return; // planned last tick: already filled, or out of reach since
 		}
-		// The movement packet just sent carried the rotation: click only if it's on the block.
+		// Last tick's movement packet carried the rotation: click only if it's on the block.
 		boolean aims = style() == Style.Ghost || rotations.is(Rotations.Silent);
 		if (aims && !RotationUtil.hits(player.getEyePosition(), Redline.rotations().serverRotation(), new AABB(pending.neighbor()), 6)) {
 			return; // still turning toward the face

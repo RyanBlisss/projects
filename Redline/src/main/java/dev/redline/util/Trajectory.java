@@ -26,7 +26,8 @@ import java.util.function.Predicate;
  *   <li>Arrows and tridents: move, then drag, then gravity.</li>
  *   <li>Wind charges: no gravity, no drag — a straight line.</li>
  * </ul>
- * A throw also inherits the thrower's movement (vertical only while airborne).
+ * A throw also inherits the thrower's movement (vertical only while airborne) — the server uses its
+ * "known movement", how far you moved with your last movement packet, not your velocity: see {@link #knownMovement}.
  */
 public final class Trajectory {
 	private Trajectory() {
@@ -94,8 +95,17 @@ public final class Trajectory {
 		float pitch = rotation.pitch() * ((float) Math.PI / 180f);
 		float pitchWithOffset = (rotation.pitch() + spec.pitchOffset()) * ((float) Math.PI / 180f);
 		Vec3 dir = new Vec3(-Math.sin(yaw) * Math.cos(pitch), -Math.sin(pitchWithOffset), Math.cos(yaw) * Math.cos(pitch));
-		Vec3 own = player.getDeltaMovement();
+		Vec3 own = knownMovement(player);
 		return dir.normalize().scale(spec.speed()).add(own.x, player.onGround() ? 0 : own.y, own.z);
+	}
+
+	/**
+	 * What a thrown projectile inherits: vanilla's {@code shootFromRotation} adds {@code getKnownMovement()},
+	 * which for a player on the server is how far they moved last tick (from their movement packets) — at speed
+	 * (elytra, rockets, knockback) that can differ a lot from the client's velocity.
+	 */
+	public static Vec3 knownMovement(LocalPlayer player) {
+		return new Vec3(player.getX() - player.xo, player.getY() - player.yo, player.getZ() - player.zo);
 	}
 
 	/**
