@@ -1,0 +1,18 @@
+product_id: 4723
+url: https://www.euromince.sk/sk/1-euro-obehove/4723-1-euro-slovensko-2017-unc.html
+name: 1 Euro Slovensko 2017 (UNC)
+reference: SK2017OC02
+categories: 1 Euro obehové
+price_eur: 9
+availability: Vypredané
+description_on_page: <p>Slovensk&aacute; n&aacute;rodn&aacute;&nbsp;1 Euro minca vyobrazuje symbol Slovenskej Republiky - dvojit&yacute; kr&iacute;ž, vzt&yacute;čen&yacute; na strednom vyv&yacute;&scaron;enom vŕ&scaron;ku trojvr&scaron;ia. Autorom je Ivan Reh&aacute;k.</p>
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Slovensko
+- Rok: 2017
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4723-1.jpg

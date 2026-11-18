@@ -1,0 +1,21 @@
+product_id: 13137
+url: https://www.euromince.sk/sk/2-euro-proof-/13137-2-euro-belgicko-2016-dieta-v-nudzi-proof.html
+name: 2 Euro Belgicko 2016 - Dieťa v núdzi (Proof)
+reference: BE2016CP01
+categories: 2 Euro proof
+price_eur: 18
+availability: Vypredané
+description_on_page: (none)
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Belgicko
+- Rok: 2016
+- Náklad: 10.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Dátum emisie: 05 / 2016
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13137-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13137-2.jpg

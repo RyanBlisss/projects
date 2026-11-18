@@ -1,0 +1,17 @@
+product_id: 113
+url: https://www.euromince.sk/sk/2-euro-pamatne/113-2-euro-belgicko-2012-10-vyrocia-vzniku-eura-unc.html
+name: 2 Euro Belgicko 2012 - 10. výročia vzniku Eura (UNC)
+reference: BE2012CC02
+categories: 2 Euro pamätné
+price_eur: 4.25
+availability: Na sklade
+description_on_page: (none)
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Belgicko
+- Rok: 2012
+- Náklad: 5.000.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/113-1.jpg

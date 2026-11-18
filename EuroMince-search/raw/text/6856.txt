@@ -1,0 +1,23 @@
+product_id: 6856
+url: https://www.euromince.sk/sk/2-euro-proof-/6856-2-euro-francuzsko-2018-bleuet-de-france-francuzska-nevadza-proof.html
+name: 2 Euro Francúzsko 2018 - Bleuet de France (francúzska nevädza) (Proof)
+reference: FR2018CP01
+categories: 2 Euro proof
+price_eur: 35
+availability: Vypredané
+description_on_page: <p>Už 100 rokov je nev&auml;dza poľn&aacute; vo Franc&uacute;zsku kvetom pamiatky a solidarity. Jej symbolika sa<br />zrodila spolu so snahou pom&ocirc;cť vojakom zmrzačen&yacute;m počas prvej svetovej vojny (1914 &ndash; 1918). Tento kvietok sa</p>
+<p>r&yacute;chlo stal symbolom cel&eacute;ho franc&uacute;zskeho n&aacute;roda, ktor&yacute; si takto ctil obetavosť svojich vojakov pri obrane vlastnej kra-<br />jiny a jej ide&aacute;lov.</p>
+<p>Dnes je tzv. franc&uacute;zska nev&auml;dza naďalej tradičnou ikonou mor&aacute;lnej a finančnej podpory pre vojnov&yacute;ch veter&aacute;nov<br />a obete minul&yacute;ch aj v s&uacute;časnosti prebiehaj&uacute;cich vojen, ako aj pre obete terorizmu.<br />Franc&uacute;zska nev&auml;dza takisto uchov&aacute;va odkaz pre najmlad&scaron;iu gener&aacute;ciu symbolizuj&uacute;c tradičn&eacute; vzory a hodnoty, ak&yacute;mi s&uacute;<br />re&scaron;pekt, mier a tolerancia. Akt &uacute;ctyvzdania t&yacute;m, ktor&iacute; bojovali a ktor&iacute; dnes bojuj&uacute; za na&scaron;u slobodu.</p>
+<p>&Uacute;stredn&yacute;m mot&iacute;vom vzoru je kvet nev&auml;dze. Obkolesuje ho n&aacute;pis: &bdquo;Le Bleuet de France, fleur de m&eacute;moire et de solida-<br />rit&eacute;&ldquo; (Franc&uacute;zska nev&auml;dza, kvet pamiatky a solidarity). V spodnej časti vzoru s&uacute; uveden&eacute; d&aacute;tumy &bdquo;1918 &ndash; 2018&ldquo;, inici&aacute;ly</p>
+<p>&bdquo;RF&ldquo; a značka mincovne a minciara.<br />Vo vonkaj&scaron;om prstenci mince je vyobrazen&yacute;ch dvan&aacute;sť hviezd vlajky Eur&oacute;pskej &uacute;nie.</p>
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Francúzsko
+- Rok: 2018
+- Náklad: 10.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6856-1.jpg

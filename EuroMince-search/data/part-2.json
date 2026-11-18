@@ -1,0 +1,50 @@
+[
+  {
+    "product_id": 2155,
+    "name": "1 Euro Írsko 2014 (UNC)",
+    "url": "https://www.euromince.sk/sk/1-euro-obehove/2155-1-euro-irsko-2014-unc.html",
+    "categories": ["1 Euro obehové"],
+    "info": {
+      "country": "Írsko",
+      "denomination": "1 Euro",
+      "year": 2014,
+      "metal": "Vonkajšok niklová mosadz, stred medinikel",
+      "quality": "UNC",
+      "mintage": null,
+      "price_eur": 4
+    },
+    "description": "This 1 Euro coin from Ireland, Írsko, has the year 2014 and the quality UNC, and the site names it 1 Euro Írsko 2014 (UNC). The coin is round, with an outer band that looks gold-colored and a center field that looks silver-grey. The obverse shows a golden harp that fills the center of the field, with its curved top at the upper right. The word EIRE runs along the left side in stylized lettering, and the year 2014 runs along the right side, both turned sideways. A ring of twelve small stars sits on the gold outer band near the rim. The site files the coin under the category 1 Euro obehové, which means 1 Euro circulation coins."
+  },
+  {
+    "product_id": 4723,
+    "name": "1 Euro Slovensko 2017 (UNC)",
+    "url": "https://www.euromince.sk/sk/1-euro-obehove/4723-1-euro-slovensko-2017-unc.html",
+    "categories": ["1 Euro obehové"],
+    "info": {
+      "country": "Slovensko",
+      "denomination": "1 Euro",
+      "year": 2017,
+      "metal": "Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze",
+      "quality": "UNC",
+      "mintage": null,
+      "price_eur": 9
+    },
+    "description": "This 1 Euro coin from Slovakia, Slovensko, has the year 2017 and the quality UNC, and the site names it 1 Euro Slovensko 2017 (UNC). The coin is round, with an outer ring that looks gold-colored and a center field that looks silver-grey. The obverse shows a double cross in the center of the field, with three rounded hills curving across the lower part beneath it. The word SLOVENSKO runs along the left side and the year 2017 along the right side, both turned sideways. A ring of twelve small stars sits on the outer band near the rim. The site files the coin under the category 1 Euro obehové, which means 1 Euro circulation coins."
+  },
+  {
+    "product_id": 8632,
+    "name": "1 Euro Malta 2019 (UNC)",
+    "url": "https://www.euromince.sk/sk/1-euro-obehove/8632-1-euro-malta-2019-unc.html",
+    "categories": ["1 Euro obehové"],
+    "info": {
+      "country": "Malta",
+      "denomination": "1 Euro",
+      "year": 2019,
+      "metal": "Vonkajšok niklová mosadz, stred medinikel",
+      "quality": "BU",
+      "mintage": 15000,
+      "price_eur": 3.9
+    },
+    "description": "This 1 Euro coin from Malta, Malta, has the year 2019 and the quality BU, and the site names it 1 Euro Malta 2019 (UNC). The coin is round, with an outer band that looks gold-colored and a center field that looks dark grey-blue. A cross with pointed arms fills the center of the field, and the cross looks bright and silver-grey against the dark field. Letters spell MALTA around the cross, with an M on the left, an A at the upper left, an L at the top, a T at the upper right, and an A on the right. The year 2019 sits below the cross, and a ring of twelve small stars sits on the outer band near the rim. The site files the coin under the category 1 Euro obehové, which means 1 Euro circulation coins."
+  }
+]

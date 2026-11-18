@@ -1,0 +1,20 @@
+product_id: 2155
+url: https://www.euromince.sk/sk/1-euro-obehove/2155-1-euro-irsko-2014-unc.html
+name: 1 Euro Írsko 2014 (UNC)
+reference: IR2014OC02
+categories: 1 Euro obehové
+price_eur: 4
+availability: Vypredané
+description_on_page: <p><span class="hps">Všetky írske</span> <span class="hps">euromince</span> <span class="hps">majú povnaký design </span><span class="hps">podľa</span> <span class="hps">Jarlatha</span> <span class="hps">Hayesa. Vyobrazujú keltskú </span><span class="hps">harfu</span>, <span class="hps">tradičný symbol</span> <span class="hps">Írska</span> <span class="hps">od</span> <span class="hps">stredoveku. Ide o harfu kráľa Briana Boru, ktorý je aj v štátnom znaku Írska.</span></p>
+<p><span class="hps">Na minciach je írske označenie krajiny EIRE typickým písmom a z druhej strany rok vydania mince.</span></p>
+<p><span class="hps">Írske euromince existujú od roku 2002.</span></p>
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Írsko
+- Rok: 2014
+- Kvalita: UNC
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Mincovňa: Írska mincovňa Dublin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2155-1.jpg

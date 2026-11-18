@@ -1,0 +1,26 @@
+product_id: 8632
+url: https://www.euromince.sk/sk/1-euro-obehove/8632-1-euro-malta-2019-unc.html
+name: 1 Euro Malta 2019 (UNC)
+reference: MT2019OC02
+categories: 1 Euro obehové
+price_eur: 3.9
+availability: Vypredané
+description_on_page: <p>Malta prijala Euro 1.1.2008.</p>
+<p>1 Eurová minca je prácou dizájnera Noel Galea Bason. Vyobrazuje slávny m<span id="result_box" lang="sk"><span class="hps">altézsky</span> <span class="hps">kríž</span> <span class="hps">- </span><span class="hps">symbol</span> <span class="hps">kresťanských</span> <span class="hps">bojovníkov, </span><span class="hps">rytierov</span> <span class="hps">Hospitaller. </span><span class="hps">Kríž je</span> <span class="hps">osemcípy</span> <span class="hps">a</span> <span class="hps">má tvar</span> <span class="hps">štyroch</span> <span class="hps atn">"</span>V" <span class="hps">písmen v</span><span class="hps">zájomne spojených</span>.</span></p>
+<div id="gt-edit" style="display: none;">
+<div style="width: 100%;"><textarea id="contribute-target" class="goog-textarea" dir="ltr" style="height: auto; padding-right: 20px; -ms-overflow-x: auto; -ms-overflow-y: hidden; box-sizing: border-box;" spellcheck="false" name="edit-text" rows="1" wrap="SOFT" tabindex="0"></textarea>
+<div id="gt-clear" class="clear-button goog-toolbar-button" style="right: 0px; display: none;" data-tooltip-align="t,c" data-tooltip="Vymazať text"></div>
+</div>
+</div>
+<p>Do roku 2011 boli mince razené v Paríži, o čom svedčí aj značka F v najspodnejšej hviezde. Od roku 2011 sú mince dodané z Holandska.</p>
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Malta
+- Rok: 2019
+- Náklad: 15.000
+- Kvalita: BU
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8632-1.jpg

@@ -1,7 +1,0 @@
-{
-	"providers": [
-		{"type": "ttf", "file": "redline:inter_regular.ttf", "size": 9.0, "oversample": 2.0},
-		{"type": "reference", "id": "redline:icons_x2"},
-		{"type": "reference", "id": "minecraft:include/unifont"}
-	]
-}

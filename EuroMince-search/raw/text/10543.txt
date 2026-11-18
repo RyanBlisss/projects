@@ -1,0 +1,19 @@
+product_id: 10543
+url: https://www.euromince.sk/sk/2-euro-bu-karty/10543-2-euro-luxembursko-2017-vojenska-sluzba-bu.html
+name: 2 Euro Luxembursko 2017 - Vojenská služba (BU)
+reference: LX2017CK41
+categories: 2 Euro BU karty
+price_eur: 23.9
+availability: Vypredané
+description_on_page: (none)
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Luxemb.
+- Rok: 2017
+- Náklad: 7.500
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10543-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10543-2.jpg
