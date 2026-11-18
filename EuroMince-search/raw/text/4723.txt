@@ -1,5 +1,6 @@
 product_id: 4723
 url: https://www.euromince.sk/sk/1-euro-obehove/4723-1-euro-slovensko-2017-unc.html
+status: ok
 name: 1 Euro Slovensko 2017 (UNC)
 reference: SK2017OC02
 categories: 1 Euro obehové

@@ -1,5 +1,6 @@
 product_id: 2172
 url: https://www.euromince.sk/sk/2-euro-proof-/2172-2-euro-belgicko-2010-belgicke-predsednictvo-eu-proof.html
+status: ok
 name: 2 Euro Belgicko 2010 - Belgické predsedníctvo EÚ (Proof)
 reference: BE2010CP01
 categories: 2 Euro proof

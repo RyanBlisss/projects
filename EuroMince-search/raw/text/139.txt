@@ -1,0 +1,18 @@
+product_id: 139
+url: https://www.euromince.sk/sk/2-euro-pamatne/139-2-euro-grecko-2014-400-vyrocie-smrti-domenikosa-theotokopoula-unc.html
+status: ok
+name: 2 Euro Grécko 2014 - 400. výročie smrti Domenikosa Theotokopoula (UNC)
+reference: GR2014CC01
+categories: 2 Euro pamätné
+price_eur: 4.5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Grécko
+- Rok: 2014
+- Náklad: 742.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/139-1.jpg

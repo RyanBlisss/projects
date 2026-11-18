@@ -1,0 +1,20 @@
+product_id: 57
+url: https://www.euromince.sk/sk/2-euro-bu-karty/57-2-euro-vatikan-2006-500-vyrocie-svajciarskej-gardy-bu.html
+status: ok
+name: 2 Euro Vatikan 2006 - 500. výročie Švajčiarskej gardy (BU)
+reference: VT2006CK01
+categories: 2 Euro BU karty
+price_eur: 269
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Vatikan
+- Rok: 2006
+- Náklad: 100.000
+- Kvalita: BU
+- Balenie: Folder
+- Dátum emisie: 09.11.2006
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/57-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/57-2.jpg

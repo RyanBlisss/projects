@@ -1,0 +1,18 @@
+product_id: 195
+url: https://www.euromince.sk/sk/2-euro-pamatne/195-2-euro-luxembursko-2008-henri-a-zamok-chateau-de-berg-unc.html
+status: ok
+name: 2 Euro Luxembursko 2008 - Henri a zámok „Château de Berg“  (UNC)
+reference: LX2008CC01
+categories: 2 Euro pamätné
+price_eur: 7.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Luxemb.
+- Rok: 2008
+- Náklad: 1.000.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/195-1.jpg

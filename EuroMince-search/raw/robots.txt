@@ -1,0 +1,288 @@
+# Subor robots.txt je generovany automaticky systemom PrestaShop
+# https://www.prestashop.sk/
+
+# Tento subor urcuje vyhladavacim robotom vyhladavacov
+# ako su Google, Bing alebo Seznam.cz, ktore stranky moze
+# a ktore nesmie indexovat. Vylucenim stranok ci priecinkov,
+# ktore sa nebudu indexovat, sa znizi zatazenie vasich stranok
+# pri prechadzani robotmi.
+
+# Viac informacii o robots.txt najdete na:
+# https://www.robotstxt.org/robotstxt.html
+
+# AI/scraper bots - plne zablokovane (pridane 2026-04-24)
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ChatGPT-User
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: PerplexityBot
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: Amazonbot
+Disallow: /
+
+User-agent: Applebot
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: DataForSeoBot
+Disallow: /
+
+User-agent: meta-externalagent
+Disallow: /
+
+User-agent: facebookexternalhit
+Disallow: /
+
+User-agent: FacebookBot
+Disallow: /
+
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: PetalBot
+Disallow: /
+
+User-agent: YandexBot
+Disallow: /
+
+User-agent: SeekportBot
+Disallow: /
+
+User-agent: serpstatbot
+Disallow: /
+
+User-agent: Barkrowler
+Disallow: /
+
+User-agent: Sogou
+Disallow: /
+
+User-agent: *
+
+# ALLOW DIRECTIVES
+Allow: */modules/*.css
+Allow: */modules/*.js
+Allow: */modules/*.png
+Allow: */modules/*.jpg
+Allow: */modules/*.gif
+Allow: */modules/*.svg
+Allow: */modules/*.webp
+Allow: */modules/*.avif
+Allow: /js/jquery/*
+
+
+# Filter/facet pages - DB heavy, pridane 2026-04-24
+Disallow: /*?q=
+Disallow: /*&q=
+Disallow: /*?page=
+Disallow: /*&page=
+Disallow: /sk/najpredavanejsie
+Disallow: /en/bestsellers
+Disallow: /hu/az-emlekezesert
+Disallow: /sk/vyhladavanie
+Disallow: /en/search
+Disallow: /hu/hlad
+Crawl-delay: 5
+
+# PRIVATE PAGES
+Disallow: /*?order=
+Disallow: /*?tag=
+Disallow: /*?id_currency=
+Disallow: /*?search_query=
+Disallow: /*?back=
+Disallow: /*?n=
+Disallow: /*&order=
+Disallow: /*&tag=
+Disallow: /*&id_currency=
+Disallow: /*&search_query=
+Disallow: /*&back=
+Disallow: /*&n=
+Disallow: /*controller=addresses
+Disallow: /*controller=address
+Disallow: /*controller=cart
+Disallow: /*controller=discount
+Disallow: /*controller=footer
+Disallow: /*controller=get-file
+Disallow: /*controller=header
+Disallow: /*controller=history
+Disallow: /*controller=identity
+Disallow: /*controller=images.inc
+Disallow: /*controller=init
+Disallow: /*controller=my-account
+Disallow: /*controller=order
+Disallow: /*controller=order-slip
+Disallow: /*controller=order-detail
+Disallow: /*controller=order-follow
+Disallow: /*controller=order-return
+Disallow: /*controller=order-confirmation
+Disallow: /*controller=pagination
+Disallow: /*controller=pdf-invoice
+Disallow: /*controller=pdf-order-return
+Disallow: /*controller=pdf-order-slip
+Disallow: /*controller=product-sort
+Disallow: /*controller=search
+Disallow: /*controller=statistics
+Disallow: /*controller=attachment
+Disallow: /*controller=guest-tracking
+
+# DIRECTORIES FOR www.euromince.sk
+Disallow: /app/
+Disallow: /cache/
+Disallow: /classes/
+Disallow: /config/
+Disallow: /controllers/
+Disallow: /docs/
+Disallow: /download/
+Disallow: /js/
+Disallow: /localization/
+Disallow: /mails/
+Disallow: /modules/
+Disallow: /override/
+Disallow: /pdf/
+Disallow: /src/
+Disallow: /tools/
+Disallow: /translations/
+Disallow: /upload/
+Disallow: /var/
+Disallow: /vendor/
+Disallow: /webservice/
+Disallow: /en/app/
+Disallow: /en/cache/
+Disallow: /en/classes/
+Disallow: /en/config/
+Disallow: /en/controllers/
+Disallow: /en/docs/
+Disallow: /en/download/
+Disallow: /en/js/
+Disallow: /en/localization/
+Disallow: /en/mails/
+Disallow: /en/modules/
+Disallow: /en/override/
+Disallow: /en/pdf/
+Disallow: /en/src/
+Disallow: /en/tools/
+Disallow: /en/translations/
+Disallow: /en/upload/
+Disallow: /en/var/
+Disallow: /en/vendor/
+Disallow: /en/webservice/
+Disallow: /sk/app/
+Disallow: /sk/cache/
+Disallow: /sk/classes/
+Disallow: /sk/config/
+Disallow: /sk/controllers/
+Disallow: /sk/docs/
+Disallow: /sk/download/
+Disallow: /sk/js/
+Disallow: /sk/localization/
+Disallow: /sk/mails/
+Disallow: /sk/modules/
+Disallow: /sk/override/
+Disallow: /sk/pdf/
+Disallow: /sk/src/
+Disallow: /sk/tools/
+Disallow: /sk/translations/
+Disallow: /sk/upload/
+Disallow: /sk/var/
+Disallow: /sk/vendor/
+Disallow: /sk/webservice/
+Disallow: /hu/app/
+Disallow: /hu/cache/
+Disallow: /hu/classes/
+Disallow: /hu/config/
+Disallow: /hu/controllers/
+Disallow: /hu/docs/
+Disallow: /hu/download/
+Disallow: /hu/js/
+Disallow: /hu/localization/
+Disallow: /hu/mails/
+Disallow: /hu/modules/
+Disallow: /hu/override/
+Disallow: /hu/pdf/
+Disallow: /hu/src/
+Disallow: /hu/tools/
+Disallow: /hu/translations/
+Disallow: /hu/upload/
+Disallow: /hu/var/
+Disallow: /hu/vendor/
+Disallow: /hu/webservice/
+
+# FILES
+Disallow: /*en/address
+Disallow: /*en/address-list
+Disallow: /*en/attachment
+Disallow: /*en/cart
+Disallow: /*en/discount-coupons
+Disallow: /*en/tracking-orders
+Disallow: /*en/order-history
+Disallow: /*en/personal-info
+Disallow: /*en/customer-account
+Disallow: /*en/order
+Disallow: /*en/order-confirmation
+Disallow: /*en/order-detail
+Disallow: /*en/goods-reclaim
+Disallow: /*en/order-return
+Disallow: /*en/credit-slips
+Disallow: /*en/search
+Disallow: /*sk/uprava-adresy
+Disallow: /*sk/zoznam-adries
+Disallow: /*sk/priloha
+Disallow: /*sk/nakupny-kosik
+Disallow: /*sk/zlavove-kupony
+Disallow: /*sk/sledovanie-objednavok
+Disallow: /*sk/historia-nakupov
+Disallow: /*sk/osobne-udaje
+Disallow: /*sk/zakaznicky-ucet
+Disallow: /*sk/objednavka
+Disallow: /*sk/potvrdenie-objednavky
+Disallow: /*sk/detail-objednavky
+Disallow: /*sk/vratenie-tovaru
+Disallow: /*sk/vratenie-objednavky
+Disallow: /*sk/dobropisy
+Disallow: /*sk/vyhladavanie
+Disallow: /*hu/a-cim-modositasa
+Disallow: /*hu/cimlista
+Disallow: /*hu/priloha
+Disallow: /*hu/bevasarlo-funyiro
+Disallow: /*hu/zlavove-kuponok
+Disallow: /*hu/megrendelesek-nyomon-kovetese
+Disallow: /*hu/vasarlasi-elozmenyek
+Disallow: /*hu/szemelyes-adatok
+Disallow: /*hu/tiltott-ucet
+Disallow: /*hu/megrendeles
+Disallow: /*hu/megrendeles-visszaigazolasa
+Disallow: /*hu/detail-objednavky
+Disallow: /*hu/az-aruk-visszakuldese
+Disallow: /*hu/vratenie-objednavky
+Disallow: /*hu/jovairasok
+Disallow: /*hu/ehezes
+
+# SITEMAP
+Sitemap: https://www.euromince.sk/1_index_sitemap.xml
+

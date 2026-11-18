@@ -1,0 +1,20 @@
+product_id: 39
+url: https://www.euromince.sk/sk/2004/39-2-euro-vatikan-2004-75-vyrocie-zalozenia-vatikanskeho-mestskeho-statu-bu.html
+status: ok
+name: 2 Euro Vatikan 2004 - 75. výročie založenia Vatikánskeho mestského štátu (BU)
+reference: VT2004CK01
+categories: 2 Euro BU karty, 2004
+price_eur: 149
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Vatikan
+- Rok: 2004
+- Náklad: 85.000
+- Kvalita: BU
+- Balenie: Folder
+- Dátum emisie: 16.12.2004
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/39-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/39-2.jpg

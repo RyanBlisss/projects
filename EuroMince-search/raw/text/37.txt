@@ -1,0 +1,19 @@
+product_id: 37
+url: https://www.euromince.sk/sk/2-euro-pamatne/37-2-euro-grecko-2004-olympijske-hry-v-atenach-v-roku-2004-unc.html
+status: ok
+name: 2 Euro Grécko 2004 - Olympijské hry v Aténach v roku 2004 (UNC)
+reference: GR2004CC01
+categories: 2 Euro pamätné
+price_eur: 5.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Grécko
+- Rok: 2004
+- Náklad: 35.000.000
+- Kvalita: UNC
+- Balenie: Kapsula
+- Dátum emisie: 14.5.2004
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/37-1.jpg

@@ -1,0 +1,19 @@
+product_id: 22
+url: https://www.euromince.sk/sk/2-euro-pamatne/22-2-euro-nemecko-2014-g-zamok-niedersachsen-unc.html
+status: ok
+name: 2 Euro Nemecko 2014 "G" Zámok Niedersachsen (UNC)
+reference: GE2014CC04
+categories: 2 Euro pamätné
+price_eur: 3.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Nemecko
+- Rok: 2014
+- Náklad: 30.000.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: "G" - Karlsruhe
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/22-1.jpg

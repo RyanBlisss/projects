@@ -1,0 +1,20 @@
+product_id: 179
+url: https://www.euromince.sk/sk/2-euro-pamatne/179-2-euro-rakusko-2007-50-rokov-rimskej-zmluvy-unc.html
+status: ok
+name: 2 Euro Rakúsko 2007 - 50 rokov Rímskej zmluvy (UNC)
+reference: AT2007CC01
+categories: 2 Euro pamätné
+price_eur: 5.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Rakúsko
+- Rok: 2007
+- Náklad: 8.905.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 25.03.2007
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/179-1.jpg

@@ -1,5 +1,6 @@
 product_id: 13137
 url: https://www.euromince.sk/sk/2-euro-proof-/13137-2-euro-belgicko-2016-dieta-v-nudzi-proof.html
+status: ok
 name: 2 Euro Belgicko 2016 - Dieťa v núdzi (Proof)
 reference: BE2016CP01
 categories: 2 Euro proof

@@ -1,0 +1,20 @@
+product_id: 51
+url: https://www.euromince.sk/sk/2-euro-pamatne/51-2-euro-nemecko-2006-f-holstentor-v-lubecku-schleswig-holstein-unc.html
+status: ok
+name: 2 Euro Nemecko 2006 "F" Holstentor v Lübecku / Schleswig-Holstein (UNC)
+reference: GE2006CC03
+categories: 2 Euro pamätné
+price_eur: 9.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Nemecko
+- Rok: 2006
+- Náklad: 7.200.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: "F" - Stuttgart
+- Dátum emisie: 03.02.2006
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/51-1.jpg

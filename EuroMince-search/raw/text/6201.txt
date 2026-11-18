@@ -1,5 +1,6 @@
 product_id: 6201
 url: https://www.euromince.sk/sk/2-euro-bu-karty/6201-2-euro-andorra-2017-pyrenejska-krajina-bu-karta.html
+status: ok
 name: 2 Euro Andorra 2017 - Pyrenejská krajina (BU karta)
 reference: AN2017CK01
 categories: 2 Euro BU karty

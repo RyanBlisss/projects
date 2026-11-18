@@ -1,0 +1,21 @@
+product_id: 160
+url: https://www.euromince.sk/sk/2007/160-2-euro-san-marino-2007-200-vyrocie-narodenia-giuseppeho-garibaldiho-bu.html
+status: ok
+name: 2 Euro San Marino 2007 - 200. výročie narodenia Giuseppeho Garibaldiho (BU)
+reference: SM2007CK01
+categories: 2 Euro BU karty, 2007
+price_eur: 52.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: San Marino
+- Rok: 2007
+- Náklad: 130.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Folder
+- Dátum emisie: 09.10.2007
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/160-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/160-2.jpg

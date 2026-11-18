@@ -1,0 +1,19 @@
+product_id: 226
+url: https://www.euromince.sk/sk/2-euro-pamatne/226-2-euro-nemecko-2009-a-sarsko-kostol-ludwigskirche-unc.html
+status: ok
+name: 2 Euro Nemecko 2009  "A" Sársko: Kostol Ludwigskirche (UNC)
+reference: GE2009CC02
+categories: 2 Euro pamätné
+price_eur: 5.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Nemecko
+- Rok: 2009
+- Náklad: 6.000.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: "A" - Berlin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/226-1.jpg

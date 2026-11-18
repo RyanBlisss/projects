@@ -1,0 +1,19 @@
+product_id: 74
+url: https://www.euromince.sk/sk/2-euro-pamatne/74-2-euro-nemecko-2013-a-50-vyrocie-elizejskej-zmluvy-unc.html
+status: ok
+name: 2 Euro Nemecko 2013 - 50. výročie Elizejskej zmluvy "A" (UNC)
+reference: GE2013CC12
+categories: 2 Euro pamätné
+price_eur: 5.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Nemecko
+- Rok: 2013
+- Náklad: 2.200.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: "A" - Berlin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/74-1.jpg

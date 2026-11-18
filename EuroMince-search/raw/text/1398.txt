@@ -1,5 +1,6 @@
 product_id: 1398
 url: https://www.euromince.sk/sk/2-euro-pamatne/1398-2-euro-rakusko-2015-30-rokov-europskej-vlajky-unc.html
+status: ok
 name: 2 Euro Rakúsko 2015 - 30 rokov Europskej vlajky  (UNC)
 reference: AT2015CC01
 categories: 2 Euro pamätné

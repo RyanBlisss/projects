@@ -1,0 +1,19 @@
+product_id: 38
+url: https://www.euromince.sk/sk/2-euro-pamatne/38-2-euro-luxembursko-2004-velkovojvoda-henri-unc.html
+status: ok
+name: 2 Euro Luxembursko 2004 - Veľkovojvoda Henri (UNC)
+reference: LX2004CC01
+categories: 2 Euro pamätné
+price_eur: 4.5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Luxemb.
+- Rok: 2004
+- Náklad: 2.447.800
+- Kvalita: UNC
+- Balenie: Kapsula
+- Dátum emisie: 26.7.2014
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/38-1.jpg

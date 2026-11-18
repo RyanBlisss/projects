@@ -1,0 +1,20 @@
+product_id: 32
+url: https://www.euromince.sk/sk/2-euro-pamatne/32-2-euro-taliansko-2014-200-rokov-carabinieri-unc.html
+status: ok
+name: 2 Euro Taliansko 2014 - 200 rokov carabinieri (UNC)
+reference: IT2014CC01
+categories: 2 Euro pamätné
+price_eur: 3.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2014
+- Náklad: 6.500.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/32-1.jpg

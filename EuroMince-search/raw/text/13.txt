@@ -1,0 +1,18 @@
+product_id: 13
+url: https://www.euromince.sk/sk/2-euro-pamatne/13-2-euro-monaco-2013-20-vyrocie-clenstva-v-osn-unc.html
+status: ok
+name: 2 Euro Monaco 2013 - 20. výročie členstva v OSN (UNC)
+reference: MC2013CC01
+categories: 2 Euro pamätné
+price_eur: 7.5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Monaco
+- Rok: 2013
+- Náklad: 1.249.131
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13-1.jpg

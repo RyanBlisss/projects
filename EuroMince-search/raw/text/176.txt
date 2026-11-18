@@ -1,0 +1,20 @@
+product_id: 176
+url: https://www.euromince.sk/sk/2-euro-pamatne/176-2-euro-spanielsko-2007-50-rokov-rimskej-zmluvy-unc.html
+status: ok
+name: 2 Euro Španielsko 2007 - 50 rokov Rímskej zmluvy (UNC)
+reference: SP2007CC01
+categories: 2 Euro pamätné
+price_eur: 6.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Španielsko
+- Rok: 2007
+- Náklad: 7.938.434
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 25.03.2007
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/176-1.jpg

@@ -1,5 +1,6 @@
 product_id: 2155
 url: https://www.euromince.sk/sk/1-euro-obehove/2155-1-euro-irsko-2014-unc.html
+status: ok
 name: 1 Euro Írsko 2014 (UNC)
 reference: IR2014OC02
 categories: 1 Euro obehové

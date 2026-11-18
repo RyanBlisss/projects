@@ -1,0 +1,18 @@
+product_id: 247
+url: https://www.euromince.sk/sk/2-euro-pamatne/247-2-euro-grecko-2009-10-vyrocie-hospodarskej-a-menovej-unie-unc.html
+status: ok
+name: 2 Euro Grécko 2009 - 10. výročie hospodárskej a menovej únie  (UNC)
+reference: GR2009CC02
+categories: 2 Euro pamätné
+price_eur: 5.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Grécko
+- Rok: 2009
+- Náklad: 3.992.500
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/247-1.jpg

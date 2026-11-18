@@ -1,0 +1,22 @@
+product_id: 40
+url: https://www.euromince.sk/sk/san-marino/40-2-euro-san-marino-2004-bartolomeo-borghesi-bu.html
+status: ok
+name: 2 Euro San Marino 2004 - Bartolomeo Borghesi (BU)
+reference: SM2004CK01
+categories: 2 Euro BU karty, San Marino
+price_eur: 147
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: San Marino
+- Rok: 2004
+- Náklad: 110.000
+- Kvalita: BU
+- Balenie: Folder
+- Dátum emisie: 16.12.2004
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/40-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/40-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/40-3.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/40-4.jpg

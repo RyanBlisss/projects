@@ -1,0 +1,20 @@
+product_id: 183
+url: https://www.euromince.sk/sk/2-euro-pamatne/183-2-euro-grecko-2007-50-rokov-rimskej-zmluvy-unc.html
+status: ok
+name: 2 Euro Grécko 2007 - 50 rokov Rímskej zmluvy (UNC)
+reference: GR2007CC01
+categories: 2 Euro pamätné
+price_eur: 6.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Grécko
+- Rok: 2007
+- Náklad: 3.978.549
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 26.03.2007
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/183-1.jpg

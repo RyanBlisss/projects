@@ -1,0 +1,18 @@
+product_id: 12
+url: https://www.euromince.sk/sk/2-euro-pamatne/12-2-euro-belgicko-2014-100-vyrocie-prvej-svetovej-vojny-unc.html
+status: ok
+name: 2 Euro Belgicko 2014 - 100. výročie prvej svetovej vojny (UNC)
+reference: BE2014CC01
+categories: 2 Euro pamätné
+price_eur: 5.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Belgicko
+- Rok: 2014
+- Náklad: 1.750.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12-1.jpg

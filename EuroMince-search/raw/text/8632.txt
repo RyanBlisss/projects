@@ -1,5 +1,6 @@
 product_id: 8632
 url: https://www.euromince.sk/sk/1-euro-obehove/8632-1-euro-malta-2019-unc.html
+status: ok
 name: 1 Euro Malta 2019 (UNC)
 reference: MT2019OC02
 categories: 1 Euro obehové

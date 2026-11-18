@@ -1,0 +1,20 @@
+product_id: 173
+url: https://www.euromince.sk/sk/2-euro-pamatne/173-2-euro-irsko-2007-50-rokov-rimskej-zmluvy-unc.html
+status: ok
+name: 2 Euro Írsko 2007 - 50 rokov Rímskej zmluvy (UNC)
+reference: IR2007CC01
+categories: 2 Euro pamätné
+price_eur: 6.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Írsko
+- Rok: 2007
+- Náklad: 4.605.112
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 26.03.2007
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/173-1.jpg

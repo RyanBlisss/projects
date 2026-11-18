@@ -1,5 +1,6 @@
 product_id: 6856
 url: https://www.euromince.sk/sk/2-euro-proof-/6856-2-euro-francuzsko-2018-bleuet-de-france-francuzska-nevadza-proof.html
+status: ok
 name: 2 Euro Francúzsko 2018 - Bleuet de France (francúzska nevädza) (Proof)
 reference: FR2018CP01
 categories: 2 Euro proof

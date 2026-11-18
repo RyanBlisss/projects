@@ -1,0 +1,18 @@
+product_id: 111
+url: https://www.euromince.sk/sk/2-euro-pamatne/111-2-euro-cyprus-2012-10-vyrocia-vzniku-eura-unc.html
+status: ok
+name: 2 Euro Cyprus 2012 - 10. výročia vzniku Eura (UNC)
+reference: CY2012CC01
+categories: 2 Euro pamätné
+price_eur: 3.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Cyprus
+- Rok: 2012
+- Náklad: 975.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/111-1.jpg

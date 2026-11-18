@@ -1,0 +1,19 @@
+product_id: 150
+url: https://www.euromince.sk/sk/san-marino/150-2-euro-san-marino-2011-500-rokov-od-narodenia-vasariho-bu.html
+status: ok
+name: 2 Euro San Marino 2011 - 500 rokov od narodenia Vasariho (BU)
+reference: SM2011CK01
+categories: 2 Euro BU karty, San Marino
+price_eur: 34
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: San Marino
+- Rok: 2011
+- Náklad: 130.000
+- Kvalita: BU
+- Balenie: Folder
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/150-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/150-2.jpg

@@ -1,0 +1,18 @@
+product_id: 104
+url: https://www.euromince.sk/sk/2-euro-pamatne/104-2-euro-spanielsko-2012-10-vyrocia-vzniku-eura-unc.html
+status: ok
+name: 2 Euro Španielsko 2012 - 10. výročia vzniku Eura (UNC)
+reference: SP2012CC01
+categories: 2 Euro pamätné
+price_eur: 4.2
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Španielsko
+- Rok: 2012
+- Náklad: 3.962.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/104-1.jpg

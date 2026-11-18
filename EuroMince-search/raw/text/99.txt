@@ -1,0 +1,19 @@
+product_id: 99
+url: https://www.euromince.sk/sk/2-euro-pamatne/99-2-euro-nemecko-2012-g-10-vyrocia-vzniku-eura-unc.html
+status: ok
+name: 2 Euro Nemecko 2012  "G" 10. výročia vzniku Eura (UNC)
+reference: GE2012CC05
+categories: 2 Euro pamätné
+price_eur: 4.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Nemecko
+- Rok: 2012
+- Náklad: 4.200.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: "G" - Karlsruhe
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/99-1.jpg

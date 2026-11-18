@@ -1,0 +1,19 @@
+product_id: 147
+url: https://www.euromince.sk/sk/2-euro-pamatne/147-2-euro-spanielsko-2011-unesco-alhambra-v-granade-unc.html
+status: ok
+name: 2 Euro Španielsko 2011 -UNESCO: Alhambra v Granade (UNC)
+reference: SP2011CC01
+categories: 2 Euro pamätné
+price_eur: 3.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Španielsko
+- Rok: 2011
+- Náklad: 3.988.200
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Dátum emisie: 21.2.2011
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/147-1.jpg

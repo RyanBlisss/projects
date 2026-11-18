@@ -1,0 +1,20 @@
+product_id: 184
+url: https://www.euromince.sk/sk/2-euro-pamatne/184-2-euro-holandsko-2007-50-rokov-rimskej-zmluvy-unc.html
+status: ok
+name: 2 Euro Holandsko 2007 - 50 rokov Rímskej zmluvy (UNC)
+reference: NL2007CC01
+categories: 2 Euro pamätné
+price_eur: 5.75
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Holandsko
+- Rok: 2007
+- Náklad: 6.348.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 26.03.2007
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/184-1.jpg

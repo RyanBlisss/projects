@@ -1,0 +1,19 @@
+product_id: 233
+url: https://www.euromince.sk/sk/2-euro-pamatne/233-2-euro-nemecko-2009-d-10-vyrocie-hospodarskej-a-menovej-unie-unc.html
+status: ok
+name: 2 Euro Nemecko 2009 "D" 10. výročie hospodárskej a menovej únie  (UNC)
+reference: GE2009CC13
+categories: 2 Euro pamätné
+price_eur: 6.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Nemecko
+- Rok: 2009
+- Náklad: 6.300.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: "D" - Mníchov
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/233-1.jpg

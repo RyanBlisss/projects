@@ -1,0 +1,18 @@
+product_id: 126
+url: https://www.euromince.sk/sk/2-euro-pamatne/126-2-euro-finsko-2012-150-vyrocie-narodenia-helene-schjerfbecka-unc.html
+status: ok
+name: 2 Euro Fínsko 2012 - 150. výročie narodenia Helene Schjerfbecka  (UNC)
+reference: FI2012CC02
+categories: 2 Euro pamätné
+price_eur: 6.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Fínsko
+- Rok: 2012
+- Náklad: 1.977.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/126-1.jpg

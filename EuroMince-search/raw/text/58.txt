@@ -1,0 +1,20 @@
+product_id: 58
+url: https://www.euromince.sk/sk/2006/58-2-euro-san-marino-2006-500-vyrocie-smrti-kristofa-kolumba-bu.html
+status: ok
+name: 2 Euro San Marino 2006 - 500. výročie smrti Krištofa Kolumba (BU)
+reference: SM2006CK01
+categories: 2 Euro BU karty, 2006
+price_eur: 109.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: San Marino
+- Rok: 2006
+- Náklad: 120.000
+- Kvalita: BU
+- Balenie: Folder
+- Dátum emisie: 17.10.2006
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/58-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/58-2.jpg

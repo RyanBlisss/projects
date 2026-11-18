@@ -1,0 +1,18 @@
+product_id: 242
+url: https://www.euromince.sk/sk/2-euro-pamatne/242-2-euro-francuzsko-2009-10-vyrocie-hospodarskej-a-menovej-unie-unc.html
+status: ok
+name: 2 Euro Francúzsko 2009 - 10. výročie hospodárskej a menovej únie  (UNC)
+reference: FR2009CC02
+categories: 2 Euro pamätné
+price_eur: 7.5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Francúzsko
+- Rok: 2009
+- Náklad: 10.060.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/242-1.jpg

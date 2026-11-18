@@ -1,0 +1,20 @@
+product_id: 175
+url: https://www.euromince.sk/sk/2-euro-pamatne/175-2-euro-portugalsko-2007-50-rokov-rimskej-zmluvy-unc.html
+status: ok
+name: 2 Euro Portugalsko 2007 - 50 rokov Rímskej zmluvy (UNC)
+reference: PT2007CC02
+categories: 2 Euro pamätné
+price_eur: 4.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Portugalsko
+- Rok: 2007
+- Náklad: 1.515.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 26.03.2007
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/175-1.jpg

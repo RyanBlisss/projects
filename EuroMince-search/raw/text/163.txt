@@ -1,0 +1,21 @@
+product_id: 163
+url: https://www.euromince.sk/sk/2-euro-pamatne/163-2-euro-nemecko-2007-d-meklenbursko-predpomoransko-zamok-mecklenburg-vorpommern-unc.html
+status: ok
+name: 2 Euro Nemecko 2007 "D" Meklenbursko-Predpomoransko: zámok Mecklenburg-Vorpommern (UNC)
+reference: GE2007CC03
+categories: 2 Euro pamätné
+price_eur: 6
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Nemecko
+- Rok: 2007
+- Náklad: 11.840.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Iné: "D" - Mníchov
+- Dátum emisie: 02.02.2007
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/163-1.jpg

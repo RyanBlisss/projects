@@ -1,0 +1,18 @@
+product_id: 185
+url: https://www.euromince.sk/sk/2-euro-pamatne/185-2-euro-belgicko-2008-60-vyrocie-vseobecnej-deklaracie-ludskych-prav-unc.html
+status: ok
+name: 2 Euro Belgicko 2008 - 60. výročie Všeobecnej deklarácie ľudských práv (UNC)
+reference: BE2008CC01
+categories: 2 Euro pamätné
+price_eur: 5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Belgicko
+- Rok: 2008
+- Náklad: 5.000.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/185-1.jpg

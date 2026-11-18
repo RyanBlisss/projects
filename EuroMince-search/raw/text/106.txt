@@ -1,0 +1,20 @@
+product_id: 106
+url: https://www.euromince.sk/sk/2-euro-pamatne/106-2-euro-francuzsko-2012-10-vyrocia-vzniku-eura-unc.html
+status: ok
+name: 2 Euro Francúzsko 2012 - 10. výročia vzniku Eura (UNC)
+reference: FR2012CC01
+categories: 2 Euro pamätné
+price_eur: 4.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Francúzsko
+- Rok: 2012
+- Náklad: 10.032.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/106-1.jpg

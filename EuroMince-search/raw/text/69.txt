@@ -1,0 +1,19 @@
+product_id: 69
+url: https://www.euromince.sk/sk/2-euro-pamatne/69-2-euro-nemecko-2013-d-baden-wurttemberg-kloster-maulbronn-unc.html
+status: ok
+name: 2 Euro Nemecko 2013 "D" Baden-Württemberg: Kloster Maulbronn (UNC)
+reference: GE2013CC02
+categories: 2 Euro pamätné
+price_eur: 3.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Nemecko
+- Rok: 2013
+- Náklad: 6.300.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: "D" - Mníchov
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/69-1.jpg

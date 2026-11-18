@@ -1,0 +1,18 @@
+product_id: 105
+url: https://www.euromince.sk/sk/2-euro-pamatne/105-2-euro-finsko-2012-10-vyrocia-vzniku-eura-unc.html
+status: ok
+name: 2 Euro Fínsko 2012 - 10. výročia vzniku Eura (UNC)
+reference: FI2012CC01
+categories: 2 Euro pamätné
+price_eur: 6.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Fínsko
+- Rok: 2012
+- Náklad: 1.465.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/105-1.jpg

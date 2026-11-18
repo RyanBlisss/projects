@@ -1,0 +1,19 @@
+product_id: 210
+url: https://www.euromince.sk/sk/2-euro-pamatne/210-2-euro-nemecko-2010-j-bremen-bremska-radnica-s-rolandovou-sochou-unc.html
+status: ok
+name: 2 Euro Nemecko 2010 "J" Bremen: Brémska radnica s Rolandovou sochou (UNC)
+reference: GE2010CC06
+categories: 2 Euro pamätné
+price_eur: 4.5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Nemecko
+- Rok: 2010
+- Náklad: 6.300.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: "J" - Hamburg
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/210-1.jpg

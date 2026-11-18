@@ -1,0 +1,20 @@
+product_id: 9
+url: https://www.euromince.sk/sk/2-euro-pamatne/9-2-euro-belgicko-2012-75-vyrocie-hudobnej-sutaze-kralovnej-alzbety-unc.html
+status: ok
+name: 2 Euro Belgicko 2012 - 75. výročie hudobnej súťaže Královnej Alžbety (UNC)
+reference: BE2012CC01
+categories: 2 Euro pamätné
+price_eur: 3.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Belgicko
+- Rok: 2012
+- Náklad: 5.000.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9-1.jpg

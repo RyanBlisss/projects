@@ -1,0 +1,21 @@
+product_id: 168
+url: https://www.euromince.sk/sk/2-euro-pamatne/168-2-euro-nemecko-2007-a-50-rokov-rimskej-zmluvy-unc.html
+status: ok
+name: 2 Euro Nemecko 2007  "A" 50 rokov Rímskej zmluvy (UNC)
+reference: GE2007CC12
+categories: 2 Euro pamätné
+price_eur: 8
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Nemecko
+- Rok: 2007
+- Náklad: 1.000.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Iné: "A" - Berlin
+- Dátum emisie: 25.03.2007
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/168-1.jpg
