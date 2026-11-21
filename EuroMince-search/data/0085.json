@@ -1,0 +1,802 @@
+[
+  {
+    "product_id": 6723,
+    "name": "2 Euro Estónsko 2015 - 30 rokov Europskej vlajky  (BU karta)",
+    "url": "https://www.euromince.sk/sk/2-euro-bu-karty/6723-2-euro-estonsko-2015-30-rokov-europskej-vlajky-bu-karta.html",
+    "categories": ["2 Euro BU karty"],
+    "info": {
+      "country": "Estónsko",
+      "denomination": "2 Euro",
+      "year": 2015,
+      "metal": "Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze",
+      "quality": "BU",
+      "mintage": 3500,
+      "price_eur": 29
+    },
+    "description": "A 2 Euro coin from Estonia, Estónsko, dated 2015 and struck in BU quality. The Slovak name reads 2 Euro Estónsko 2015 - 30 rokov Europskej vlajky  (BU karta). Listed under 2 Euro BU karty. The round bimetal coin has a silver-toned outer ring and a gold-toned center. Its face shows the flag of the European Union, with stars arranged in a ring."
+  },
+  {
+    "product_id": 6726,
+    "name": "2 Euro Litva 2015 - Aciu: litovský jazyk (BU karta)",
+    "url": "https://www.euromince.sk/sk/2-euro-bu-karty/6726-2-euro-litva-2015-aciu-litovsky-jazyk-bu-karta.html",
+    "categories": ["2 Euro BU karty"],
+    "info": {
+      "country": "Litva",
+      "denomination": "2 Euro",
+      "year": 2015,
+      "metal": null,
+      "quality": "BU",
+      "mintage": 10000,
+      "price_eur": 19.9
+    },
+    "description": "A 2 Euro coin from Lithuania, Litva, dated 2015 and struck in BU quality. The Slovak name reads 2 Euro Litva 2015 - Aciu: litovský jazyk (BU karta). Listed under 2 Euro BU karty. The round bimetal coin shows the word AČIŪ filling the center, with other letters of the design arranged behind it. LIETUVA and the year 2015 sit below the word."
+  },
+  {
+    "product_id": 6727,
+    "name": "2 Euro Litva 2015 - 30 rokov Europskej vlajky  (BU karta)",
+    "url": "https://www.euromince.sk/sk/2-euro-bu-karty/6727-2-euro-litva-2015-30-rokov-europskej-vlajky-bu-karta.html",
+    "categories": ["2 Euro BU karty"],
+    "info": {
+      "country": "Litva",
+      "denomination": "2 Euro",
+      "year": 2015,
+      "metal": null,
+      "quality": "BU",
+      "mintage": 5000,
+      "price_eur": 29.9
+    },
+    "description": "A 2 Euro coin from Lithuania, Litva, dated 2015 and struck in BU quality. The Slovak name reads 2 Euro Litva 2015 - 30 rokov Europskej vlajky  (BU karta). Listed under 2 Euro BU karty. The round bimetal coin shows the EU flag filling its center, with the stars in a ring. The design marks 30 years of the EU flag."
+  },
+  {
+    "product_id": 6728,
+    "name": "1 cent Luxembursko 2018 nová značka (UNC)",
+    "url": "https://www.euromince.sk/sk/1-cent-obehove/6728-1-cent-luxembursko-2018-nova-znacka-unc.html",
+    "categories": ["1 cent obehové"],
+    "info": {
+      "country": "Luxemb.",
+      "denomination": "1 cent",
+      "year": 2018,
+      "metal": "Meďou pokovená oceľ",
+      "quality": "UNC",
+      "mintage": null,
+      "price_eur": 2.5
+    },
+    "description": "A 1 cent coin from Luxembourg, Luxembursko, dated 2018 and struck in UNC quality. The Slovak name reads 1 cent Luxembursko 2018 nová značka (UNC). Listed under 1 cent obehové. The round, copper-toned coin shows a profile portrait of Grand Duke Henri facing right. LËTZEBUERG runs along the bottom left, and 2018 sits at the lower right, with twelve stars around the rim."
+  },
+  {
+    "product_id": 6729,
+    "name": "2 cent Luxembursko 2018 nová značka (UNC)",
+    "url": "https://www.euromince.sk/sk/2-cent-obehove/6729-2-cent-luxembursko-2018-nova-znacka-unc.html",
+    "categories": ["2 cent obehové"],
+    "info": {
+      "country": "Luxemb.",
+      "denomination": "2 cent",
+      "year": 2018,
+      "metal": "Meďou pokovená oceľ",
+      "quality": "UNC",
+      "mintage": null,
+      "price_eur": 2.5
+    },
+    "description": "A 2 cent coin from Luxembourg, Luxembursko, dated 2018 and struck in UNC quality. The Slovak name reads 2 cent Luxembursko 2018 nová značka (UNC). Listed under 2 cent obehové. The round, copper-toned coin shows a profile portrait of Grand Duke Henri facing right. LËTZEBUERG runs along the bottom left, and 2018 sits at the lower right, with twelve stars around the rim."
+  },
+  {
+    "product_id": 6730,
+    "name": "5 cent Luxembursko 2018 nová značka (UNC)",
+    "url": "https://www.euromince.sk/sk/5-cent-obehove/6730-5-cent-luxembursko-2018-nova-znacka-unc.html",
+    "categories": ["5 cent obehové"],
+    "info": {
+      "country": "Luxemb.",
+      "denomination": "5 cent",
+      "year": 2018,
+      "metal": "Meďou pokovená oceľ",
+      "quality": "UNC",
+      "mintage": null,
+      "price_eur": 2.5
+    },
+    "description": "A 5 cent coin from Luxembourg, Luxembursko, dated 2018 and struck in UNC quality. The Slovak name reads 5 cent Luxembursko 2018 nová značka (UNC). Listed under 5 cent obehové. The round, copper-toned coin shows a profile portrait of Grand Duke Henri facing right. LËTZEBUERG runs along the bottom left, and 2018 sits at the lower right, with twelve stars around the rim."
+  },
+  {
+    "product_id": 6731,
+    "name": "10 cent Luxembursko 2018 nová značka (UNC)",
+    "url": "https://www.euromince.sk/sk/10-cent-obehove/6731-10-cent-luxembursko-2018-nova-znacka-unc.html",
+    "categories": ["10 cent obehové"],
+    "info": {
+      "country": "Luxemb.",
+      "denomination": "10 cent",
+      "year": 2018,
+      "metal": "Severské zlato",
+      "quality": "UNC",
+      "mintage": null,
+      "price_eur": 2.5
+    },
+    "description": "A 10 cent coin from Luxembourg, Luxembursko, dated 2018 and struck in UNC quality. The Slovak name reads 10 cent Luxembursko 2018 nová značka (UNC). Listed under 10 cent obehové. The round, gold-toned coin shows a profile portrait of Grand Duke Henri facing right. LËTZEBUERG runs along the bottom left, and 2018 sits at the lower right, with twelve stars around the rim."
+  },
+  {
+    "product_id": 6732,
+    "name": "20 cent Luxembursko 2018 nová značka (UNC)",
+    "url": "https://www.euromince.sk/sk/20-cent-obehove/6732-20-cent-luxembursko-2018-nova-znacka-unc.html",
+    "categories": ["20 cent obehové"],
+    "info": {
+      "country": "Luxemb.",
+      "denomination": "20 cent",
+      "year": 2018,
+      "metal": "Severské zlato",
+      "quality": "UNC",
+      "mintage": null,
+      "price_eur": 2.5
+    },
+    "description": "A 20 cent coin from Luxembourg, Luxembursko, dated 2018 and struck in UNC quality. The Slovak name reads 20 cent Luxembursko 2018 nová značka (UNC). Listed under 20 cent obehové. The gold-toned coin has a wavy outer edge and shows a profile portrait of Grand Duke Henri facing right. LËTZEBUERG runs along the upper left, and 2018 sits at the lower right."
+  },
+  {
+    "product_id": 6733,
+    "name": "50 cent Luxembursko 2018 nová značka (UNC)",
+    "url": "https://www.euromince.sk/sk/50-cent-obehove/6733-50-cent-luxembursko-2018-nova-znacka-unc.html",
+    "categories": ["50 cent obehové"],
+    "info": {
+      "country": "Luxemb.",
+      "denomination": "50 cent",
+      "year": 2018,
+      "metal": "Severské zlato",
+      "quality": "UNC",
+      "mintage": null,
+      "price_eur": 2.5
+    },
+    "description": "A 50 cent coin from Luxembourg, Luxembursko, dated 2018 and struck in UNC quality. The Slovak name reads 50 cent Luxembursko 2018 nová značka (UNC). Listed under 50 cent obehové. The round, gold-toned coin shows a profile portrait of Grand Duke Henri facing right. Lettering and a ring of stars surround the portrait."
+  },
+  {
+    "product_id": 6734,
+    "name": "1 Euro Luxembursko 2018 nová značka (UNC)",
+    "url": "https://www.euromince.sk/sk/1-euro-obehove/6734-1-euro-luxembursko-2018-nova-znacka-unc.html",
+    "categories": ["1 Euro obehové"],
+    "info": {
+      "country": "Luxemb.",
+      "denomination": "1 Euro",
+      "year": 2018,
+      "metal": "Vonkajšok niklová mosadz, stred medinikel",
+      "quality": "UNC",
+      "mintage": null,
+      "price_eur": 6.9
+    },
+    "description": "A 1 Euro coin from Luxembourg, Luxembursko, dated 2018 and struck in UNC quality. The Slovak name reads 1 Euro Luxembursko 2018 nová značka (UNC). Listed under 1 Euro obehové. The round bimetal coin has a gold-toned outer ring and a silver-toned center. A profile of Grand Duke Henri faces right, cut by a vertical line that divides the field, with LËTZEBUERG along the lower left and twelve stars around the rim."
+  },
+  {
+    "product_id": 6735,
+    "name": "2 Euro Luxembursko 2018 so značkou \"most\" (UNC)",
+    "url": "https://www.euromince.sk/sk/2-euro-obehove/6735-2-euro-luxembursko-2018-nova-znacka-unc.html",
+    "categories": ["2 Euro obehové"],
+    "info": {
+      "country": "Luxemb.",
+      "denomination": "2 Euro",
+      "year": 2018,
+      "metal": "Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze",
+      "quality": "UNC",
+      "mintage": 50000,
+      "price_eur": 16.9
+    },
+    "description": "A 2 Euro coin from Luxembourg, Luxembursko, dated 2018 and struck in UNC quality. The Slovak name reads 2 Euro Luxembursko 2018 so značkou \"most\" (UNC). Listed under 2 Euro obehové. The round bimetal coin shows a profile of Grand Duke Henri facing right, cut by a vertical line that divides the field. Twelve stars sit around the rim."
+  },
+  {
+    "product_id": 6737,
+    "name": "Luxembursko 2018 sada so značkou \"lev\" (UNC)",
+    "url": "https://www.euromince.sk/sk/sypane-sady/6737-luxembursko-2018-sada-so-znackou-lev-unc.html",
+    "categories": ["Sypané sady"],
+    "info": {
+      "country": "Luxemb.",
+      "denomination": "3,88 Euro",
+      "year": 2018,
+      "metal": null,
+      "quality": "UNC",
+      "mintage": 50000,
+      "price_eur": 6.9
+    },
+    "description": "A 3,88 Euro set of eight coins from Luxembourg, Luxembursko, dated 2018 and struck in UNC quality. The Slovak name reads Luxembursko 2018 sada so značkou \"lev\" (UNC). Listed under Sypané sady. Each coin carries a portrait of Grand Duke Henri. The set holds two bimetal, three copper-toned and three gold-toned coins."
+  },
+  {
+    "product_id": 6739,
+    "name": "1 cent Lotyšsko 2018 (UNC)",
+    "url": "https://www.euromince.sk/sk/1-cent-obehove/6739-1-cent-lotyssko-2018-unc.html",
+    "categories": ["1 cent obehové"],
+    "info": {
+      "country": "Lotyšsko",
+      "denomination": "1 cent",
+      "year": 2018,
+      "metal": null,
+      "quality": "UNC",
+      "mintage": 7000,
+      "price_eur": 12
+    },
+    "description": "A 1 cent coin from Latvia, Lotyšsko, dated 2018 and struck in UNC quality. The Slovak name reads 1 cent Lotyšsko 2018 (UNC). Listed under 1 cent obehové. The round, copper-toned coin shows three stars above the Latvian coat of arms, which show a rising sun over two animals. LATVIJA sits at the bottom, and the year 2018 sits at the left."
+  },
+  {
+    "product_id": 6740,
+    "name": "2 cent Lotyšsko 2018 (UNC)",
+    "url": "https://www.euromince.sk/sk/2-cent-obehove/6740-2-cent-lotyssko-2018-unc.html",
+    "categories": ["2 cent obehové"],
+    "info": {
+      "country": "Lotyšsko",
+      "denomination": "2 cent",
+      "year": 2018,
+      "metal": null,
+      "quality": "UNC",
+      "mintage": 7000,
+      "price_eur": 8
+    },
+    "description": "A 2 cent coin from Latvia, Lotyšsko, dated 2018 and struck in UNC quality. The Slovak name reads 2 cent Lotyšsko 2018 (UNC). Listed under 2 cent obehové. The round, copper-toned coin shows three stars above the Latvian coat of arms, which show a rising sun over two animals. LATVIJA sits at the bottom, and the year 2018 sits at the left."
+  },
+  {
+    "product_id": 6741,
+    "name": "5 cent Lotyšsko 2018 (UNC)",
+    "url": "https://www.euromince.sk/sk/5-cent-obehove/6741-5-cent-lotyssko-2018-unc.html",
+    "categories": ["5 cent obehové"],
+    "info": {
+      "country": "Lotyšsko",
+      "denomination": "5 cent",
+      "year": 2018,
+      "metal": null,
+      "quality": "UNC",
+      "mintage": 7000,
+      "price_eur": 8
+    },
+    "description": "A 5 cent coin from Latvia, Lotyšsko, dated 2018 and struck in UNC quality. The Slovak name reads 5 cent Lotyšsko 2018 (UNC). Listed under 5 cent obehové. The round, copper-toned coin shows three stars above the Latvian coat of arms, which show a rising sun over two animals. LATVIJA sits at the bottom, and the year 2018 sits at the left."
+  },
+  {
+    "product_id": 6742,
+    "name": "10 cent Lotyšsko 2018 (UNC)",
+    "url": "https://www.euromince.sk/sk/10-cent-obehove/6742-10-cent-lotyssko-2018-unc.html",
+    "categories": ["10 cent obehové"],
+    "info": {
+      "country": "Lotyšsko",
+      "denomination": "10 cent",
+      "year": 2018,
+      "metal": null,
+      "quality": "UNC",
+      "mintage": 7000,
+      "price_eur": 8
+    },
+    "description": "A 10 cent coin from Latvia, Lotyšsko, dated 2018 and struck in UNC quality. The Slovak name reads 10 cent Lotyšsko 2018 (UNC). Listed under 10 cent obehové. The round, gold-toned coin shows two animals holding the Latvian coat of arms, which shows a rising sun. Three stars sit above the arms, and LATVIJA sits at the bottom, with the year 2018 below the arms."
+  },
+  {
+    "product_id": 6743,
+    "name": "20 cent Lotyšsko 2018 (UNC)",
+    "url": "https://www.euromince.sk/sk/20-cent-obehove/6743-20-cent-lotyssko-2018-unc.html",
+    "categories": ["20 cent obehové"],
+    "info": {
+      "country": "Lotyšsko",
+      "denomination": "20 cent",
+      "year": 2018,
+      "metal": null,
+      "quality": "UNC",
+      "mintage": 7000,
+      "price_eur": 8
+    },
+    "description": "A 20 cent coin from Latvia, Lotyšsko, dated 2018 and struck in UNC quality. The Slovak name reads 20 cent Lotyšsko 2018 (UNC). Listed under 20 cent obehové. The gold-toned coin has a wavy outer edge and shows two animals holding the Latvian coat of arms. Stars sit around the rim, LATVIJA sits at the bottom, and the year 2018 sits below the arms."
+  },
+  {
+    "product_id": 6744,
+    "name": "50 cent Lotyšsko 2018 (UNC)",
+    "url": "https://www.euromince.sk/sk/50-cent-obehove/6744-50-cent-lotyssko-2018-unc.html",
+    "categories": ["50 cent obehové"],
+    "info": {
+      "country": "Lotyšsko",
+      "denomination": "50 cent",
+      "year": 2018,
+      "metal": null,
+      "quality": "UNC",
+      "mintage": 7000,
+      "price_eur": 8.5
+    },
+    "description": "A 50 cent coin from Latvia, Lotyšsko, dated 2018 and struck in UNC quality. The Slovak name reads 50 cent Lotyšsko 2018 (UNC). Listed under 50 cent obehové. The round, gold-toned coin shows two animals holding the Latvian coat of arms, which shows a rising sun. Stars sit around the rim, LATVIJA sits at the bottom, and the year 2018 sits below the arms."
+  },
+  {
+    "product_id": 6745,
+    "name": "2 Euro Lotyšsko 2018 (UNC)",
+    "url": "https://www.euromince.sk/sk/2-euro-obehove/6745-2-euro-lotyssko-2018-unc.html",
+    "categories": ["2 Euro obehové"],
+    "info": {
+      "country": "Lotyšsko",
+      "denomination": "2 Euro",
+      "year": 2018,
+      "metal": "Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze",
+      "quality": "BU",
+      "mintage": 7000,
+      "price_eur": 85
+    },
+    "description": "A 2 Euro coin from Latvia, Lotyšsko, dated 2018 in BU quality. The Slovak name reads 2 Euro Lotyšsko 2018 (UNC). Listed under 2 Euro obehové. The round bimetal coin has a silver-toned outer ring and a gold-toned inner field. A woman's head in profile faces right, with a headdress, and LATVIJA runs along the left rim."
+  },
+  {
+    "product_id": 6746,
+    "name": "1 Euro Lotyšsko 2018 (UNC)",
+    "url": "https://www.euromince.sk/sk/1-euro-obehove/6746-1-euro-lotyssko-2018-unc.html",
+    "categories": ["1 Euro obehové"],
+    "info": {
+      "country": "Lotyšsko",
+      "denomination": "1 Euro",
+      "year": 2018,
+      "metal": "Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze",
+      "quality": "UNC",
+      "mintage": 7000,
+      "price_eur": 16
+    },
+    "description": "A 1 Euro coin from Latvia, Lotyšsko, dated 2018 and struck in UNC quality. The Slovak name reads 1 Euro Lotyšsko 2018 (UNC). Listed under 1 Euro obehové. The coin is round and bimetal. A woman's head in profile faces right, with a headdress, and LATVIJA runs along the left rim."
+  },
+  {
+    "product_id": 6747,
+    "name": "Írsko 2018 sada 8 mincí (UNC)",
+    "url": "https://www.euromince.sk/sk/sypane-sady/6747-sada-8-minci-irsko-2018-unc.html",
+    "categories": ["Sypané sady"],
+    "info": {
+      "country": "Írsko",
+      "denomination": "3,88 Euro",
+      "year": 2018,
+      "metal": null,
+      "quality": "UNC",
+      "mintage": null,
+      "price_eur": 189
+    },
+    "description": "A 3,88 Euro set of eight coins from Ireland, Írsko, dated 2018 and struck in UNC quality. The Slovak name reads Írsko 2018 sada 8 mincí (UNC). Listed under Sypané sady. Each coin carries a harp and the word EIRE. The set holds two bimetal, three copper-toned and three gold-toned coins."
+  },
+  {
+    "product_id": 6748,
+    "name": "1 cent Írsko 2018 (UNC)",
+    "url": "https://www.euromince.sk/sk/1-cent-obehove/6748-1-cent-irsko-2018-unc.html",
+    "categories": ["1 cent obehové"],
+    "info": {
+      "country": "Írsko",
+      "denomination": "1 cent",
+      "year": 2018,
+      "metal": "Meďou pokovená oceľ",
+      "quality": "UNC",
+      "mintage": null,
+      "price_eur": 3
+    },
+    "description": "A 1 cent coin from Ireland, Írsko, dated 2018 and struck in UNC quality. The Slovak name reads 1 cent Írsko 2018 (UNC). Listed under 1 cent obehové. The round, copper-toned coin shows a Celtic harp filling the center. EIRE sits at the left, 2018 sits at the right, and twelve stars ring the rim."
+  },
+  {
+    "product_id": 6749,
+    "name": "2 cent Írsko 2018 (UNC)",
+    "url": "https://www.euromince.sk/sk/2-cent-obehove/6749-2-cent-irsko-2018-unc.html",
+    "categories": ["2 cent obehové"],
+    "info": {
+      "country": "Írsko",
+      "denomination": "2 cent",
+      "year": 2018,
+      "metal": "Meďou pokovená oceľ",
+      "quality": "UNC",
+      "mintage": null,
+      "price_eur": 2.5
+    },
+    "description": "A 2 cent coin from Ireland, Írsko, dated 2018 and struck in UNC quality. The Slovak name reads 2 cent Írsko 2018 (UNC). Listed under 2 cent obehové. The round, copper-toned coin shows a Celtic harp filling the center. EIRE sits at the left, 2018 sits at the right, and twelve stars ring the rim."
+  },
+  {
+    "product_id": 6750,
+    "name": "5 cent Írsko 2018 (UNC)",
+    "url": "https://www.euromince.sk/sk/5-cent-obehove/6750-5-cent-irsko-2018-unc.html",
+    "categories": ["5 cent obehové"],
+    "info": {
+      "country": "Írsko",
+      "denomination": "5 cent",
+      "year": 2018,
+      "metal": "Meďou pokovená oceľ",
+      "quality": "UNC",
+      "mintage": null,
+      "price_eur": 2.5
+    },
+    "description": "A 5 cent coin from Ireland, Írsko, dated 2018 and struck in UNC quality. The Slovak name reads 5 cent Írsko 2018 (UNC). Listed under 5 cent obehové. The round, copper-toned coin shows a Celtic harp filling the center. EIRE sits at the left, 2018 sits at the right, and twelve stars ring the rim."
+  },
+  {
+    "product_id": 6751,
+    "name": "10 cent Írsko 2018 (UNC)",
+    "url": "https://www.euromince.sk/sk/10-cent-obehove/6751-10-cent-irsko-2018-unc.html",
+    "categories": ["10 cent obehové"],
+    "info": {
+      "country": "Írsko",
+      "denomination": "10 cent",
+      "year": 2018,
+      "metal": "Severské zlato",
+      "quality": "UNC",
+      "mintage": null,
+      "price_eur": 3
+    },
+    "description": "A 10 cent coin from Ireland, Írsko, dated 2018 and struck in UNC quality. The Slovak name reads 10 cent Írsko 2018 (UNC). Listed under 10 cent obehové. The round, gold-toned coin shows a Celtic harp filling the center, with EIRE at the left and 2018 at the right. The harp belongs to King Brian Boru, and the designer is Jarlath Hayes."
+  },
+  {
+    "product_id": 6752,
+    "name": "20 cent Írsko 2018 (UNC)",
+    "url": "https://www.euromince.sk/sk/20-cent-obehove/6752-20-cent-irsko-2018-unc.html",
+    "categories": ["20 cent obehové"],
+    "info": {
+      "country": "Írsko",
+      "denomination": "20 cent",
+      "year": 2018,
+      "metal": "Severské zlato",
+      "quality": "UNC",
+      "mintage": null,
+      "price_eur": 3
+    },
+    "description": "A 20 cent coin from Ireland, Írsko, dated 2018 and struck in UNC quality. The Slovak name reads 20 cent Írsko 2018 (UNC). Listed under 20 cent obehové. The gold-toned coin has a wavy outer edge and shows a Celtic harp filling the center, with EIRE at the left and 2018 at the right. The harp belongs to King Brian Boru, and the designer is Jarlath Hayes."
+  },
+  {
+    "product_id": 6753,
+    "name": "50 cent Írsko 2018 (UNC)",
+    "url": "https://www.euromince.sk/sk/50-cent-obehove/6753-50-cent-irsko-2018-unc.html",
+    "categories": ["50 cent obehové"],
+    "info": {
+      "country": "Írsko",
+      "denomination": "50 cent",
+      "year": 2018,
+      "metal": "Severské zlato",
+      "quality": "UNC",
+      "mintage": null,
+      "price_eur": 3.5
+    },
+    "description": "A 50 cent coin from Ireland, Írsko, dated 2018 and struck in UNC quality. The Slovak name reads 50 cent Írsko 2018 (UNC). Listed under 50 cent obehové. The round, gold-toned coin shows a Celtic harp filling the center, with EIRE at the left and 2018 at the right. The harp belongs to King Brian Boru, and the designer is Jarlath Hayes."
+  },
+  {
+    "product_id": 6754,
+    "name": "1 Euro Írsko 2018 (UNC)",
+    "url": "https://www.euromince.sk/sk/1-euro-obehove/6754-1-euro-irsko-2018-unc.html",
+    "categories": ["1 Euro obehové"],
+    "info": {
+      "country": "Írsko",
+      "denomination": "1 Euro",
+      "year": 2018,
+      "metal": "Vonkajšok niklová mosadz, stred medinikel",
+      "quality": "UNC",
+      "mintage": null,
+      "price_eur": 6
+    },
+    "description": "A 1 Euro coin from Ireland, Írsko, dated 2018 and struck in UNC quality. The Slovak name reads 1 Euro Írsko 2018 (UNC). Listed under 1 Euro obehové. The round bimetal coin has a gold-toned outer ring and a silver-toned center. A Celtic harp fills the face, with eire in lowercase at the left and 2018 at the right."
+  },
+  {
+    "product_id": 6755,
+    "name": "2 Euro Írsko 2018 (UNC)",
+    "url": "https://www.euromince.sk/sk/2-euro-obehove/6755-2-euro-irsko-2018-unc.html",
+    "categories": ["2 Euro obehové"],
+    "info": {
+      "country": "Írsko",
+      "denomination": "2 Euro",
+      "year": 2018,
+      "metal": "Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze",
+      "quality": "UNC",
+      "mintage": null,
+      "price_eur": 179
+    },
+    "description": "A 2 Euro coin from Ireland, Írsko, dated 2018 and struck in UNC quality. The Slovak name reads 2 Euro Írsko 2018 (UNC). Listed under 2 Euro obehové. The round bimetal coin has a silver-toned outer ring and a gold-toned inner field. A harp fills the center, with EIRE at the left and 2018 at the right, and the designer is Jarlath Hayes."
+  },
+  {
+    "product_id": 6756,
+    "name": "Belgicko 2018 sada 8 mincí Kráľ Filip (UNC)",
+    "url": "https://www.euromince.sk/sk/sypane-sady/6756-belgicko-2018-sada-8-minci-kral-filip-unc.html",
+    "categories": ["Sypané sady"],
+    "info": {
+      "country": "Belgicko",
+      "denomination": "3,88 Euro",
+      "year": 2018,
+      "metal": null,
+      "quality": "UNC",
+      "mintage": null,
+      "price_eur": 24.9
+    },
+    "description": "A 3,88 Euro set of eight coins from Belgium, Belgicko, dated 2018 and struck in UNC quality. The Slovak name reads Belgicko 2018 sada 8 mincí Kráľ Filip (UNC). Listed under Sypané sady. Each coin carries a profile portrait of King Philippe facing right. The set holds two bimetal, three copper-toned and three gold-toned coins."
+  },
+  {
+    "product_id": 6757,
+    "name": "1 cent Belgicko 2018 - Kráľ Filip (UNC)",
+    "url": "https://www.euromince.sk/sk/1-cent-obehove/6757-1-cent-belgicko-2018-kral-filip-unc.html",
+    "categories": ["1 cent obehové"],
+    "info": {
+      "country": "Belgicko",
+      "denomination": "1 cent",
+      "year": 2018,
+      "metal": "Meďou pokovená oceľ",
+      "quality": "UNC",
+      "mintage": null,
+      "price_eur": 2.5
+    },
+    "description": "A 1 cent coin from Belgium, Belgicko, dated 2018 and struck in UNC quality. The Slovak name reads 1 cent Belgicko 2018 - Kráľ Filip (UNC). Listed under 1 cent obehové. A profile portrait of King Philippe faces right, with a small crown and monogram at the left and twelve stars around the rim. The coin is copper-toned."
+  },
+  {
+    "product_id": 6758,
+    "name": "2 cent Belgicko 2018 - Kráľ Filip (UNC)",
+    "url": "https://www.euromince.sk/sk/2-cent-obehove/6758-2-cent-belgicko-2018-kral-filip-unc.html",
+    "categories": ["2 cent obehové"],
+    "info": {
+      "country": "Belgicko",
+      "denomination": "2 cent",
+      "year": 2018,
+      "metal": "Meďou pokovená oceľ",
+      "quality": "UNC",
+      "mintage": null,
+      "price_eur": 2
+    },
+    "description": "A 2 cent coin from Belgium, Belgicko, dated 2018 and struck in UNC quality. The Slovak name reads 2 cent Belgicko 2018 - Kráľ Filip (UNC). Listed under 2 cent obehové. A profile portrait of King Philippe faces right, with a small crown and monogram at the left and twelve stars around the rim. The coin is copper-toned."
+  },
+  {
+    "product_id": 6759,
+    "name": "5 cent Belgicko 2018 - Kráľ Filip (UNC)",
+    "url": "https://www.euromince.sk/sk/5-cent-obehove/6759-5-cent-belgicko-2018-kral-filip-unc.html",
+    "categories": ["5 cent obehové"],
+    "info": {
+      "country": "Belgicko",
+      "denomination": "5 cent",
+      "year": 2018,
+      "metal": "Meďou pokovená oceľ",
+      "quality": "UNC",
+      "mintage": null,
+      "price_eur": 2
+    },
+    "description": "A 5 cent coin from Belgium, Belgicko, dated 2018 and struck in UNC quality. The Slovak name reads 5 cent Belgicko 2018 - Kráľ Filip (UNC). Listed under 5 cent obehové. A profile portrait of King Philippe faces right, with a small crown and monogram at the left and twelve stars around the rim. The coin is copper-toned."
+  },
+  {
+    "product_id": 6760,
+    "name": "10 cent Belgicko 2018 - Kráľ Filip (UNC)",
+    "url": "https://www.euromince.sk/sk/10-cent-obehove/6760-10-cent-belgicko-2018-kral-filip-unc.html",
+    "categories": ["10 cent obehové"],
+    "info": {
+      "country": "Belgicko",
+      "denomination": "10 cent",
+      "year": 2018,
+      "metal": "Severské zlato",
+      "quality": "UNC",
+      "mintage": null,
+      "price_eur": 2
+    },
+    "description": "A 10 cent coin from Belgium, Belgicko, dated 2018 and struck in UNC quality. The Slovak name reads 10 cent Belgicko 2018 - Kráľ Filip (UNC). Listed under 10 cent obehové. The round, gold-toned coin shows a profile portrait of King Philippe facing right, with a small crown and monogram at the left and twelve stars around the rim."
+  },
+  {
+    "product_id": 6761,
+    "name": "20 cent Belgicko 2018 - Kráľ Filip (UNC)",
+    "url": "https://www.euromince.sk/sk/20-cent-obehove/6761-20-cent-belgicko-2018-kral-filip-unc.html",
+    "categories": ["20 cent obehové"],
+    "info": {
+      "country": "Belgicko",
+      "denomination": "20 cent",
+      "year": 2018,
+      "metal": "Severské zlato",
+      "quality": "UNC",
+      "mintage": null,
+      "price_eur": 2.5
+    },
+    "description": "A 20 cent coin from Belgium, Belgicko, dated 2018 and struck in UNC quality. The Slovak name reads 20 cent Belgicko 2018 - Kráľ Filip (UNC). Listed under 20 cent obehové. The gold-toned coin has a wavy outer edge and shows a profile portrait of King Philippe facing right, with a small crown and monogram at the left. Twelve stars sit around the rim."
+  },
+  {
+    "product_id": 6762,
+    "name": "50 cent Belgicko 2018 - Kráľ Filip (UNC)",
+    "url": "https://www.euromince.sk/sk/50-cent-obehove/6762-50-cent-belgicko-2018-kral-filip-unc.html",
+    "categories": ["50 cent obehové"],
+    "info": {
+      "country": "Belgicko",
+      "denomination": "50 cent",
+      "year": 2018,
+      "metal": "Severské zlato",
+      "quality": "UNC",
+      "mintage": null,
+      "price_eur": 2.5
+    },
+    "description": "A 50 cent coin from Belgium, Belgicko, dated 2018 and struck in UNC quality. The Slovak name reads 50 cent Belgicko 2018 - Kráľ Filip (UNC). Listed under 50 cent obehové. The round, gold-toned coin shows a profile portrait of King Philippe facing right, with a small crown and monogram at the left and twelve stars around the rim."
+  },
+  {
+    "product_id": 6763,
+    "name": "1 Euro Belgicko 2018 - Kráľ Filip (UNC)",
+    "url": "https://www.euromince.sk/sk/1-euro-obehove/6763-1-euro-belgicko-2018-kral-filip-unc.html",
+    "categories": ["1 Euro obehové"],
+    "info": {
+      "country": "Belgicko",
+      "denomination": "1 Euro",
+      "year": 2018,
+      "metal": "Vonkajšok niklová mosadz, stred medinikel",
+      "quality": "UNC",
+      "mintage": null,
+      "price_eur": 6
+    },
+    "description": "A 1 Euro coin from Belgium, Belgicko, dated 2018 and struck in UNC quality. The Slovak name reads 1 Euro Belgicko 2018 - Kráľ Filip (UNC). Listed under 1 Euro obehové. The round bimetal coin has a gold-toned outer ring and a silver-toned center. A profile portrait of King Philippe faces right, with a small crown and monogram at the left, and stars sit around the rim."
+  },
+  {
+    "product_id": 6764,
+    "name": "2 Euro Belgicko 2018 - Kráľ Filip (UNC)",
+    "url": "https://www.euromince.sk/sk/2-euro-obehove/6764-2-euro-belgicko-2018-kral-filip-unc.html",
+    "categories": ["2 Euro obehové"],
+    "info": {
+      "country": "Belgicko",
+      "denomination": "2 Euro",
+      "year": 2018,
+      "metal": "Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze",
+      "quality": "UNC",
+      "mintage": null,
+      "price_eur": 19.9
+    },
+    "description": "A 2 Euro coin from Belgium, Belgicko, dated 2018 and struck in UNC quality. The Slovak name reads 2 Euro Belgicko 2018 - Kráľ Filip (UNC). Listed under 2 Euro obehové. The round bimetal coin has a silver-toned outer ring and a gold-toned inner field. A profile portrait of King Philippe faces right, with a small crown and monogram at the left, and stars sit around the rim."
+  },
+  {
+    "product_id": 6765,
+    "name": "2 Euro Portugalsko 2018 - 250 rokov mincovne INCM (Proof)",
+    "url": "https://www.euromince.sk/sk/2-euro-proof-/6765-2-euro-portugalsko-2018-250-rokov-mincovne-incm-proof.html",
+    "categories": ["2 Euro proof"],
+    "info": {
+      "country": "Portugalsko",
+      "denomination": "2 Euro",
+      "year": 2018,
+      "metal": null,
+      "quality": "Proof",
+      "mintage": 10000,
+      "price_eur": 19.9
+    },
+    "description": "A 2 Euro coin from Portugal, Portugalsko, dated 2018 in Proof quality. The Slovak name reads 2 Euro Portugalsko 2018 - 250 rokov mincovne INCM (Proof). Listed under 2 Euro proof. The round bimetal coin shows IMPRENSA NACIONAL, DUZENTOS E CINQUENTA ANOS, PORTUGAL and the year in its lettering. The issue marks 250 years of the INCM mint."
+  },
+  {
+    "product_id": 6766,
+    "name": "2 Euro Portugalsko 2018 - 250 rokov mincovne INCM (BU)",
+    "url": "https://www.euromince.sk/sk/2-euro-bu-karty/6766-2-euro-portugalsko-2018-250-rokov-mincovne-incm-bu.html",
+    "categories": ["2 Euro BU karty"],
+    "info": {
+      "country": "Portugalsko",
+      "denomination": "2 Euro",
+      "year": 2018,
+      "metal": null,
+      "quality": "BU",
+      "mintage": 10000,
+      "price_eur": 12.9
+    },
+    "description": "A 2 Euro coin from Portugal, Portugalsko, dated 2018 in BU quality. The Slovak name reads 2 Euro Portugalsko 2018 - 250 rokov mincovne INCM (BU). Listed under 2 Euro BU karty. The round bimetal coin shows IMPRENSA NACIONAL, DUZENTOS E CINQUENTA ANOS, PORTUGAL and the year in its lettering. The issue marks 250 years of the INCM mint."
+  },
+  {
+    "product_id": 6767,
+    "name": "Cyprus 2018 sada 8 euromincí (BU)",
+    "url": "https://www.euromince.sk/sk/cyprus/6767-cyprus-2018-sada-8-eurominci-bu.html",
+    "categories": ["Oficiálne sady", "Cyprus"],
+    "info": {
+      "country": "Cyprus",
+      "denomination": "3,88 Euro",
+      "year": 2018,
+      "metal": null,
+      "quality": "BU",
+      "mintage": 5000,
+      "price_eur": 29.9
+    },
+    "description": "A 3,88 Euro set from Cyprus, dated 2018 and struck in BU quality. The Slovak name reads Cyprus 2018 sada 8 euromincí (BU). Listed under Oficiálne sady and Cyprus. Eight coins sit around a central flower motif, and the top coin is a bimetal 2 Euro with a cross-shaped motif. The designers are Erik Maell and Tatiana Soteropoulos."
+  },
+  {
+    "product_id": 6790,
+    "name": "1 Euro Portugalsko 2018 (UNC)",
+    "url": "https://www.euromince.sk/sk/1-euro-obehove/6790-1-euro-portugalsko-2018-unc.html",
+    "categories": ["1 Euro obehové"],
+    "info": {
+      "country": "Portugalsko",
+      "denomination": "1 Euro",
+      "year": 2018,
+      "metal": "Vonkajšok niklová mosadz, stred medinikel",
+      "quality": "UNC",
+      "mintage": null,
+      "price_eur": 2.2
+    },
+    "description": "A 1 Euro coin from Portugal, Portugalsko, dated 2018 and struck in UNC quality. The Slovak name reads 1 Euro Portugalsko 2018 (UNC). Listed under 1 Euro obehové. The round bimetal coin shows the word PORTUGAL arcing across the top above a royal seal with five shields, and a ring of stars surrounds the seal. The design is by Vítor Manuel Fernandes dos Santos."
+  },
+  {
+    "product_id": 6793,
+    "name": "2 Euro Belgicko 2018 - 1968 (UNC)",
+    "url": "https://www.euromince.sk/sk/2-euro-pamatne/6793-2-euro-belgicko-2018-1968-unc.html",
+    "categories": ["2 Euro pamätné"],
+    "info": {
+      "country": "Belgicko",
+      "denomination": "2 Euro",
+      "year": 2018,
+      "metal": "Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze",
+      "quality": "UNC",
+      "mintage": 250000,
+      "price_eur": 16.9
+    },
+    "description": "A 2 Euro commemorative coin from Belgium, Belgicko, dated 2018 and struck in UNC quality. The Slovak name reads 2 Euro Belgicko 2018 - 1968 (UNC). Listed under 2 Euro pamätné. The round bimetal coin shows two figures holding a flag and a pamphlet in front of a columned building, with the words mei-mai 1968 arcing across the top. The initials LL of designer Luc Luycx sit below the year and the code BE."
+  },
+  {
+    "product_id": 6796,
+    "name": "2,5 Euro Belgicko 2018 Červení diabli (BU)",
+    "url": "https://www.euromince.sk/sk/belgicko/6796-25-euro-belgicko-2018-cerveni-diabli-bu.html",
+    "categories": ["2,50 Euro pamätné", "Belgicko"],
+    "info": {
+      "country": "Belgicko",
+      "denomination": "2,50 Euro",
+      "year": 2018,
+      "metal": null,
+      "quality": "BU",
+      "mintage": 500000,
+      "price_eur": 9.9
+    },
+    "description": "A 2,50 Euro coin from Belgium, Belgicko, dated 2018 in BU quality. The Slovak name reads 2,5 Euro Belgicko 2018 Červení diabli (BU). Listed under 2,50 Euro pamätné and Belgicko. Its face shows a football emblem with lettering around it. The coin is round and gold-toned."
+  },
+  {
+    "product_id": 6799,
+    "name": "5 Euro Portugalsko 2018 - Barroco (UNC)",
+    "url": "https://www.euromince.sk/sk/portugalsko/6799-5-euro-portugalsko-2018-barroco-unc.html",
+    "categories": ["5 Euro pamätné", "Portugalsko"],
+    "info": {
+      "country": "Portugalsko",
+      "denomination": "5 Euro",
+      "year": 2018,
+      "metal": "Cu/Ni 10g Ø 30mm",
+      "quality": "UNC",
+      "mintage": 60000,
+      "price_eur": 7.5
+    },
+    "description": "A 5 Euro coin from Portugal, Portugalsko, dated 2018 and struck in UNC quality. The Slovak name reads 5 Euro Portugalsko 2018 - Barroco (UNC). Listed under 5 Euro pamätné and Portugalsko. One face shows PORTUGAL at the top, a stylized wave, and a Portuguese shield, while the other shows O BARROCO, an angel in the upper right, and a spiral wave. The round, silver-toned coin shows the value €5 at the right."
+  },
+  {
+    "product_id": 6801,
+    "name": "2 Euro Vatikán 2018 - Európsky rok kultúrneho dedičstva (BU)",
+    "url": "https://www.euromince.sk/sk/2018/6801-2-euro-vatikan-2018-europsky-rok-kulturneho-dedicstva-bu.html",
+    "categories": ["2 Euro BU karty", "2018"],
+    "info": {
+      "country": "Vatikan",
+      "denomination": "2 Euro",
+      "year": 2018,
+      "metal": "Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze",
+      "quality": "BU",
+      "mintage": 101000,
+      "price_eur": 35
+    },
+    "description": "A 2 Euro coin from Vatican City, Vatikan, dated 2018 in BU quality. The Slovak name reads 2 Euro Vatikán 2018 - Európsky rok kultúrneho dedičstva (BU). Listed under 2 Euro BU karty and 2018. The round bimetal coin shows the Laocoön group filling the center, with ANNO EUROPEO DEL PATRIMONIO CULTURALE along the left side and top. Città del VATICANO sits at the bottom, and the designer is D. Longo."
+  },
+  {
+    "product_id": 6802,
+    "name": "2 Euro Luxembursko 2018 - 150. výročie ústavy (UNC)",
+    "url": "https://www.euromince.sk/sk/2-euro-pamatne/6802-2-euro-luxembursko-2018-150-vyrocie-ustavy-unc.html",
+    "categories": ["2 Euro pamätné"],
+    "info": {
+      "country": "Luxemb.",
+      "denomination": "2 Euro",
+      "year": 2018,
+      "metal": "Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze",
+      "quality": "UNC",
+      "mintage": 500000,
+      "price_eur": 3.9
+    },
+    "description": "A 2 Euro commemorative coin from Luxembourg, Luxembursko, dated 2018 and struck in UNC quality. The Slovak name reads 2 Euro Luxembursko 2018 - 150. výročie ústavy (UNC). Listed under 2 Euro pamätné. Grand Duke Henri faces right on the left side of the round bimetal coin, with the dates 1868 and 2018 and the words 150 ANS at the right. The design marks 150 years of the Constitution of the Grand Duchy of Luxembourg."
+  },
+  {
+    "product_id": 6803,
+    "name": "2 Euro Vatikán 2018 - Európsky rok kultúrneho dedičstva (Proof)",
+    "url": "https://www.euromince.sk/sk/2-euro-proof-/6803-2-euro-vatikan-2018-europsky-rok-kulturneho-dedicstva-proof.html",
+    "categories": ["2 Euro proof"],
+    "info": {
+      "country": "Vatikan",
+      "denomination": "2 Euro",
+      "year": 2018,
+      "metal": "Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze",
+      "quality": "Proof",
+      "mintage": 10000,
+      "price_eur": 56
+    },
+    "description": "A 2 Euro coin from Vatican City, Vatikan, dated 2018 in Proof quality. The Slovak name reads 2 Euro Vatikán 2018 - Európsky rok kultúrneho dedičstva (Proof). Listed under 2 Euro proof. The round bimetal coin shows the Laocoön group filling the center, with ANNO EUROPEO DEL PATRIMONIO CULTURALE along the left side and top. The designer is D. Longo, and the field is polished."
+  },
+  {
+    "product_id": 6804,
+    "name": "Malta 2018 - 9 dielna sada s pamätnou 2 Euro mincou so značkou \"F\" (BU)",
+    "url": "https://www.euromince.sk/sk/oficialne-sady/6804-9-dielna-sada-minci-malta-2018-s-pamatnou-2-euro-mincou-so-znackou-f-bu.html",
+    "categories": ["Oficiálne sady"],
+    "info": {
+      "country": "Malta",
+      "denomination": "5,88 Euro",
+      "year": 2018,
+      "metal": null,
+      "quality": "BU",
+      "mintage": 15000,
+      "price_eur": 32
+    },
+    "description": "A 5,88 Euro set of nine coins from Malta, dated 2018 in BU quality. The Slovak name reads Malta 2018 - 9 dielna sada s pamätnou 2 Euro mincou so značkou \"F\" (BU). Listed under Oficiálne sady. The set holds eight national coins from 1 cent to 2 Euro, plus the commemorative 2 Euro coin Mnajdra. The designer of the set is Noel Galea Bason."
+  },
+  {
+    "product_id": 6806,
+    "name": "2 Euro Malta 2018 Mnajdra - značka \"F\" (UNC)",
+    "url": "https://www.euromince.sk/sk/2-euro-pamatne/6806-2-euro-malta-2018-mnajdra-znacka-f-unc.html",
+    "categories": ["2 Euro pamätné"],
+    "info": {
+      "country": "Malta",
+      "denomination": "2 Euro",
+      "year": 2018,
+      "metal": "Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze",
+      "quality": "UNC",
+      "mintage": 15000,
+      "price_eur": 24.9
+    },
+    "description": "A 2 Euro commemorative coin from Malta, dated 2018 and struck in UNC quality. The Slovak name reads 2 Euro Malta 2018 Mnajdra - značka \"F\" (UNC). Listed under 2 Euro pamätné. The round bimetal coin shows the Mnajdra temples filling the center, with MNAJDRA TEMPLES and 3600-2500 BC at the top. MALTA and 2018 sit at the bottom, and La Monnaie de Paris struck the coin."
+  }
+]
