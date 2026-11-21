@@ -1,0 +1,20 @@
+product_id: 12081
+url: https://www.euromince.sk/sk/2-euro-bu-karty/12081-2-euro-luxembursko-2020-narodenie-princa-charlesa-so-znackou-most-bu-karta.html
+status: ok
+name: 2 Euro Luxembursko 2020 - Narodenie princa Charlesa so značkou most (BU karta)
+reference: LX2020CK05
+categories: 2 Euro BU karty
+price_eur: 49
+availability: Vypredané
+description_on_page: Podľa pôvodneho plánu malo Luxembursko vydať svoju druhú 2 Euro mincu spolu s Portugalskom na tému 75. výročia charty OSN. Kráľovská rodina je ale na prvom mieste, preto keď Guillaum a Stéphanie oznámili, že čakajú dieťa, okamžie zmenili emisný plán. Na novej minci vydanej v decembri je vyobrazený malý princ Charles so svojimi rodičmi. Pod podobizňami je text „S.A.R. de Prënz Charles“ (Jeho kráľovská Výsosť princ Charles) a dátum princovho narodenia „10. mája 2020“. Na minci sa prvý krát nenachádza portrét veľkovojvodu Henriho, zostal len jeho znak - H s korunou v ľavej časti mince. Ako to už býva zvykom, Luxembursko opäť našlo spôsob, ako z jedného motívu spraviť viac rôznych a potešiť tak zberateľov. Minca so značkou "most" bola vydaná v kartách len v 7500 exemplároch, kým štandardnú mincu so značkou "lev" rozdelili na dve polovice: 160.000 mincí je razených štandardným spôsobom (relief) a 160.000 mincí technikou simulovania fotky (ako v rokoch 2012 a 2015).
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Luxemb.
+- Rok: 2020
+- Náklad: 7.500
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12081-1.jpg

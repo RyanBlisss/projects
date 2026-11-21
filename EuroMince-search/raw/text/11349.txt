@@ -1,0 +1,21 @@
+product_id: 11349
+url: https://www.euromince.sk/sk/strieborne-a-zlate/11349-10-euro-nemecko-adfgj-2020-na-zemi-5x-unc.html
+status: ok
+name: 10 Euro Nemecko "ADFGJ" 2020 Na zemi (5x UNC)
+reference: GE2020XC02
+categories: none
+price_eur: 69.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5x 10 Euro
+- Krajina: Nemecko
+- Rok: 2020
+- Náklad: 1,75 mil.
+- Kvalita: UNC
+- Prevedenie: CuNi + polymer
+- Hmotnosť: 9.8g Ø 
+- Balenie: Zap. sáčok
+- Iné: ADFGJ sada
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11349-1.jpg

@@ -1,0 +1,20 @@
+product_id: 1553
+url: https://www.euromince.sk/sk/2-cent-obehove/1553-2-cent-belgicko-2000-unc.html
+status: ok
+name: 2 cent Belgicko 2000 (UNC)
+reference: BE2000OC07
+categories: 2 cent obehové
+price_eur: 0.7
+availability: Posledné kusy na sklade
+description_on_page: Národná strana mince vyobrazuje portrét jeho výsosti Alberta II., kráľa Belgicka
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Belgicko
+- Rok: 2000
+- Náklad: 337.000.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1553-1.jpg

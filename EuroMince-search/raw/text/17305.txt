@@ -1,0 +1,19 @@
+product_id: 17305
+url: https://www.euromince.sk/sk/katalog/17305-libya-14-dinar-2001-1369-unc.html
+status: ok
+name: Líbya 1/4 Dinar 2001 (1369) (UNC)
+reference: WC034AF204
+categories: none
+price_eur: 4.5
+availability: Na sklade
+description_on_page: Od 1971 je oficiálnou menou Líbie 1 dinár = 1000 dirham a nahradila menu libra. Do roku 1975 neboli ešte predstavené dirhamy, používali sa staré milliemes (1 libra = 1000 milliemes). Od roku 1975 existujú mince 1, 5, 10, 20, 50 a 100 dirham s erbom Federácie Arabských Republík. O 3 roky neskôr prišla druhá séria s rovnakými nominálnymi hodnotami, ale namiesto erbu bol vyobrazený jazdec na koni. V rokoch 2001 a 2004 pribudli mince ¼ a ½ dinar. Od roku 2009 sa zmenili mince 50, 100 dirham, ¼ a ½ dinar. Mince 1, 5, 10, 20 dirham sú skôr raritou, kvôli nízkej hodnote sa nepoužívajú. V rokoch 2013-2014 sa znova zmenili mince 50 a 100 dirham, ¼ a ½ dinar.
+facts:
+- Krajina: Libya
+- Rok: 2001
+- Kvalita: UNC
+- Hmotnosť: 11.24 g / 29.36 mm
+- Balenie: Zap. sáčok
+- Poznámka: KM# 26
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17305-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17305-2.jpg

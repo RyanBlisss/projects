@@ -1,0 +1,23 @@
+product_id: 5317
+url: https://www.euromince.sk/sk/5-euro-pamatne/5317-5-euro-san-marino-2017-marco-simoncelli-unc.html
+status: ok
+name: 5 Euro San Marino 2017 - Marco Simoncelli (UNC)
+reference: SM2017VC01
+categories: 5 Euro pamätné
+price_eur: 6.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: San Marino
+- Rok: 2017
+- Náklad: 76.500
+- Kvalita: UNC
+- Prevedenie: Bimetallic 
+- Hmotnosť: 9.2 g
+- Balenie: Zap. sáčok
+- Iné: Diameter 27.5 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5317-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5317-2.jpg

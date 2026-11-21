@@ -1,0 +1,3 @@
+product_id: 15429
+url: https://www.euromince.sk/sk/2022/15429-2-euro-slovensko-2022-potterov-parny-stroj-iii-farebna-unc.html
+status: 404, the sitemap lists this URL but the page is gone

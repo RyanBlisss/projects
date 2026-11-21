@@ -1,0 +1,21 @@
+product_id: 6627
+url: https://www.euromince.sk/sk/50-cent-obehove/6627-50-cent-estonsko-2018-unc.html
+status: ok
+name: 50 cent Estónsko 2018 (UNC)
+reference: ET2018OC03
+categories: 50 cent obehové
+price_eur: 1.3
+availability: Vypredané
+description_on_page: Estónsko sa rozhodlo o prijatí eura už v roku 2004 s plánom prijatia novej meny od roku 2007. Kritéria ale neboli splnené, preto oficiálne až od 1.1.2011 mohli mať novú menu. Mince majú rovnaký dizájn, sú výsledkom verejnej súťaže. Autorom je Lembit Luhmus a vyobrazuje siluetu krajiny a názov EESTI (Estónsko). Mince sú razené vo Fínsku.
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Estónsko
+- Rok: 2018
+- Náklad: 5.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Suomen Rahapaja (Fínsko)
+- Poznámka: dostupnosť len v sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6627-1.jpg

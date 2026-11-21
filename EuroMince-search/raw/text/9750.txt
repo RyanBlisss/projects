@@ -1,0 +1,23 @@
+product_id: 9750
+url: https://www.euromince.sk/sk/usa-1-dolar/9750-1-dollar-usa-2017-sequoyah-p-unc.html
+status: ok
+name: 1 dollar USA 2017 Sequoyah "P" (UNC)
+reference: US2017OD004
+categories: Mince z Ameriky, USA 1 dolár
+price_eur: 4.25
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 dolár
+- Krajina: USA
+- Rok: 2017
+- Náklad: 1.820.000
+- Kvalita: UNC
+- Prevedenie: 88,5% Cu - 6% Zn - 3,5% Mn - 2% Ni
+- Hmotnosť: 8,100 g
+- Balenie: Zap. sáčok
+- Iné: 26,49 mm 
+- Mincovňa: Philadelphia
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9750-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9750-2.jpg

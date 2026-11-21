@@ -1,0 +1,19 @@
+product_id: 5782
+url: https://www.euromince.sk/sk/2017/5782-2-euro-taliansko-2017-tito-livio-unc.html
+status: ok
+name: 2 Euro Taliansko 2017 - Tito Livio (UNC)
+reference: IT2017CC04
+categories: 2 Euro pamätné, 2017
+price_eur: 4.5
+availability: Posledné kusy na sklade
+description_on_page: Titus Livius bol rímsky spisovateľ a historik, autor monumentálneho diela Ríma Ab urbe condita (142 kníh). Bol učiteľom cisára Claudia, písal filozofické dialógy aj retorické texty. Livio bol autoritou a vzorom pre historikov a spisovateľov celé stáročia. Zomrel v roku 17, pred 2000 rokmi vo veku 75 rokov.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2017
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5782-1.jpg

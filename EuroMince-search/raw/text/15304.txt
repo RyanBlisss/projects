@@ -1,0 +1,22 @@
+product_id: 15304
+url: https://www.euromince.sk/sk/14-euro-pamatne-/15304-1-4-euro-francuzsko-2023-rok-zajaca-unc.html
+status: ok
+name: 1/4 Euro Francúzsko 2023 - Rok zajaca (UNC)
+reference: FR2023XC31
+categories: 1/4 Euro pamätné
+price_eur: 6.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1/4 Euro
+- Krajina: Francúzsko
+- Rok: 2023
+- Náklad: 500.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Hmotnosť: 15,8 g
+- Balenie: Zap. sáčok
+- Iné: 31 mm
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15304-1.jpg

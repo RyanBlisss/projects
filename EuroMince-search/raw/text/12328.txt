@@ -1,0 +1,20 @@
+product_id: 12328
+url: https://www.euromince.sk/sk/2021/12328-2-euro-san-marino-2021-caravaggio-bu-v-kapsuli.html
+status: ok
+name: 2 Euro San Marino 2021 - Caravaggio (BU v kapsuli)
+reference: SM2021CC01
+categories: 2 Euro pamätné, 2021
+price_eur: 72.5
+availability: Posledné kusy na sklade
+description_on_page: Caravaggio, vlastným menom Michelangelo Merisi bol taliansky barokový maliar, jedna z najvýznamnejších osobností svetového maliarstva. Narodil sa pred 450 rokmi v mestečku Caravaggio, neďaleko Milána. Doteraz nevieme, prečo prijal meno tohto mesta. Veľkým maliarom sa stal v Ríme, aj keď veľmi rád maľoval mladých chlapcov, ozajstný úspech dosiehol dielami s náboženskou tematikou. Numizmatici zo San Marina si vybrali pre novú 2 Euro mincu jeho dielo "Maddalena penitente" alebo Maria Magdaléna, ktoré sa nachádza v Ríme, v galérii Doria Pamphilj. Touto nádhernou mincou San Marino pokračuje so sériou slávnych maliarov a sochárov v cenovo vyššej kategórii. Už ich máme 13: 2010: Botticelli 2011: Giorgio Vasari 2013: Pinturicchio 2014: Donato Bramante 2016: Donatello 2017: Giotto 2018: Bernini 2018: Tintoretto 2019: Filippo Lippi 2019: Leonardo da Vinci 2020: Giovanni Battista Tiepolo 2020: Raffaello 2021: Caravaggio
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: San Marino
+- Rok: 2021
+- Náklad: 54.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Kapsula
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12328-1.jpg

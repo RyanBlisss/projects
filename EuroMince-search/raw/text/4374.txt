@@ -1,0 +1,20 @@
+product_id: 4374
+url: https://www.euromince.sk/sk/50-cent-obehove/4374-50-cent-vatikan-jan-pavol-ii-2003-bu.html
+status: ok
+name: 50 cent Vatikán 2003 Ján Pavol II (BU)
+reference: VT2003OC03
+categories: 50 cent obehové
+price_eur: 29
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Vatikan
+- Rok: 2003
+- Náklad: 65.000
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4374-1.jpg

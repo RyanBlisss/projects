@@ -1,0 +1,13 @@
+product_id: 15367
+url: https://www.euromince.sk/sk/na-viac-sad/15367-vreckovy-album-leuchtturm-na-96-minci.html
+status: ok
+name: Vreckový album Leuchtturm na 96 mincí
+reference: LM335392AC
+categories: Zbieram iné
+price_eur: 12.9
+availability: Na sklade
+description_on_page: 155 x 205 mm, 8 strán
+facts:
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15367-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15367-2.jpg

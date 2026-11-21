@@ -1,0 +1,21 @@
+product_id: 17030
+url: https://www.euromince.sk/sk/katalog/17030-6-euro-grecko-2023-50-rokov-studentskeho-povstania-na-polytechnickej-univerzite-v-atenach-proof.html
+status: ok
+name: 6 Euro Grécko 2023 - 50 rokov študentského povstania na Polytechnickej univerzite v Aténach (Proof)
+reference: GR2023VC80
+categories: none
+price_eur: 75
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 6 Euro
+- Krajina: Grécko
+- Rok: 2023
+- Náklad: 2.000
+- Kvalita: Proof
+- Prevedenie: Ag / Silver / Striebro
+- Hmotnosť: 10 g
+- Iné: 28,5 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17030-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17030-2.jpg

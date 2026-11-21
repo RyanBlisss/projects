@@ -1,0 +1,21 @@
+product_id: 14452
+url: https://www.euromince.sk/sk/2022/14452-2-euro-francuzsko-2022-jacques-chirac-proof.html
+status: ok
+name: 2 Euro Francúzsko 2022 - Jacques Chirac (Proof)
+reference: FR2022CP01
+categories: 2 Euro proof, 2022
+price_eur: 29
+availability: Vypredané
+description_on_page: Jacques Chirac (1932–2019) bol francúzsky politik, minister, starosta Paríža, poslanec Európskeho parlamentu ale hlavne 22. prezident Francúzskej republiky. Zvolený bol v roku 1995 a opätovne v roku 2002. Monnaie de Paris teda pokračuje s vyobrazením prezidentov aj na 2 Euro minciach. Po Charles de Gaulle (2010, 2020) a François Mitterrand (2016) je Jacques Chirac tretím prezidentom na "dvojke".
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Francúzsko
+- Rok: 2022
+- Náklad: 10.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14452-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14452-2.jpg

@@ -1,0 +1,24 @@
+product_id: 13734
+url: https://www.euromince.sk/sk/slovensko/13734-10-euro-slovensko-2021-alexander-dubcek-100-vyrocie-narodenia-bu.html
+status: ok
+name: 10 Euro Slovensko 2021 - Alexander Dubček – 100. výročie narodenia (BU bez letáka)
+reference: SK2021AG16
+categories: 10 Euro pamätné, Slovensko
+price_eur: 32.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Slovensko
+- Rok: 2021
+- Náklad: 3.900
+- Kvalita: BU
+- Prevedenie: Ag 900/1000
+- Hmotnosť: 18 g
+- Balenie: Kapsula
+- Iné: 34 mm
+- Dátum emisie: 26.11.2021
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13734-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13734-2.jpg

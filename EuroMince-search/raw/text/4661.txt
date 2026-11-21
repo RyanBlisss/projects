@@ -1,0 +1,22 @@
+product_id: 4661
+url: https://www.euromince.sk/sk/750-euro-pamatne/4661-75-euro-portugalsko-2017-madeira-unc.html
+status: ok
+name: 7,5 Euro Portugalsko 2017 - Madeira (UNC)
+reference: PT2017VC01
+categories: 7,50 Euro pamätné
+price_eur: 10.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 7,50 Euro
+- Krajina: Portugalsko
+- Rok: 2017
+- Náklad: 60.000
+- Kvalita: UNC
+- Prevedenie: Ag 500
+- Balenie: Zap. sáčok
+- Iné: Diameter Ø 33mm
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4661-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4661-2.jpg

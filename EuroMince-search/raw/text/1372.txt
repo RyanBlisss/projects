@@ -1,0 +1,20 @@
+product_id: 1372
+url: https://www.euromince.sk/sk/5-cent-obehove/1372-5-cent-slovensko-2009-unc.html
+status: ok
+name: 5 cent Slovensko 2009 (UNC)
+reference: SK2009OC06
+categories: 5 cent obehové
+price_eur: 0.5
+availability: Na sklade
+description_on_page: Kriváň Tatranský štít Kriváň je spätý s významnými udalosťami slovenského národa. Ako cieľ národných vychádzok štúrovcov zohral významnú úlohu v boji za národné uvedomenie. V jeho oblasti prebiehali boje za slobodu počas Slovenského národného povstania. Stal sa preto symbolom ochrany svojbytnosti slovenského národa a jeho historického územia. Autor výtvarného návrhu: Drahomír Zobek, medailér, Kremnica (autor všetkých súčasných obehových korunových mincí)
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Slovensko
+- Rok: 2009
+- Náklad: 84.957.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1372-1.jpg

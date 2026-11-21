@@ -1,0 +1,18 @@
+product_id: 11376
+url: https://www.euromince.sk/sk/oficialne-sady/11376-benelux-2020-sada-24-eurominci-bu.html
+status: ok
+name: BeNeLux 2020 - sada 24 euromincí (BU)
+reference: BX2020ST01
+categories: Oficiálne sady
+price_eur: 59
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3 x 3,88 Euro
+- Rok: 2020
+- Náklad: 7.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11376-1.jpg

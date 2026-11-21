@@ -1,0 +1,14 @@
+product_id: 16669
+url: https://www.euromince.sk/sk/na-viac-minci/16669-dymovy-tmavocerveny-leuchtturm-plastovy-prezentacny-box-pre-80-minci-do-24-mm.html
+status: ok
+name: Dymový / tmavočervený Leuchtturm plastový prezentačný box pre 80 minci do 24 mm Ø
+reference: LM316663AC
+categories: Zbieram iné, Na viac mincí
+price_eur: 24.9
+availability: Posledné kusy na sklade
+description_on_page: Box z tvrdého plastu rozmerov 236 x 20 x 303. Jednotlivé boxy sa dajú na seba položiť a vznikne tak priestor na prezentovanie zbierky. Vrch boxu je tmavý, ale priesvitný plast, spodná časť pripomínajúca zamat s mincami sa vysúva dopredu. Plát je tmavočervenej farby.
+facts:
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16669-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16669-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16669-3.jpg

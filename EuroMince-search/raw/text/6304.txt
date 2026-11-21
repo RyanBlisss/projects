@@ -1,0 +1,23 @@
+product_id: 6304
+url: https://www.euromince.sk/sk/finsko/6304-20-euro-finsko-2018-min-arbi-proof.html
+status: ok
+name: 20 Euro Fínsko 2018 - Min Arbi (Proof)
+reference: FI2018XC05
+categories: 20 Euro pamätné, Fínsko
+price_eur: 59
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Fínsko
+- Rok: 2018
+- Náklad: 4.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 25.5 g
+- Balenie: Etui
+- Iné: 38.6 mm
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6304-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6304-2.jpg

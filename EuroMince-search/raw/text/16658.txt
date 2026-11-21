@@ -1,0 +1,19 @@
+product_id: 16658
+url: https://www.euromince.sk/sk/2023/16658-2-euro-malta-2023-nicolaus-copernicus-bu-karta.html
+status: ok
+name: 2 Euro Malta 2023 - Nicolaus Copernicus (BU karta)
+reference: MT2023CK02
+categories: 2 Euro BU karty, 2023
+price_eur: 28.9
+availability: Vypredané
+description_on_page: Mikuláš Kopernik (1473–1543) bol astronóm, matematik, filozof, humanista, kanonik v katolíckej cirkvi a ekonóm, ktorý pôsobil na území Poľska. Bol to významný predstaviteľ renesančnej filozofie. Najznámejší je ako vedec, ktorý nahradil geocentrický obraz sveta heliocentrickým: deklaroval, že centrom slnečnej sústavy nie je Zem, ako si v tej dobe mysleli všetci učenci, ale Slnko, okolo ktorého sa pohybujú planéty po kruhových dráhach.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Malta
+- Rok: 2023
+- Náklad: 90.500
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16658-1.jpg

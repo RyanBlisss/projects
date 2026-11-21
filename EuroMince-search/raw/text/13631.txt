@@ -1,0 +1,3 @@
+product_id: 13631
+url: https://www.euromince.sk/sk/100-euro-pamatne/13631-luxusna-kazeta-na-zlate-rakuske-mince-magia-zlata.html
+status: 404, the sitemap lists this URL but the page is gone

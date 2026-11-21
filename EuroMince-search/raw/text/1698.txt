@@ -1,0 +1,20 @@
+product_id: 1698
+url: https://www.euromince.sk/sk/50-cent-obehove/1698-50-cent-taliansko-2002-unc.html
+status: ok
+name: 50 cent Taliansko 2002 (UNC)
+reference: IT2002OC03
+categories: 50 cent obehové
+price_eur: 1.5
+availability: Vypredané
+description_on_page: Marcus Aurelius Antoninus Augustus bol rímsky cisár, posledný z " piatich dobrých cisárov ". Je považovaný za jedného z najvýznamnejších filozofov svojej doby. Minca ho vyobrazuje na koni.
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Taliansko
+- Rok: 2002
+- Náklad: 1.136.568.000 
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1698-1.jpg

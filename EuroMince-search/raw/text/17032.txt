@@ -1,0 +1,20 @@
+product_id: 17032
+url: https://www.euromince.sk/sk/katalog/17032-2-euro-belgicko-predsednictvo-eu-bu-s-holandskym-textom.html
+status: ok
+name: 2 Euro Belgicko 2024 - Predsedníctvo EU (BU s holandským textom)
+reference: BE2024CK01
+categories: none
+price_eur: 9.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Belgicko
+- Rok: 2024
+- Náklad: 125.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17032-1.jpg

@@ -1,0 +1,21 @@
+product_id: 16703
+url: https://www.euromince.sk/sk/slovinsko/16703-3-euro-slovinsko-2023-dni-slovinskeho-sportu-unc.html
+status: ok
+name: 3 Euro Slovinsko 2023 - Dni Slovinského športu (UNC)
+reference: SL2023OC52
+categories: 3 Euro pamätné, Slovinsko
+price_eur: 4.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3 Euro
+- Krajina: Slovinsko
+- Rok: 2023
+- Náklad: 50.000
+- Kvalita: UNC
+- Hmotnosť: 15 g
+- Balenie: Zap. sáčok
+- Emisná cena: 3 Euro
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16703-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16703-2.jpg

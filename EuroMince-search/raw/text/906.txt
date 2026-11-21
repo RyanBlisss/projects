@@ -1,0 +1,18 @@
+product_id: 906
+url: https://www.euromince.sk/sk/sypane-sady/906-sada-slovenskych-minci-2014-unc.html
+status: ok
+name: Sada Slovenských mincí 2014 (UNC)
+reference: SK2014SS01
+categories: Sypané sady
+price_eur: 22
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovensko
+- Rok: 2014
+- Kvalita: BU
+- Balenie: Blister
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/906-1.jpg

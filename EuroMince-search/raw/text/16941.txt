@@ -1,0 +1,3 @@
+product_id: 16941
+url: https://www.euromince.sk/sk/katalog/16941-2-euro-belgicko-2005-belgicko-luxemburska-hospodarska-unia-pozlatena-unc.html
+status: 404, the sitemap lists this URL but the page is gone

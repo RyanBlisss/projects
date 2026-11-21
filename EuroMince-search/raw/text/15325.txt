@@ -1,0 +1,25 @@
+product_id: 15325
+url: https://www.euromince.sk/sk/slovensko/15325-5-euro-slovensko-2021-vcela-medonosna-unc.html
+status: ok
+name: 5 Euro Slovensko 2021 - Včela medonosná (UNC)
+reference: SK2021XC01
+categories: 5 Euro pamätné, Slovensko
+price_eur: 14.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Slovensko
+- Rok: 2021
+- Náklad: 45.000
+- Kvalita: UNC
+- Prevedenie: Cu63/Zn37
+- Hmotnosť: 19,10 g
+- Balenie: Kapsula
+- Iné: 34 mm
+- Dátum emisie: 22.7.2021
+- Emisná cena: 5 Euro
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15325-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15325-2.jpg

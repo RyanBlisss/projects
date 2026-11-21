@@ -1,0 +1,20 @@
+product_id: 4767
+url: https://www.euromince.sk/sk/2-cent-obehove/4767-2-cent-nemecko-a-2004-unc.html
+status: ok
+name: 2 cent Nemecko "A" 2004 (UNC)
+reference: GE2004OC17
+categories: 2 cent obehové
+price_eur: 0.5
+availability: Posledné kusy na sklade
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Nemecko
+- Rok: 2004
+- Náklad: 127.000.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "A" - Berlin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4767-1.jpg

@@ -1,0 +1,19 @@
+product_id: 5778
+url: https://www.euromince.sk/sk/oficialne-sady/5778-specialna-sada-5-holandskych-sad-minci-2015-2017-bu.html
+status: ok
+name: Holandsko 2015-2017 "prechodové" sady (5 x BU)
+reference: NL2017ST02
+categories: Oficiálne sady
+price_eur: 195
+availability: Posledné kusy na sklade
+description_on_page: Trans Quality Kit 2015-2017 je prechodová sada z piatich sérií mincí s kvalitou BU, ktoré sú dodávané v spoločnom balení so zaujímavými informáciami o holandských obehových minciach od roku 2015 do roku 2017. Sada obsahuje všetky sady euromincí v kvalite BU, ktoré boli razené v holandskej mincovni v rokoch 2015 až 2017, vrátane osem, ktoré nikdy predtým neboli vydané - euromince 2015 razené v decembri 2015 majstrom Keesom Bruinsma, ako aj novými mincami 2017 s novou majstrovskou značkou mincovne Saint Servaasbrug.
+facts:
+- Nominálna hodnota: 5 x 3,88 Euro
+- Krajina: Holandsko
+- Rok: 2015, 2016, 2017
+- Náklad: 5.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5778-1.jpg

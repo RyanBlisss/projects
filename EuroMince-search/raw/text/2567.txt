@@ -1,0 +1,19 @@
+product_id: 2567
+url: https://www.euromince.sk/sk/2-euro-pamatne/2567-2-euro-san-marino-2010-500-vyrocie-smrti-sandra-botticelliho-unc-bez-foldra.html
+status: ok
+name: 2 Euro San Marino 2010 - 500. výročie smrti Sandra Botticelliho (UNC bez foldra)
+reference: SM2010CC05
+categories: 2 Euro pamätné
+price_eur: 52
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: San Marino
+- Rok: 2010
+- Náklad: 140.000
+- Kvalita: UNC
+- Balenie: Kapsula
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2567-1.jpg

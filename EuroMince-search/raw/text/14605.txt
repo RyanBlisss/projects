@@ -1,0 +1,3 @@
+product_id: 14605
+url: https://www.euromince.sk/sk/amerika/14605-peru-3x-1-nuevo-sol-2013-unc.html
+status: 404, the sitemap lists this URL but the page is gone

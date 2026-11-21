@@ -1,0 +1,24 @@
+product_id: 15267
+url: https://www.euromince.sk/sk/rakusko/15267-5-euro-rakusko-2022-demokracia-unc.html
+status: ok
+name: 5 Euro Rakúsko 2022 - Demokrácia (UNC)
+reference: AT2022VC17
+categories: 5 Euro pamätné, Rakúsko
+price_eur: 6.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Rakúsko
+- Rok: 2022
+- Náklad: 200.000
+- Kvalita: UNC
+- Prevedenie: 999/1000 Cu
+- Hmotnosť: 8,9 g
+- Balenie: Zap. sáčok
+- Iné: 28,5 mm
+- Dátum emisie: 12.10.2022
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15267-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15267-2.jpg

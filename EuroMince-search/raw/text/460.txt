@@ -1,0 +1,20 @@
+product_id: 460
+url: https://www.euromince.sk/sk/2-cent-obehove/460-2-cent-lotyssko-2014-unc.html
+status: ok
+name: 2 cent Lotyšsko 2014 (UNC)
+reference: LT2014OC07
+categories: 2 cent obehové
+price_eur: 0.5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Lotyšsko
+- Rok: 2014
+- Náklad: 80.000.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Dátum emisie: 10.12.2013
+- Emisná cena: 2 cent
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/460-1.jpg

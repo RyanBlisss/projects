@@ -1,0 +1,23 @@
+product_id: 11927
+url: https://www.euromince.sk/sk/malta/11927-10-euro-malta-2020-lisle-adam-graduals-1533-proof.html
+status: ok
+name: 10 Euro Malta 2020 - L'Isle Adam Graduals - 1533 (Proof)
+reference: MT2020XC01
+categories: 10 Euro pamätné, Malta
+price_eur: 79
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Malta
+- Rok: 2020
+- Náklad: 2.500
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 28,28 g
+- Balenie: Etui
+- Iné: Diameter 38,61mm
+- Dátum emisie: 8.5.2020
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11927-1.jpg

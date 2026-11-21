@@ -1,0 +1,23 @@
+product_id: 4248
+url: https://www.euromince.sk/sk/rakusko/4248-10-euro-rakusko-2017-strazny-anjel-michal-bu.html
+status: ok
+name: 10 Euro Rakúsko 2017 - Strážny anjel Michal (BU)
+reference: AT2017XC45
+categories: 10 Euro pamätné, Rakúsko
+price_eur: 35.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Rakúsko
+- Rok: 2017
+- Náklad: 30.000
+- Kvalita: BU
+- Prevedenie: 925/1000 Ag
+- Hmotnosť: 1/2 oz  (15,56 g)
+- Balenie: Karta
+- Iné: 32 mm
+- Dátum emisie: 22.2.2017
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4248-1.jpg

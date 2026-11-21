@@ -1,0 +1,20 @@
+product_id: 4577
+url: https://www.euromince.sk/sk/1-cent-obehove/4577-1-cent-san-marino-2016-unc.html
+status: ok
+name: 1 cent San Marino 2016 (UNC)
+reference: SM2016OC08
+categories: 1 cent obehové
+price_eur: 5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: San Marino
+- Rok: 2016
+- Náklad: 28.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4577-1.jpg

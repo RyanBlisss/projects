@@ -1,0 +1,12 @@
+product_id: 17140
+url: https://www.euromince.sk/sk/katalog/17140-leuchtturm-2024-katalog-2-euro-v-nemcine.html
+status: ok
+name: Leuchtturm 2024 katalóg 2 Euro (v nemčine)
+reference: LM370200AC
+categories: none
+price_eur: 12.9
+availability: Na sklade
+description_on_page: - 2-eurové mince všetkých krajín od roku 1999 - Aktuálne ocenenia všetkých mincí - Veľa základných informácií o všetkých krajinách a minciach eurozóny - Ročná aktualizácia - nemecká verzia Katalóg 2 eurových mincí – Sprievodca jednou z najväčších oblastí zberu mincí v Európe. Zavedením eura sa vytvorila cezhraničná zberateľská oblasť s mnohými miliónmi nadšených zberateľov – a od roku 2004 je celá Európa v zberateľskej horúčke za dve eurá: štáty eurozóny si môžu prispôsobiť národnú stranu svojich dvojeuroviek mince na pamiatku významných udalostí, stavieb či osobností. Doteraz bolo vyrazených viac ako 400 rôznych motívov. Tento katalóg je nenahraditeľným spoločníkom pre hľadačov dvojeurových pokladov a všetkých, ktorí sa ním chcú stať.
+facts:
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17140-1.jpg

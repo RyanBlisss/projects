@@ -1,0 +1,19 @@
+product_id: 311
+url: https://www.euromince.sk/sk/oficialne-sady/311-subor-8-minci-2003-luxembursko-bu.html
+status: ok
+name: Luxembursko 2003  sada 8 mincí (BU)
+reference: LX2003ST01
+categories: Oficiálne sady
+price_eur: 19.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Luxemb.
+- Rok: 2003
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/311-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/311-2.jpg

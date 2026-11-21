@@ -1,0 +1,20 @@
+product_id: 2120
+url: https://www.euromince.sk/sk/1-cent-obehove/2120-1-cent-andorra-2014-unc.html
+status: ok
+name: 1 cent Andorra 2014 (UNC)
+reference: AN2014OC08
+categories: 1 cent obehové
+price_eur: 13
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Andorra
+- Rok: 2014
+- Náklad: 200.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Dátum emisie: 15.01.2015
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2120-1.jpg

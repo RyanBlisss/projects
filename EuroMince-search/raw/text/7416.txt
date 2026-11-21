@@ -1,0 +1,20 @@
+product_id: 7416
+url: https://www.euromince.sk/sk/2-euro-pamatne/7416-2-euro-finsko-2018-finska-saunova-kultura-unc.html
+status: ok
+name: 2 Euro Fínsko 2018 - Fínska saunová kultúra (UNC)
+reference: FI2018CC03
+categories: 2 Euro pamätné
+price_eur: 4.5
+availability: Posledné kusy na sklade
+description_on_page: Motív zobrazuje fínsku krajinu s typickou fínskou saunou na pobreží jazera umiestnenou v strede. Rok vydania „2018" sa nachádza dolu v strede. Označenie vydávajúcej krajiny „FI" je umiestnené v strede vľavo a značka mincovne je v strede vpravo. Vo vonkajšom prstenci mince je vyobrazených dvanásť hviezd vlajky Európskej únie.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Fínsko
+- Rok: 2018
+- Náklad: 1.000.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7416-1.jpg

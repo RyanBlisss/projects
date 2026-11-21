@@ -1,0 +1,22 @@
+product_id: 10037
+url: https://www.euromince.sk/sk/usa-1-dolar/10037-1-dollar-usa-d-2007-james-madison-unc.html
+status: ok
+name: 1 dollar USA 2007 James Madison "D" (UNC)
+reference: US2007OD101
+categories: Mince z Ameriky, USA 1 dolár
+price_eur: 2.45
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 dolár
+- Krajina: USA
+- Rok: 2007
+- Náklad: 87,780,000
+- Kvalita: UNC
+- Prevedenie: 88,5% Cu - 6% Zn - 3,5% Mn - 2% Ni
+- Hmotnosť: 8,100 g
+- Balenie: Zap. sáčok
+- Iné: 26,49 mm
+- Mincovňa: Denver
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10037-1.jpg

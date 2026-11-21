@@ -1,0 +1,20 @@
+product_id: 1320
+url: https://www.euromince.sk/sk/2-euro-obehove/1320-2-euro-monaco-2011-unc.html
+status: ok
+name: 2 Euro Monaco 2011 (UNC)
+reference: MC2011OC01
+categories: 2 Euro obehové
+price_eur: 4.4
+availability: Vypredané
+description_on_page: Euromince z Monaka majú najnižší náklad zo všetkých euromincí. Na 2 Euro minci je od roku 2006 portrét Alberta II. Monacné knieža je vládcom od roku 2005, keď jeho otec Rainier III. zomrel. Matkou Alberta II. je Grace Kelly, dobre známa aj z pamätnej mince 2007.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Monaco
+- Rok: 2011
+- Náklad: 1.039.052
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1320-1.jpg

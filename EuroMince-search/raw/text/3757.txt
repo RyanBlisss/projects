@@ -1,0 +1,21 @@
+product_id: 3757
+url: https://www.euromince.sk/sk/2-euro-bu-karty/3757-2-euro-slovensko-2017-univerzita-istropolitana-bu-karta.html
+status: ok
+name: 2 Euro Slovensko 2017 - Univerzita Istropolitana (BU karta)
+reference: SK2017CK01
+categories: 2 Euro BU karty
+price_eur: 12.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Slovensko
+- Rok: 2017
+- Náklad: 4.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 04.01.2017
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3757-1.jpg

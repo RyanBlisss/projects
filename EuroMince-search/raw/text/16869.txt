@@ -1,0 +1,22 @@
+product_id: 16869
+url: https://www.euromince.sk/sk/vatikan/16869-5-euro-vatikan-2023-svaty-jan-proof.html
+status: ok
+name: 5 Euro Vatikán 2023 - Svätý Ján (Proof)
+reference: VT2023VC87
+categories: 5 Euro pamätné, Vatikán
+price_eur: 79
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Vatikan
+- Rok: 2023
+- Náklad: 3.300
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 18 g
+- Balenie: Etui
+- Iné: 32 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16869-1.jpg

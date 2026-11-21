@@ -1,0 +1,21 @@
+product_id: 11286
+url: https://www.euromince.sk/sk/vatikan/11286-2-euro-vatikan-2020-100-vyrocie-narodenia-jana-pavla-ii-bu.html
+status: ok
+name: 2 Euro Vatikán 2020 - 100. výročie narodenia Jána Pavla II. (BU)
+reference: VT2020CK01
+categories: 2 Euro BU karty, Vatikán
+price_eur: 65
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Vatikan
+- Rok: 2020
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Emisná cena: 18 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11286-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11286-2.jpg

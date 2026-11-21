@@ -1,0 +1,22 @@
+product_id: 4250
+url: https://www.euromince.sk/sk/rakusko/4250-25-euro-rakusko-2014-strieborna-niobium-minca-evolucia-unc.html
+status: ok
+name: 25 Euro Rakúsko 2014 - strieborná niobium minca Evolúcia (UNC)
+reference: AT2014AG77
+categories: 25 Euro pamätné, Rakúsko
+price_eur: 129
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 Euro
+- Krajina: Rakúsko
+- Rok: 2014
+- Náklad: 65.000
+- Kvalita: UNC
+- Prevedenie: Niob + Ag 900
+- Balenie: Etui
+- Mincovňa: Münze Österreich
+- Poznámka: 9g Ø 34mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4250-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4250-2.jpg

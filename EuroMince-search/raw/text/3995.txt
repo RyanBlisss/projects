@@ -1,0 +1,19 @@
+product_id: 3995
+url: https://www.euromince.sk/sk/oficialne-sady/3995-subor-8-slovenskych-minci-2012-london-proof.html
+status: ok
+name: Súbor 8 Slovenských mincí 2012 London (Proof)
+reference: SK2012PS09
+categories: Oficiálne sady
+price_eur: 36
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovensko
+- Rok: 2012
+- Náklad: 5.000
+- Kvalita: Proof
+- Balenie: Plexibox
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3995-1.jpg

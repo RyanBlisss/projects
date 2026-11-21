@@ -1,0 +1,20 @@
+product_id: 3850
+url: https://www.euromince.sk/sk/50-cent-obehove/3850-50-cent-spanielsko-2007-unc.html
+status: ok
+name: 50 cent Španielsko 2007 (UNC)
+reference: SP2007OC03
+categories: 50 cent obehové
+price_eur: 1.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Španielsko
+- Rok: 2007
+- Náklad: 4.000.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3850-1.jpg

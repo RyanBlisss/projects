@@ -1,0 +1,19 @@
+product_id: 6978
+url: https://www.euromince.sk/sk/10-cent-obehove/6978-10-cent-vatikan-2009-bu.html
+status: ok
+name: 10 cent Vatikán 2009 (BU)
+reference: VT2009OC05
+categories: 10 cent obehové
+price_eur: 8
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Vatikan
+- Rok: 2009
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6978-1.jpg

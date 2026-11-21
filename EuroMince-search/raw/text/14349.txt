@@ -1,0 +1,19 @@
+product_id: 14349
+url: https://www.euromince.sk/sk/10-cent-obehove/14349-10-cent-spanielsko-2022-unc.html
+status: ok
+name: 10 cent Španielsko 2022 (UNC)
+reference: SP2022OC05
+categories: 10 cent obehové
+price_eur: 0.5
+availability: Na sklade
+description_on_page: Minca vo všetkých ročníkoch vyobrazuje španielskeho novelistu, poeta Miguel de Cervantes, autora slávneho Don Quijote.
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Španielsko
+- Rok: 2022
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14349-1.jpg

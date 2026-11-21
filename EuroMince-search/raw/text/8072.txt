@@ -1,0 +1,22 @@
+product_id: 8072
+url: https://www.euromince.sk/sk/2-euro-bu-karty/8072-2-euro-belgicko-2019-pieter-bruegel-bu-holandska-strana.html
+status: ok
+name: 2 Euro Belgicko 2019 - Pieter Bruegel (BU - holandská strana)
+reference: BE2019CK02
+categories: 2 Euro BU karty
+price_eur: 10.9
+availability: Vypredané
+description_on_page: Pieter Bruegel (1525 – 1569) bol holandský maliar, zakladateľ dynastie umelcov, ktorá mala značný vplyv až do 17. storočia. Často maľoval rozľahlé, do ďaleka sa tiahnuce krajiny s biblickými alebo mytologickými príbehmi. Medzi najznámejšie diela patrí séria rytín Sedem smrteľných hriechov, Sedem cností, Stavba babylonskej veže (práve toto dielo je vyobrazené na BU karte). Do dnešnej doby sa zachovalo 45 autentických malieb, jedna tretina v Kunsthistorisches Museum vo Viedni, ďalšie sa stratili.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Belgicko
+- Rok: 2019
+- Náklad: 75.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 03/2019
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8072-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8072-2.jpg

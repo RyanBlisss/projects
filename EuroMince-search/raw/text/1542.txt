@@ -1,0 +1,20 @@
+product_id: 1542
+url: https://www.euromince.sk/sk/2-cent-obehove/1542-2-cent-spanielsko-2015-unc.html
+status: ok
+name: 2 cent Španielsko 2015 (UNC)
+reference: SP2015OC07
+categories: 2 cent obehové
+price_eur: 0.5
+availability: Vypredané
+description_on_page: Na minci je vyobrazená Katedrála v Santiagu de Compostela, najslávnejšia budova španielskej románskej architektúry. Motív je dielom Garcilasa Rollána. Na obvode je vyobrazených 12 hviezd európskej vlajky a slovo España, čo znamená v španielčine Španielsko.
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Španielsko
+- Rok: 2015
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Dátum emisie: 02/2015
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1542-1.jpg

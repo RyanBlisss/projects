@@ -1,0 +1,19 @@
+product_id: 8547
+url: https://www.euromince.sk/sk/1-cent-obehove/8547-1-cent-nemecko-a-2019-unc.html
+status: ok
+name: 1 cent Nemecko 2019 "A" (UNC)
+reference: GE2019OC18
+categories: 1 cent obehové
+price_eur: 2
+availability: Vypredané
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Nemecko
+- Rok: 2019
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "A" - Berlin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8547-1.jpg

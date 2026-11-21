@@ -1,0 +1,20 @@
+product_id: 3926
+url: https://www.euromince.sk/sk/5-cent-obehove/3926-5-cent-slovensko-2014-unc.html
+status: ok
+name: 5 cent Slovensko 2014 (UNC)
+reference: SK2014OC06
+categories: 5 cent obehové
+price_eur: 3
+availability: Vypredané
+description_on_page: Kriváň Tatranský štít Kriváň je spätý s významnými udalosťami slovenského národa. Ako cieľ národných vychádzok štúrovcov zohral významnú úlohu v boji za národné uvedomenie. V jeho oblasti prebiehali boje za slobodu počas Slovenského národného povstania. Stal sa preto symbolom ochrany svojbytnosti slovenského národa a jeho historického územia. Autor výtvarného návrhu: Drahomír Zobek, medailér, Kremnica (autor všetkých súčasných obehových korunových mincí)
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Slovensko
+- Rok: 2014
+- Náklad: 25.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3926-1.jpg

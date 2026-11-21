@@ -1,0 +1,19 @@
+product_id: 16383
+url: https://www.euromince.sk/sk/2023/16383-2-euro-portugalsko-2023-svetove-dni-mladeze-bu.html
+status: ok
+name: 2 Euro Portugalsko 2023 - Svetové dni mládeže (BU)
+reference: PT2023CK01
+categories: 2 Euro BU karty, 2023
+price_eur: 14.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Portugalsko
+- Rok: 2023
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16383-1.jpg

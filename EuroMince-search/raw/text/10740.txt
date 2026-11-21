@@ -1,0 +1,22 @@
+product_id: 10740
+url: https://www.euromince.sk/sk/usa-stvrtaky/10740-25-cent-usa-2017-george-rogers-clark-s-unc.html
+status: ok
+name: 25 cent USA 2017 George Rogers Clark "S" (UNC)
+reference: US2017QD012
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 1.45
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 2017
+- Náklad: 919.160
+- Kvalita: UNC
+- Prevedenie: 91,67% Copper - 8,33% Nickel 
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm 
+- Mincovňa: San Francisco
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10740-1.jpg

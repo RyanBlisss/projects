@@ -1,0 +1,18 @@
+product_id: 11601
+url: https://www.euromince.sk/sk/2020/11601-2-euro-spanielsko-2020-mudejarska-architektura-aragonie-ii-farebna-unc.html
+status: ok
+name: 2 Euro Španielsko 2020 -  Mudejárska architektúra Aragónie II. (farebná UNC)
+reference: SP2020FCK01
+categories: 2 Euro farebné, 2020
+price_eur: 9.9
+availability: Posledné kusy na sklade
+description_on_page: V 13. storočí boli mnohé významné stavby Španielska budované v tzv. mudejarskom štýle. Mudejari boli moslimovia, ktorí po kresťanskom dobytí ostali žiť na španielskom území a nevzdali sa svojho náboženstva. Zachovali si vlastný jazyk a kultúru a vytvorili svojrázny architektonický štýl, ktorý je kombináciou rôznych prvkov európskeho a islamského umenia. Motív: Pamiatky svetového kultúrneho a prírodného dedičstva UNESCO – Aragónsko a Mudejarská architektúra v Aragónsku Vecný opis vzoru: Na vzore je vyobrazená veža El Salvador de Teruel. Na ľavej strane sa nachádza veľkými písmenami napísané slovo „ESPAÑA“, na pravej strane je značka mincovne a pod ňou rok vydania 2020. V hornej časti v strede je veľkými písmenami v kruhu uvedená legenda „ARQUITECTURA MUDEJAR DE ARAGÓN“. Vo vonkajšom prstenci mince je vyobrazených dvanásť hviezd vlajky Európskej únie.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Španielsko
+- Rok: 2020
+- Kvalita: UNC
+- Prevedenie: Farebné (vnútorná časť národnej strany farebne zvýraznená)
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11601-1.jpg

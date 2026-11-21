@@ -1,0 +1,22 @@
+product_id: 11357
+url: https://www.euromince.sk/sk/litva/11357-150-euro-litva-2020-vcelarstvo-unc.html
+status: ok
+name: 1,50 Euro Litva 2020 Včelárstvo (UNC)
+reference: LI2020XC02
+categories: 1,50 Euro pamätné, Litva
+price_eur: 4.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1,50 Euro
+- Krajina: Litva
+- Rok: 2020
+- Náklad: 30.000
+- Kvalita: UNC
+- Prevedenie: CuNi
+- Hmotnosť: 11.10 g
+- Balenie: Zap. sáčok
+- Iné: Ø 27.50 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11357-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11357-2.jpg

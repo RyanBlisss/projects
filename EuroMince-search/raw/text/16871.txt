@@ -1,0 +1,22 @@
+product_id: 16871
+url: https://www.euromince.sk/sk/vatikan/16871-10-euro-vatikan-2023-benedetto-xvi-proof.html
+status: ok
+name: 10 Euro Vatikán 2023 - Benedetto XVI. (Proof)
+reference: VT2023VC90
+categories: 10 Euro pamätné, Vatikán
+price_eur: 89
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Vatikan
+- Rok: 2023
+- Náklad: 4.300
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 22 g
+- Balenie: Etui
+- Iné: 34 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16871-1.jpg

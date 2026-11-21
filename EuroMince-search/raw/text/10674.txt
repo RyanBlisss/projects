@@ -1,0 +1,22 @@
+product_id: 10674
+url: https://www.euromince.sk/sk/usa-stvrtaky/10674-25-cent-usa-2011-olympic-p-unc.html
+status: ok
+name: 25 cent USA 2011 Olympic "P" (UNC)
+reference: US2011QD153
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 1.45
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 2011
+- Náklad: 30.400.000
+- Kvalita: UNC
+- Prevedenie: 91,67% Copper - 8,33% Nickel
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm
+- Mincovňa: Philadelphia
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10674-1.jpg

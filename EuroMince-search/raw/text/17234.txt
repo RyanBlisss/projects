@@ -1,0 +1,17 @@
+product_id: 17234
+url: https://www.euromince.sk/sk/katalog/17234-kambodza-1-fuang-1847-vf.html
+status: ok
+name: Kambodža 1 Fuang 1847 (vf)
+reference: WC34AZ0022
+categories: none
+price_eur: 5.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Krajina: Kambodža
+- Rok: 1847
+- Kvalita: vf (very fine)
+- Balenie: Zap. sáčok
+- Iné: KM 32
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17234-1.jpg

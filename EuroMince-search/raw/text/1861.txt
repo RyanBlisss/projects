@@ -1,0 +1,18 @@
+product_id: 1861
+url: https://www.euromince.sk/sk/sypane-sady/1861-sada-8-minci-spanielsko-2009-unc.html
+status: ok
+name: Sada 8 mincí Španielsko 2009 (UNC)
+reference: SP2009SS01
+categories: Sypané sady
+price_eur: 8.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Španielsko
+- Rok: 2009
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1861-1.jpg

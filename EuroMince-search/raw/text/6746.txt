@@ -1,0 +1,19 @@
+product_id: 6746
+url: https://www.euromince.sk/sk/1-euro-obehove/6746-1-euro-lotyssko-2018-unc.html
+status: ok
+name: 1 Euro Lotyšsko 2018 (UNC)
+reference: LT2018OC02
+categories: 1 Euro obehové
+price_eur: 16
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Lotyšsko
+- Rok: 2018
+- Náklad: 7.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6746-1.jpg

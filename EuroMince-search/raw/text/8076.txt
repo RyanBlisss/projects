@@ -1,0 +1,21 @@
+product_id: 8076
+url: https://www.euromince.sk/sk/2-euro-pamatne/8076-2-euro-spanielsko-2019-unesco-avila-unc.html
+status: ok
+name: 2 Euro Španielsko 2019 -  UNESCO: Ávila (UNC)
+reference: SP2019CC01
+categories: 2 Euro pamätné
+price_eur: 3.9
+availability: Na sklade
+description_on_page: Motív : Pamiatky svetového kultúrneho a prírodného dedičstva Unesco – staré mesto v Ávile a jeho kostoly za hradbami Vecný opis vzoru : Mesto Ávila si zachovalo jednoduchosť a čistotu stredovekého štýlu a obkolesujú ho najzachovalejšie hradby v Španielsku. Uprostred vzoru je vyobrazený detail ávilských hradieb. V hornej časti sa nachádza slovo „ESPAÑA" vpísané po obvode kruhu, rok vydania „2019" a značka mincovne. Vo vonkajšom prstenci mince je vyobrazených dvanásť hviezd vlajky Európskej únie.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Španielsko
+- Rok: 2019
+- Náklad: 1.000.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: Febr. 2019
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8076-1.jpg

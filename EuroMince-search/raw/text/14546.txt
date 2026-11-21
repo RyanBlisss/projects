@@ -1,0 +1,19 @@
+product_id: 14546
+url: https://www.euromince.sk/sk/katalog/14546-spanielsko-6-minci-1975-unc.html
+status: ok
+name: Španielsko 6 mincí 1975 (UNC)
+reference: WC01EU2036
+categories: none
+price_eur: 6
+availability: Vypredané
+description_on_page: Španieli mali pesetu od 1868 do roku 2002. 1 peseta = 100 centimos. Mince centimos boli postupne rušené, 1 ⁄ 2 -céntimo v 1868, 1 céntimo v 1913, 25-ka 1959 a posledná centimos minca bola 50 centimos v roku 1980. Posledná séria tejto meny bola predstavená v roku 1989: 1 peseta z hliníka sa radikálne zmenšila a bola najmenšou mincou na svete 2 peseta bola zrušená 5 peseta hliník-bronz bola úplne nová 10 peseta CuNi 25 peseta sa tiež zmenšila, minca z hliníka a bronzu mala otvor v strede 50 peseta CuNi bola tvaru španielskeho kvetu, ide o predchodcu dnešného 20 eurocentu 100 peseta hliník-bronz 200 peseta sa zväčšila 500 peseta hliník-bronz, neskôr s hologramom z bezpečnostných dôvodov
+facts:
+- Mena: Peseta (ESP)
+- Krajina: Španielsko
+- Rok: 1975
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km. 805-810
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14546-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14546-2.jpg

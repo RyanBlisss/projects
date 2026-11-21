@@ -1,0 +1,21 @@
+product_id: 1692
+url: https://www.euromince.sk/sk/5-cent-obehove/1692-5-cent-taliansko-2009-unc.html
+status: ok
+name: 5 cent Taliansko 2009 (UNC)
+reference: IT2009OC06
+categories: 5 cent obehové
+price_eur: 0.9
+availability: Vypredané
+description_on_page: Koloseum je architektonická dominanta Ríma - ruina veľkého amfiteátra v strede mesta. Stojí na mieste umelého jazera v záhrade Neronovho Zlatého domu (domus aurea Neronis) na konci Forum Romanum. Pôvodne slúžil ako amfiteáter a bola to najväčšia budova v Rímskej ríši.Pôvodne sa nazývalo Flaviovský amfiteáter podľa dynastie, z ktorej pochádzali obaja jeho stavitelia. Až neskôr sa vžil názov Koloseum, znamenajúci "obrovský". V súčasnosti sa z Kolosea zachovala iba časť pôvodnej stavby, vďaka zemetraseniam a rozkrádaniu materiálu.
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Taliansko
+- Rok: 2009
+- Náklad: 85.000.000 
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Emisná cena: 5 cent
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1692-1.jpg

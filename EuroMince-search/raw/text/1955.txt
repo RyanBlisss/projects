@@ -1,0 +1,18 @@
+product_id: 1955
+url: https://www.euromince.sk/sk/sypane-sady/1955-sada-8-belgickych-minci-2012-unc.html
+status: ok
+name: Belgicko 2012 sada 8 mincí (UNC)
+reference: BE2012SS01
+categories: Sypané sady
+price_eur: 31
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Belgicko
+- Rok: 2012
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1955-1.jpg

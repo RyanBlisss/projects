@@ -1,0 +1,20 @@
+product_id: 8710
+url: https://www.euromince.sk/sk/2-euro-pamatne/8710-2-euro-portugalsko-2019-600-rokov-objavenia-ostrova-madeira-unc.html
+status: ok
+name: 2 Euro Portugalsko 2019 - 600 rokov objavenia ostrova Madeira (UNC)
+reference: PT2019CC02
+categories: 2 Euro pamätné
+price_eur: 3.75
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Portugalsko
+- Rok: 2019
+- Náklad: 520.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Dátum emisie: 06/2019
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8710-1.jpg

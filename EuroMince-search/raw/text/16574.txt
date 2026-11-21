@@ -1,0 +1,22 @@
+product_id: 16574
+url: https://www.euromince.sk/sk/usa-ostatne/16574-1-cent-usa-2023-d-lincoln-shield-unc.html
+status: ok
+name: 1 cent USA 2023 "D" Lincoln Shield (UNC)
+reference: US2023QD801
+categories: Mince z Ameriky, USA ostatné
+price_eur: 0.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: USA
+- Rok: 2023
+- Kvalita: UNC
+- Prevedenie: Zn .975 + Cu .025
+- Hmotnosť: 2,5 g
+- Balenie: Zap. sáčok
+- Iné: 19 mm
+- Mincovňa: Denver
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16574-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16574-2.jpg

@@ -1,0 +1,14 @@
+product_id: 7814
+url: https://www.euromince.sk/sk/vatikan/7814-obal-na-2-euro-vatikan-2013-sede-vacante.html
+status: ok
+name: Obal na 2 Euro Vatikan 2013 - Sede Vacante
+reference: VT2013PB01
+categories: Zbieram iné, Originálne púzdra, Vatikán - 2 Euro
+price_eur: 5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Krajina: Vatikan
+- Rok: 2013
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7814-1.jpg

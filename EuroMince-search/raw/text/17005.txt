@@ -1,0 +1,21 @@
+product_id: 17005
+url: https://www.euromince.sk/sk/katalog/17005-50-pence-velka-britania-2022-hogwarts-express-bu.html
+status: ok
+name: 50 pence Veľká Británia 2022 - Hogwarts Express (BU)
+reference: UK2022P5N9
+categories: none
+price_eur: 11.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 pence
+- Krajina: Veľká Británia
+- Rok: 2022
+- Kvalita: BU
+- Prevedenie: CuNi
+- Hmotnosť: 8 g
+- Balenie: Karta
+- Iné: 27.5 mm
+- Mincovňa: The Royal Mint
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17005-1.jpg

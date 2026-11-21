@@ -1,0 +1,22 @@
+product_id: 2066
+url: https://www.euromince.sk/sk/1-euro-obehove/2066-1-euro-slovensko-2012-unc.html
+status: ok
+name: 1 Euro Slovensko 2012 (UNC)
+reference: SK2012OC02
+categories: 1 Euro obehové
+price_eur: 4.5
+availability: Vypredané
+description_on_page: Slovenská národná 1 Euro minca vyobrazuje symbol Slovenskej Republiky - dvojitý kríž, vztýčený na strednom vyvýšenom vŕšku trojvršia. Autorom je Ivan Rehák.
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Slovensko
+- Rok: 2012
+- Náklad: 45.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 1.1.2009
+- Emisná cena: 1 Euro
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2066-1.jpg

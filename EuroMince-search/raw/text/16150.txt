@@ -1,0 +1,21 @@
+product_id: 16150
+url: https://www.euromince.sk/sk/2-cent-obehove/16150-2-cent-san-marino-2023-novy-design-unc.html
+status: ok
+name: 2 cent San Marino 2023 (UNC)
+reference: SM2023OC07
+categories: 2 cent obehové
+price_eur: 8
+availability: Vypredané
+description_on_page: Brána San Marino
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: San Marino
+- Rok: 2023
+- Náklad: 21.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+- Poznámka: dostupná len v sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16150-1.jpg

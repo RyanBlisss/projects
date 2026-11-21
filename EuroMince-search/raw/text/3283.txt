@@ -1,0 +1,23 @@
+product_id: 3283
+url: https://www.euromince.sk/sk/rakusko/3283-10-euro-rakusko-2015-vieden-unc.html
+status: ok
+name: 10 Euro Rakúsko 2015 Viedeň (UNC)
+reference: AT2015XC02
+categories: 10 Euro pamätné, Rakúsko
+price_eur: 13.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Rakúsko
+- Rok: 2015
+- Kvalita: UNC
+- Prevedenie: 999/1000 Cu
+- Hmotnosť: 15 g
+- Balenie: Zap. sáčok
+- Iné: 32 mm
+- Dátum emisie: 10.6.2015
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3283-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3283-2.jpg

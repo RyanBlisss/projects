@@ -1,0 +1,20 @@
+product_id: 6209
+url: https://www.euromince.sk/sk/1-cent-obehove/6209-1-cent-andorra-2017-unc.html
+status: ok
+name: 1 cent Andorra 2017 (UNC)
+reference: AN2017OC08
+categories: 1 cent obehové
+price_eur: 2.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Andorra
+- Rok: 2017
+- Náklad: 22.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6209-1.jpg

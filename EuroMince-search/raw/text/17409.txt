@@ -1,0 +1,20 @@
+product_id: 17409
+url: https://www.euromince.sk/sk/katalog/17409-2-euro-taliansko-2024-rita-levi-montalcini-unc.html
+status: ok
+name: 2 Euro Taliansko 2024 - Rita Levi-Montalcini (UNC)
+reference: IT2024CC02
+categories: none
+price_eur: 3.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2024
+- Náklad: 3.000.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17409-1.jpg

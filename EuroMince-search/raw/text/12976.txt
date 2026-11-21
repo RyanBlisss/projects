@@ -1,0 +1,18 @@
+product_id: 12976
+url: https://www.euromince.sk/sk/30-euro-pamatne/12976-30-euro-slovinsko-2009-zoran-music-proof.html
+status: ok
+name: 30 Euro Slovinsko 2009 Zoran Music (Proof)
+reference: SL2009XC51
+categories: 30 Euro pamätné
+price_eur: 55
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 30 Euro
+- Krajina: Slovinsko
+- Rok: 2009
+- Kvalita: Proof
+- Prevedenie: Ag 900/1000
+- Balenie: Etui
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12976-1.jpg

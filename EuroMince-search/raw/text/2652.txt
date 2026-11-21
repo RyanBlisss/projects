@@ -1,0 +1,18 @@
+product_id: 2652
+url: https://www.euromince.sk/sk/20-cent-obehove/2652-20-cent-andorra-2015-unc.html
+status: ok
+name: 20 cent Andorra 2015 (UNC)
+reference: AN2015OC04
+categories: 20 cent obehové
+price_eur: 4
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Andorra
+- Rok: 2015
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2652-1.jpg

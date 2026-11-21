@@ -1,0 +1,14 @@
+product_id: 7660
+url: https://www.euromince.sk/sk/vatikan/7660-obal-na-2-euro-vatikan-2016-200-rokov-vatikanskej-policie.html
+status: ok
+name: Obal na 2 Euro Vatikán 2016 - 200 rokov Vatikanskej policie
+reference: VT2016PB01
+categories: Zbieram iné, Originálne púzdra, Vatikán - 2 Euro
+price_eur: 2
+availability: Vypredané
+description_on_page: none
+facts:
+- Krajina: Vatikan
+- Rok: 2016
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7660-1.jpg

@@ -1,0 +1,23 @@
+product_id: 14329
+url: https://www.euromince.sk/sk/holandsko/14329-5-euro-holandsko-2009-japonsko-proof-karta.html
+status: ok
+name: 5 Euro Holandsko 2009 - Japonsko (Proof karta)
+reference: NL2009VC81
+categories: 5 Euro pamätné, Holandsko
+price_eur: 25
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Holandsko
+- Rok: 2009
+- Náklad: 45.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 15,5 g
+- Balenie: Karta
+- Iné: 33 mm
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14329-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14329-2.jpg

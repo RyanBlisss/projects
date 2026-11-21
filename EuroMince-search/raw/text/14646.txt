@@ -1,0 +1,20 @@
+product_id: 14646
+url: https://www.euromince.sk/sk/lotyssko/14646-2-euro-lotyssko-2022-financna-gramotnost-unc.html
+status: ok
+name: 2 Euro Lotyšsko 2022 - Finančná gramotnosť (UNC)
+reference: LT2022CC01
+categories: 2 Euro pamätné, Lotyšsko
+price_eur: 3
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Lotyšsko
+- Rok: 2022
+- Náklad: 400.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Staatliche Münzen Baden-Württemberg
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14646-1.jpg

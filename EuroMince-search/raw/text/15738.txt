@@ -1,0 +1,22 @@
+product_id: 15738
+url: https://www.euromince.sk/sk/rakusko/15738-3-euro-rakusko-2023-zralok-unc.html
+status: ok
+name: 3 Euro Rakúsko 2023 - Žralok 2/12 (UNC)
+reference: AT2023XC89
+categories: 3 Euro pamätné, Rakúsko
+price_eur: 16.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3 Euro
+- Krajina: Rakúsko
+- Rok: 2023
+- Náklad: 65.000
+- Kvalita: BU
+- Prevedenie: CuNi 25
+- Hmotnosť: 16 g
+- Iné: 34 mm
+- Dátum emisie: 15.2.2023
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15738-1.jpg

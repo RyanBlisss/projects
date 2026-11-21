@@ -1,0 +1,24 @@
+product_id: 8756
+url: https://www.euromince.sk/sk/slovensko/8756-10-euro-slovensko-2019-univerzita-komenskeho-v-bratislave-bu.html
+status: ok
+name: 10 Euro Slovensko 2019 - Univerzita Komenského v Bratislave (BU bez letáka)
+reference: SK2019AG08
+categories: 10 Euro pamätné, Slovensko
+price_eur: 35.9
+availability: Vypredané
+description_on_page: Strieborná zberateľská minca v hodnote 10 eur k 100. výročiu založenia Univerzity Komenského v Bratislave Univerzity boli od svojich prvopočiatkov považované za stánky vzdelávania a vedy a za reprezentantov kultúrnej vyspelosti národa a štátu. Prvá slovenská vysoká škola univerzitného typu – Univerzita Komenského – začala svoju činnosť v Bratislave koncom roka 1919. Prvou fakultou, ktorá otvorila brány vzdelávania slovenským študentom bola Lekárska fakulta UK. Právnická a filozofická fakulta začali svoju činnosť o dva roky neskôr (1921), prírodovedecká až v roku 1940. Významnú úlohu pri vzniku univerzity zohrali učitelia a vedeckí pracovníci z Čiech, najmä z pražskej Karlovej univerzity, ktorí spoločne so slovenskými kolegami prijali výzvu budovať najvyššiu slovenskú vedeckú a vzdelávaciu inštitúciu. V súčasnosti je univerzita medzinárodne uznávanou vzdelávacou a vedeckou inštitúciou. Má 13 fakúlt, na ktorých študuje takmer 24 tisíc študentov. Lícna strana: Na líci zberateľskej mince je vyobrazená otvorená kniha v kompozícii s vychádzajúcim slnečným kotúčom s lúčmi, ktoré tvoria súčasť loga Prírodovedeckej fakulty Univerzity Komenského v Bratislave a dvoma paralelne usporiadanými krivkami v opise vychádzajúcimi z knihy. Štátny znak Slovenskej republiky je v spodnej časti mincového poľa. Názov štátu SLOVENSKO a letopočet 2019 sú v dvoch riadkoch pod otvorenou knihou. Vľavo od štátneho znaku Slovenskej republiky je označenie nominálnej hodnoty zberateľskej euromince 10 a vpravo od neho označenie meny EURO. Pri okraji zberateľskej euromince je v opise nápis UNIVERSITAS COMENIANA BRATISLAVENSIS. Rubová strana: Na rube zberateľskej mince sú v kompozícii vyobrazené časti log Filozofickej fakulty a Lekárskej fakulty UK v Bratislave v spojení so symbolom paragrafu charakterizujúcim Právnickú fakultu. V opise je kompozícia doplnená nápismi JURIDICA, PHILOSOPHICA a MEDICA. Pri okraji zberateľskej euromince je v opise zľava doprava nápis UNIVERZITA KOMENSKÉHO V BRATISLAVE. Letopočet vzniku Univerzity Komenského 1919 je pri spodnom okraji zberateľskej euromince. Značka Mincovne Kremnica, štátny podnik, ktorú tvorí skratka MK umiestnená medzi dvoma razidlami, je vľavo od letopočtu a vpravo od neho sú štylizované iniciálky autora zberateľskej euromince prof. Mgr. art. Patrika Kovačovského PK. Údaje o minci Autor: prof. Mgr. art. Patrik Kovačovský Materiál: Ag 900, Cu 100 Hmotnosť: 18 g Priemer: 34 mm Hrana: ● IN UNUM VERTERE ● IN UNUM VERTERE Výrobca: Mincovňa Kremnica Rytec: Dalibor Schmidt Náklad: v bežnom vyhotovení 3 100 ks v proof vyhotovení 7 300 ks Emisia: 27. 6. 2019 Zdroj: www.nbs.sk
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Slovensko
+- Rok: 2019
+- Náklad: 3.100
+- Kvalita: BU
+- Prevedenie: Ag 900/1000
+- Hmotnosť: 18 g
+- Balenie: Kapsula
+- Iné: 34 mm
+- Dátum emisie: 27.6.2019
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8756-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8756-2.jpg

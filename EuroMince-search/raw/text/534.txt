@@ -1,0 +1,22 @@
+product_id: 534
+url: https://www.euromince.sk/sk/2-euro-pamatne/534-2-euro-finsko-2015-jean-sibelius-unc.html
+status: ok
+name: 2 Euro Fínsko 2015 - Jean Sibelius (UNC)
+reference: FI2015CC01
+categories: 2 Euro pamätné
+price_eur: 3.9
+availability: Vypredané
+description_on_page: Prvá fínska 2 Euro pamätná minca je venovaná fínskemu skladateľovi Jean Sibeliusovi, ktorý sa narodil pred 150 rokmi (12.8.1865). Národná strana navrhnutá Norou Tapper , ukazuje hviezdnu oblohu z Ainol , z rodiska Sibelia a borovicový les .
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Fínsko
+- Rok: 2015
+- Náklad: 1.000.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 18.2.2015
+- Emisná cena: 2 Euro
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/534-1.jpg

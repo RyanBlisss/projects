@@ -1,0 +1,19 @@
+product_id: 7922
+url: https://www.euromince.sk/sk/oficialne-sady/7922-luxembursko-2018-sada-9-minci-ettelbruck-bu.html
+status: ok
+name: Luxembursko 2018 sada 9 mincí Ettelbruck (BU)
+reference: LX2018ST01
+categories: Oficiálne sady
+price_eur: 69
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Luxemb.
+- Rok: 2018
+- Náklad: 5.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7922-1.jpg

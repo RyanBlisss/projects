@@ -1,0 +1,20 @@
+product_id: 6723
+url: https://www.euromince.sk/sk/2-euro-bu-karty/6723-2-euro-estonsko-2015-30-rokov-europskej-vlajky-bu-karta.html
+status: ok
+name: 2 Euro Estónsko 2015 - 30 rokov Europskej vlajky  (BU karta)
+reference: ET2015CK51
+categories: 2 Euro BU karty
+price_eur: 29
+availability: Vypredané
+description_on_page: Na národnej strane mince je zobrazená vlajka Európskej únie ako symbol, ktorý spája ľudí rovnakými víziami a ideálmi lepšej spoločnej budúcnosti. Dvanásť hviezd, ktoré sa zmenili na ľudské postavy, predstavuje zrodenie novej Európy. Vpravo hore sa v opise nachádza názov vydávajúcej krajiny a letopočty „1985 – 2015“. Štylizované iniciálky autora výtvarného návrhu národnej strany mince Georgea Stamatopoulosa „ΓΣ“ sú umiestnené v pravej spodnej časti mincového poľa. Pri okraji pamätnej euromince je dvanásť do kruhu umiestnených hviezd Európskej únie.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Estónsko
+- Rok: 2015
+- Náklad: 3.500
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 30.10.2015
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6723-1.jpg

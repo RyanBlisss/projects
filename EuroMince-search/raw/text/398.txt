@@ -1,0 +1,20 @@
+product_id: 398
+url: https://www.euromince.sk/sk/oficialne-sady/398-nemecko-2007-a-sada-9-eurominci-bu.html
+status: ok
+name: Nemecko 2007 "A" sada 9 euromincí (BU)
+reference: GE2007ST01
+categories: Oficiálne sady
+price_eur: 20
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Nemecko
+- Rok: 2007
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Iné: "A" - Berlin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/398-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/398-2.jpg

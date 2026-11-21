@@ -1,0 +1,20 @@
+product_id: 12763
+url: https://www.euromince.sk/sk/slovensko/12763-slovensko-2021-sada-minci-100vyrocie-zacatia-razby-ceskoslovenskych-minci-bu.html
+status: ok
+name: Slovensko 2021 sada mincí - 100.výročie začatia razby československých mincí (BU)
+reference: SK2021ST02
+categories: Oficiálne sady, Slovensko
+price_eur: 20
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovensko
+- Rok: 2021
+- Náklad: 5.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12763-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12763-2.jpg

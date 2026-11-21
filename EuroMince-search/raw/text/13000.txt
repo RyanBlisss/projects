@@ -1,0 +1,20 @@
+product_id: 13000
+url: https://www.euromince.sk/sk/1-euro-obehove/13000-1-euro-vatikan-2021-bu.html
+status: ok
+name: 1 Euro Vatikán 2021 (BU)
+reference: VT2021OC02
+categories: 1 Euro obehové
+price_eur: 15
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Vatikan
+- Rok: 2021
+- Náklad: 45.000
+- Kvalita: BU
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13000-1.jpg

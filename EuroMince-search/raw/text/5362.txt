@@ -1,0 +1,22 @@
+product_id: 5362
+url: https://www.euromince.sk/sk/finsko/5362-5-euro-finsko-2008-finska-akademia-a-technicka-univerzita-unc.html
+status: ok
+name: 5 Euro Fínsko 2008 - Fínska Akadémia a technická univerzita (UNC)
+reference: FI2008VC54
+categories: 5 Euro pamätné, Fínsko
+price_eur: 15
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Fínsko
+- Rok: 2008
+- Náklad: 25.000
+- Kvalita: UNC
+- Hmotnosť: 19,6 g
+- Balenie: Zap. sáčok
+- Iné: 35 mm
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5362-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5362-2.jpg

@@ -1,0 +1,18 @@
+product_id: 1862
+url: https://www.euromince.sk/sk/sypane-sady/1862-sada-8-minci-irsko-2004-unc.html
+status: ok
+name: Írsko 2004 sada 8 mincí (UNC)
+reference: IR2004SS01
+categories: Sypané sady
+price_eur: 15
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Írsko
+- Rok: 2004
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: Írska mincovňa Dublin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1862-1.jpg

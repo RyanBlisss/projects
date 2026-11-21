@@ -1,0 +1,21 @@
+product_id: 12986
+url: https://www.euromince.sk/sk/san-marino/12986-1-cent-san-marino-2021-novy-design-unc.html
+status: ok
+name: 1 cent San Marino 2021 (UNC)
+reference: SM2021OC08
+categories: 1 cent obehové, San Marino
+price_eur: 8
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: San Marino
+- Rok: 2021
+- Náklad: 21.000
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+- Poznámka: dostupnosť len v sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12986-1.jpg

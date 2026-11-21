@@ -1,0 +1,20 @@
+product_id: 6294
+url: https://www.euromince.sk/sk/2-euro-bu-karty/6294-2-euro-litva-2018-100-rokov-nezavislosti-pobaltskych-krajin-bu-karta.html
+status: ok
+name: 2 Euro Litva 2018 - 100 rokov nezávislosti pobaltských krajín (BU karta)
+reference: LI2018CK01
+categories: 2 Euro BU karty
+price_eur: 29
+availability: Vypredané
+description_on_page: 100 rokov nezávislosti pobaltských krajín Estónska, Litvy a Lotyšska - spoločné vydanie
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Litva
+- Rok: 2018
+- Náklad: 5.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6294-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6294-2.jpg

@@ -1,0 +1,19 @@
+product_id: 10865
+url: https://www.euromince.sk/sk/20-cent-obehove/10865-20-cent-vatikan-2016-bu.html
+status: ok
+name: 20 cent Vatikán 2016 (BU)
+reference: VT2016OC04
+categories: 20 cent obehové
+price_eur: 4.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Vatikan
+- Rok: 2016
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10865-1.jpg

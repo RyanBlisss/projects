@@ -1,0 +1,19 @@
+product_id: 9248
+url: https://www.euromince.sk/sk/katalog/9248-brazilia-6-minci-2003-2004-unc.html
+status: ok
+name: Brazília 6 mincí 2003-2004 (UNC)
+reference: WC30UST147
+categories: none
+price_eur: 5
+availability: Na sklade
+description_on_page: 1 real = 100 centavos je od 1.7.1994. 1. séria (1994-1997) Prvé moderné real mince boli 1, 5, 10 a 50 centavos a 1 real. Neskôr pribudla minca 25 centavos. Všetky boli z ocele. V roku 2003 demonetizovali mincu 1 real. 2. séria (1998 - ) Ide o medenú oceľovú 1 a 5 centavos, 10 a 25 centavos mosadz-oceľ, CuNi 50 centavos a dvojfarebnú CuNi 1 real mincu. Od 2002 sa zmenila kompozícia 50 centavos a 1 real, zmenili sa na oceľové. Od 2005 už oficiálne neexistuje 1 centavos, ale mince zostali v obehu.
+facts:
+- Mena: Cruzado (BRC) / centavo
+- Krajina: Brazília
+- Rok: 2003-2004
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.647-652a
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9248-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9248-2.jpg

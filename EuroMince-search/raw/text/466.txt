@@ -1,0 +1,22 @@
+product_id: 466
+url: https://www.euromince.sk/sk/1-euro-obehove/466-1-euro-slovensko-2009-unc.html
+status: ok
+name: 1 Euro Slovensko 2009 (UNC)
+reference: SK2009OC02
+categories: 1 Euro obehové
+price_eur: 1.7
+availability: Vypredané
+description_on_page: Slovenská národná 1 Euro minca vyobrazuje symbol Slovenskej Republiky - dvojitý kríž, vztýčený na strednom vyvýšenom vŕšku trojvršia. Autorom je Ivan Rehák.
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Slovensko
+- Rok: 2009
+- Náklad: 42.730.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 1.1.2009
+- Emisná cena: 1 Euro
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/466-1.jpg

@@ -1,0 +1,24 @@
+product_id: 9645
+url: https://www.euromince.sk/sk/slovensko/9645-10-euro-slovensko-2019-200-vyrocie-vymenovania-alexandra-rudnaya-za-ostrihomskeho-arcibiskupa-bu.html
+status: ok
+name: 10 Euro Slovensko 2019 -  200. výročie vymenovania Alexandra Rudnaya za ostrihomského arcibiskupa (BU)
+reference: SK2019AG16
+categories: 10 Euro pamätné, Slovensko
+price_eur: 23
+availability: Vypredané
+description_on_page: Alexander Rudnay (4. 10. 1760 – 13. 9. 1831) bol vysvätený za kňaza v Trnave v októbri 1783. Krátko pôsobil ako kaplán v Častej, od roku 1789 bol farárom v Krušovciach a postupne vykonával rôzne významné funkcie v cirkevnej správe. Dobové pomery boli priaznivé pre jeho postup v cirkevnej hierarchii. V roku 1815 ho vysvätili za sedmohradského biskupa a v roku 1819 ho vymenovali za ostrihomského arcibiskupa a uhorského prímasa. V roku 1826 ho pápež Lev XII. vymenoval za kardinála (In pectore) a v roku 1828 bolo menovanie zverejnené. V roku 1822 začal ako arcibiskup budovať ostrihomskú baziliku. S jeho podporou zrealizoval Juraj Palkovič slovenský preklad Biblie. Bol podporovateľom bernolákovcov a slovenského národného hnutia. Jeho zásluhou prichádzali na významné cirkevné posty v Hornom Uhorsku hodnostári slovenského pôvodu. Cirkevné obrady a náboženská výchova v školách prebiehala v materinskej reči. Lícna strana: Na líci zberateľskej euromince je vyobrazená Katedrála Panny Márie a svätého Adalberta v Ostrihome. Pod ňou je v dvoch riadkoch faksimile podpisu arcibiskupa Alexandra Rudnaya. Štátny znak Slovenskej republiky je v spodnej časti mincového poľa. Pod faksimile podpisu je názov štátu „SLOVENSKO“ a pod ním je letopočet „2019“. Značka Mincovne Kremnica, štátny podnik, ktorú tvorí skratka „MK“ umiestnená medzi dvoma razidlami, je pri pravom spodnom okraji zberateľskej euromince. Pod ňou sú štylizované iniciálky autora zberateľskej euromince Mgr. art. Petra Valacha „PV“. Rubová strana: Na rube zberateľskej euromince je vyobrazený potrét arcibiskupa Alexandra Rudnaya v ľavej časti doplnený znakom kardinála, za ktorého bol Alexander Rudnay vymenovaný v roku 1826. Pod znakom kardinála je v dvoch riadkoch meno a priezvisko „ALEXANDER RUDNAY“. Pod priezviskom je letopočet vymenovania Alexandra Rudnaya za arcibiskupa „1819“. Vpravo od portrétu je v dvoch riadkoch označenie nominálnej hodnoty zberateľskej euromince „10 EURO“. Pri okraji zberateľskej euromince je v opise zľava doprava nápis „VYMENOVANIE ZA OSTRIHOMSKÉHO ARCIBISKUPA“. Údaje o minci Autor: Mgr. art. Peter Valach Materiál: Ag 900, Cu 100 Hmotnosť: 18 g Priemer: 34 mm Hrana: • ALEXANDER RUDNAY – UHORSKÝ PRÍMAS 1819 Výrobca: Mincovňa Kremnica Rytec: Dalibor Schmidt Náklad: v bežnom vyhotovení 3 000 ks v proof vyhotovení 6 660 ks Emisia: 5. 11. 2019 Zdroj: www.nbs.sk
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Slovensko
+- Rok: 2019
+- Náklad: 3.000
+- Kvalita: BU
+- Prevedenie: Ag 900/1000
+- Hmotnosť: 18 g
+- Balenie: Kapsula
+- Iné: 34 mm
+- Dátum emisie: 5.11.2019
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9645-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9645-2.jpg

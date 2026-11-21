@@ -1,0 +1,22 @@
+product_id: 13720
+url: https://www.euromince.sk/sk/2021/13720-2-euro-estonsko-2021-vlk-bu-karta.html
+status: ok
+name: 2 Euro Estónsko 2021 - Vlk (BU karta)
+reference: ET2021CK04
+categories: 2 Euro BU karty, 2021
+price_eur: 17.9
+availability: Vypredané
+description_on_page: Druhá 2 Euro minca z Estónska v roku 2021 má tému Canis Lupus - čiže Vlk. Ide o zviera, ktoré sa pôvodne vyskytoval po celom svete, dnes sa jeho priestor zúžil a v niektorých západných štátoch sa nevyskytuje už stáročia. V Estónsku sa vlk stal národným zvieraťom. Na lícnej strane mince je znázornený vlk na vrchole hory pred ihličnatým lesom.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Estónsko
+- Rok: 2021
+- Náklad: 12.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 20.10.2021
+- Mincovňa: Národná mincovňa Litva - Vilnius
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13720-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13720-2.jpg

@@ -1,0 +1,20 @@
+product_id: 13194
+url: https://www.euromince.sk/sk/2021/13194-2-euro-taliansko-2021-dakujeme-grazie-proof.html
+status: ok
+name: 2 Euro Taliansko 2021 - Ďakujeme / Grazie (Proof)
+reference: IT2021CP02
+categories: 2 Euro proof, 2021
+price_eur: 59
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2021
+- Náklad: 7.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13194-1.jpg

@@ -1,0 +1,18 @@
+product_id: 16535
+url: https://www.euromince.sk/sk/2008/16535-nemecko-2008-a-sada-9-eurominci-proof.html
+status: ok
+name: Nemecko 2008 "A" sada 9 euromincí (Proof)
+reference: GE2008ST51
+categories: Oficiálne sady, 2008
+price_eur: 23.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Nemecko
+- Rok: 2008
+- Kvalita: Proof
+- Balenie: Karta
+- Iné: "A" - Berlin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16535-1.jpg

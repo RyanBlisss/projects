@@ -1,0 +1,20 @@
+product_id: 8201
+url: https://www.euromince.sk/sk/50-cent-obehove/8201-50-cent-vatikan-jan-pavol-ii-2005-bu.html
+status: ok
+name: 50 cent Vatikán 2005 Ján Pavol II (BU)
+reference: VT2005OC03
+categories: 50 cent obehové
+price_eur: 19
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Vatikan
+- Rok: 2005
+- Náklad: 85.000
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Kapsula
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8201-1.jpg

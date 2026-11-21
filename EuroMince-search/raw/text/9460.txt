@@ -1,0 +1,22 @@
+product_id: 9460
+url: https://www.euromince.sk/sk/usa-stvrtaky/9460-25-cent-usa-2009-puerto-rico-d-unc.html
+status: ok
+name: 25 cent USA 2009 Puerto Rico "D" (UNC)
+reference: US2009QD066
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 1.45
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 2009
+- Náklad: 86.000.000
+- Kvalita: UNC
+- Prevedenie: 91,67% Copper - 8,33% Nickel
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm
+- Mincovňa: Denver
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9460-1.jpg

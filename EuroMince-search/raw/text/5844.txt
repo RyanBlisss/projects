@@ -1,0 +1,20 @@
+product_id: 5844
+url: https://www.euromince.sk/sk/1-euro-obehove/5844-1-euro-francuzsko-2008-unc.html
+status: ok
+name: 1 Euro Francúzsko 2008 (UNC)
+reference: FR2008OC02
+categories: 1 Euro obehové
+price_eur: 15
+availability: Posledné kusy na sklade
+description_on_page: Francúzske euromince vstúpili do platnosti 1. januára 2002. Mince 1 a 2 eurá navrhol Joaguim Jimanez. Minca vyobrazuje strom symbolizujúci život, kontinuitu a rast, ktorý je obsiahnutý v šesťuholníku a obklopené mottom Francúzskej revolúcie - "Voľnosť, rovnosť, bratstvo". Hlavný motív doplňa 12 hviezd symbolizujúcich Európsku úniu, písmená RF - République Francaise a rok vyrazenia mince.
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Francúzsko
+- Rok: 2008
+- Náklad: 50.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5844-1.jpg

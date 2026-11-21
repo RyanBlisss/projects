@@ -1,0 +1,21 @@
+product_id: 6684
+url: https://www.euromince.sk/sk/2-cent-obehove/6684-2-cent-san-marino-2018-novy-design-unc.html
+status: ok
+name: 2 cent San Marino 2018 - Nový design (UNC)
+reference: SM2018OC07
+categories: 2 cent obehové
+price_eur: 8
+availability: Vypredané
+description_on_page: Brána mesta San Marino.
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: San Marino
+- Rok: 2018
+- Náklad: 25.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+- Poznámka: dostupná len v sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6684-1.jpg

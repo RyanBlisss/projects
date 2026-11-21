@@ -1,0 +1,18 @@
+product_id: 1296
+url: https://www.euromince.sk/sk/1-cent-obehove/1296-1-cent-estonsko-2015-unc.html
+status: ok
+name: 1 cent Estónsko 2015 (UNC)
+reference: ET2015OC08
+categories: 1 cent obehové
+price_eur: 0.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Estónsko
+- Rok: 2015
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1296-1.jpg

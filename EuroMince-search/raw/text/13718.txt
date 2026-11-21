@@ -1,0 +1,19 @@
+product_id: 13718
+url: https://www.euromince.sk/sk/sypane-sady/13718-slovinsko-2021-sada-8-minci-unc.html
+status: ok
+name: Slovinsko 2021 sada 8 mincí (UNC)
+reference: SL2021SS01
+categories: Sypané sady
+price_eur: 39
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovinsko
+- Rok: 2021
+- Náklad: 6.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13718-1.jpg

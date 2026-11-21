@@ -1,0 +1,20 @@
+product_id: 1253
+url: https://www.euromince.sk/sk/2-cent-obehove/1253-2-cent-finsko-2015-unc.html
+status: ok
+name: 2 cent Fínsko 2015 (UNC)
+reference: FI2015OC07
+categories: 2 cent obehové
+price_eur: 1.75
+availability: Posledné kusy na sklade
+description_on_page: Výroba fínskych e uromincí začala na jeseň 1998 . Za design 2 centovej mince bola zodpovedná Heikki Haivaoja a v rokoch 1998- 2013 bola len jedna malá zmena , keď v roku 2006 sa značka mincovne zmenila z M ( podľa riaditeľa mincovne - Raimo Makkonen ) na Fi . Vo Fínsku sa táto (2 centová) minca nepoužíva , preto ich razia veľmi málo - hlavne pre zberateľov a kvôli tomu, že to stále vyžaduje EMU ( Európska menová únia ). Minca vyobrazuje heraldický lev Fínska .
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Fínsko
+- Rok: 2015
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Emisná cena: 2 cent
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1253-1.jpg

@@ -1,0 +1,20 @@
+product_id: 12251
+url: https://www.euromince.sk/sk/1-cent-obehove/12251-1-cent-monaco-2005-proof.html
+status: ok
+name: 1 cent Monaco 2005 (Proof)
+reference: MC2005OC08
+categories: 1 cent obehové
+price_eur: 30
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Monaco
+- Rok: 2005
+- Náklad: 35.000
+- Kvalita: Proof
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Kapsula
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12251-1.jpg

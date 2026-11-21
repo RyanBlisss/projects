@@ -1,0 +1,19 @@
+product_id: 5294
+url: https://www.euromince.sk/sk/2-euro-obehove/5294-2-euro-taliansko-2010-unc.html
+status: ok
+name: 2 Euro Taliansko 2010 (UNC)
+reference: IT2010OC01
+categories: 2 Euro obehové
+price_eur: 7.9
+availability: Na sklade
+description_on_page: Dante Alighieri
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2010
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5294-1.jpg

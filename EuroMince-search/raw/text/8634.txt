@@ -1,0 +1,20 @@
+product_id: 8634
+url: https://www.euromince.sk/sk/sypane-sady/8634-sada-8-eurominci-malta-2019-unc.html
+status: ok
+name: Sada 8 euromincí Malta 2019 (UNC)
+reference: MT2019SS01
+categories: Sypané sady
+price_eur: 23.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Malta
+- Rok: 2019
+- Náklad: 15.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Blister
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8634-1.jpg

@@ -1,0 +1,19 @@
+product_id: 15713
+url: https://www.euromince.sk/sk/50-cent-obehove/15713-50-cent-slovensko-2023-unc.html
+status: ok
+name: 50 cent Slovensko 2023 (UNC)
+reference: SK2023OC03
+categories: 50 cent obehové
+price_eur: 4.5
+availability: Posledné kusy na sklade
+description_on_page: Bratislavský hrad je charakteristickou dominantou hlavného mesta Slovenskej republiky Bratislavy. Je národnou kultúrnou pamiatkou, patrí k najznámejším symbolom Bratislavy a je jej najnavštevovanejšou pamätihodnosťou. Do motívu hradu je zakomponovaný štátny znak, jeden z oficiálnych štátnych symbolov Slovenskej republiky. Autori výtvarného návrhu: Ján Černaj, Mincovňa Kremnica, š. p. Pavel Károly, Škola úžitkového výtvarníctva, Kremnica
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Slovensko
+- Rok: 2023
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15713-1.jpg

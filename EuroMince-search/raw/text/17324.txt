@@ -1,0 +1,21 @@
+product_id: 17324
+url: https://www.euromince.sk/sk/katalog/17324-2-euro-spanielsko-2024-sevilla-proof.html
+status: ok
+name: 2 Euro Španielsko 2024 - Sevilla (Proof)
+reference: SP2024CP02
+categories: none
+price_eur: 27.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Španielsko
+- Rok: 2024
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Hmotnosť: 8,5 g
+- Balenie: Karta
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17324-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17324-2.jpg

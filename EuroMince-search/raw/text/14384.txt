@@ -1,0 +1,19 @@
+product_id: 14384
+url: https://www.euromince.sk/sk/1-cent-obehove/14384-1-cent-nemecko-2022-g-unc.html
+status: ok
+name: 1 cent Nemecko 2022 "G" (UNC)
+reference: GE2022OC48
+categories: 1 cent obehové
+price_eur: 2
+availability: Vypredané
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Nemecko
+- Rok: 2022
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "G" - Karlsruhe
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14384-1.jpg

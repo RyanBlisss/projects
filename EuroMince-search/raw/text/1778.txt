@@ -1,0 +1,19 @@
+product_id: 1778
+url: https://www.euromince.sk/sk/5-cent-obehove/1778-5-cent-nemecko-g-2015-unc.html
+status: ok
+name: 5 cent Nemecko "G" 2015 (UNC)
+reference: GE2015OC46
+categories: 5 cent obehové
+price_eur: 0.5
+availability: Vypredané
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Nemecko
+- Rok: 2015
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "G" - Karlsruhe
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1778-1.jpg

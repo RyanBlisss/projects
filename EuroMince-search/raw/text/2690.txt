@@ -1,0 +1,21 @@
+product_id: 2690
+url: https://www.euromince.sk/sk/2-euro-pamatne/2690-2-euro-taliansko-2016-550-vyrocie-umrtia-donatella-unc.html
+status: ok
+name: 2 Euro Taliansko 2016 - 550 výročie úmrtia Donatella  (UNC)
+reference: IT2016CC01
+categories: 2 Euro pamätné
+price_eur: 6.9
+availability: Vypredané
+description_on_page: Donatello (narodený asi 1386, Florencia, Taliansko – † 13. december 1466, Florencia) bol taliansky sochár a architekt, významný predstaviteľ výtvarného umenia obdobia renesancie.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2016
+- Náklad: 1.500.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 05/2016
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2690-1.jpg

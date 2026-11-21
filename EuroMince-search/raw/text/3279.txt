@@ -1,0 +1,18 @@
+product_id: 3279
+url: https://www.euromince.sk/sk/oficialne-sady/3279-subor-8-slovenskych-minci-2015-v-drevenej-kazete-proof.html
+status: ok
+name: Súbor 8 Slovenských mincí 2015 v drevenej kazete (Proof)
+reference: SK2015PS01
+categories: Oficiálne sady
+price_eur: 85
+availability: Vypredané
+description_on_page: Limitovaný súbor slovenských euromincí 2015 "Slovenské euromince 2015", vo vyhotovení proof like, v exkluzívnej drevenej kazete.
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovensko
+- Rok: 2015
+- Náklad: 1300
+- Kvalita: Proof
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3279-1.jpg

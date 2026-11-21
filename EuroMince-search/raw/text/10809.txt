@@ -1,0 +1,22 @@
+product_id: 10809
+url: https://www.euromince.sk/sk/holandsko/10809-5-euro-holandsko-2020-75-vyrocie-boja-za-slobodu-unc.html
+status: ok
+name: 5 Euro Holandsko 2020 - 75. výročie boja za slobodu (UNC)
+reference: NL2020VC01
+categories: 5 Euro pamätné, Holandsko
+price_eur: 7.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Holandsko
+- Rok: 2020
+- Kvalita: UNC
+- Prevedenie: Ag
+- Hmotnosť: 10,50 g
+- Balenie: Karta
+- Iné: 29 mm
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10809-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10809-2.jpg

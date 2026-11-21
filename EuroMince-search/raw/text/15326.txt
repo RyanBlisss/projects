@@ -1,0 +1,25 @@
+product_id: 15326
+url: https://www.euromince.sk/sk/slovensko/15326-5-euro-slovensko-2021-vlk-dravy-unc.html
+status: ok
+name: 5 Euro Slovensko 2021 - Vlk dravý (UNC)
+reference: SK2021XC02
+categories: 5 Euro pamätné, Slovensko
+price_eur: 8.9
+availability: Na sklade
+description_on_page: Zberateľská eurominca z obyčajných kovov v nominálnej hodnote 5 eur s tematikou Fauna a flóra na Slovensku – vlk dravý (2. minca) Zdroj: www.nbs.sk
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Slovensko
+- Rok: 2021
+- Náklad: 35.000
+- Kvalita: UNC
+- Prevedenie: Cu63/Zn37
+- Hmotnosť: 19,10 g
+- Balenie: Kapsula
+- Iné: 34 mm
+- Dátum emisie: 14.9.2021
+- Emisná cena: 5 Euro
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15326-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15326-2.jpg

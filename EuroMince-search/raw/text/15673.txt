@@ -1,0 +1,3 @@
+product_id: 15673
+url: https://www.euromince.sk/sk/na-1-sadu/15673-papierove-puzdro-na-1-sadu-eurominci-8-minci.html
+status: 404, the sitemap lists this URL but the page is gone

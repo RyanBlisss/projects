@@ -1,0 +1,18 @@
+product_id: 17112
+url: https://www.euromince.sk/sk/katalog/17112-10-centov-holandsko-2024-stastna-desatcentovka-bu.html
+status: ok
+name: 10 centov Holandsko 2024 - Šťastná desaťcentovka (BU)
+reference: NL2024OC51
+categories: none
+price_eur: 8.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Holandsko
+- Rok: 2024
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17112-1.jpg

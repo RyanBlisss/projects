@@ -1,0 +1,22 @@
+product_id: 721
+url: https://www.euromince.sk/sk/50-cent-obehove/721-50-cent-belgicko-2009-bu.html
+status: ok
+name: 50 cent Belgicko 2009 (BU)
+reference: BE2009OC03
+categories: 50 cent obehové
+price_eur: 1.5
+availability: Vypredané
+description_on_page: Národná strana mince vyobrazuje portrét jeho výsosti Alberta II., kráľa Belgicka
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Belgicko
+- Rok: 2009
+- Náklad: 30.000.000
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Emisná cena: 50 cent
+- Mincovňa: Belgická kráľovská mincovňa
+- Poznámka: Dostupná len v ofic.sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/721-1.jpg

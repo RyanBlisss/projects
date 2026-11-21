@@ -1,0 +1,19 @@
+product_id: 5205
+url: https://www.euromince.sk/sk/50-cent-obehove/5205-50-cent-cyprus-2012-unc.html
+status: ok
+name: 50 cent Cyprus 2012 (UNC)
+reference: CY2012OC03
+categories: 50 cent obehové
+price_eur: 1.4
+availability: Vypredané
+description_on_page: Cyprus patrí do menovej únie od 1.1.2008. Cyperská libra bola nahradená pri fixnom kurze 1€ = 0,585274 CYP. Autormi sú americký umelec Erik Maell a grécka umelkyňa Tatiana Soteropoulos. Na minci sa nachádza kyrénska obchodná loď zo štvrtého storočia pred naším letopočtom, ktorá symbolizuje námornú históriu ostrova a jeho kľúčovú úlohu v obchodnej výmene. Názov Cyprus je na minci gréckymi aj latinskými písmenami, čo reprezentuje zastúpenie grékov aj turkov na Cypre.
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Cyprus
+- Rok: 2012
+- Náklad: 1.000.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5205-1.jpg

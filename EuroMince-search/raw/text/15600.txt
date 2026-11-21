@@ -1,0 +1,24 @@
+product_id: 15600
+url: https://www.euromince.sk/sk/rakusko/15600-5-euro-rakusko-2004-100-rokov-futbalu-v2-unc.html
+status: ok
+name: 5 Euro Rakúsko 2004 - 100 rokov futbalu v2 (UNC)
+reference: AT2004VC62
+categories: 5 Euro pamätné, Rakúsko
+price_eur: 9.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Rakúsko
+- Rok: 2004
+- Náklad: 600.000 UNC, 100.000 BU
+- Kvalita: UNC
+- Prevedenie: Striebro
+- Hmotnosť: 8 g
+- Balenie: Karta
+- Iné: 28,5 mm
+- Dátum emisie: 12.5.2004
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15600-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15600-2.jpg

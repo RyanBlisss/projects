@@ -1,0 +1,19 @@
+product_id: 15816
+url: https://www.euromince.sk/sk/taliansko/15816-taliansko-2023-sada-8-minci-unc.html
+status: ok
+name: Taliansko 2023 sada 8 mincí (UNC)
+reference: IT2023SS01
+categories: Sypané sady, Taliansko
+price_eur: 32.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Taliansko
+- Rok: 2023
+- Náklad: 20.000
+- Kvalita: UNC
+- Balenie: Blister
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15816-1.jpg

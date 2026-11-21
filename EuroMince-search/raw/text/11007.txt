@@ -1,0 +1,19 @@
+product_id: 11007
+url: https://www.euromince.sk/sk/oficialne-sady/11007-luxembursko-2020-sada-9-minci-remich-bu.html
+status: ok
+name: Luxembursko 2020 sada 9 mincí - Remich (BU)
+reference: LX2020ST01
+categories: Oficiálne sady
+price_eur: 46.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Luxemb.
+- Rok: 2020
+- Náklad: 5.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11007-1.jpg

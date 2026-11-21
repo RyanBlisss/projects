@@ -1,0 +1,18 @@
+product_id: 14424
+url: https://www.euromince.sk/sk/2022/14424-rakusko-2022-sada-minci-unc.html
+status: ok
+name: Rakúsko 2022 sada mincí (UNC)
+reference: AT2022SS01
+categories: Sypané sady, 2022
+price_eur: 6.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Rakúsko
+- Rok: 2022
+- Kvalita: UNC
+- Balenie: Blister
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14424-1.jpg

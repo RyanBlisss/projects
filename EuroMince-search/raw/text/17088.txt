@@ -1,0 +1,20 @@
+product_id: 17088
+url: https://www.euromince.sk/sk/katalog/17088-1-dollar-usa-2023-illinois-d-unc.html
+status: ok
+name: 1 dollar USA 2024 Illinois "D" (UNC)
+reference: US2024OD02
+categories: none
+price_eur: 2.45
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 USD
+- Krajina: USA
+- Rok: 2024
+- Kvalita: UNC
+- Prevedenie: 88,5% Cu - 6% Zn - 3,5% Mn - 2% Ni
+- Hmotnosť: 8,100 g
+- Iné: 26,49 mm
+- Mincovňa: Denver
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17088-1.jpg

@@ -1,0 +1,19 @@
+product_id: 449
+url: https://www.euromince.sk/sk/2-euro-proof-/449-2-euro-san-marino-2014-500-vyrocie-umrtia-donato-bramante-proof.html
+status: ok
+name: 2 Euro San Marino 2014 - 500. výročie úmrtia Donato Bramante (Proof)
+reference: SM2014CP01
+categories: 2 Euro proof
+price_eur: 99
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: San Marino
+- Rok: 2014
+- Náklad: 4.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/449-1.jpg

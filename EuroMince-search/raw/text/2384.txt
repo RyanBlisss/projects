@@ -1,0 +1,19 @@
+product_id: 2384
+url: https://www.euromince.sk/sk/2-euro-pamatne/2384-2-euro-litva-2016-balticka-kultura-unc.html
+status: ok
+name: 2 Euro Litva 2016 - Baltická kultúra (UNC)
+reference: LI2016CC02
+categories: 2 Euro pamätné
+price_eur: 3.7
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Litva
+- Rok: 2016
+- Náklad: 1.000.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: Národná mincovňa Litva - Vilnius
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2384-1.jpg

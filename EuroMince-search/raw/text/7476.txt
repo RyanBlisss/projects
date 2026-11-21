@@ -1,0 +1,24 @@
+product_id: 7476
+url: https://www.euromince.sk/sk/slovensko/7476-10-euro-slovensko-2018-uznanie-slovanskeho-liturgickeho-jazyka-1-150-vyrocie-proof.html
+status: ok
+name: 10 Euro Slovensko 2018 - Uznanie slovanského liturgického jazyka – 1 150. výročie (Proof)
+reference: SK2018AG13
+categories: 10 Euro pamätné, Slovensko
+price_eur: 47.5
+availability: Vypredané
+description_on_page: Uznanie slovanského liturgického jazyka – 1 150. výročie Príchod solúnskych bratov Konštantína a Metoda na Veľkú Moravu v roku 863 patrí k najvýznamnejším udalostiam našich dejín. Obaja vedeli, že o veľkosti národa rozhoduje jeho kultúra a vzdelanie. Preto počas svojej misie vyučovali, písali, predkladali do slovanského jazyka a zaviedli slovanskú liturgiu. V roku 867 sa na pozvanie pápeža Mikuláša I. vydali do Ríma s cieľom dosiahnuť zriadenie samostatnej cirkevnej provincie pre Veľkú Moravu. Cestou sa zastavili v Benátkach, kde Konštantín obhajoval slovanský liturgický jazyk pred cirkevnými predstaviteľmi, ktorí tvrdili, že liturgiu možno slúžiť len latinsky, grécky a hebrejsky. V Ríme ich privítal nový pápež Hadrián II. Vo februári alebo v marci 868 pápež posvätil slovanské knihy, schválil slovanskú liturgiu, vysvätil Metoda za kňaza a dal vysvätiť niekoľkých Konštantínových a Metodových žiakov na kňazov a diakonov. Pápežským schválením slovanských kníh a slovanskej liturgie dostalo úsilie solúnskych bratov najvyššie uznanie, aké vo vtedajšej kresťanskej Európe mohlo dosiahnuť. Lícna strana: Na líci mince je na pozadí s byzantským krížom zobrazená plaketa z archeologického náleziska v Bojnej, ktorá symbolizuje ranné kresťanstvo na území Slovenska. Na kríži je text v hlaholike. Štátny znak Slovenskej republiky je v ľavej časti mincového poľa, pod ním je v opise letopočet 2018. Názov štátu SLOVENSKO je v opise pri pravom spodnom okraji mincového poľa a označenie nominálnej hodnoty mince 10 EURO je v jeho hornej časti. Značka Mincovne Kremnica MK a štylizované iniciálky autora výtvarného návrhu mince Mgr. art. Romana Lugára RL sú pri spodnom okraji mince. Rubová strana: Na rube mince sú pod krížom s ukrižovaným Ježišom Kristom vyobrazení vierozvestcovia Konštantín a Metod. Na pozadí je v kruhovom výseku uvedený text v hlaholike. Pri okraji mince je v kruhopise nápis „UZNANIE SLOVANSKÉHO LITURGICKÉHO JAZYKA“ a letopočet „868“. Údaje o minci Autor: Mgr. art. Roman Lugár Materiál: Ag 900, Cu 100 Hmotnosť: 18 g Priemer: 34 mm Hrana: nápis: „• Konštantín a Metod • pápež Hadrián II. • Rím“ Výrobca: Mincovňa Kremnica Rytec: Dalibor Schmidt Náklad: v bežnom vyhotovení 2 900 ks v proof vyhotovení 5 900 ks Emisia: 28. 2. 2018
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Slovensko
+- Rok: 2018
+- Náklad: 5.900
+- Kvalita: Proof
+- Prevedenie: Ag 900/1000
+- Hmotnosť: 18 g
+- Balenie: Etui
+- Iné: 34 mm
+- Dátum emisie: 28.2.2018
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7476-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7476-2.jpg

@@ -1,0 +1,12 @@
+product_id: 15370
+url: https://www.euromince.sk/sk/na-viac-minci/15370-leuchtturm-optima-20-euro-stranka-2018.html
+status: ok
+name: Leuchtturm Optima 20 Euro stránka 2018
+reference: LM357292AC
+categories: Zbieram iné, Na viac mincí
+price_eur: 7.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15370-1.jpg

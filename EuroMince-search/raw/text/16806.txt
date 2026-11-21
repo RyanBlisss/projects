@@ -1,0 +1,24 @@
+product_id: 16806
+url: https://www.euromince.sk/sk/finsko/16806-20-euro-finsko-2023-zdruzenie-finskych-muzei-proof.html
+status: ok
+name: 20 Euro Fínsko 2023 - Združenie fínskych múzeí (Proof)
+reference: FI2023XC02
+categories: 20 Euro pamätné, Fínsko
+price_eur: 139
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Fínsko
+- Rok: 2023
+- Náklad: 1.400
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 25,5 g
+- Balenie: Etui
+- Iné: 38,6 mm
+- Emisná cena: 129 Euro
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16806-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16806-2.jpg

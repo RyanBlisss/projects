@@ -1,0 +1,21 @@
+product_id: 8635
+url: https://www.euromince.sk/sk/2-euro-pamatne/8635-2-euro-portugalsko-2019-ferdinand-magellan-unc.html
+status: ok
+name: 2 Euro Portugalsko 2019 - Ferdinand Magellan (UNC)
+reference: PT2019CC01
+categories: 2 Euro pamätné
+price_eur: 3.75
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Portugalsko
+- Rok: 2019
+- Náklad: 750.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Dátum emisie: 05/2019
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8635-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8635-2.jpg

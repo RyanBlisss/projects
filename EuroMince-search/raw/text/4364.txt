@@ -1,0 +1,21 @@
+product_id: 4364
+url: https://www.euromince.sk/sk/1-euro-obehove/4364-1-euro-nemecko-j-2004-unc.html
+status: ok
+name: 1 Euro Nemecko "J" 2004 (UNC)
+reference: GE2004OC52
+categories: 1 Euro obehové
+price_eur: 4.9
+availability: Vypredané
+description_on_page: V štátnom znaku Nemecka je orol . S poločne s rakúskym erbom je najstarším štátnym symbolom v Európe a patrí k najstarším odznakom na svete . Na minci je t radičný symbol nemeckej zvrchovanosti obklopený hviezdami, ktoré symbolizujú Európu .
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Nemecko
+- Rok: 2004
+- Náklad: 106.000
+- Kvalita: BU
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Iné: "J" - Hamburg
+- Poznámka: dostupná len v sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4364-1.jpg

@@ -1,0 +1,20 @@
+product_id: 13182
+url: https://www.euromince.sk/sk/nemecko/13182-20-euro-nemecko-2021-sebastian-kneipp-unc.html
+status: ok
+name: 20 Euro Nemecko 2021 - Sebastian Kneipp (UNC)
+reference: GE2021XC38
+categories: 20 Euro pamätné, Nemecko
+price_eur: 24.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Nemecko
+- Rok: 2021
+- Prevedenie: Ag 925
+- Hmotnosť: 18 g
+- Balenie: Zap. sáčok
+- Iné: "G" - Karlsruhe
+- Poznámka: Ø 32,5 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13182-1.jpg

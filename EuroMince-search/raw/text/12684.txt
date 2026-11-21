@@ -1,0 +1,3 @@
+product_id: 12684
+url: https://www.euromince.sk/sk/usa-stvrtaky/12684-25-cent-usa-p-1988-aunc.html
+status: 404, the sitemap lists this URL but the page is gone

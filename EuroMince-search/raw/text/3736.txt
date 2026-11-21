@@ -1,0 +1,20 @@
+product_id: 3736
+url: https://www.euromince.sk/sk/2011/3736-finsko-2011-sada-8-eurominci-bu.html
+status: ok
+name: Fínsko 2011 - sada 8 euromincí (BU)
+reference: FI2011ST01
+categories: Oficiálne sady, 2011
+price_eur: 19
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Fínsko
+- Rok: 2011
+- Náklad: 2.500
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3736-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3736-2.jpg

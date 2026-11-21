@@ -1,0 +1,21 @@
+product_id: 677
+url: https://www.euromince.sk/sk/2-euro-obehove/677-2-euro-spanielsko-2015-unc.html
+status: ok
+name: 2 Euro Španielsko 2015 (UNC)
+reference: SP2015OC01
+categories: 2 Euro obehové
+price_eur: 4.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Španielsko
+- Rok: 2015
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 02/2015
+- Emisná cena: 2 Euro
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/677-1.jpg

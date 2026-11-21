@@ -1,0 +1,18 @@
+product_id: 16226
+url: https://www.euromince.sk/sk/2023/16226-2-euro-taliansko-2023-alessandro-manzoni-ii-farebna-unc.html
+status: ok
+name: 2 Euro Taliansko 2023 - Alessandro Manzoni II. (farebná UNC)
+reference: IT2023FCT02
+categories: 2 Euro farebné, 2023
+price_eur: 9.49
+availability: Na sklade
+description_on_page: Alessandro Manzoni (1785-1873) bol taliansky spisovateľ a básnik, hlavný predstaviteľ talianskeho romantizmu. Manzoni bol prvý, kto umiestnil postavy z ľudových vrstiev do talianskej literatúry. Goethe ho nazval talianskym Schillerom. Hlavné diela sú historický román Snúbenci, óda 5. mája alebo báseň Triumf slobody. V roku 1860 prijal od kráľa Vittoria Emanuele II. menovanie za senátora a nasledujúci rok sa zúčastnil na vyhlásení Talianskeho kráľovstva. Minca je venovaná 150. výročiu jeho smrti.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2023
+- Kvalita: UNC
+- Prevedenie: Farebné (vnútorná časť národnej strany farebne zvýraznená)
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16226-1.jpg

@@ -1,0 +1,19 @@
+product_id: 13664
+url: https://www.euromince.sk/sk/katalog/13664-jordansko-5-minci-2009-2012-unc.html
+status: ok
+name: Jordánsko 5 mincí 2009-2012 (UNC)
+reference: WC30UST189
+categories: none
+price_eur: 6.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Mena: Dinar (JOD)
+- Krajina: Jordánsko
+- Rok: 2009-2012
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.73-83
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13664-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13664-2.jpg

@@ -1,0 +1,20 @@
+product_id: 17031
+url: https://www.euromince.sk/sk/katalog/17031-2-euro-belgicko-predsednictvo-eu-unc.html
+status: ok
+name: 2 Euro Belgicko 2024 - Predsedníctvo EU (UNC)
+reference: BE2024CC01
+categories: none
+price_eur: 9.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Belgicko
+- Rok: 2024
+- Náklad: 125.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17031-1.jpg

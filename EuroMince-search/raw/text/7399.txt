@@ -1,0 +1,18 @@
+product_id: 7399
+url: https://www.euromince.sk/sk/litva/7399-150-euro-litva-2017-zemaitukas-unc.html
+status: ok
+name: 1,50 Euro Litva 2017 Zemaitukas (UNC)
+reference: LI2017XC02
+categories: 1,50 Euro pamätné, Litva
+price_eur: 4.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1,50 Euro
+- Krajina: Litva
+- Rok: 2017
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7399-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7399-2.jpg

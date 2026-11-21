@@ -1,0 +1,19 @@
+product_id: 7529
+url: https://www.euromince.sk/sk/10-cent-obehove/7529-10-cent-nemecko-g-2015-unc.html
+status: ok
+name: 10 cent Nemecko "G" 2015 (UNC)
+reference: GE2015OC45
+categories: 10 cent obehové
+price_eur: 4
+availability: Vypredané
+description_on_page: Brandenburská brána je jedným z hlavných symbolov Berlína a Nemecka . N achádza sa na západ od centra mesta , na križovatke Unter den Linden a Ebertstrasse , bezprostredne na západ od Pariser Platz . Symbol rozdelenia Nemecka ako aj znovuzjednotenia . Perspektíva motívu zdôrazňuje otvorenie brány , s dôrazom na zjednotenie Nemecka a Európy.
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Nemecko
+- Rok: 2015
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Iné: "G" - Karlsruhe
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7529-1.jpg

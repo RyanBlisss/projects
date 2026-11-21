@@ -1,0 +1,20 @@
+product_id: 2586
+url: https://www.euromince.sk/sk/katalog/2586-5-euro-finsko-2016-beh-na-lyziach-unc.html
+status: ok
+name: 5 Euro Fínsko 2016 - Beh na lyžiach (UNC)
+reference: FI2016VC72
+categories: none
+price_eur: 8.4
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Fínsko
+- Rok: 2016
+- Náklad: 50.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2586-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2586-2.jpg

@@ -1,0 +1,21 @@
+product_id: 2342
+url: https://www.euromince.sk/sk/2-euro-proof-/2342-2-euro-belgicko-2016-olympijsky-team-belgicka-proof.html
+status: ok
+name: 2 Euro Belgicko 2016 - Olympijský team Belgicka  (Proof)
+reference: BE2016CP01
+categories: 2 Euro proof
+price_eur: 24.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Belgicko
+- Rok: 2016
+- Náklad: 15.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Dátum emisie: 03 / 2016
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2342-1.jpg

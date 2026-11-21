@@ -1,0 +1,21 @@
+product_id: 10113
+url: https://www.euromince.sk/sk/usa-stvrtaky/10113-25-cent-usa-2019-american-memorial-park-p-unc.html
+status: ok
+name: 25 cent USA 2019 American Memorial Park "P" (UNC)
+reference: US2019QD071
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 1.75
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 2019
+- Kvalita: UNC
+- Prevedenie: 91,67% Copper - 8,33% Nickel
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm
+- Mincovňa: Philadelphia
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10113-1.jpg

@@ -1,0 +1,19 @@
+product_id: 4316
+url: https://www.euromince.sk/sk/2-cent-obehove/4316-2-cent-nemecko-a-2017-unc.html
+status: ok
+name: 2 cent Nemecko "A" 2017 (UNC)
+reference: GE2017OC17
+categories: 2 cent obehové
+price_eur: 0.5
+availability: Na sklade
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Nemecko
+- Rok: 2017
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "A" - Berlin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4316-1.jpg

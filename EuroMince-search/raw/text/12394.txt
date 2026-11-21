@@ -1,0 +1,19 @@
+product_id: 12394
+url: https://www.euromince.sk/sk/1-euro-obehove/12394-1-euro-spanielsko-2021-unc.html
+status: ok
+name: 1 Euro Španielsko 2021 (UNC)
+reference: SP2021OC02
+categories: 1 Euro obehové
+price_eur: 2.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Španielsko
+- Rok: 2021
+- Kvalita: UNC
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12394-1.jpg

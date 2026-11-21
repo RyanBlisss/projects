@@ -1,0 +1,20 @@
+product_id: 4678
+url: https://www.euromince.sk/sk/slovinsko/4678-3-euro-slovinsko-2017-unc.html
+status: ok
+name: 3 Euro Slovinsko 2017 (UNC)
+reference: SL2017OC51
+categories: 3 Euro pamätné, Slovinsko
+price_eur: 4.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3 Euro
+- Krajina: Slovinsko
+- Rok: 2017
+- Kvalita: UNC
+- Hmotnosť: 15 g
+- Balenie: Zap. sáčok
+- Emisná cena: 3 Euro
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4678-1.jpg

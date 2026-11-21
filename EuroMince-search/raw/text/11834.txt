@@ -1,0 +1,19 @@
+product_id: 11834
+url: https://www.euromince.sk/sk/2-euro-bu-karty/11834-2-euro-nemecko-2010-bremen-bremska-radnica-s-rolandovou-sochou-bu-karta.html
+status: ok
+name: 2 Euro Nemecko 2010 - Bremen: Brémska radnica s Rolandovou sochou (BU karta)
+reference: GE2010CK01
+categories: 2 Euro BU karty
+price_eur: 27.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5x 2 Euro
+- Krajina: Nemecko
+- Rok: 2010
+- Náklad: 45.000
+- Kvalita: BU
+- Balenie: Karta
+- Iné: ADFGJ sada
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11834-1.jpg

@@ -1,0 +1,19 @@
+product_id: 16611
+url: https://www.euromince.sk/sk/2014/16611-lotyssko-2014-oficialna-sada-proof.html
+status: ok
+name: Lotyšsko 2014 oficiálna sada (Proof)
+reference: LT2014ST41
+categories: Oficiálne sady, 2014
+price_eur: 59
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Lotyšsko
+- Rok: 2014
+- Náklad: 5.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16611-1.jpg

@@ -1,0 +1,22 @@
+product_id: 16870
+url: https://www.euromince.sk/sk/vatikan/16870-10-euro-vatikan-2023-s-giacomo-maggiore-proof.html
+status: ok
+name: 10 Euro Vatikán 2023 - S. Giacomo Maggiore (Proof)
+reference: VT2023VC89
+categories: 10 Euro pamätné, Vatikán
+price_eur: 89
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Vatikan
+- Rok: 2023
+- Náklad: 4.300
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 22 g
+- Balenie: Etui
+- Iné: 34 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16870-1.jpg

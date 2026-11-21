@@ -1,0 +1,23 @@
+product_id: 11922
+url: https://www.euromince.sk/sk/6-euro-pamatne/11922-6-euro-grecko-2020-narodne-radio-proof.html
+status: ok
+name: 6 Euro Grécko 2020 - Národné rádio (Proof)
+reference: GR2020VC61
+categories: 6 Euro pamätné
+price_eur: 79
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 6 Euro
+- Krajina: Grécko
+- Rok: 2020
+- Náklad: 1.200
+- Kvalita: Proof
+- Prevedenie: 925 Ag
+- Hmotnosť: 10 g
+- Balenie: Etui
+- Iné: Ø 28.5 mm
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11922-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11922-2.jpg

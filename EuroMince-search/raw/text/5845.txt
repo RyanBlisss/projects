@@ -1,0 +1,20 @@
+product_id: 5845
+url: https://www.euromince.sk/sk/1-euro-obehove/5845-1-euro-finsko-2008-unc.html
+status: ok
+name: 1 Euro Fínsko 2008 (UNC)
+reference: FI2008OC02
+categories: 1 Euro obehové
+price_eur: 3
+availability: Vypredané
+description_on_page: Výroba fínskych e uromincí začala na jeseň 1998 . Designerom 1 Eurove j mince bol Pertti Mäkinen, ktorý sa rozhodol pre vyobrazenie labute spevavej, národného vtáka Fínska.
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Fínsko
+- Rok: 2008
+- Náklad: 1.000.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5845-1.jpg

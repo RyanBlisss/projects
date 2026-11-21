@@ -1,0 +1,20 @@
+product_id: 3504
+url: https://www.euromince.sk/sk/2-euro-pamatne/3504-2-euro-malta-2016-laska-unc.html
+status: ok
+name: 2 Euro Malta 2016 - Láska (UNC)
+reference: MT2016CC33
+categories: 2 Euro pamätné
+price_eur: 4.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Malta
+- Rok: 2016
+- Náklad: 350.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: December 2016
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3504-1.jpg

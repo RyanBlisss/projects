@@ -1,0 +1,18 @@
+product_id: 17039
+url: https://www.euromince.sk/sk/katalog/17039-cyprus-2023-sada-8-minci-unc.html
+status: ok
+name: Cyprus 2023 sada 8 mincí (UNC)
+reference: CY2023SS01
+categories: none
+price_eur: 6.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Cyprus
+- Rok: 2023
+- Náklad: 100.000
+- Balenie: Blister
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17039-1.jpg

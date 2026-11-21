@@ -1,0 +1,22 @@
+product_id: 17313
+url: https://www.euromince.sk/sk/katalog/17313-4-euro-chorvatsko-2024-cierna-jasterica-bu.html
+status: ok
+name: 4 Euro Chorvátsko 2024 - Čierna jašterica (BU)
+reference: HO2024XC02
+categories: none
+price_eur: 64.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 4 Euro
+- Krajina: Chorvátsko
+- Rok: 2024
+- Náklad: 4.000
+- Kvalita: BU
+- Prevedenie: Ag 999,9
+- Hmotnosť: 31,103 g (1 oz) / 38.61 mm
+- Balenie: Etui
+- Mincovňa: Croatian mint
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17313-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17313-2.jpg

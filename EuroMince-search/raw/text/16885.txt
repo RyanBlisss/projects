@@ -1,0 +1,17 @@
+product_id: 16885
+url: https://www.euromince.sk/sk/luxembursko/16885-25-euro-luxembourg-2023-hrdinovia-zdravotnictva-proof.html
+status: ok
+name: 25 Euro Luxembursko 2023 - Hrdinovia zdravotníctva (Proof)
+reference: LX2023VC57
+categories: 25 Euro pamätné, Luxembursko
+price_eur: 75
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 Euro
+- Krajina: Luxemb.
+- Rok: 2023
+- Kvalita: Proof
+- Balenie: Etui
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16885-1.jpg

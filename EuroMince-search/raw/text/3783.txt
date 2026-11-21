@@ -1,0 +1,22 @@
+product_id: 3783
+url: https://www.euromince.sk/sk/san-marino/3783-5-euro-san-marino-2010-expo-shanghai-proof.html
+status: ok
+name: 5 Euro San Marino 2010 - EXPO Shanghai (Proof)
+reference: SM2010AG01
+categories: San Marino
+price_eur: 38
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: San Marino
+- Rok: 2010
+- Náklad: 9.996
+- Kvalita: Proof
+- Prevedenie: Ag 925/1000
+- Hmotnosť: 18 g
+- Balenie: Etui
+- Iné: Diameter 32 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3783-1.jpg

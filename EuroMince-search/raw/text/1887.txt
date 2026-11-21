@@ -1,0 +1,20 @@
+product_id: 1887
+url: https://www.euromince.sk/sk/2-euro-obehove/1887-2-euro-luxembursko-2011-unc.html
+status: ok
+name: 2 Euro Luxembursko 2011 (UNC)
+reference: LX2011OC01
+categories: 2 Euro obehové
+price_eur: 4.9
+availability: Na sklade
+description_on_page: Na minci je vyobrazený Henri Albert Guillaume, hlava Luxemburska. Henri je synom veľkovojvodu Jeana Luxemburského a Charlotte.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Luxemb.
+- Rok: 2011
+- Náklad: 2.320.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1887-1.jpg

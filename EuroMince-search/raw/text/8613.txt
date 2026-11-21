@@ -1,0 +1,22 @@
+product_id: 8613
+url: https://www.euromince.sk/sk/spanielsko/8613-10-euro-spanielsko-2019-zvestovanie-panny-marie-proof.html
+status: ok
+name: 10 Euro Španielsko 2019 - Zvestovanie Panny Márie (Proof)
+reference: SP2019XC17
+categories: 10 Euro pamätné, Španielsko
+price_eur: 79
+availability: Vypredané
+description_on_page: Múzeum Prado bolo sprístupnené verejnosti v roku 1819. V roku 2019 sa oslavuje 200. výročie tohto veľkolepého múzea. Na pamiatku tohto výročia vydal FNMT zbierku mincí s názvom "Bicentennial of Prado Museum". Séria pozostáva z troch okruhlých a troch štvorcových mincí, na ktorých sú reprodukované najznámejšie diela múzea Prado. Na minci je reprodukovaný fragment diela s názvom "Zvestovanie", autorom je Domenicos Theotocopoulos, El Greco.
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Španielsko
+- Rok: 2019
+- Náklad: 5.000
+- Kvalita: Proof
+- Prevedenie: Ag
+- Hmotnosť: 31,41 g
+- Iné: 36 mm
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8613-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8613-2.jpg

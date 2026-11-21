@@ -1,0 +1,22 @@
+product_id: 3453
+url: https://www.euromince.sk/sk/2-euro-pamatne/3453-2-euro-vatikan-2016-200-rokov-vatikanskej-policie-unc-bez-foldra.html
+status: ok
+name: 2 Euro Vatikán 2016 - 200 rokov Vatikanskej policie  (UNC bez foldra)
+reference: VT2016CC02
+categories: 2 Euro pamätné
+price_eur: 49
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Vatikan
+- Rok: 2016
+- Náklad: 80.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Kapsula
+- Dátum emisie: 2.6.2016
+- Emisná cena: 18 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3453-1.jpg

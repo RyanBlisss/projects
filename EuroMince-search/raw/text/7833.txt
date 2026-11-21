@@ -1,0 +1,20 @@
+product_id: 7833
+url: https://www.euromince.sk/sk/2-euro-obehove/7833-2-euro-taliansko-2014-unc.html
+status: ok
+name: 2 Euro Taliansko 2014 (UNC)
+reference: IT2014OC01
+categories: 2 Euro obehové
+price_eur: 7.9
+availability: Na sklade
+description_on_page: Dante Alighieri
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2014
+- Náklad: 16.000.000 
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7833-1.jpg

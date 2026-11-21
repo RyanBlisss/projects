@@ -1,0 +1,20 @@
+product_id: 15480
+url: https://www.euromince.sk/sk/2-cent-obehove/15480-2-cent-irsko-2022-unc.html
+status: ok
+name: 2 cent Írsko 2022 (UNC)
+reference: IR2022OC07
+categories: 2 cent obehové
+price_eur: 2.5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Írsko
+- Rok: 2022
+- Náklad: 5.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Írska mincovňa Dublin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15480-1.jpg

@@ -1,0 +1,18 @@
+product_id: 3327
+url: https://www.euromince.sk/sk/2-euro-bu-karty/3327-2-euro-luxembursko-2016-most-velkovojvodkyne-charlotte-bu-karta.html
+status: ok
+name: 2 Euro Luxembursko 2016 - Most veľkovojvodkyne Charlotte (BU karta)
+reference: LX2016CK11
+categories: 2 Euro BU karty
+price_eur: 17.5
+availability: Vypredané
+description_on_page: Minca vyobrazuje most „ Grand Duchess Charlotte “, po ktorom vedie hlavná trasa spájajúca centrum mesta Luxemburg s mestskou štvrťou Kirchberg, kde sídlia inštitúcie Európskej únie. Obrázok mosta pozdĺžne prekrýva text „Pont Grande-Duchesse Charlotte “ (most Grand Duchess Charlotte ), pod ktorým je uvedený rok „1966“. V hornej časti mince je zobrazená podobizeň Veľkovojvodu Henricha Luxemburského a po jej ľavej strane rok vydania „2016“. V dolnej časti je umiestnený názov vydávajúcej krajiny „LUXEMBOURG“. Vo vonkajšom prstenci mince je vyobrazených dvanásť hviezd vlajky Európskej únie.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Luxemb.
+- Rok: 2016
+- Kvalita: BU
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3327-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3327-2.jpg

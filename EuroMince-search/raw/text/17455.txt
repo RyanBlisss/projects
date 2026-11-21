@@ -1,0 +1,20 @@
+product_id: 17455
+url: https://www.euromince.sk/sk/katalog/17455-25-cent-usa-2024-patsy-takemoto-mink-s-unc.html
+status: ok
+name: 25 cent USA 2024 Patsy Takemoto Mink "S" (UNC)
+reference: US2024QD06
+categories: none
+price_eur: 1.95
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 centov
+- Krajina: USA
+- Rok: 2024
+- Kvalita: UNC
+- Prevedenie: 91,67% Cu - 8,33% Ni
+- Hmotnosť: 5,67 g / 24,3 mm
+- Balenie: Zap. sáčok
+- Mincovňa: Philadelphia
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17455-1.jpg

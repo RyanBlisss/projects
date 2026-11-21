@@ -1,0 +1,21 @@
+product_id: 10957
+url: https://www.euromince.sk/sk/2-euro-pamatne/10957-2-euro-belgicko-2020-medzinarodny-rok-zdravych-rastlin-unc.html
+status: ok
+name: 2 Euro Belgicko 2020 - Medzinárodný rok zdravých rastlín (UNC)
+reference: BE2020CC01
+categories: 2 Euro pamätné
+price_eur: 10.9
+availability: Posledné kusy na sklade
+description_on_page: Zdravé rastliny tvoria základ celého života na Zemi. Vytvárajú kyslík, ktorý dýchame, a viac ako 80% potravín, ktoré jeme. Zdravie rastlín je kľúčom k trvalo udržateľnej intenzifikácii poľnohospodárstva, aby sa nakŕmila rastúca globálna populácia. Aby medzinárodné spoločenstvo zaručilo potrebné rastlinné zdroje, konferencia FAO v júli 2017 schválila návrh uznesenia, v ktorom rok 2020 vyhlásili za Medzinárodný rok zdravých rastlín (IYPH).
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Belgicko
+- Rok: 2020
+- Náklad: 755.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: Marec 2020
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10957-1.jpg

@@ -1,0 +1,18 @@
+product_id: 17545
+url: https://www.euromince.sk/sk/katalog/17545-nemecko-2024-j-sada-8-minci-unc.html
+status: ok
+name: Nemecko 2024 "J" sada 8 mincí (UNC)
+reference: GE2024SS53
+categories: none
+price_eur: 22.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Nemecko
+- Rok: 2024
+- Kvalita: UNC
+- Balenie: Blister
+- Mincovňa: Hamburg "J"
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17545-1.jpg

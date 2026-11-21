@@ -1,0 +1,18 @@
+product_id: 6337
+url: https://www.euromince.sk/sk/oficialne-sady/6337-luxembursko-2011-sada-9-minci-bu.html
+status: ok
+name: Luxembursko 2011 sada 9 mincí (BU)
+reference: LX2011ST01
+categories: Oficiálne sady
+price_eur: 39
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Luxemb.
+- Rok: 2011
+- Náklad: 7.500
+- Kvalita: UNC
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6337-1.jpg

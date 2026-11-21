@@ -1,0 +1,20 @@
+product_id: 6076
+url: https://www.euromince.sk/sk/1-euro-obehove/6076-1-euro-vatikan-2004-jan-pavol-ii-bu.html
+status: ok
+name: 1 Euro Vatikán 2004 Ján Pavol II (BU)
+reference: VT2004OC02
+categories: 1 Euro obehové
+price_eur: 35
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Vatikan
+- Rok: 2004
+- Náklad: 85.000
+- Kvalita: BU
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6076-1.jpg

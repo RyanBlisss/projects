@@ -1,0 +1,23 @@
+product_id: 16799
+url: https://www.euromince.sk/sk/10-euro-pamatne/16799-10-euro-francuzsko-2023-poklad-krala-midasa-proof.html
+status: ok
+name: 10 Euro Francúzsko 2023 - Poklad kráľa Midasa (Proof)
+reference: FR2023XC38
+categories: 10 Euro pamätné
+price_eur: 88
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Francúzsko
+- Rok: 2023
+- Náklad: 3.000
+- Kvalita: Proof
+- Prevedenie: Ag 999
+- Hmotnosť: 22,2 g
+- Balenie: Etui
+- Iné: Ø 37 mm
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16799-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16799-2.jpg

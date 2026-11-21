@@ -1,0 +1,19 @@
+product_id: 16425
+url: https://www.euromince.sk/sk/2-cent-obehove/16425-2-cent-estonsko-2022-unc.html
+status: ok
+name: 2 cent Estónsko 2022 (UNC)
+reference: ET2022OC07
+categories: 2 cent obehové
+price_eur: 0.5
+availability: Na sklade
+description_on_page: Estónsko sa rozhodlo o prijatí eura už v roku 2004 s plánom prijatia novej meny od roku 2007. Kritéria ale neboli splnené, preto oficiálne až od 1.1.2011 mohli mať novú menu. Mince majú rovnaký dizájn, sú výsledkom verejnej súťaže. Autorom je Lembit Luhmus a vyobrazuje siluetu krajiny a názov EESTI (Estónsko). Mince sú razené vo Fínsku.
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Estónsko
+- Rok: 2022
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16425-1.jpg

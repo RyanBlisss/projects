@@ -1,0 +1,21 @@
+product_id: 15236
+url: https://www.euromince.sk/sk/nemecko/15236-20-euro-nemecko-2018-orchester-gewandhaus-unc.html
+status: ok
+name: 20 Euro Nemecko 2018 - Orchester Gewandhaus (UNC)
+reference: GE2018XC31
+categories: 20 Euro pamätné, Nemecko
+price_eur: 26.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Nemecko
+- Rok: 2018
+- Prevedenie: Ag 925
+- Hmotnosť: 18 g
+- Balenie: Zap. sáčok
+- Iné: "G" - Karlsruhe
+- Dátum emisie: 8.3.2018
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15236-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15236-2.jpg

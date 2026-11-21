@@ -1,0 +1,23 @@
+product_id: 13421
+url: https://www.euromince.sk/sk/750-euro-pamatne/13421-7-euro-estonsko-2013-raimond-valgre-proof.html
+status: ok
+name: 7 Euro Estónsko 2013 - Raimond Valgre (Proof)
+reference: ET2013VC81
+categories: 7,50 Euro pamätné
+price_eur: 40
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 7 Euro
+- Krajina: Estónsko
+- Rok: 2013
+- Náklad: 7.500
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 28,28 g
+- Balenie: Etui
+- Iné: Ø 38,61 mm
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13421-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13421-2.jpg

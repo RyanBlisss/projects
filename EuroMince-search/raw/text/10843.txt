@@ -1,0 +1,19 @@
+product_id: 10843
+url: https://www.euromince.sk/sk/oficialne-sady/10843-holandsko-2020-sada-8-minci-rotterdam-bu.html
+status: ok
+name: Holandsko 2020 sada 8 mincí - Rotterdam (BU)
+reference: NL2020ST01
+categories: Oficiálne sady
+price_eur: 23.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Holandsko
+- Rok: 2020
+- Náklad: 15.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10843-1.jpg

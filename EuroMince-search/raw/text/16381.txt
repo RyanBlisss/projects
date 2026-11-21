@@ -1,0 +1,18 @@
+product_id: 16381
+url: https://www.euromince.sk/sk/2023/16381-2-euro-vatikan-2023-perugino-iii-farebna-unc.html
+status: ok
+name: 2 Euro Vatikán 2023 - Perugino III. (farebná UNC)
+reference: VT2023FCT03
+categories: 2 Euro farebné, 2023
+price_eur: 69
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Vatikan
+- Rok: 2023
+- Kvalita: BU
+- Prevedenie: Farebné (vnútorná časť národnej strany farebne zvýraznená)
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16381-1.jpg

@@ -1,0 +1,18 @@
+product_id: 17241
+url: https://www.euromince.sk/sk/alzirsko/17241-alzirsko-50-dinarov-1994-unc.html
+status: ok
+name: Alžírsko 50 dinárov 1994 (UNC)
+reference: WC34AF0019
+categories: Mince z Afriky, Alžírsko
+price_eur: 6.9
+availability: Vypredané
+description_on_page: Alžírsky dinár = 100 centime. Centime sa vôbec nepoužíva kvôli extrémne nízkej hodnote. Mena sa používa od 1964. Prvá séria mincí bola 1, 2, 5, 10, 20 a 50 centimes a 1 dinar. 1, 2 a 5 centimes boli hliníkové, 10, 20 a 50 centimes bronzové a 1 dinar bol CuNi. Druhá séria od 1992 bola 1 ⁄ 4 , ​ 1 ⁄ 2 , 1, 2, 5, 10, 20, 50 a 100 dinarov. V roku 2012 bola sada doplnená o 200 dinarov. Od 10 dinárov vyššie sú mince bimetalové.
+facts:
+- Mena: Dinár (DZD)
+- Krajina: Alžírsko
+- Rok: 1994
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.131
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17241-1.jpg

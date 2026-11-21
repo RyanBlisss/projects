@@ -1,0 +1,21 @@
+product_id: 679
+url: https://www.euromince.sk/sk/20-cent-obehove/679-20-cent-spanielsko-2015-unc.html
+status: ok
+name: 20 cent Španielsko 2015 (UNC)
+reference: SP2015OC04
+categories: 20 cent obehové
+price_eur: 0.7
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Španielsko
+- Rok: 2015
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Dátum emisie: 02/2015
+- Emisná cena: 20 cent
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/679-1.jpg

@@ -1,0 +1,20 @@
+product_id: 6298
+url: https://www.euromince.sk/sk/2-cent-obehove/6298-2-cent-finsko-2018-unc.html
+status: ok
+name: 2 cent Fínsko 2018 (UNC)
+reference: FI2018OC07
+categories: 2 cent obehové
+price_eur: 1.75
+availability: Vypredané
+description_on_page: Výroba fínskych e uromincí začala na jeseň 1998 . Za design 1 centovej mince bola zodpovedná Heikki Haivaoja a v rokoch 1998- 2013 bola len jedna malá zmena , keď v roku 2006 sa značka mincovne zmenila z M ( podľa riaditeľa mincovne - Raimo Makkonen ) na Fi . Vo Fínsku sa táto (1 centová) minca nepoužíva , preto ich razia veľmi málo - hlavne pre zberateľov a kvôli tomu, že to stále vyžaduje EMU ( Európska menová únia ). Minca vyobrazuje heraldický lev Fínska .
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Fínsko
+- Rok: 2018
+- Náklad: 100.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6298-1.jpg

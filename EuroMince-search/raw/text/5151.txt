@@ -1,0 +1,21 @@
+product_id: 5151
+url: https://www.euromince.sk/sk/50-cent-obehove/5151-50-cent-belgicko-2006-unc.html
+status: ok
+name: 50 cent Belgicko 2006 (UNC)
+reference: BE2006OC03
+categories: 50 cent obehové
+price_eur: 12
+availability: Posledné kusy na sklade
+description_on_page: Národná strana mince vyobrazuje portrét jeho výsosti Alberta II., kráľa Belgicka
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Belgicko
+- Rok: 2006
+- Náklad: 43.018
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Belgická kráľovská mincovňa
+- Poznámka: dostupná len v oficiálnych sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5151-1.jpg

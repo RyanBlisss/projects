@@ -1,0 +1,19 @@
+product_id: 6256
+url: https://www.euromince.sk/sk/oficialne-sady/6256-nemecko-2002-a-sada-8-eurominci-bu.html
+status: ok
+name: Nemecko 2002 "A" sada 8 euromincí (BU)
+reference: GE2002ST22
+categories: Oficiálne sady
+price_eur: 10
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Nemecko
+- Rok: 2002
+- Náklad: 135.000
+- Kvalita: BU
+- Balenie: Karta
+- Iné: "A" - Berlin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6256-1.jpg

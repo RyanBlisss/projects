@@ -1,0 +1,22 @@
+product_id: 13093
+url: https://www.euromince.sk/sk/rakusko/13093-20-euro-rakusko-2016-mozart-legenda-proof.html
+status: ok
+name: 20 Euro Rakúsko 2016 - Mozart, legenda (Proof)
+reference: AT2016XC61
+categories: 20 Euro pamätné, Rakúsko
+price_eur: 59
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Rakúsko
+- Rok: 2016
+- Kvalita: Proof
+- Prevedenie: Ag 900
+- Hmotnosť: 18 g
+- Balenie: Etui
+- Iné: 34 mm
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13093-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13093-2.jpg

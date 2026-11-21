@@ -1,0 +1,23 @@
+product_id: 16797
+url: https://www.euromince.sk/sk/10-euro-pamatne/16797-10-euro-francuzsko-2023-le-mans-proof.html
+status: ok
+name: 10 Euro Francúzsko 2023 - Le Mans (Proof)
+reference: FR2023XC32
+categories: 10 Euro pamätné
+price_eur: 75
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Francúzsko
+- Rok: 2023
+- Náklad: 5.000
+- Kvalita: Proof
+- Prevedenie: Ag 999
+- Hmotnosť: 22,2 g
+- Balenie: Etui
+- Iné: Ø 37 mm
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16797-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16797-2.jpg

@@ -1,0 +1,3 @@
+product_id: 17048
+url: https://www.euromince.sk/sk/afrika/17048-uganda-1-schilling-1976-unc.html
+status: 404, the sitemap lists this URL but the page is gone

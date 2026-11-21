@@ -1,0 +1,24 @@
+product_id: 13492
+url: https://www.euromince.sk/sk/rakusko/13492-10-euro-rakusko-2021-ruza-unc.html
+status: ok
+name: 10 Euro Rakúsko 2021 - Ruža (UNC)
+reference: AT2021XC21
+categories: 10 Euro pamätné, Rakúsko
+price_eur: 11.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Rakúsko
+- Rok: 2021
+- Náklad: 130.000
+- Kvalita: UNC
+- Prevedenie: Cu 999
+- Hmotnosť: 15 g
+- Balenie: Zap. sáčok
+- Iné: 32 mm
+- Dátum emisie: 15.9.2021
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13492-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13492-2.jpg

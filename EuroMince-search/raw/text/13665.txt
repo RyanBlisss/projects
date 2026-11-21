@@ -1,0 +1,20 @@
+product_id: 13665
+url: https://www.euromince.sk/sk/katalog/13665-libanon-250-livres-2012-unc.html
+status: ok
+name: Libanon 250 livres 2012 (UNC)
+reference: WC09AZ0022
+categories: none
+price_eur: 7.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 250
+- Mena: Livres (LBP)
+- Krajina: Libanon
+- Rok: 2012
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.36a
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13665-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13665-2.jpg

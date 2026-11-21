@@ -1,0 +1,23 @@
+product_id: 4670
+url: https://www.euromince.sk/sk/san-marino/4670-5-euro-san-marino-2017-hry-malych-statov-proof.html
+status: ok
+name: 5 Euro San Marino 2017 - Hry malých štátov (Proof)
+reference: SM2017AG44
+categories: San Marino
+price_eur: 44
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: San Marino
+- Rok: 2017
+- Náklad: 3.400
+- Kvalita: Proof
+- Prevedenie: Ag 925/1000
+- Hmotnosť: 18 g
+- Balenie: Kapsula
+- Iné: Diameter 32 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4670-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4670-2.jpg

@@ -1,0 +1,20 @@
+product_id: 7486
+url: https://www.euromince.sk/sk/san-marino/7486-sada-10-minci-san-marino-2017-novy-motiv-proof.html
+status: ok
+name: Sada 10 mincí San Marino 2017 Nový motív  (Proof)
+reference: SM2017PS01
+categories: Oficiálne sady, San Marino
+price_eur: 329
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 7,88 Euro
+- Krajina: San Marino
+- Rok: 2017
+- Náklad: 2.600
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7486-1.jpg

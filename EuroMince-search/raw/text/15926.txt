@@ -1,0 +1,18 @@
+product_id: 15926
+url: https://www.euromince.sk/sk/oficialne-sady/15926-finsko-2023-sada-8-eurominci-moje-prve-mince-bu.html
+status: ok
+name: Fínsko 2023 - sada 8 euromincí - Moje prvé mince (BU)
+reference: FI2023ST08
+categories: Oficiálne sady
+price_eur: 39.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Fínsko
+- Rok: 2023
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Suomen Moneta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15926-1.jpg

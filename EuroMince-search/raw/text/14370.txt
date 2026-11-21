@@ -1,0 +1,19 @@
+product_id: 14370
+url: https://www.euromince.sk/sk/2-euro-obehove/14370-2-euro-nemecko-2022-g-unc.html
+status: ok
+name: 2 Euro Nemecko 2022 "G" (UNC)
+reference: GE2022OC41
+categories: 2 Euro obehové
+price_eur: 16.5
+availability: Vypredané
+description_on_page: V štátnom znaku Nemecka je orol . S poločne s rakúskym erbom je najstarším štátnym symbolom v Európe a patrí k najstarším odznakom na svete . Na minci je t radičný symbol nemeckej zvrchovanosti obklopený hviezdami, ktoré symbolizujú Európu .
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Nemecko
+- Rok: 2022
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Iné: "G" - Karlsruhe
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14370-1.jpg

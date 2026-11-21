@@ -1,0 +1,20 @@
+product_id: 3676
+url: https://www.euromince.sk/sk/2-euro-bu-karty/3676-2-euro-grecko-2016-dimitri-mitropoulos-bu.html
+status: ok
+name: 2 Euro Grécko 2016 - Dimitri Mitropoulos (BU)
+reference: GR2016CK01
+categories: 2 Euro BU karty
+price_eur: 10.9
+availability: Vypredané
+description_on_page: Dimitri Mitropoulos (1896-1960) bol Grécky dirigent, pianista a skladateľ. Minca je vydaná na počesť 120. výročia jeho narodenia.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Grécko
+- Rok: 2016
+- Náklad: 6.500
+- Kvalita: BU
+- Balenie: Karta
+- Dátum emisie: December 2016
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3676-1.jpg

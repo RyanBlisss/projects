@@ -1,0 +1,18 @@
+product_id: 12275
+url: https://www.euromince.sk/sk/2020/12275-2-euro-belgicko-2020-jan-van-eyck-farebna-unc.html
+status: ok
+name: 2 Euro Belgicko 2020 - Jan van Eyck (farebná UNC)
+reference: BE2020FCK25
+categories: 2 Euro farebné, 2020
+price_eur: 21.9
+availability: Posledné kusy na sklade
+description_on_page: Jan van Eyck (1385-1441) bol flámsky maliar, jeden z najväčších a najvýznamnejších zaalpskej renesancie. Dokonale však zvládol techniku lazúr - nanášania vrstiev transparentnej maľby, čím sa stal veľkým populizátorom olejomalieb. Jeho najznámejšie dielo Muž v červenom turbáne z roku 1433 je pravdepodobne autoportrétom.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Belgicko
+- Rok: 2020
+- Kvalita: UNC
+- Prevedenie: Farebné (vnútorná časť národnej strany farebne zvýraznená)
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12275-1.jpg

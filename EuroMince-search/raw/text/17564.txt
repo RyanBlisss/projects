@@ -1,0 +1,3 @@
+product_id: 17564
+url: https://www.euromince.sk/sk/katalog/17564-2-euro-vatikan-2004-2005-sede-vacante-bu.html
+status: 404, the sitemap lists this URL but the page is gone

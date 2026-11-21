@@ -1,0 +1,19 @@
+product_id: 16683
+url: https://www.euromince.sk/sk/oficialne-sady/16683-malta-2023-sada-s-2-euro-mincou-copernicus-bu.html
+status: ok
+name: Malta 2023 sada s 2 Euro mincou Copernicus (BU)
+reference: MT2023ST01
+categories: Oficiálne sady
+price_eur: 45.9
+availability: Na sklade
+description_on_page: Sada Euro mincí Malty z roku 2023, ktorý sa skladá z 8 základných národných mincí 1 cent až 2 Euro. Autorom je Noel Galea Bason. Súčasťou sady je aj pamätná 2 Euro minca Copernicus
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Malta
+- Rok: 2023
+- Náklad: 10.000
+- Kvalita: BU
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16683-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16683-2.jpg

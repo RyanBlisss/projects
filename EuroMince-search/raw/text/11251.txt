@@ -1,0 +1,22 @@
+product_id: 11251
+url: https://www.euromince.sk/sk/portugalsko/11251-5-euro-portugalsko-2020-delfin-unc.html
+status: ok
+name: 5 Euro Portugalsko 2020 - Delfin (UNC)
+reference: PT2020VC17
+categories: 5 Euro pamätné, Portugalsko
+price_eur: 7.25
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Portugalsko
+- Rok: 2020
+- Náklad: 40.000
+- Kvalita: UNC
+- Prevedenie: Cu/Ni 10g Ø 30mm
+- Hmotnosť: 14 g
+- Balenie: Zap. sáčok
+- Iné: Diameter 30 mm
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11251-1.jpg

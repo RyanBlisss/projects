@@ -1,0 +1,22 @@
+product_id: 12287
+url: https://www.euromince.sk/sk/5-euro-pamatne/12287-5-euro-lotyssko-2014-kompas-proof.html
+status: ok
+name: 5 Euro Lotyšsko 2014 - Kompas (Proof)
+reference: LT2014AG63
+categories: 5 Euro pamätné
+price_eur: 99
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Lotyšsko
+- Rok: 2014
+- Náklad: 5.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 22 g
+- Balenie: Etui
+- Iné: 35 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12287-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12287-2.jpg

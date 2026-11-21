@@ -1,0 +1,19 @@
+product_id: 563
+url: https://www.euromince.sk/sk/5-cent-obehove/563-5-cent-monaco-2014-bu.html
+status: ok
+name: 5 cent Monaco 2014 (BU)
+reference: MC2014OC17
+categories: 5 cent obehové
+price_eur: 49
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Monaco
+- Rok: 2014
+- Náklad: 8.000
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/563-1.jpg

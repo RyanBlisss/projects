@@ -1,0 +1,22 @@
+product_id: 8137
+url: https://www.euromince.sk/sk/holandsko/8137-5-euro-holandsko-2004-50-rokov-statutu-kralovstva-bu-karta.html
+status: ok
+name: 5 Euro Holandsko 2004 - 50 rokov štatútu kráľovstva (BU karta)
+reference: NL2004VC32
+categories: 5 Euro pamätné, Holandsko
+price_eur: 35
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Holandsko
+- Rok: 2004
+- Kvalita: BU
+- Prevedenie: medená, postriebrená
+- Hmotnosť: 10,50 g
+- Balenie: Karta
+- Iné: 33 mm
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8137-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8137-2.jpg

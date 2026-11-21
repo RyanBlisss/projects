@@ -1,0 +1,19 @@
+product_id: 13800
+url: https://www.euromince.sk/sk/2019/13800-vatikan-2019-sada-8-eurominci-unc.html
+status: ok
+name: Vatikán 2019 sada 8 euromincí (UNC)
+reference: VT2019SS01
+categories: Sypané sady, 2019
+price_eur: 54.9
+availability: Vypredané
+description_on_page: Tretia sada s novým motívom - znakom štátu Vatikán.
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Vatikan
+- Rok: 2019
+- Náklad: 52.000
+- Kvalita: BU
+- Balenie: Blister
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13800-1.jpg

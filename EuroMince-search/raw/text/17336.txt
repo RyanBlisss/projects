@@ -1,0 +1,19 @@
+product_id: 17336
+url: https://www.euromince.sk/sk/belgicko/17336-10-euro-belgicko-2024-75-rokov-nato-proof.html
+status: ok
+name: 10 Euro Belgicko 2024 - 75 rokov NATO (Proof)
+reference: BE2024XC01
+categories: 10 Euro pamätné, Belgicko
+price_eur: 54.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Belgicko
+- Rok: 2024
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17336-1.jpg

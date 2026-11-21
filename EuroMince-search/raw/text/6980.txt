@@ -1,0 +1,19 @@
+product_id: 6980
+url: https://www.euromince.sk/sk/50-cent-obehove/6980-50-cent-vatikan-2009-bu.html
+status: ok
+name: 50 cent Vatikán 2009 (BU)
+reference: VT2009OC03
+categories: 50 cent obehové
+price_eur: 10
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Vatikan
+- Rok: 2009
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6980-1.jpg

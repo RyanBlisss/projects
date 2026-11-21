@@ -1,0 +1,23 @@
+product_id: 15838
+url: https://www.euromince.sk/sk/rakusko/15838-10-euro-rakusko-2023-nezabudka-proof.html
+status: ok
+name: 10 Euro Rakúsko 2023 - Nezábudka (Proof)
+reference: AT2023XC28
+categories: 10 Euro pamätné, Rakúsko
+price_eur: 46
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Rakúsko
+- Rok: 2023
+- Náklad: 30.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 0,5 oz
+- Balenie: Etui
+- Iné: 32 mm
+- Dátum emisie: 12.3.2023
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15838-1.jpg

@@ -1,0 +1,20 @@
+product_id: 10849
+url: https://www.euromince.sk/sk/2-cent-obehove/10849-2-cent-vatikan-2020-bu.html
+status: ok
+name: 2 cent Vatikán 2020 (BU)
+reference: VT2020OC07
+categories: 2 cent obehové
+price_eur: 4
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Vatikan
+- Rok: 2020
+- Náklad: 43.000
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10849-1.jpg

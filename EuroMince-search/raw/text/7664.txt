@@ -1,0 +1,14 @@
+product_id: 7664
+url: https://www.euromince.sk/sk/vatikan/7664-obal-na-2-euro-vatikan-2018-europsky-rok-kulturneho-dedicstva.html
+status: ok
+name: Obal na 2 Euro Vatikán 2018 - Európsky rok kultúrneho dedičstva
+reference: VT2018PB01
+categories: Zbieram iné, Originálne púzdra, Vatikán - 2 Euro
+price_eur: 1.5
+availability: Posledné kusy na sklade
+description_on_page: Ústredným motívom je súsošie Laokoón a jeho synovia, takisto známe pod názvom Laokontovo súsošie. Ide o zásadné dielo svetového sochárstva, ktoré tvorí základ zbierky Vatikánskych múzeí. Dolu v strede je umiestnený nápis vydávajúcej krajiny „Città del VATICANO". V polkruhu v smere zľava doprava sa nachádza nápis „ANNO EUROPEO DEL PATRIMONIO CULTURALE". V pravej hornej časti je uvedený rok vydania „2018" a značka mincovne „R". V pravej dolnej časti sa nachádza meno umelkyne „D. LONGO". Vo vonkajšom prstenci mince je vyobrazených dvanásť hviezd vlajky Európskej únie.
+facts:
+- Krajina: Vatikan
+- Rok: 2018
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7664-1.jpg

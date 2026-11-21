@@ -1,0 +1,18 @@
+product_id: 3336
+url: https://www.euromince.sk/sk/2-euro-bu-karty/3336-2-euro-luxembursko-2013-narodna-hymna-bu-karta.html
+status: ok
+name: 2 Euro Luxembursko 2013 - Národná hymna (BU karta)
+reference: LX2013CK01
+categories: 2 Euro BU karty
+price_eur: 15.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Luxemb.
+- Rok: 2013
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3336-1.jpg

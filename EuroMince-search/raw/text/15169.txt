@@ -1,0 +1,19 @@
+product_id: 15169
+url: https://www.euromince.sk/sk/portugalsko/15169-portugalsko-2022-sada-8-minci-bu.html
+status: ok
+name: Portugalsko 2022 sada 8 mincí (BU)
+reference: PT2022ST02
+categories: Oficiálne sady, Portugalsko
+price_eur: 37.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Portugalsko
+- Rok: 2022
+- Náklad: 5.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15169-1.jpg

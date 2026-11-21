@@ -1,0 +1,20 @@
+product_id: 6078
+url: https://www.euromince.sk/sk/1-cent-obehove/6078-1-cent-luxembursko-2013-unc.html
+status: ok
+name: 1 cent Luxembursko 2013 (UNC)
+reference: LX2013OC08
+categories: 1 cent obehové
+price_eur: 0.5
+availability: Vypredané
+description_on_page: Na všetkých luxemburských minciach je portrét Jeho kráľovskej výsosti veľkovojvodu Henriho. Henri Albert Gabriel Felix Marie Guillaume je hlava stavu Luxemburska od 7. októbra 2000 . Je najstarším synom veľkovojvodu Jeana Luxemburska a veľkokňažnej Josephine-Charlotte. Designer: Yvette Gastauer-Claire
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Luxemb.
+- Rok: 2013
+- Náklad: 5.100.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6078-1.jpg

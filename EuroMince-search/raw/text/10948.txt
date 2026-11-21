@@ -1,0 +1,21 @@
+product_id: 10948
+url: https://www.euromince.sk/sk/vatikan/10948-10-euro-vatikan-2020-michelangelo-pieta-unc.html
+status: ok
+name: 10 Euro Vatikán 2020 - Michelangelo: Pietà  (UNC)
+reference: VT2020XC01
+categories: 10 Euro pamätné, Vatikán
+price_eur: 16.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Vatikan
+- Rok: 2020
+- Náklad: 43.000
+- Kvalita: UNC
+- Hmotnosť: 15 g
+- Balenie: Zap. sáčok
+- Iné: Diameter 32 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10948-1.jpg

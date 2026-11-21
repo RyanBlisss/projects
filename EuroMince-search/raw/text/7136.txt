@@ -1,0 +1,25 @@
+product_id: 7136
+url: https://www.euromince.sk/sk/rakusko/7136-10-euro-rakusko-2018-uriel-anjel-svetla-proof.html
+status: ok
+name: 10 Euro Rakúsko 2018 - Uriel anjel svetla (Proof)
+reference: AT2018XC64
+categories: 10 Euro pamätné, Rakúsko
+price_eur: 45
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Rakúsko
+- Rok: 2018
+- Náklad: 30.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 0,5 OZ
+- Balenie: Etui
+- Iné: 32 mm
+- Dátum emisie: 5.9.2018
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7136-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7136-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7136-3.jpg

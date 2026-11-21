@@ -1,0 +1,18 @@
+product_id: 16192
+url: https://www.euromince.sk/sk/2023/16192-2-euro-san-marino-2023-perugino-ii-farebna-unc.html
+status: ok
+name: 2 Euro San Marino 2023 - Perugino II. (farebná UNC)
+reference: SM2023FCT02
+categories: 2 Euro farebné, 2023
+price_eur: 79.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: San Marino
+- Rok: 2023
+- Kvalita: UNC
+- Prevedenie: Farebné (vnútorná časť národnej strany farebne zvýraznená)
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16192-1.jpg

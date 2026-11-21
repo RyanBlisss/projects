@@ -1,0 +1,19 @@
+product_id: 5704
+url: https://www.euromince.sk/sk/2-euro-bu-karty/5704-2-euro-luxembursko-2017-velkovojvoda-viliam-iii-bu-karta.html
+status: ok
+name: 2 Euro Luxembursko 2017 - Veľkovojvoda Viliam III (BU karta)
+reference: LX2017CK03
+categories: 2 Euro BU karty
+price_eur: 19
+availability: Vypredané
+description_on_page: Motív : 200 rokov od narodenia veľkovojvodu Guillaumea III Vecný opis vzoru : Na ľavej strane mince je podobizeň jeho kráľovskej výsosti veľkovojvodu Henriho hľadiaceho doľava, a na pravej strane je podobizeň jeho kráľovskej výsosti veľkovojvodu Guillaumea III. V hornej časti mince sa nachádza rok „2017". V dolnej časti sa nachádza text „GRANDS-DUCS DE LUXEMBOURG". Meno „GUILLAUME III", za ktorým nasleduje rok narodenia „*1817", je vyobrazené nad príslušnou podobizňou. Vo vonkajšom prstenci mince je vyobrazených dvanásť hviezd vlajky Európskej únie.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Luxemb.
+- Rok: 2017
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5704-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5704-2.jpg

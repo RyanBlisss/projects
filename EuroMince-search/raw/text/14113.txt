@@ -1,0 +1,23 @@
+product_id: 14113
+url: https://www.euromince.sk/sk/rakusko/14113-20-euro-rakusko-2007-sudbahn-proof.html
+status: ok
+name: 20 Euro Rakúsko 2007 Südbahn (Proof)
+reference: AT2007XC23
+categories: 20 Euro pamätné, Rakúsko
+price_eur: 34
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Rakúsko
+- Rok: 2007
+- Náklad: 50.000
+- Kvalita: Proof
+- Prevedenie: 900 Ag
+- Hmotnosť: 18 g 
+- Balenie: Kapsula
+- Iné: 34 mm
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14113-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14113-2.jpg

@@ -1,0 +1,21 @@
+product_id: 10557
+url: https://www.euromince.sk/sk/oficialne-sady/10557-grecko-2007-sada-s-mincou-10-euro-maria-callas-bu.html
+status: ok
+name: Grécko 2007 sada s mincou 10 Euro Maria Callas  (BU)
+reference: GR2007ST02
+categories: Oficiálne sady
+price_eur: 115
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 13,88 Euro
+- Krajina: Grécko
+- Rok: 2007
+- Náklad: 5.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10557-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10557-2.jpg

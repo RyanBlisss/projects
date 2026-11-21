@@ -1,0 +1,20 @@
+product_id: 11929
+url: https://www.euromince.sk/sk/2-euro-pamatne/11929-2-euro-malta-2020-hry-so-znackou-francuzskej-mincovne-unc.html
+status: ok
+name: 2 Euro Malta 2020 Hry so značkou francúzskej mincovne (UNC)
+reference: MT2020CC07
+categories: 2 Euro pamätné
+price_eur: 17.5
+availability: Na sklade
+description_on_page: Na vzore je vyobrazená zmes tradičných hier obľúbených medzi maltskými deťmi. Patria sem guľky, vĺčik a tradičné vyrábanie a púšťanie šarkanov - ide o piatu mincu zo série Solidarita pre deti.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Malta
+- Rok: 2020
+- Náklad: 20.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11929-1.jpg

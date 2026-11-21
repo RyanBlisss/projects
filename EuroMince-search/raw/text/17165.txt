@@ -1,0 +1,17 @@
+product_id: 17165
+url: https://www.euromince.sk/sk/katalog/17165-2-euro-nemecko-2024-mecklenburg-vorpommern-koenigsstuhl-iv-farebna-unc.html
+status: ok
+name: 2 Euro Nemecko 2024 - Mecklenburg-Vorpommern - Königsstuhl IV. (farebná UNC)
+reference: GE2024FCT04
+categories: none
+price_eur: 8.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Krajina: Nemecko
+- Rok: 2024
+- Kvalita: UNC
+- Prevedenie: Farebné (vnútorná časť národnej strany farebne zvýraznená)
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17165-1.jpg

@@ -1,0 +1,20 @@
+product_id: 1338
+url: https://www.euromince.sk/sk/2-euro-obehove/1338-2-euro-slovensko-2015-unc.html
+status: ok
+name: 2 Euro Slovensko 2015 (UNC)
+reference: SK2015OC01
+categories: 2 Euro obehové
+price_eur: 3.9
+availability: Vypredané
+description_on_page: Slovenská národná 2 Euro minca vyobrazuje symbol Slovenskej Republiky - dvojitý kríž, vztýčený na strednom vyvýšenom vŕšku trojvršia. Autorom je Ivan Rehák.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Slovensko
+- Rok: 2015
+- Náklad: 7.025.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1338-1.jpg

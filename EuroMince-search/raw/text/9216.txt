@@ -1,0 +1,19 @@
+product_id: 9216
+url: https://www.euromince.sk/sk/katalog/9216-madarsko-7-minci-1988-1990-unc.html
+status: ok
+name: Maďarsko 7 mincí 1988-1990 (UNC)
+reference: WC30UST117
+categories: none
+price_eur: 3.9
+availability: Vypredané
+description_on_page: Dnešné forinty boli zavedené po vojne v roku 1946. 1 forint = 100 fillér. Prvé mince boli 2, 10, 20 fillérov a 1, 2, 5 forint. V roku 1948 pribudli 5 a 50 fillér. 5 forintovú mincu zo striebra znova vydali už po roku, neskôr ju zrušili. V roku 1967 ju znova predstavili. Od 1971 je aj 20 forintová a od 1982 aj 50 forintová minca. Mince fillér boli zrušené v roku 1999. V roku 2008 zrušili aj 1 a 2 forintové mince. Nová sada bola predstavená v roku 1992 mincami 1, 2, 5, 10, 20, 50, 100 a 200 forintov. 100-ku v roku 1996 vymenili za dvojfarebnú mincu, nakoľko si ju ľudia mýlili s 20 forintom. V roku 1998 zrušili 200 forintov s obsahom striebra, nová verzia bola predstavená az v roku 2009.
+facts:
+- Mena: Forint (HUF)
+- Krajina: Hungary
+- Rok: 1988-1990
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.572-677
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9216-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9216-2.jpg

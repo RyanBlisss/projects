@@ -1,0 +1,19 @@
+product_id: 288
+url: https://www.euromince.sk/sk/san-marino/288-san-marino-2014-sada-s-5-euro-ag-mincou-bu.html
+status: ok
+name: San Marino 2014 sada s 5 Euro Ag mincou (BU)
+reference: SM2014ST01
+categories: Oficiálne sady, San Marino
+price_eur: 57.5
+availability: Vypredané
+description_on_page: Oficiálna sada 9 mincí miništátu San Marino z roku 2014 v BU kvalite: od 1 centu po 2 Euro mincu a k tomu strieborná 5 Euro minca s motívom "Gino Bartali". Gino Bartali bol svetoznámym cyklistom a trojnásobným víťazom Giro d´Italia (1936, 1937, 1946) a dvojnásobným víťazom Tour de France (1938, 1948).
+facts:
+- Nominálna hodnota: 8,88 Euro
+- Krajina: San Marino
+- Rok: 2014
+- Náklad: 45.000
+- Kvalita: BU
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/288-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/288-2.jpg

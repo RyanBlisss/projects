@@ -1,0 +1,20 @@
+product_id: 17515
+url: https://www.euromince.sk/sk/1-euro-obehove/17515-1-euro-vatikan-2024-bu.html
+status: ok
+name: 1 Euro Vatikán 2024 (BU)
+reference: VT2024OC02
+categories: 1 Euro obehové
+price_eur: 12
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Vatikan
+- Rok: 2024
+- Náklad: 37.000 BU + 4.000 Proof
+- Kvalita: BU
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17515-1.jpg

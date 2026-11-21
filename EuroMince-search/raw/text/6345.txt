@@ -1,0 +1,21 @@
+product_id: 6345
+url: https://www.euromince.sk/sk/2-cent-obehove/6345-2-cent-belgicko-2011-unc.html
+status: ok
+name: 2 cent Belgicko 2011 (UNC)
+reference: BE2011OC07
+categories: 2 cent obehové
+price_eur: 17.5
+availability: Vypredané
+description_on_page: Národná strana mince vyobrazuje portrét jeho výsosti Alberta II., kráľa Belgicka
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Belgicko
+- Rok: 2011
+- Náklad: 21.300
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Belgická kráľovská mincovňa
+- Poznámka: Dostupná len v ofic.sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6345-1.jpg

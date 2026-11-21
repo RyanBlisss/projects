@@ -1,0 +1,21 @@
+product_id: 16993
+url: https://www.euromince.sk/sk/katalog/16993-5-libier-velka-britania-2022-platinove-jubileum-jej-velicenstva-kralovnej-bu.html
+status: ok
+name: 5 libier Veľká Británia 2022 - Platinové jubileum Jej Veličenstva Kráľovnej (BU)
+reference: UK2022P5N1
+categories: none
+price_eur: 16.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: £5
+- Krajina: Veľká Británia
+- Rok: 2022
+- Kvalita: BU
+- Prevedenie: CuNi
+- Hmotnosť: 28.28 g
+- Balenie: Karta
+- Iné: 38.61 mm
+- Mincovňa: The Royal Mint
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16993-1.jpg

@@ -1,0 +1,20 @@
+product_id: 4673
+url: https://www.euromince.sk/sk/oficialne-sady/4673-9-dielna-sada-minci-malta-2017-s-pamatnou-2-euro-mincou-so-znackou-f-bu.html
+status: ok
+name: Malta 2017 - 9 dielna sada s pamätnou 2 Euro mincou so značkou "F" (BU)
+reference: MT2017ST01
+categories: Oficiálne sady
+price_eur: 32.9
+availability: Vypredané
+description_on_page: Sada Euro mincí Malty z roku 2017, ktorý sa skladá z 8 základných národných mincí 1 cent až 2 Euro. Autorom je Noel Galea Bason. Súčasťou sady je aj pamätná 2 Euro minca Hagar Qim.
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Malta
+- Rok: 2017
+- Náklad: 25.000
+- Kvalita: BU
+- Balenie: Etui
+- Emisná cena: 26 Euro
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4673-1.jpg

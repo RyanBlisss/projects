@@ -1,0 +1,21 @@
+product_id: 12309
+url: https://www.euromince.sk/sk/2-euro-bu-karty/12309-2-euro-portugalsko-2021-portugalske-predsednictvo-eu-bu.html
+status: ok
+name: 2 Euro Portugalsko 2021 - Portugalské predsedníctvo EÚ (BU)
+reference: PT2021CK01
+categories: 2 Euro BU karty
+price_eur: 14.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Portugalsko
+- Rok: 2021
+- Náklad: 5.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 4.1.2021
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12309-1.jpg

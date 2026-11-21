@@ -1,0 +1,20 @@
+product_id: 5852
+url: https://www.euromince.sk/sk/2-cent-obehove/5852-2-cent-francuzsko-2011-unc.html
+status: ok
+name: 2 cent Francúzsko 2011 (UNC)
+reference: FR2011OC07
+categories: 2 cent obehové
+price_eur: 1
+availability: Vypredané
+description_on_page: Francúzske euromince vstúpili do platnosti 1. januára 2002. Mince s hodnotou 1, 2 a 5 centov boli navrhnuté Fabrienne Courtiadovou a vyobrazujú portrét Marianne - symbol Francúzskej republiky stelesňujúci slobodu. Bronzová socha sa nachádza na Place de la Nation v Paríži. Hlavný motív doplňa 12 hviezd symbolizujúcich Európsku úniu, písmená RF - République Francaise a rok vyrazenia mince.
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Francúzsko
+- Rok: 2011
+- Náklad: 250.000.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5852-1.jpg

@@ -1,0 +1,21 @@
+product_id: 8880
+url: https://www.euromince.sk/sk/2-euro-pamatne/8880-2-euro-grecko-2019-manolis-andronicos-unc.html
+status: ok
+name: 2 Euro Grécko 2019 - Manolis Andronicos (UNC)
+reference: GR2019CC01
+categories: 2 Euro pamätné
+price_eur: 3.5
+availability: Posledné kusy na sklade
+description_on_page: 100. výročie narodenia g réckeho antropológa, archeológa, vysokoškolského pedagóga Manolis Andronicos (1919–1992). Jemu vďačíme za objavenie kráľovských hrobov Vergina v roku 1977.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Grécko
+- Rok: 2019
+- Náklad: 748.500
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 11.07.2019
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8880-1.jpg

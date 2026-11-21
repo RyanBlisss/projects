@@ -1,0 +1,19 @@
+product_id: 12416
+url: https://www.euromince.sk/sk/2-cent-obehove/12416-2-cent-nemecko-2021-d-unc.html
+status: ok
+name: 2 cent Nemecko 2021 "D" (UNC)
+reference: GE2021OC27
+categories: 2 cent obehové
+price_eur: 2
+availability: Posledné kusy na sklade
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Nemecko
+- Rok: 2021
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "D" - Mníchov
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12416-1.jpg

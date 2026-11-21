@@ -1,0 +1,20 @@
+product_id: 3800
+url: https://www.euromince.sk/sk/slovinsko/3800-3-euro-slovinsko-2016-150-rokov-slovinskeho-cerveneho-kriza-unc.html
+status: ok
+name: 3 Euro Slovinsko 2016 - 150 rokov Slovinského červeného kríža (UNC)
+reference: SL2016OC66
+categories: 3 Euro pamätné, Slovinsko
+price_eur: 4.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3 Euro
+- Krajina: Slovinsko
+- Rok: 2016
+- Náklad: 114.500
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Dátum emisie: 06 / 2016
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3800-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3800-2.jpg

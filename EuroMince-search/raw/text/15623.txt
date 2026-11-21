@@ -1,0 +1,19 @@
+product_id: 15623
+url: https://www.euromince.sk/sk/2-euro-pamatne/15623-rarita-2-euro-spanielsko-2009-10-vyrocie-hospodarskej-a-menovej-unie-velke-hviezdy-unc.html
+status: ok
+name: RARITA 2 Euro Španielsko 2009 - 10. výročie hospodárskej a menovej únie VEĽKÉ HVIEZDY (UNC)
+reference: SP2009CC03
+categories: 2 Euro pamätné
+price_eur: 39
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Španielsko
+- Rok: 2009
+- Náklad: 8.000.000
+- Kvalita: UNC
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15623-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15623-2.jpg

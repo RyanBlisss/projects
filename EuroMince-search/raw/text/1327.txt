@@ -1,0 +1,23 @@
+product_id: 1327
+url: https://www.euromince.sk/sk/vatikan/1327-2-euro-vatikan-2015-philadelphia-bu.html
+status: ok
+name: 2 Euro Vatikán 2015 - Philadelphia  (BU)
+reference: VT2015CK01
+categories: 2 Euro BU karty, Vatikán
+price_eur: 37
+availability: Posledné kusy na sklade
+description_on_page: 6.10.2015 bola emisia dlho očakávanej mince z Vatikánu. Prvý krát bola minca vydaná okrem BU kvality aj ako Proof minca. Témou novej mince je 8. svetové stretnutie rodín vo Philadelphii. Ide o obzvlášť dôležitý okamih v živote cirkvi, keďže jeho svätosť, František kladie osobitnú pozornosť na tému rodiny. "Dnes sme povolaní uznať, ako krásne je založiť si rodinu, ako nepostrádateľná je rodina pre život a budúcnosť ľudstva. Sme povolaní, aby sme oznámili Boží veľkolepý plán pre rodinu a na pomoc manželom prežiť tento plán v ich živote, ich odprevadenie uprostred toľkými ťažkosťami s pastoračnou starostlivosťou, ktorá je zdravá, odvážna a plná lásky. Zhromaždenie vo Philadelphii zahŕňa aj príslušníkov iných cirkví, kresťanských komunít, rovnako ako iné náboženstvá. Vyzýva všetkých, aby sa zaviazali k načúvaní jeden druhého a spolupracovať ako veľká rodina. Na minci je vyobrazené dielo umelca Chiara Principe - ide o objatie planéty dvomi rodinamy rôznych etnických pôvodov ako symbol pápežskeho a kresťanského posolstva. Autor: Chiara Principe Rytec: Ettore Lorenzo Frapiccini Náklad: 94,000 Mincovňa: IPZS (Taliansko) Emisná cena 18€
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Vatikan
+- Rok: 2015
+- Náklad: 94.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Folder
+- Dátum emisie: 6.10.2015
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1327-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1327-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1327-3.jpg

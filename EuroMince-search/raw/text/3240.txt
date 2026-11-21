@@ -1,0 +1,21 @@
+product_id: 3240
+url: https://www.euromince.sk/sk/2-euro-pamatne/3240-2-euro-finsko-2016-george-henrik-von-wright-unc.html
+status: ok
+name: 2 Euro Fínsko 2016 - George Henrik von Wright (UNC)
+reference: FI2016CC05
+categories: 2 Euro pamätné
+price_eur: 4.5
+availability: Posledné kusy na sklade
+description_on_page: Motív : 100. výročie narodenia filozofa Georga Henrika von Wrighta Vecný opis vzoru : Vo vnútornej časti mince je vyobrazený staroveký dórsky stĺp a naľavo dubová ratolesť. Nápis „GEORG HENRIK VON WRIGHT" je umiestnený v polkruhu zľava doprava a rok vydania „2016" sa nachádza v hornej časti vpravo. V hornej časti vľavo sa nachádza označenie vydávajúcej krajiny „FI" a značka mincovne. Vo vonkajšom prstenci mince je vyobrazených dvanásť hviezd vlajky Európskej únie.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Fínsko
+- Rok: 2016
+- Náklad: 1.000.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 17.10.2016
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3240-1.jpg

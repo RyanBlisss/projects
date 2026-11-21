@@ -1,0 +1,18 @@
+product_id: 12834
+url: https://www.euromince.sk/sk/2010/12834-2-euro-luxembursko-2010-erb-velkovojvodu-henriho-proof.html
+status: ok
+name: 2 Euro Luxembursko 2010 - Erb veľkovojvodu Henriho (Proof)
+reference: LX2010CP01
+categories: 2 Euro proof, 2010
+price_eur: 49
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Luxemb.
+- Rok: 2010
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12834-1.jpg

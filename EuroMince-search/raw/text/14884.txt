@@ -1,0 +1,22 @@
+product_id: 14884
+url: https://www.euromince.sk/sk/10-euro-pamatne/14884-10-euro-francuzsko-2015-asterix-unc.html
+status: ok
+name: 10 Euro Francúzsko 2015 Asterix (UNC)
+reference: FR2015XC97
+categories: 10 Euro pamätné
+price_eur: 12.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Francúzsko
+- Rok: 2015
+- Náklad: 125.000
+- Kvalita: UNC
+- Prevedenie: Ag 333
+- Hmotnosť: 17 g
+- Balenie: Karta
+- Iné: 31 mm
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14884-1.jpg

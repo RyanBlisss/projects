@@ -1,0 +1,20 @@
+product_id: 2171
+url: https://www.euromince.sk/sk/2-euro-proof-/2171-2-euro-belgicko-2009-200-vyrocie-narodenia-louisa-brailla-proof.html
+status: ok
+name: 2 Euro Belgicko 2009 - 200. výročie narodenia Louisa Brailla (Proof)
+reference: BE2009CP01
+categories: 2 Euro proof
+price_eur: 29
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Belgicko
+- Rok: 2009
+- Náklad: 7.500
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2171-1.jpg

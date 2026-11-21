@@ -1,0 +1,19 @@
+product_id: 17197
+url: https://www.euromince.sk/sk/katalog/17197-holandsko-2017-sada-8-minci-wmf-tulip-bu.html
+status: ok
+name: Holandsko 2017 sada 8 mincí WMF Tulip (BU)
+reference: NL2017ST50
+categories: none
+price_eur: 44.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Holandsko
+- Rok: 2017
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17197-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17197-2.jpg

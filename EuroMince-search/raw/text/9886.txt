@@ -1,0 +1,20 @@
+product_id: 9886
+url: https://www.euromince.sk/sk/oficialne-sady/9886-rakusko-2020-sada-minci-bu.html
+status: ok
+name: Rakúsko 2020 sada mincí (BU)
+reference: AT2020ST01
+categories: Oficiálne sady
+price_eur: 27.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Rakúsko
+- Rok: 2020
+- Náklad: 50.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9886-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9886-2.jpg

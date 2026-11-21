@@ -1,0 +1,21 @@
+product_id: 11839
+url: https://www.euromince.sk/sk/2-euro-pamatne/11839-2-euro-slovensko-2020-20-vyrocie-vstupu-do-oecd-unc.html
+status: ok
+name: 2 Euro Slovensko 2020 - 20. výročie vstupu do OECD (UNC)
+reference: SK2020CC01
+categories: 2 Euro pamätné
+price_eur: 2.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Slovensko
+- Rok: 2020
+- Náklad: 1.000.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 11.11.2020
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11839-1.jpg

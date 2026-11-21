@@ -1,0 +1,12 @@
+product_id: 308
+url: https://www.euromince.sk/sk/na-1-mincu/308-plastove-puzdro-pre-pamatne-2-euro-foldre-z-vatikanu.html
+status: ok
+name: Plastové púzdro pre pamätné 2 Euro foldre z Vatikánu
+reference: MA0001AC02
+categories: Zbieram 2 Euro, Na 1 mincu
+price_eur: 1
+availability: Vypredané
+description_on_page: Silné plastové púzdro na dokonalú ochranu rohov, aj samotného foldra.
+facts:
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/308-1.jpg

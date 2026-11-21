@@ -1,0 +1,20 @@
+product_id: 3153
+url: https://www.euromince.sk/sk/2-euro-obehove/3153-2-euro-grecko-2008-unc.html
+status: ok
+name: 2 Euro Grécko 2008 (UNC)
+reference: GR2008OC01
+categories: 2 Euro obehové
+price_eur: 7
+availability: Vypredané
+description_on_page: Design 2 Euro mince - diela G.Stamatopoulosa - vykresľuje scénu zo spartanskej mozaiky, keď boh Zeus v podobe býka unáša Europu, krásna fenická princeznú. Podľa mitológie keď Zeus u videl, ako zbiera kvety, okamžite sa do nej zamiloval a premenil sa na bieleho býka. Europu uniesol na ostrov Kréta, kde odhalil svoju pravú identitu a Europa sa stala prvou kráľovnou Kréty . Podľa nej bol pomenovaný náš kontinent.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Grécko
+- Rok: 2008
+- Náklad: 1.000.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3153-1.jpg

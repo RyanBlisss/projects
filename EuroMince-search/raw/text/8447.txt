@@ -1,0 +1,20 @@
+product_id: 8447
+url: https://www.euromince.sk/sk/portugalsko/8447-150-euro-portugalsko-2008-ami-unc.html
+status: ok
+name: 1,50 Euro Portugalsko 2008 - AMI (UNC)
+reference: PT2008XC71
+categories: 1,50 Euro pamätné, Portugalsko
+price_eur: 4.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1,50 Euro
+- Krajina: Portugalsko
+- Rok: 2008
+- Náklad: 300.000
+- Kvalita: UNC
+- Prevedenie: CuNi
+- Balenie: Zap. sáčok
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8447-1.jpg

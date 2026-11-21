@@ -1,0 +1,13 @@
+product_id: 14756
+url: https://www.euromince.sk/sk/na-1-mincu/14756-airbox-view-etue-na-1-quadrum-kapsulu-cierne.html
+status: ok
+name: AIRBOX VIEW etue na 1 QUADRUM kapsulu (čierne)
+reference: LM364688AC
+categories: Zbieram iné, Na 1 mincu
+price_eur: 5.9
+availability: Posledné kusy na sklade
+description_on_page: 71 x 71 x 19 mm Kapsula nie je súčasťou balenia
+facts:
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14756-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14756-2.jpg

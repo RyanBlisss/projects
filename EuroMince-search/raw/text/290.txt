@@ -1,0 +1,19 @@
+product_id: 290
+url: https://www.euromince.sk/sk/2-euro-pamatne/290-2-euro-malta-2014-nezavislost-1964-unc.html
+status: ok
+name: 2 Euro Malta 2014 - Nezávislosť 1964 (UNC)
+reference: MT2014CC02
+categories: 2 Euro pamätné
+price_eur: 4.9
+availability: Posledné kusy na sklade
+description_on_page: Druhá minca v roku 2014 je 4. minca zo série pamätných 2 Euro mincí prezentujúcich ústavnu históriu krajiny. Témou mince je "nezávislosť - 1964". Na rubovej strane mince je zobrazené 2 € označenie, ktoré je bežné na všetkých mincí vydaných v tejto sérii. Na druhej strane je národný symbol Malty, detail pomníka nezávislosti vo Floriane. Po žiadosti Malty o nezávislosť, maltský premiér Dr. George Borg Olivier 20. augusta 1962 začal diskusiu s britskou vládou o budúcej nezávislosti. Po dlhých a ťažkých rokovaniach bola nezávislosť schválená parlamentom Spojeného kráľovstva 23. júla 1964. Dátum pre nezávislosť bola stanovená na 21. septembra 1964, kedy Malta oficiálne stala nezávislým suverénnym štátom. Autorom je národný umelec Ganni Bonnici. Mince boli razené v Royal Dutch Mint v Holandsku s nákladom 400 tisíc mincí.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Malta
+- Rok: 2014
+- Náklad: 400.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Dátum emisie: 29.10.2014
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/290-1.jpg

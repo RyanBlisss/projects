@@ -1,0 +1,21 @@
+product_id: 6235
+url: https://www.euromince.sk/sk/2-euro-pamatne/6235-2-euro-spanielsko-2018-santiago-de-compostela-unc.html
+status: ok
+name: 2 Euro Španielsko 2018 - Santiago de Compostela (UNC)
+reference: SP2018CC01
+categories: 2 Euro pamätné
+price_eur: 39.9
+availability: Vypredané
+description_on_page: Motív : Pamiatky svetového kultúrneho a prírodného dedičstva UNESCO – Santiago Vecný opis vzoru : UNESCO vyhlásilo mesto Santiago de Compostela v roku 1985 za svetové kultúrne dedičstvo. Vďačí za to svojej kráse, veľkolepej celistvosti a hlbokému duchovnému a kultúrnemu významu, ktorý malo v stredoveku a ktorý pokračuje až do súčasnosti v podobe púte Camino de Santiago. Camino de Santiago (cesta svätého Jakuba) je rozsiahla historická sieť starých pútnických ciest, ktorá sa rozprestiera po celej Európe a siaha po hrobku sv. Jakuba v Santiagu de Compostela na severozápade Španielska. Motív zobrazuje sochu sv. Jakuba ako ústrednú postavu na plátne katedrály Puerta Santa v Santiagu de Compostela. Na ľavej strane je v polkruhu slovo „ESPAÑA", vľavo dole je rok vydania „2018" a pod ním je značka mincovne. Vo vonkajšom prstenci mince je vyobrazených dvanásť hviezd vlajky Európskej únie.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Španielsko
+- Rok: 2018
+- Náklad: 300.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: Febr. 2017
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6235-1.jpg

@@ -1,0 +1,19 @@
+product_id: 13709
+url: https://www.euromince.sk/sk/2-euro-obehove/13709-2-euro-slovinsko-2023-unc.html
+status: ok
+name: 2 Euro Slovinsko 2023 (UNC)
+reference: SL2023OC01
+categories: 2 Euro obehové
+price_eur: 3.9
+availability: Na sklade
+description_on_page: Slovinské euromince boli prvé s novou spoločnou stranou mince - vyobrazená modifikovaná, nová mapa Európy. Na 2 Eurovej minci dominuje básnik France Preseren a nadpis 'Shivé naj vsi naródi' (Boh žehnaj celému národu), čo je citát z národnej hymny Slovinska.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Slovinsko
+- Rok: 2023
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13709-1.jpg

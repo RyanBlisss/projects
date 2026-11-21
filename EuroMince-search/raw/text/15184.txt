@@ -1,0 +1,23 @@
+product_id: 15184
+url: https://www.euromince.sk/sk/san-marino/15184-5-euro-san-marino-2022-svetovy-den-hor-bu.html
+status: ok
+name: 5 Euro San Marino 2022 - Svetový deň hôr (BU)
+reference: SM2022AG12
+categories: San Marino
+price_eur: 18.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: San Marino
+- Rok: 2022
+- Náklad: 10.000
+- Kvalita: BU
+- Prevedenie: Ag 925/1000
+- Hmotnosť: 18 g
+- Balenie: Zap. sáčok
+- Iné: Diameter 32 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15184-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15184-2.jpg

@@ -1,0 +1,23 @@
+product_id: 6362
+url: https://www.euromince.sk/sk/portugalsko/6362-25-euro-portugalsko-2009-literatura-unc.html
+status: ok
+name: 2,5 Euro Portugalsko 2009 - Literatúra (UNC)
+reference: PT2009VC56
+categories: 2,50 Euro pamätné, Portugalsko
+price_eur: 4.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2,50 Euro
+- Krajina: Portugalsko
+- Rok: 2009
+- Náklad: 150.000
+- Kvalita: UNC
+- Prevedenie: Ag
+- Hmotnosť: 12 g
+- Balenie: Zap. sáčok
+- Iné: Diameter 28 mm
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6362-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6362-2.jpg

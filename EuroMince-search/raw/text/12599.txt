@@ -1,0 +1,19 @@
+product_id: 12599
+url: https://www.euromince.sk/sk/katalog/12599-jemen-20-riyal-2004-unc.html
+status: ok
+name: Jemen 20 Riyal 2004 (UNC)
+reference: WC09AZ2024
+categories: none
+price_eur: 3.5
+availability: Vypredané
+description_on_page: Jemen používa od roku 1993 rial. Sú zavedené 4 nominálne hodnoty: 1, 5, 10 (od 1995), 20 (od 2004) rialov.
+facts:
+- Nominálna hodnota: 20
+- Mena: Rial (YER)
+- Krajina: Jemen
+- Rok: 2004
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km 29
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12599-1.jpg

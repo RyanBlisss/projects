@@ -1,0 +1,20 @@
+product_id: 15763
+url: https://www.euromince.sk/sk/oficialne-sady/15763-holandsko-2023-wmf-sada-8-minci-johannes-vermeer-bu.html
+status: ok
+name: Holandsko 2023 WMF sada 8 mincí - Johannes Vermeer (BU) 
+reference: NL2023ST02
+categories: Oficiálne sady
+price_eur: 185
+availability: Posledné kusy na sklade
+description_on_page: 3. sada zo série 5 sád World Money Fair 2021: Vincent van Gogh 2022: Jan Steen 2023: Johannes Vermeer 2024: Rembrandt van Rijn 2025: Piet Mondriaan
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Holandsko
+- Rok: 2023
+- Náklad: 500
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15763-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15763-2.jpg

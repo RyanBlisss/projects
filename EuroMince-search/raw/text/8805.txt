@@ -1,0 +1,19 @@
+product_id: 8805
+url: https://www.euromince.sk/sk/2004/8805-sada-6-pamatnych-2-euro-minci-luxembursko-2004-2008-proof.html
+status: ok
+name: Luxembursko 2004-2008 sada 6 pamätných 2 Euro mincí (Proof)
+reference: LX2004SP01
+categories: Oficiálne sady, 2004
+price_eur: 2200
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 6 x 2 Euro
+- Krajina: Luxemb.
+- Rok: 2004 - 2008
+- Náklad: 2.500
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8805-1.jpg

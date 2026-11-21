@@ -1,0 +1,23 @@
+product_id: 4028
+url: https://www.euromince.sk/sk/5-euro-pamatne/4028-5-euro-rakusko-2012-schladming-unc.html
+status: ok
+name: 5 Euro Rakúsko 2012 - Schladming (UNC)
+reference: AT2012VC02
+categories: 5 Euro pamätné
+price_eur: 7.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Rakúsko
+- Rok: 2012
+- Náklad: 300.000
+- Kvalita: UNC
+- Prevedenie: 999/1000 Cu
+- Hmotnosť: 8.9 g
+- Balenie: Zap. sáčok
+- Iné: 28,5 mm
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4028-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4028-2.jpg

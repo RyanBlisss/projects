@@ -1,0 +1,19 @@
+product_id: 4926
+url: https://www.euromince.sk/sk/oficialne-sady/4926-subor-8-slovenskych-minci-2017-v-drevenej-kazete-maria-terezia-proof.html
+status: ok
+name: Súbor 8 Slovenských mincí 2017 v drevenej kazete - Mária Terézia (Proof)
+reference: SK2017PS51
+categories: Oficiálne sady
+price_eur: 85
+availability: Vypredané
+description_on_page: Súbor minci 2017 proof like v drevenej kazete "Mária Terézia - 300.výročie narodenia" Súbor minci je vydávaný pri príležitosti 300. výročia narodenia Márie Terézie. Špeciálna limitovaná edícia v drevenej kazete.
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovensko
+- Rok: 2017
+- Náklad: 1.000
+- Kvalita: Proof
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4926-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4926-2.jpg

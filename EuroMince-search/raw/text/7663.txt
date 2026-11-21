@@ -1,0 +1,14 @@
+product_id: 7663
+url: https://www.euromince.sk/sk/vatikan/7663-obal-na-2-euro-vatikan-2017-100-vyrocie-zjavenia-panny-marie-vo-fatime.html
+status: ok
+name: Obal na 2 Euro Vatikán 2017 - 100. výročie zjavenia Panny Márie vo Fatime
+reference: VT2017PB03
+categories: Zbieram iné, Originálne púzdra, Vatikán - 2 Euro
+price_eur: 1.5
+availability: Vypredané
+description_on_page: Na minci sú na pozadí svätostánku Fatima zobrazení traja mladí pastieri, ktorým sa zjavila Panna Mária. V hornej časti sa nachádza do polkruhu umiestnený nápis „CITTÀ DEL VATICANO“, pod ktorým je uvedený rok „1917“. Pod rokom zľava doprava je nápis „FATIMA 2017“. Na ľavej strane je značka mincovne „R“ a v spodnej časti je meno autora „O.ROSSI“. Vo vonkajšom prstenci mince je vyobrazených dvanásť hviezd vlajky Európskej únie.
+facts:
+- Krajina: Vatikan
+- Rok: 2017
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7663-1.jpg

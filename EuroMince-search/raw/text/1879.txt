@@ -1,0 +1,20 @@
+product_id: 1879
+url: https://www.euromince.sk/sk/2-cent-obehove/1879-2-cent-irsko-2005-unc.html
+status: ok
+name: 2 cent Írsko 2005 (UNC)
+reference: IR2005OC07
+categories: 2 cent obehové
+price_eur: 0.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Írsko
+- Rok: 2005
+- Náklad: 74.650.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Írska mincovňa Dublin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1879-1.jpg

@@ -1,0 +1,22 @@
+product_id: 3700
+url: https://www.euromince.sk/sk/10-euro-pamatne/3700-10-euro-nemecko-f-2012-grimm-unc.html
+status: ok
+name: 10 Euro Nemecko "F" 2012 Grimm (UNC)
+reference: GE2012XC01
+categories: 10 Euro pamätné
+price_eur: 14.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Nemecko
+- Rok: 2012
+- Náklad: 1.760.000
+- Kvalita: UNC
+- Prevedenie: CuNi 
+- Hmotnosť: 14 g
+- Balenie: Zap. sáčok
+- Iné: 32,5 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3700-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3700-2.jpg

@@ -1,0 +1,3 @@
+product_id: 1175
+url: https://www.euromince.sk/sk/2011/1175-2-euro-slovensko-2011-20-vyrocie-vzniku-visegradskej-skupiny-25xunc.html
+status: 404, the sitemap lists this URL but the page is gone

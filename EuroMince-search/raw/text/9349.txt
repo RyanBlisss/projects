@@ -1,0 +1,19 @@
+product_id: 9349
+url: https://www.euromince.sk/sk/portugalsko/9349-150-euro-portugalsko-2008-indiferenca-unc.html
+status: ok
+name: 1,50 Euro Portugalsko 2008 - Indiferenca (UNC)
+reference: PT2008XC75
+categories: 1,50 Euro pamätné, Portugalsko
+price_eur: 6.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1,50 Euro
+- Krajina: Portugalsko
+- Rok: 2008
+- Kvalita: BU
+- Balenie: Zap. sáčok
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9349-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9349-2.jpg

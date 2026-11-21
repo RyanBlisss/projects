@@ -1,0 +1,22 @@
+product_id: 4251
+url: https://www.euromince.sk/sk/rakusko/4251-25-euro-rakusko-2012-strieborna-niobium-minca-bionik-unc.html
+status: ok
+name: 25 Euro Rakúsko 2012 - strieborná niobium minca Bionik (UNC)
+reference: AT2012AG77
+categories: 25 Euro pamätné, Rakúsko
+price_eur: 89
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 Euro
+- Krajina: Rakúsko
+- Rok: 2012
+- Náklad: 65.000
+- Kvalita: UNC
+- Prevedenie: Niob + Ag 900
+- Balenie: Etui
+- Mincovňa: Münze Österreich
+- Poznámka: 9g Ø 34mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4251-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4251-2.jpg

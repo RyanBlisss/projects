@@ -1,0 +1,20 @@
+product_id: 4234
+url: https://www.euromince.sk/sk/20-cent-obehove/4234-20-cent-spanielsko-2000-unc.html
+status: ok
+name: 20 cent Španielsko 2000 (UNC)
+reference: SP2000OC04
+categories: 20 cent obehové
+price_eur: 3.5
+availability: Vypredané
+description_on_page: Minca vo všetkých ročníkoch vyobrazuje španielskeho novelistu, poeta Miguel de Cervantes, autora slávneho Don Quijote.
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Španielsko
+- Rok: 2000
+- Náklad: 30.200.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4234-1.jpg

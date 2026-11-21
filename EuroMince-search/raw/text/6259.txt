@@ -1,0 +1,19 @@
+product_id: 6259
+url: https://www.euromince.sk/sk/oficialne-sady/6259-nemecko-2003-j-sada-8-eurominci-bu.html
+status: ok
+name: Nemecko 2003 "J" sada 8 euromincí (BU)
+reference: GE2003ST05
+categories: Oficiálne sady
+price_eur: 13.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Nemecko
+- Rok: 2003
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Iné: "J" - Hamburg
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6259-1.jpg

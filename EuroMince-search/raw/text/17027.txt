@@ -1,0 +1,23 @@
+product_id: 17027
+url: https://www.euromince.sk/sk/katalog/17027-10-euro-spanielsko-2023-jorge-juan-proof.html
+status: ok
+name: 10 Euro Španielsko 2023 - Jorge Juan (Proof)
+reference: SP2023XC97
+categories: none
+price_eur: 84.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Španielsko
+- Rok: 2023
+- Náklad: 6.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 27 g
+- Balenie: Etui
+- Iné: 40 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17027-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17027-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17027-3.jpg

@@ -1,0 +1,19 @@
+product_id: 5099
+url: https://www.euromince.sk/sk/20-cent-obehove/5099-20-cent-taliansko-2017-unc.html
+status: ok
+name: 20 cent Taliansko 2017 (UNC)
+reference: IT2017OC04
+categories: 20 cent obehové
+price_eur: 2.5
+availability: Posledné kusy na sklade
+description_on_page: Umberto Boccioni bol taliansky maliar a sochár , člen hnutia futurizmu . Ako to je typické pre futuristov , jeho práca sa sústredila na zobrazenie pohybu ( dynamiky), rýchlosti a techniky. Designerom je Maria Angela Cassol, čo vysvetluje skratku MAC na spodnej časti mince.
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Taliansko
+- Rok: 2017
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5099-1.jpg

@@ -1,0 +1,19 @@
+product_id: 7823
+url: https://www.euromince.sk/sk/slovensko/7823-subor-8-slovenskych-minci-2013-kosice-bu.html
+status: ok
+name: Súbor 8 Slovenských mincí 2013 - Košice (BU)
+reference: SK2013ST44
+categories: Oficiálne sady, Slovensko
+price_eur: 37
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovensko
+- Rok: 2013
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7823-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7823-2.jpg

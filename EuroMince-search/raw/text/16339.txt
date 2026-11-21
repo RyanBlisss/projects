@@ -1,0 +1,20 @@
+product_id: 16339
+url: https://www.euromince.sk/sk/2023/16339-10-euro-nemecko-2023-hasici-ii-farebna-unc.html
+status: ok
+name: 10 Euro Nemecko 2023 - Hasiči II. (farebná UNC)
+reference: GE2023FCT2X
+categories: 2 Euro farebné, 2023
+price_eur: 24.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Nemecko
+- Rok: 2023
+- Kvalita: UNC
+- Prevedenie: Farebné (vnútorná časť národnej strany farebne zvýraznená)
+- Hmotnosť: 9.8g Ø 
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16339-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16339-2.jpg

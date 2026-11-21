@@ -1,0 +1,18 @@
+product_id: 625
+url: https://www.euromince.sk/sk/sypane-sady/625-sada-8-minci-spanielsko-2007-unc.html
+status: ok
+name: Španielsko 2007 sada 8 mincí (UNC)
+reference: SP2007SS01
+categories: Sypané sady
+price_eur: 9.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Španielsko
+- Rok: 2007
+- Náklad: 4.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/625-1.jpg

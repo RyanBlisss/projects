@@ -1,0 +1,20 @@
+product_id: 5665
+url: https://www.euromince.sk/sk/1-euro-obehove/5665-1-euro-nemecko-a-2002-unc.html
+status: ok
+name: 1 Euro Nemecko "A" 2002 (UNC)
+reference: GE2002OC12
+categories: 1 Euro obehové
+price_eur: 2.5
+availability: Vypredané
+description_on_page: V štátnom znaku Nemecka je orol . S poločne s rakúskym erbom je najstarším štátnym symbolom v Európe a patrí k najstarším odznakom na svete . Na minci je t radičný symbol nemeckej zvrchovanosti obklopený hviezdami, ktoré symbolizujú Európu .
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Nemecko
+- Rok: 2002
+- Náklad: 367.900.000
+- Kvalita: BU
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Iné: "A" - Berlin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5665-1.jpg

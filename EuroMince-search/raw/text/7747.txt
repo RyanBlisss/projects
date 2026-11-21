@@ -1,0 +1,3 @@
+product_id: 7747
+url: https://www.euromince.sk/sk/slovensko/7747-obal-na-subor-8-slovenskych-minci-2017-unesco-jaskyne-slovenskeho-krasu.html
+status: 404, the sitemap lists this URL but the page is gone

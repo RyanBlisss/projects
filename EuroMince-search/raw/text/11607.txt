@@ -1,0 +1,23 @@
+product_id: 11607
+url: https://www.euromince.sk/sk/finsko/11607-20-euro-finsko-2010-deti-a-kreativita-proof.html
+status: ok
+name: 20 Euro Fínsko 2010 - Deti a kreativita (Proof)
+reference: FI2010XC01
+categories: 20 Euro pamätné, Fínsko
+price_eur: 79
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Fínsko
+- Rok: 2010
+- Náklad: 10.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 33,62 g
+- Balenie: Etui
+- Iné: 38.6 mm
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11607-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11607-2.jpg

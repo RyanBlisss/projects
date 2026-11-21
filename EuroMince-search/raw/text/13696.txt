@@ -1,0 +1,24 @@
+product_id: 13696
+url: https://www.euromince.sk/sk/rakusko/13696-20-euro-rakusko-2021-europa-mudrost-sovy-proof.html
+status: ok
+name: 20 Euro Rakúsko 2021 - Európa: Múdrosť sovy (Proof)
+reference: AT2021XC41
+categories: 20 Euro pamätné, Rakúsko
+price_eur: 69.9
+availability: Vypredané
+description_on_page: Oči sveta je nová séria piatich strieborných mincí s nominálnou hodnotou 20 Euro. Každá z nich obsahuje zviera so zvláštnou mytickou charakteristikou z rôznych kultúr. Oči piatich zvierat sú z krištáľu Swarovski®. Druhou mincou je sova.
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Rakúsko
+- Rok: 2021
+- Náklad: 30.000
+- Kvalita: Proof
+- Prevedenie: Ag 925 / 0,66 OZ
+- Hmotnosť: 22,42 g
+- Balenie: Etui
+- Iné: 34 mm
+- Dátum emisie: 14.11.2021
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13696-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13696-2.jpg

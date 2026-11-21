@@ -1,0 +1,20 @@
+product_id: 12761
+url: https://www.euromince.sk/sk/slovensko/12761-slovensko-2021-sada-minci-stefan-boleslav-roman-bu.html
+status: ok
+name: Slovensko 2021 sada mincí - Štefan Boleslav Roman (BU)
+reference: SK2021ST01
+categories: Oficiálne sady, Slovensko
+price_eur: 24.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovensko
+- Rok: 2021
+- Náklad: 2.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12761-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12761-2.jpg

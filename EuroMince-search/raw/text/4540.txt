@@ -1,0 +1,20 @@
+product_id: 4540
+url: https://www.euromince.sk/sk/2-euro-proof-/4540-2-euro-spanielsko-2017-oviedo-santa-maria-del-naranco-proof.html
+status: ok
+name: 2 Euro Španielsko 2017 - Oviedo: Santa María del Naranco (Proof)
+reference: SP2017CP01
+categories: 2 Euro proof
+price_eur: 24.5
+availability: Vypredané
+description_on_page: Motív : lokalita označená za súčasť svetového kultúrneho a prírodného dedičstva Unesco – kostoly Astúrskeho kráľovstva. Vecný opis vzoru : Na obrázku je v popredí zobrazený kostol Santa Maria del Naranco. V hornej časti vnútorného kruhu je do oblúka napísaný názov vydávajúcej krajiny „ESPAÑA" a pod ním je vpravo uvedený rok vydania „2017". Na ľavej strane vnútorného kruhu sa nachádza značka mincovne. Vo vonkajšom prstenci mince je vyobrazených 12 hviezd vlajky Európskej únie.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Španielsko
+- Rok: 2017
+- Náklad: 10.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4540-1.jpg

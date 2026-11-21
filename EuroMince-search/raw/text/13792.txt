@@ -1,0 +1,22 @@
+product_id: 13792
+url: https://www.euromince.sk/sk/rakusko/13792-10-euro-rakusko-2017-2018-michael-gabriel-rafael-uriel-unc.html
+status: ok
+name: 10 Euro Rakúsko 2017-2018 - Michael, Gabriel, Rafael, Uriel (UNC)
+reference: AT2018XC99
+categories: 10 Euro pamätné, Rakúsko
+price_eur: 46.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 4 x 10 Euro
+- Krajina: Rakúsko
+- Rok: 2018
+- Kvalita: UNC
+- Prevedenie: 999/1000 Cu
+- Hmotnosť: 15 g
+- Balenie: Zap. sáčok
+- Iné: 32 mm
+- Dátum emisie: 1.12.2021
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13792-1.jpg

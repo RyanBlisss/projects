@@ -1,0 +1,22 @@
+product_id: 10630
+url: https://www.euromince.sk/sk/usa-stvrtaky/10630-25-cent-usa-2002-louisiana-p-unc.html
+status: ok
+name: 25 cent USA 2002 Louisiana "P" (UNC)
+reference: US2002QD003
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 1.8
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 2002
+- Náklad: 362.000.000
+- Kvalita: UNC
+- Prevedenie: 91,67% Copper - 8,33% Nickel
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm
+- Mincovňa: Philadelphia
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10630-1.jpg

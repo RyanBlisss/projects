@@ -1,0 +1,22 @@
+product_id: 13846
+url: https://www.euromince.sk/sk/125-euro/13846-2-x-125-euro-andorra-2021-grandalla-a-margineda-bu.html
+status: ok
+name: Andorra 2x 1,25 Euro 2021 Grandalla a Margineda (BU)
+reference: AN2021VC01
+categories: 1,25 Euro pamätné
+price_eur: 44.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 x 1,25 Euro
+- Krajina: Andorra
+- Rok: 2021
+- Náklad: 3000
+- Kvalita: BU
+- Prevedenie: CuNi
+- Hmotnosť: 17,7 g
+- Balenie: Karta
+- Iné: 34 mm
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13846-1.jpg

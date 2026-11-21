@@ -1,0 +1,22 @@
+product_id: 14306
+url: https://www.euromince.sk/sk/10-euro-pamatne/14306-10-euro-francuzsko-2012-picardie-unc.html
+status: ok
+name: 10 Euro Francúzsko 2012 - Picardie (UNC)
+reference: FR2012XC42
+categories: 10 Euro pamätné
+price_eur: 11
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Francúzsko
+- Rok: 2012
+- Náklad: 50.000
+- Kvalita: UNC
+- Prevedenie: Ag
+- Hmotnosť: 10 g
+- Balenie: Zap. sáčok
+- Iné: 29 mm
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14306-1.jpg

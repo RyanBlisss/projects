@@ -1,0 +1,20 @@
+product_id: 11110
+url: https://www.euromince.sk/sk/50-cent-obehove/11110-50-cent-vatikan-2019-unc.html
+status: ok
+name: 50 cent Vatikán 2019 (UNC)
+reference: VT2019OC03
+categories: 50 cent obehové
+price_eur: 1.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Vatikan
+- Rok: 2019
+- Náklad: 112.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11110-1.jpg

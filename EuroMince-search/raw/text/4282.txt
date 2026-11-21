@@ -1,0 +1,18 @@
+product_id: 4282
+url: https://www.euromince.sk/sk/sypane-sady/4282-sada-7-nemeckych-minci-2007-j-unc.html
+status: ok
+name: Nemecko 2007 "J" sada 7 mincí (UNC)
+reference: GE2007SS41
+categories: Sypané sady
+price_eur: 16.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1,88 Euro
+- Krajina: Nemecko
+- Rok: 2007
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: "J" - Hamburg
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4282-1.jpg

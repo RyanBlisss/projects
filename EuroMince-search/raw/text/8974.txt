@@ -1,0 +1,19 @@
+product_id: 8974
+url: https://www.euromince.sk/sk/slovensko/8974-subor-8-slovenskych-minci-2019-karpatske-bukove-pralesy-bu.html
+status: ok
+name: Súbor 8 Slovenských mincí 2019 Karpatské bukové pralesy  (BU)
+reference: SK2019ST04
+categories: Oficiálne sady, Slovensko
+price_eur: 23
+availability: Vypredané
+description_on_page: V poradí už 7.súbor slovenských euromincí z edície Kultúrne a prírodné pamiatky UNESCO na Slovensku, s motívom Karpatské bukové pralesy
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovensko
+- Rok: 2019
+- Náklad: 2.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8974-1.jpg

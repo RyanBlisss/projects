@@ -1,0 +1,19 @@
+product_id: 992
+url: https://www.euromince.sk/sk/oficialne-sady/992-francuzsko-2015-mier-sada-8-eurominci-bu.html
+status: ok
+name: Francúzsko 2015 Mier - sada 8 euromincí (BU)
+reference: FR2015ST02
+categories: Oficiálne sady
+price_eur: 44.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Francúzsko
+- Rok: 2015
+- Náklad: 500
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/992-1.jpg

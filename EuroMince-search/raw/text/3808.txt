@@ -1,0 +1,20 @@
+product_id: 3808
+url: https://www.euromince.sk/sk/50-cent-obehove/3808-50-cent-grecko-2007-unc.html
+status: ok
+name: 50 cent Grécko 2007 (UNC)
+reference: GR2007OC03
+categories: 50 cent obehové
+price_eur: 1.8
+availability: Vypredané
+description_on_page: Eleftherios Venizelos (1864-1936) bol významný grécky revolucionár, prominentný štátnik pôsobiaci v prevej polovici 20. storočia. Venizelos zastával niekoľkokrát za sebou post predsedy vlády gréckeho štátu. Vďaka jeho významnému vplyvu na vnútorné ale aj vonkajšie záležitosti gréckeho štátu si zaslúžil titul "tvorca moderného Grécka". Tiež ho nazývajú Velký Kréťan.
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Grécko
+- Rok: 2007
+- Náklad: 1.000.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3808-1.jpg

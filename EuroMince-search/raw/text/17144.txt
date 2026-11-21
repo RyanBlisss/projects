@@ -1,0 +1,18 @@
+product_id: 17144
+url: https://www.euromince.sk/sk/katalog/17144-stredoafricky-frank-8-minci-2006-unc.html
+status: ok
+name: Stredoafrický frank 8 mincí 2006 (UNC)
+reference: WC34AF0011
+categories: none
+price_eur: 11.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Mena: Franc (XAF)
+- Krajina: Stredoafrické štáty
+- Rok: 2006
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Poznámka: Km. 15-22
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17144-1.jpg

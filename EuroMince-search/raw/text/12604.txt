@@ -1,0 +1,19 @@
+product_id: 12604
+url: https://www.euromince.sk/sk/afrika/12604-nigeria-2-naira-2006-unc.html
+status: ok
+name: Nigeria 2 Naira 2006 (UNC)
+reference: WC09AF2027
+categories: Mince z Afriky
+price_eur: 4.35
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2
+- Mena: Naira
+- Krajina: Nigeria
+- Rok: 2006
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.19
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12604-1.jpg

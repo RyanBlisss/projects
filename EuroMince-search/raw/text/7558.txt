@@ -1,0 +1,20 @@
+product_id: 7558
+url: https://www.euromince.sk/sk/2-euro-pamatne/7558-2-euro-luxembursko-2018-175-vyrocie-umrtia-velkovojvodu-guillaumea-i-so-znackou-holandskej-mincovne-unc.html
+status: ok
+name: 2 Euro Luxembursko 2018 - 175. výročie úmrtia veľkovojvodu Guillaumea I.  so značkou holandskej mincovne (UNC)
+reference: LX2018CC66
+categories: 2 Euro pamätné
+price_eur: 74.9
+availability: Vypredané
+description_on_page: Na pravej strane vzoru mince je podobizeň jeho kráľovskej výsosti veľkovojvodu Henriho hľadiaceho doľava, a na ľavej strane je podobizeň jeho kráľovskej výsosti veľkovojvodu Guillaumea I. Medzi obomi podobizňami sú vertikálne znázornené roky „1772 – 1843“, a zároveň meno „Guillaume I“. V dolnej časti sa nachádza text „LUXEMBOURG“ a rok „2018“. Vo vonkajšom prstenci mince je vyobrazených dvanásť hviezd vlajky Európskej únie.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Luxemb.
+- Rok: 2018
+- Náklad: 7.500
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Kapsula
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7558-1.jpg

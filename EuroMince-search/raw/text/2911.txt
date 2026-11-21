@@ -1,0 +1,17 @@
+product_id: 2911
+url: https://www.euromince.sk/sk/50-cent-obehove/2911-50-cent-lotyssko-2015-unc.html
+status: ok
+name: 50 cent Lotyšsko 2015 (UNC)
+reference: LT2015OC03
+categories: 50 cent obehové
+price_eur: 3
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Lotyšsko
+- Rok: 2015
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2911-1.jpg

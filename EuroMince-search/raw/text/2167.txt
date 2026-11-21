@@ -1,0 +1,20 @@
+product_id: 2167
+url: https://www.euromince.sk/sk/2008/2167-2-euro-portugalsko-2008-60-vyrocie-vseobecnej-deklaracie-ludskych-prav-proof.html
+status: ok
+name: 2 Euro Portugalsko 2008 - 60. výročie Všeobecnej deklarácie ľudských práv (Proof)
+reference: PT2008CP01
+categories: 2 Euro proof, 2008
+price_eur: 22.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Portugalsko
+- Rok: 2008
+- Náklad: 10.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2167-1.jpg

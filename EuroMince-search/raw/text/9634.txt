@@ -1,0 +1,23 @@
+product_id: 9634
+url: https://www.euromince.sk/sk/750-euro-pamatne/9634-75-euro-portugalsko-2019-joaquim-agostinho-unc.html
+status: ok
+name: 7,5 Euro Portugalsko 2019 - Joaquim Agostinho (UNC)
+reference: PT2019VC6
+categories: 7,50 Euro pamätné
+price_eur: 9.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 7,50 Euro
+- Krajina: Portugalsko
+- Rok: 2019
+- Náklad: 60.000
+- Kvalita: UNC
+- Prevedenie: Ag 500
+- Hmotnosť: 18,5 g
+- Balenie: Zap. sáčok
+- Iné: Diameter Ø 33mm
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9634-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9634-2.jpg

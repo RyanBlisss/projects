@@ -1,0 +1,3 @@
+product_id: 17281
+url: https://www.euromince.sk/sk/katalog/17281-velka-britania-2024-20-pence-britannia-king-charles-110-oz-999-ag.html
+status: 404, the sitemap lists this URL but the page is gone

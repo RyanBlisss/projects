@@ -1,0 +1,19 @@
+product_id: 11638
+url: https://www.euromince.sk/sk/2-euro-pamatne/11638-2-euro-portugalsko-2020-75-rokov-spojenych-narodov-unc.html
+status: ok
+name: 2 Euro Portugalsko 2020 - 75 rokov Spojených národov (UNC)
+reference: PT2020CC02
+categories: 2 Euro pamätné
+price_eur: 3.5
+availability: Posledné kusy na sklade
+description_on_page: Organizácia Spojených národov je medzinárodná organizácia. Myšlienka založenia svetovej organizácia s cieľom strážiť celosvetový mier vznikla už na konci prvej svetovej vojny. Víťazné štáty vo Versailles založili Spoločnosť národov, ani tá však nepomohla - vypukla druhá svetová vojna. Názov Spojené národy prvýkrát použil Franklin D. Roosevelt v roku 1942 a po ukončení druhej svetovej vojny aj vnikla OSN. Základnými členmi boli USA, Čína, Francúzsko, Rusko, Spojeným kráľovstvo a k nim sa pripojilo ďalších 46 krajín. Minca bola vydaná na počesť 75. výročia vzniku.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Portugalsko
+- Rok: 2020
+- Náklad: 500.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11638-1.jpg

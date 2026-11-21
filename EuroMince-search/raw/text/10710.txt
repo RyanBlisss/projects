@@ -1,0 +1,22 @@
+product_id: 10710
+url: https://www.euromince.sk/sk/usa-stvrtaky/10710-25-cent-usa-2015-blue-ridge-parkway-s-unc.html
+status: ok
+name: 25 cent USA 2015 Blue Ridge Parkway "S" (UNC)
+reference: US2015QD007
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 2.1
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 2015
+- Náklad: 1.096.620
+- Kvalita: UNC
+- Prevedenie: 91,67% Copper - 8,33% Nickel
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm
+- Mincovňa: San Francisco
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10710-1.jpg

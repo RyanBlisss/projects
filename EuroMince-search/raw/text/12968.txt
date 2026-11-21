@@ -1,0 +1,23 @@
+product_id: 12968
+url: https://www.euromince.sk/sk/2-euro-proof-/12968-2-euro-monaco-2017-carabiniers-du-prince-proof.html
+status: ok
+name: 2 Euro Monaco 2017 - Carabiniers du Prince (Proof)
+reference: MC2017CP01
+categories: 2 Euro proof
+price_eur: 660
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Monaco
+- Rok: 2017
+- Náklad: 15.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Dátum emisie: 13.11.2017
+- Emisná cena: 120 Euro
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12968-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12968-2.jpg

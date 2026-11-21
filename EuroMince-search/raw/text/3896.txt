@@ -1,0 +1,19 @@
+product_id: 3896
+url: https://www.euromince.sk/sk/50-cent-karty/3896-50-cent-holandsko-2017-bu.html
+status: ok
+name: 50 cent Holandsko 2017 (BU)
+reference: NL2017OCK01
+categories: 50 cent karty
+price_eur: 5.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Holandsko
+- Rok: 2017
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3896-1.jpg

@@ -1,0 +1,19 @@
+product_id: 17422
+url: https://www.euromince.sk/sk/katalog/17422-10-cent-luxembursko-2023-so-znackou-mdp-unc.html
+status: ok
+name: 10 cent Luxembursko 2023 so značkou MdP (UNC)
+reference: LX2023OC05
+categories: none
+price_eur: 2.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Luxemb.
+- Rok: 2023
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17422-1.jpg

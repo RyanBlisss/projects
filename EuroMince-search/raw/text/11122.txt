@@ -1,0 +1,21 @@
+product_id: 11122
+url: https://www.euromince.sk/sk/usa-stvrtaky/11122-25-cent-usa-2020-weir-farm-p-unc.html
+status: ok
+name: 25 cent USA 2020 Weir Farm "P" (UNC)
+reference: US2020QD004
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 1.75
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 2020
+- Kvalita: UNC
+- Prevedenie: 91,67% Copper - 8,33% Nickel
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm
+- Mincovňa: Philadelphia
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11122-1.jpg

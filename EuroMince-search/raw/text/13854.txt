@@ -1,0 +1,23 @@
+product_id: 13854
+url: https://www.euromince.sk/sk/30-euro-pamatne/13854-30-euro-spanielsko-2021-xacobeo-21-22-unc.html
+status: ok
+name: 30 Euro Španielsko 2021 Xacobeo 21-22 (UNC)
+reference: SP2021XC30
+categories: 30 Euro pamätné
+price_eur: 42.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 30 Euro
+- Krajina: Španielsko
+- Rok: 2021
+- Náklad: 1.000.000
+- Kvalita: BU
+- Prevedenie: 925 Ag
+- Hmotnosť: 18 g
+- Balenie: Kapsula
+- Iné: 33 mm
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13854-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13854-2.jpg

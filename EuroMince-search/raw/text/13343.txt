@@ -1,0 +1,22 @@
+product_id: 13343
+url: https://www.euromince.sk/sk/2-euro-proof-/13343-2-euro-monaco-2019-prince-honore-v-proof.html
+status: ok
+name: 2 Euro Monaco 2019 - Prince Honore V (Proof)
+reference: MC2019CP01
+categories: 2 Euro proof
+price_eur: 469
+availability: Vypredané
+description_on_page: Gabriel Grimaldi Honoré V sa narodil 13. mája 1778 v Paríži ako prvý syn princa Honoré IV a Louise d'Aumont. Bol princom Monaka a Veľkovojvoda z Valentinois. Na trón sa dostal 16. februára 1819 a panoval až do svojej smrti v roku 1841.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Monaco
+- Rok: 2019
+- Náklad: 15.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Dátum emisie: 12.9.2019
+- Emisná cena: 120 Euro
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13343-1.jpg

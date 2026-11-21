@@ -1,0 +1,23 @@
+product_id: 12839
+url: https://www.euromince.sk/sk/750-euro-pamatne/12839-75-euro-portugalsko-2021-mactan-1521-unc.html
+status: ok
+name: 7,5 Euro Portugalsko 2021 -  Mactan 1521 (UNC)
+reference: PT2021VC01
+categories: 7,50 Euro pamätné
+price_eur: 9.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 7,50 Euro
+- Krajina: Portugalsko
+- Rok: 2021
+- Náklad: 50.000
+- Kvalita: BU
+- Prevedenie: Ag 500
+- Hmotnosť: 13,5 g
+- Balenie: Zap. sáčok
+- Iné: Diameter Ø 33 mm
+- Dátum emisie: 14.4.2021
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12839-1.jpg

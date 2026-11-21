@@ -1,0 +1,21 @@
+product_id: 6609
+url: https://www.euromince.sk/sk/finsko/6609-5-euro-finsko-2018-helsinki-unc.html
+status: ok
+name: 5 Euro Fínsko 2018 - Helsinki (UNC)
+reference: FI2018VC02
+categories: 5 Euro pamätné, Fínsko
+price_eur: 7.25
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Fínsko
+- Rok: 2018
+- Kvalita: UNC
+- Hmotnosť: 9,8 g
+- Balenie: Zap. sáčok
+- Iné: Ø 27,25 mm
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6609-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6609-2.jpg

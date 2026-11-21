@@ -1,0 +1,20 @@
+product_id: 6820
+url: https://www.euromince.sk/sk/1-euro-obehove/6820-1-euro-malta-2018-unc.html
+status: ok
+name: 1 Euro Malta 2018 (UNC)
+reference: MT2018OC02
+categories: 1 Euro obehové
+price_eur: 3.5
+availability: Vypredané
+description_on_page: Malta prijala Euro 1.1.2008. 1 Eurová minca je prácou dizájnera Noel Galea Bason. Vyobrazuje slávny m altézsky kríž - symbol kresťanských bojovníkov, rytierov Hospitaller. Kríž je osemcípy a má tvar štyroch " V" písmen v zájomne spojených . Do roku 2011 boli mince razené v Paríži, o čom svedčí aj značka F v najspodnejšej hviezde. Od roku 2011 sú mince dodané z Holandska.
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Malta
+- Rok: 2018
+- Náklad: 15.000
+- Kvalita: BU
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6820-1.jpg

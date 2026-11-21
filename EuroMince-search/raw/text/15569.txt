@@ -1,0 +1,22 @@
+product_id: 15569
+url: https://www.euromince.sk/sk/2022/15569-2-euro-slovensko-2022-potterov-parny-stroj-bu.html
+status: ok
+name: 2 Euro Slovensko 2022 - Potterov parný stroj (BU)
+reference: SK2022CK52
+categories: 2 Euro BU karty, 2022
+price_eur: 22.9
+availability: Vypredané
+description_on_page: 300. výročie zostrojenia prvého parného stroja na odčerpanie vôd z baní v kontinentálnej Európe
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Slovensko
+- Rok: 2022
+- Náklad: 4.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 5.10.2022
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15569-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15569-2.jpg

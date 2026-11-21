@@ -1,0 +1,19 @@
+product_id: 3243
+url: https://www.euromince.sk/sk/1-euro-obehove/3243-minikit-san-marino-2002-unc.html
+status: ok
+name: Minikit San Marino 2002 (UNC)
+reference: SM2002OC88
+categories: 1 Euro obehové
+price_eur: 29
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,70
+- Krajina: San Marino
+- Rok: 2002
+- Náklad: 40.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3243-1.jpg

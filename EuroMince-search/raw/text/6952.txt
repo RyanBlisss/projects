@@ -1,0 +1,21 @@
+product_id: 6952
+url: https://www.euromince.sk/sk/oficialne-sady/6952-grecko-2011-sada-minci-s-10-euro-mincou-bu.html
+status: ok
+name: Grécko 2011 sada mincí s 10 Euro mincou (BU)
+reference: GR2011ST09
+categories: Oficiálne sady
+price_eur: 70
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 13,88 Euro
+- Krajina: Grécko
+- Rok: 2011
+- Náklad: 7.500
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6952-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6952-2.jpg

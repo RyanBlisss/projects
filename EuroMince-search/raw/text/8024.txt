@@ -1,0 +1,19 @@
+product_id: 8024
+url: https://www.euromince.sk/sk/1-cent-obehove/8024-1-cent-spanielsko-2019-unc.html
+status: ok
+name: 1 cent Španielsko 2019 (UNC)
+reference: SP2019OC08
+categories: 1 cent obehové
+price_eur: 0.5
+availability: Na sklade
+description_on_page: Na minci je vyobrazená Katedrála v Santiagu de Compostela, najslávnejšia budova španielskej románskej architektúry. Motív je dielom Garcilasa Rollána. Na obvode je vyobrazených 12 hviezd európskej vlajky a slovo España, čo znamená v španielčine Španielsko.
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Španielsko
+- Rok: 2019
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8024-1.jpg

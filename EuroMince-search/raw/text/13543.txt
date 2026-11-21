@@ -1,0 +1,22 @@
+product_id: 13543
+url: https://www.euromince.sk/sk/strieborne-a-zlate/13543-10-euro-nemecko-f-2021-vo-vode-unc.html
+status: ok
+name: 10 Euro Nemecko 2021 "F" Vo vode (UNC)
+reference: GE2021XC13
+categories: none
+price_eur: 14.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Nemecko
+- Rok: 2021
+- Náklad: 5 x 300.000
+- Kvalita: UNC
+- Prevedenie: CuNi + polymer
+- Hmotnosť: 9.8g Ø
+- Balenie: Zap. sáčok
+- Iné: "F" - Stuttgart
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13543-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13543-2.jpg

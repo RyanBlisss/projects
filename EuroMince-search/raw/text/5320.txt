@@ -1,0 +1,18 @@
+product_id: 5320
+url: https://www.euromince.sk/sk/2-euro-obehove/5320-2-euro-san-marino-2014-dom-vlady-unc.html
+status: ok
+name: 2 Euro San Marino 2014 - Dom vlády (UNC)
+reference: SM2014OC01
+categories: 2 Euro obehové
+price_eur: 31
+availability: Vypredané
+description_on_page: Palazzo Pubblico je radnica mesta San Marino a zároveň sídlo vlády mikroštátu San Marino.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: San Marino
+- Rok: 2014
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5320-1.jpg

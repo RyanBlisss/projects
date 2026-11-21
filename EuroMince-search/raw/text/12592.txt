@@ -1,0 +1,19 @@
+product_id: 12592
+url: https://www.euromince.sk/sk/amerika/12592-uruguaj-10-pesos-uruguayos-2000-unc.html
+status: ok
+name: Uruguaj 10 Pesos Uruguayos 2000 (UNC)
+reference: WC09AM2021
+categories: Mince z Ameriky
+price_eur: 3.25
+availability: Vypredané
+description_on_page: Uruguaj používa Peso od 1.3.1993. Mince majú nominálnu hodnotu $1, $2, $5, $10. V roku 2000 a 2003 sa menili mince $10 a $5, následne od januára 2011 boli vymenené všetky 4 mince. 1 Peso= 100 centésimos, ktoré sa ale v obehu už nepoužívajú, 50c bola stiahnutá z obehu v roku 2010.
+facts:
+- Nominálna hodnota: 10
+- Mena: Peso (UYU)
+- Krajina: Uruguay
+- Rok: 2000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.121
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12592-1.jpg

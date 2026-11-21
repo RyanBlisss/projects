@@ -1,0 +1,20 @@
+product_id: 749
+url: https://www.euromince.sk/sk/2-cent-obehove/749-2-cent-irsko-2008-unc.html
+status: ok
+name: 2 cent Írsko 2008 (UNC)
+reference: IR2008OC07
+categories: 2 cent obehové
+price_eur: 0.9
+availability: Vypredané
+description_on_page: Všetky írske euromince majú povnaký design podľa Jarlatha Hayesa. Vyobrazujú keltskú harfu , tradičný symbol Írska od stredoveku. Ide o harfu kráľa Briana Boru, ktorý je aj v štátnom znaku Írska. Na minciach je írske označenie krajiny EIRE typickým písmom a z druhej strany rok vydania mince. Írske euromince existujú od roku 2002.
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Írsko
+- Rok: 2008
+- Náklad: 42.116.152
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Emisná cena: 2 cent
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/749-1.jpg

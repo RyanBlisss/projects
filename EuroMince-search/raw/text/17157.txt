@@ -1,0 +1,24 @@
+product_id: 17157
+url: https://www.euromince.sk/sk/katalog/17157-20-euro-rakusko-2024-tazba-soli-proof.html
+status: ok
+name: 20 Euro Rakúsko 2024 - Ťažba soli (Proof)
+reference: AT2024XC01
+categories: none
+price_eur: 69.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Rakúsko
+- Rok: 2024
+- Náklad: 30.000
+- Kvalita: Proof
+- Prevedenie: Silver Ag 925
+- Hmotnosť: 20.74 g / 0.67 oz / 34 mm
+- Balenie: Etui
+- Dátum emisie: 14.2.2024
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17157-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17157-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17157-3.jpg

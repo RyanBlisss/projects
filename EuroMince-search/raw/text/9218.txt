@@ -1,0 +1,19 @@
+product_id: 9218
+url: https://www.euromince.sk/sk/sady-zo-sveta/9218-spojene-arabske-emiraty-6-minci-1996-2011-unc.html
+status: ok
+name: Spojené arabské emiráty 6 mincí 1996-2011 (UNC)
+reference: WC30UST119
+categories: Mince z Ázie
+price_eur: 5.9
+availability: Na sklade
+description_on_page: 1 dirham = 100 fils platí v Emirátoch od 1973. Prvé mince boli 1, 5, 10, 25, 50 fils a 1 dirham. Mince 1, 5 a 10 fils boli bronzové, ostatné CuNi. Druhé mince z roku 1995 znamenali zmenšenie mincí 5, 10, 50 fils a 1 dirham.
+facts:
+- Mena: Dirham (AED) / fils
+- Krajina: Spojené arabské emiráty
+- Rok: 1996-2011
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.1-6,2(6)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9218-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9218-2.jpg

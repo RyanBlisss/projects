@@ -1,0 +1,19 @@
+product_id: 10159
+url: https://www.euromince.sk/sk/50-cent-obehove/10159-50-cent-rakusko-2013-unc.html
+status: ok
+name: 50 cent Rakúsko 2013 (UNC)
+reference: AT2013OC03
+categories: 50 cent obehové
+price_eur: 13.5
+availability: Vypredané
+description_on_page: Na 50 centovej minci je Výstavný pavilón secesie ( Wiener Secessionsgebäude ), táto budova symbolizuje zrod secesie v Rakúsku . P ostavená bola v roku 1898 v secesnom štýle ako výkladná skriňa pre umelcov secesie. Autorom je Joseph Maria Olbrich. V druhej svetovej vojne bola poškodená bombardovaním. Dizájnerom mince je Josef Kaiser.
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Rakúsko
+- Rok: 2013
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10159-1.jpg

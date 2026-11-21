@@ -1,0 +1,23 @@
+product_id: 3287
+url: https://www.euromince.sk/sk/vatikan/3287-2-euro-vatikan-2016-svaty-rok-milosrdenstva-bu.html
+status: ok
+name: 2 Euro Vatikán 2016 - Svätý rok milosrdenstva (BU)
+reference: VT2016CK03
+categories: 2 Euro BU karty, Vatikán
+price_eur: 47.9
+availability: Posledné kusy na sklade
+description_on_page: Na národnej strane je vyobrazený svätý Martin z Tours, ktorý sa delí o svoj plášť so žobrákom. Okolo motívu sa nachádza v polkruhu na ľavej strane nápis „GIUBILEO DELLA MISERICORDIA" a na pravej strane nápis „CITTÀ DEL VATICANO". Na pravej strane je takisto umiestnený rok vydania „2016" a v dolnej časti sa nachádza značka mincovne „R" a meno umelca „M. CRISCIOTTI". Vo vonkajšom prstenci mince je vyobrazených dvanásť hviezd vlajky Európskej únie.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Vatikan
+- Rok: 2016
+- Náklad: 80.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Folder
+- Dátum emisie: 13.10.2016
+- Emisná cena: 18 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3287-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3287-2.jpg

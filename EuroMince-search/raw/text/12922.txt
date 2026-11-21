@@ -1,0 +1,18 @@
+product_id: 12922
+url: https://www.euromince.sk/sk/polsko/12922-polsko-8-minci-1990-2011-jan-pavol-ii-unc.html
+status: ok
+name: Poľsko 8 mincí 1990-2011 Jan Pavol II. (UNC)
+reference: WC01EU2024
+categories: Mince z Európy, Poľsko
+price_eur: 7.15
+availability: Vypredané
+description_on_page: none
+facts:
+- Mena: Zloty (PLN)
+- Krajina: Poľsko
+- Rok: 1990-2011
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: KM: 276, 277, 278, 279, 280, 281, 282, 465
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12922-1.jpg

@@ -1,0 +1,21 @@
+product_id: 11932
+url: https://www.euromince.sk/sk/2-euro-pamatne/11932-2-euro-andorra-2020-volebne-pravo-zien-unc.html
+status: ok
+name: 2 Euro Andorra 2020 - Volebné právo žien (UNC)
+reference: AN2020CC02
+categories: 2 Euro pamätné
+price_eur: 43.5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Andorra
+- Rok: 2020
+- Náklad: 60.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 26.11.2020
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11932-1.jpg

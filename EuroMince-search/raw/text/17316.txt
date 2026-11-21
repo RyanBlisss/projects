@@ -1,0 +1,23 @@
+product_id: 17316
+url: https://www.euromince.sk/sk/rakusko/17316-25-euro-rakusko-2024-edaphon-niob-ag-unc.html
+status: ok
+name: 25 Euro Rakúsko 2024 - Edaphon (Niob Ag UNC)
+reference: AT2024XC90
+categories: 25 Euro pamätné, Rakúsko
+price_eur: 82.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 Euro
+- Krajina: Rakúsko
+- Rok: 2024
+- Náklad: 65.000
+- Kvalita: UNC
+- Prevedenie: Ag 900 / Niobium Nb 998
+- Hmotnosť: 16,5 g /  34 mm
+- Balenie: Etui
+- Dátum emisie: 17.4.2024
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17316-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17316-2.jpg

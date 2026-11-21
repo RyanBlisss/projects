@@ -1,0 +1,19 @@
+product_id: 4875
+url: https://www.euromince.sk/sk/oficialne-sady/4875-sada-8-minci-andorra-2016-bu.html
+status: ok
+name: Andorra 2016 sada 8 mincí (BU)
+reference: AN2016ST01
+categories: Oficiálne sady
+price_eur: 36.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Andorra
+- Rok: 2016
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4875-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4875-2.jpg

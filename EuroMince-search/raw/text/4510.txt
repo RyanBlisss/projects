@@ -1,0 +1,19 @@
+product_id: 4510
+url: https://www.euromince.sk/sk/2-cent-obehove/4510-2-cent-slovensko-2017-unc.html
+status: ok
+name: 2 cent Slovensko 2017 (UNC)
+reference: SK2017OC07
+categories: 2 cent obehové
+price_eur: 0.5
+availability: Posledné kusy na sklade
+description_on_page: Kriváň Tatranský štít Kriváň je spätý s významnými udalosťami slovenského národa. Ako cieľ národných vychádzok štúrovcov zohral významnú úlohu v boji za národné uvedomenie. V jeho oblasti prebiehali boje za slobodu počas Slovenského národného povstania. Stal sa preto symbolom ochrany svojbytnosti slovenského národa a jeho historického územia. Autor výtvarného návrhu: Drahomír Zobek, medailér, Kremnica (autor všetkých súčasných obehových korunových mincí)
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Slovensko
+- Rok: 2017
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4510-1.jpg

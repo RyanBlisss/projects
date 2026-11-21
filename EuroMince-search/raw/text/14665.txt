@@ -1,0 +1,20 @@
+product_id: 14665
+url: https://www.euromince.sk/sk/oficialne-sady/14665-finsko-2022-sada-9-eurominci-finsky-narodny-balet-bu.html
+status: ok
+name: Fínsko 2022 - sada 9 euromincí - Fínsky národný balet (BU)
+reference: FI2022ST04
+categories: Oficiálne sady
+price_eur: 44.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Fínsko
+- Rok: 2022
+- Náklad: 3.500
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Suomen Moneta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14665-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14665-2.jpg

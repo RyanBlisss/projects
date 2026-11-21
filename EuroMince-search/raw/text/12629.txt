@@ -1,0 +1,3 @@
+product_id: 12629
+url: https://www.euromince.sk/sk/amerika/12629-bolivia-5-bolivianos-2017-unc.html
+status: 404, the sitemap lists this URL but the page is gone

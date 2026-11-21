@@ -1,0 +1,19 @@
+product_id: 562
+url: https://www.euromince.sk/sk/50-cent-obehove/562-50-cent-monaco-2014-bu.html
+status: ok
+name: 50 cent Monaco 2014 (BU)
+reference: MC2014OC16
+categories: 50 cent obehové
+price_eur: 35
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Monaco
+- Rok: 2014
+- Náklad: 8.000
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/562-1.jpg

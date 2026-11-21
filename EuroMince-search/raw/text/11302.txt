@@ -1,0 +1,14 @@
+product_id: 11302
+url: https://www.euromince.sk/sk/vatikan/11302-obal-na-2-euro-vatikan-2016-svaty-rok-milosrdenstva.html
+status: ok
+name: Obal na 2 Euro Vatikán 2016 - Svätý rok milosrdenstva
+reference: VT2016PB03
+categories: Zbieram iné, Originálne púzdra, Vatikán - 2 Euro
+price_eur: 2
+availability: Vypredané
+description_on_page: Na národnej strane je vyobrazený svätý Martin z Tours, ktorý sa delí o svoj plášť so žobrákom. Okolo motívu sa nachádza v polkruhu na ľavej strane nápis „GIUBILEO DELLA MISERICORDIA" a na pravej strane nápis „CITTÀ DEL VATICANO". Na pravej strane je takisto umiestnený rok vydania „2016" a v dolnej časti sa nachádza značka mincovne „R" a meno umelca „M. CRISCIOTTI". Vo vonkajšom prstenci mince je vyobrazených dvanásť hviezd vlajky Európskej únie.
+facts:
+- Krajina: Vatikan
+- Rok: 2016
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11302-1.jpg

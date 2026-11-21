@@ -1,0 +1,3 @@
+product_id: 16110
+url: https://www.euromince.sk/sk/2-euro-farebne/16110-2-euro-slovensko-2017-univerzita-istropolitana-farebna-unc.html
+status: 404, the sitemap lists this URL but the page is gone

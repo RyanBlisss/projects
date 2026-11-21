@@ -1,0 +1,21 @@
+product_id: 7434
+url: https://www.euromince.sk/sk/belgicko/7434-25-euro-belgicko-2018-mont-de-piete-bu.html
+status: ok
+name: 2,5 Euro Belgicko 2018 Mont-de-Piété (BU)
+reference: BE2018TC32
+categories: 2,50 Euro pamätné, Belgicko
+price_eur: 9.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2,50 Euro
+- Krajina: Belgicko
+- Rok: 2018
+- Náklad: 50.000
+- Kvalita: BU
+- Balenie: Karta
+- Dátum emisie: 11 / 2018
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7434-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7434-2.jpg

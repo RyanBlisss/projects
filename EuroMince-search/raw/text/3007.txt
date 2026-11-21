@@ -1,0 +1,19 @@
+product_id: 3007
+url: https://www.euromince.sk/sk/50-cent-karty/3007-20-50-cent-san-marino-2003-unc.html
+status: ok
+name: 20+50 cent San Marino 2003 (UNC)
+reference: SM2003OK88
+categories: 50 cent karty
+price_eur: 10.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 70 cent
+- Krajina: San Marino
+- Rok: 2003
+- Náklad: 140.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3007-1.jpg

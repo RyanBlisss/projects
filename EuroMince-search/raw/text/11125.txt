@@ -1,0 +1,17 @@
+product_id: 11125
+url: https://www.euromince.sk/sk/katalog/11125-usa-sada-minci-kmena-ewiiaapaayp-2014-unc.html
+status: ok
+name: USA sada mincí kmeňa Ewiiaapaayp 2014 (UNC)
+reference: WC2014ST701
+categories: none
+price_eur: 9.5
+availability: Posledné kusy na sklade
+description_on_page: V USA každý pôvodny kmeň má právo na vydanie vlastných mincí.
+facts:
+- Krajina: USA
+- Rok: 2014
+- Kvalita: BU
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11125-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11125-2.jpg

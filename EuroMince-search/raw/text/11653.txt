@@ -1,0 +1,18 @@
+product_id: 11653
+url: https://www.euromince.sk/sk/sypane-sady/11653-holandsko-2020-sada-8-minci-viliam-alexander-unc.html
+status: ok
+name: Holandsko 2020 sada 8 mincí Viliam Alexander (UNC)
+reference: NL2020SS02
+categories: Sypané sady
+price_eur: 15.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Holandsko
+- Rok: 2020
+- Kvalita: UNC
+- Balenie: Blister
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11653-1.jpg

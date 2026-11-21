@@ -1,0 +1,19 @@
+product_id: 16894
+url: https://www.euromince.sk/sk/katalog/16894-2-euro-andorra-2023-clenstvo-v-osn-bu.html
+status: ok
+name: 2 Euro Andorra 2023 - Členstvo v OSN (UNC)
+reference: AN2023CC01
+categories: none
+price_eur: 22.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Andorra
+- Rok: 2023
+- Náklad: 70.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16894-1.jpg

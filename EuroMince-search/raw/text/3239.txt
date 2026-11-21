@@ -1,0 +1,23 @@
+product_id: 3239
+url: https://www.euromince.sk/sk/slovensko/3239-10-euro-slovensko-2016-juraj-turzo-400-vyrocie-umrtia-proof.html
+status: ok
+name: 10 Euro Slovensko 2016 - Juraj Turzo – 400. výročie úmrtia (Proof)
+reference: SK2016AG08
+categories: 10 Euro pamätné, Slovensko
+price_eur: 29.9
+availability: Vypredané
+description_on_page: Juraj Turzo (2. 9. 1567 – 24. 12. 1616), politik, diplomat, protiturecký bojovník, vzdelanec, kultúrny a náboženský mecén, bol jedným z najvplyvnejších veľmožov Uhorska na prelome 16. a 17. storočia. Bol dedičným županom Oravskej stolice a majiteľom Oravského, Lietavského, Bytčianskeho a Tokajského panstva. Zúčastnil sa na početných protitureckých výpravách, diplomatických rokovaniach a bol radcom cisára Rudolfa II. V roku 1609 ho zvolili za palatína, ktorý bol najvyššie postaveným svetským hodnostárom v Uhorskom kráľovstve. Počas celého života sa angažoval v šírení vzdelanosti a podpore evanjelickej viery. Vo svojom rezidenčnom meste Bytči dokončil prestavbu kaštieľa, vybudoval Sobášny palác, kostol, vystaval mesto a financoval školu, ktorá dosahovala mimoriadnu úroveň. Podporoval tiež vydávanie kníh a rôznych tlačí. Pod jeho záštitou sa v roku 1610 uskutočnila Žilinská synoda, ktorá zakotvila základy evanjelickej cirkvi v Hornom Uhorsku. Lícna strana: Na líci mince je zobrazený Juraj Turzo na koni. Za ním je dobová podoba Lietavského hradu z vtáčej perspektívy. Štátny znak Slovenskej republiky je pri pravom okraji mincového poľa. Názov štátu SLOVENSKO a letopočet 2016 sú v opise pri okraji mince. Značka Mincovne Kremnica MK je v ľavej časti mincového poľa. Pod ňou sú štylizované ini¬ciálky mena a priezviska autora výtvarného návr¬hu mince Mgr. art. Petra Valacha PV. Rubová strana: Na rube mince je zobrazený portrét Juraja Turza, ktorý je v pravej časti mincového poľa doplnený prvkami z jeho historického erbu. Pri okraji mince je v opise meno a priezvisko JURAJ TURZO. Pod menom je rok narodenia Juraja Turza 1567 a pod priezviskom rok jeho úmrtia 1616. Označenie no¬minálnej hodnoty mince 10 EURO je v dvoch riad¬koch v ľavej spodnej časti mincového poľa. Údaje o minci Autor: Mgr. art. Peter Valach Materiál: Ag 900, Cu 100 Hmotnosť: 18 g Priemer: 34 mm Hrana: nápis: „VIVIT POST FUNERA VIRTUS“ (cnosti prežívajú smrť) Výrobca: Mincovňa Kremnica Rytec: Dalibor Schmidt Náklad: v bežnom vyhotovení 3 100 ks v proof vyhotovení 5 400 ks Emisia: 21. 10. 2016
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Slovensko
+- Rok: 2016
+- Náklad: 5400
+- Kvalita: Proof
+- Prevedenie: Ag 900/1000
+- Hmotnosť: 18 g
+- Balenie: Etui
+- Dátum emisie: 21.10.2016
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3239-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3239-2.jpg

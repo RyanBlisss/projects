@@ -1,0 +1,22 @@
+product_id: 8853
+url: https://www.euromince.sk/sk/taliansko/8853-5-euro-taliansko-2018-50-rokov-statnej-policie-bu.html
+status: ok
+name: 5 Euro Taliansko 2018 - 50 rokov štátnej polície (BU)
+reference: IT2018VXC63
+categories: 5 Euro pamätné, Taliansko
+price_eur: 55
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Krajina: Taliansko
+- Rok: 2018
+- Kvalita: BU
+- Prevedenie: Ag 925
+- Hmotnosť: 18 g
+- Balenie: Etui
+- Iné: 32 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8853-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8853-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8853-3.jpg

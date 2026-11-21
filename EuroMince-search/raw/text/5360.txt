@@ -1,0 +1,22 @@
+product_id: 5360
+url: https://www.euromince.sk/sk/5-euro-pamatne/5360-5-euro-finsko-2017-urho-kaleva-kekkonen-unc.html
+status: ok
+name: 5 Euro Fínsko 2017 - Urho Kaleva Kekkonen (UNC)
+reference: FI2017VCP03
+categories: 5 Euro pamätné
+price_eur: 7.6
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Fínsko
+- Rok: 2017
+- Náklad: 30.000
+- Kvalita: UNC
+- Hmotnosť: 9,8g 
+- Balenie: Zap. sáčok
+- Iné: Ø 27,25mm
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5360-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5360-2.jpg

@@ -1,0 +1,18 @@
+product_id: 12180
+url: https://www.euromince.sk/sk/oficialne-sady/12180-litva-2021-sada-8-minci-bu.html
+status: ok
+name: Litva 2021 sada 8 mincí (BU)
+reference: LI2021ST01
+categories: Oficiálne sady
+price_eur: 48
+availability: Vypredané
+description_on_page: none
+facts:
+- Krajina: Litva
+- Rok: 2021
+- Náklad: 6.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Lithuania mint
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12180-1.jpg

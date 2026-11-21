@@ -1,0 +1,21 @@
+product_id: 8879
+url: https://www.euromince.sk/sk/2-euro-pamatne/8879-2-euro-grecko-2019-andreas-kalvos-unc.html
+status: ok
+name: 2 Euro Grécko 2019 - Andreas Kalvos (UNC)
+reference: GR2019CC02
+categories: 2 Euro pamätné
+price_eur: 4.9
+availability: Posledné kusy na sklade
+description_on_page: Andreas Kalvos (1792-1869) je jedným z najvýznamnejších moderných gréckych básnikov. Jeho umenie spája neoklasicistické vzdelanie s ideálmi romantizmu a vyjadroval revolučné myšlienky. Najznámejším dielom je báseň Lýra .
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Grécko
+- Rok: 2019
+- Náklad: 748.500
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 11.07.2019
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8879-1.jpg

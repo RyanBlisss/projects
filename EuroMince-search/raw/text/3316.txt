@@ -1,0 +1,18 @@
+product_id: 3316
+url: https://www.euromince.sk/sk/sypane-sady/3316-sada-8-nemeckych-minci-2004-g-unc.html
+status: ok
+name: Sada 8 nemeckých mincí 2004 "G" (UNC)
+reference: GE2004SS04
+categories: Sypané sady
+price_eur: 18.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Nemecko
+- Rok: 2004
+- Kvalita: UNC
+- Balenie: Blister
+- Iné: "G" - Karlsruhe
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3316-1.jpg

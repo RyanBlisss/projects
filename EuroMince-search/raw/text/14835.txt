@@ -1,0 +1,22 @@
+product_id: 14835
+url: https://www.euromince.sk/sk/europa/14835-1-cent-holandsko-1943-edicia-2022-xf.html
+status: ok
+name: 1 cent Holandsko 1943 - edicia 2022 (XF)
+reference: NL1943EU08
+categories: Mince z Európy, Holandsko
+price_eur: 25
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Holandsko
+- Rok: 1943
+- Kvalita: XF
+- Prevedenie: Bronz
+- Hmotnosť: 2,5 g
+- Balenie: Karta
+- Iné: 19 mm
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14835-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14835-2.jpg

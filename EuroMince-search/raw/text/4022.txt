@@ -1,0 +1,22 @@
+product_id: 4022
+url: https://www.euromince.sk/sk/rakusko/4022-5-euro-rakusko-2008-futbal-1-unc.html
+status: ok
+name: 5 Euro Rakúsko 2008 - Futbal 1 (UNC)
+reference: AT2008VC02
+categories: 5 Euro pamätné, Rakúsko
+price_eur: 9.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Rakúsko
+- Rok: 2008
+- Náklad: 225.000
+- Kvalita: UNC
+- Prevedenie: Striebro
+- Hmotnosť: 10 g
+- Balenie: Zap. sáčok
+- Iné: 28,5 mm
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4022-1.jpg

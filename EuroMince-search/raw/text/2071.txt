@@ -1,0 +1,23 @@
+product_id: 2071
+url: https://www.euromince.sk/sk/2-euro-bu-karty/2071-2-euro-slovensko-2016-predsednictvo-eu-bu-karta.html
+status: ok
+name: 2 Euro Slovensko 2016 - Predsedníctvo EU (BU karta)
+reference: SK2016CK02
+categories: 2 Euro BU karty
+price_eur: 8.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Slovensko
+- Rok: 2016
+- Náklad: 5.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 07.03.2016
+- Emisná cena: 7,70 Euro
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2071-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2071-2.jpg

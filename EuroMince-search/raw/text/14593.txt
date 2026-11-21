@@ -1,0 +1,18 @@
+product_id: 14593
+url: https://www.euromince.sk/sk/katalog/14593-kambodza-4-mince-1994-unc.html
+status: ok
+name: Kambodža 4 mince 1994 (UNC)
+reference: WC01AZ2066
+categories: none
+price_eur: 3.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Krajina: Kambodža
+- Rok: 1994
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.92-95
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14593-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14593-2.jpg

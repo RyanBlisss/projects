@@ -1,0 +1,18 @@
+product_id: 16485
+url: https://www.euromince.sk/sk/estonsko/16485-2-euro-estonsko-2023-lastovicka-pozlatena-unc.html
+status: ok
+name: 2 Euro Estónsko 2023 - Lastovička (pozlátená UNC)
+reference: ET2023GC01
+categories: none
+price_eur: 8.5
+availability: Na sklade
+description_on_page: Pred 50 rokmi bola lastovička zvolená za národného vtáka Estónska na stretnutí ornitologickej sekcie Estónskej spoločnosti prírodovedcov na podnet známeho autora kníh o prírode Kustasa Põldmaa. Lastovička ako symbol sa často používa v Estónsku, napr.ochranné známky ako „Tunnustatud Eesti Maitse – schválená estónska chuť “ a estónsky ekologický symbol „Puhas keskkond – čisté prostredie“, symbol letiska v Tallinn, Estonian Air, séria Eesti film 100 – 100 rokov estónskeho filmu a iné. Lastovička sa tiež často používa ako symbol estónskeho charakteru v karikatúrach v našich tlačených médiách.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Estónsko
+- Rok: 2023
+- Kvalita: UNC
+- Prevedenie: Farebné (vnútorná časť národnej strany farebne zvýraznená)
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16485-1.jpg

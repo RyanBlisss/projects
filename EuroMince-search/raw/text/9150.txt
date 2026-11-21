@@ -1,0 +1,23 @@
+product_id: 9150
+url: https://www.euromince.sk/sk/san-marino/9150-5-euro-san-marino-2019-svetovy-den-lesov-bu.html
+status: ok
+name: 5 Euro San Marino 2019 - Svetový deň lesov (BU)
+reference: SM2019AG11
+categories: San Marino
+price_eur: 14.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: San Marino
+- Rok: 2019
+- Náklad: 12.000
+- Kvalita: BU
+- Prevedenie: Ag 925/1000
+- Hmotnosť: 18 g
+- Balenie: Zap. sáčok
+- Iné: Diameter 32 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9150-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9150-2.jpg

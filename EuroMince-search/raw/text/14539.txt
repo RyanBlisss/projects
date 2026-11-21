@@ -1,0 +1,19 @@
+product_id: 14539
+url: https://www.euromince.sk/sk/katalog/14539-uganda-8-minci-1987-2009-unc.html
+status: ok
+name: Uganda 8 mincí 1987-2009 (UNC)
+reference: WC01AF2087
+categories: none
+price_eur: 6.9
+availability: Vypredané
+description_on_page: Uganda má menu shilling , do roku 2013 delený na 100 centov. Aktuálne už centy neexistujú. Prvé shillingy boli zavedené v roku 1966 v hodnotách 5, 10, 20 a 50 centov a 1, 2 shillingov. Druhá sada prišla v roku 1987, mince mali hodnotu 1, 2, 5, 10, 50, 100, 200, 500 a 1000 shillingov. Mince 100 a 200 shillingov boli 1998-2008 z CuNi, následne 2007-2015 niklovaná. 1000 shillingov predstavili v roku 2012.
+facts:
+- Mena: Shilling (UGX)
+- Krajina: Uganda
+- Rok: 1987-2009
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km. 27-30, 66-69
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14539-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14539-2.jpg

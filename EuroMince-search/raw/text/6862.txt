@@ -1,0 +1,24 @@
+product_id: 6862
+url: https://www.euromince.sk/sk/rakusko/6862-20-euro-rakusko-2018-maria-terezia-milost-a-vernost-proof.html
+status: ok
+name: 20 Euro Rakúsko 2018 Maria Terézia: milosť a vernosť (Proof)
+reference: AT2018XC20
+categories: 20 Euro pamätné, Rakúsko
+price_eur: 62.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Rakúsko
+- Rok: 2018
+- Náklad: 30.000
+- Kvalita: Proof
+- Prevedenie: 900 /1000 Ag
+- Hmotnosť: 22,42 g
+- Balenie: Etui
+- Iné: 34 mm
+- Dátum emisie: 25.4.2018
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6862-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6862-2.jpg

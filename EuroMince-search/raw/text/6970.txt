@@ -1,0 +1,19 @@
+product_id: 6970
+url: https://www.euromince.sk/sk/10-cent-obehove/6970-10-cent-vatikan-2010-unc.html
+status: ok
+name: 10 cent Vatikán 2010 (UNC)
+reference: VT2010OC05
+categories: 10 cent obehové
+price_eur: 6
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Vatikan
+- Rok: 2010
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6970-1.jpg

@@ -1,0 +1,3 @@
+product_id: 11410
+url: https://www.euromince.sk/sk/rusko/11410-rusko-1-rubel-2020-mmd-unc.html
+status: 404, the sitemap lists this URL but the page is gone

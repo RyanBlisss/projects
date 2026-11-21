@@ -1,0 +1,18 @@
+product_id: 12203
+url: https://www.euromince.sk/sk/katalog/12203-honduras-4-mince-1989-1991-unc.html
+status: ok
+name: Honduras 4 mince 1989-1991 (UNC)
+reference: WC55UST012
+categories: none
+price_eur: 2.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Mena: Lempira (HNL)
+- Krajina: Honduras
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.72-84a
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12203-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12203-2.jpg

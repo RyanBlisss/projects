@@ -1,0 +1,22 @@
+product_id: 11050
+url: https://www.euromince.sk/sk/usa-stvrtaky/11050-25-cent-usa-2012-el-yunque-s-unc.html
+status: ok
+name: 25 cent USA 2012 El Yunque "S" (UNC)
+reference: US2012QD465
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 1.75
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 2012
+- Náklad: 1.679.240
+- Kvalita: UNC
+- Prevedenie: 91,67% Copper - 8,33% Nickel
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm
+- Mincovňa: San Francisco
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11050-1.jpg

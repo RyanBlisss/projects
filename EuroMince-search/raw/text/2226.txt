@@ -1,0 +1,20 @@
+product_id: 2226
+url: https://www.euromince.sk/sk/50-cent-karty/2226-50-cent-vatikan-2016-oficialna-karta-no-7-bu.html
+status: ok
+name: 50 cent Vatikán 2016 oficiálna karta No. 7 (BU)
+reference: VT2016OCK71
+categories: 50 cent karty
+price_eur: 6
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Vatikan
+- Rok: 2016
+- Náklad: 70.000
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2226-1.jpg

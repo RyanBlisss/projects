@@ -1,0 +1,22 @@
+product_id: 10724
+url: https://www.euromince.sk/sk/usa-stvrtaky/10724-25-cent-usa-2014-great-sand-dunes-s-unc.html
+status: ok
+name: 25 cent USA 2014 Great Sand Dunes "S" (UNC)
+reference: US2014QD013
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 1.45
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 2014
+- Náklad: 1.168.820
+- Kvalita: UNC
+- Prevedenie: 91,67% Copper - 8,33% Nickel
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm
+- Mincovňa: San Francisco
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10724-1.jpg

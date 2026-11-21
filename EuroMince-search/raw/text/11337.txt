@@ -1,0 +1,20 @@
+product_id: 11337
+url: https://www.euromince.sk/sk/50-cent-obehove/11337-50-cent-monaco-2003-unc.html
+status: ok
+name: 50 cent Monaco 2003 (UNC)
+reference: MC2003OC03
+categories: 50 cent obehové
+price_eur: 17
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Monaco
+- Rok: 2003
+- Náklad: 100.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11337-1.jpg

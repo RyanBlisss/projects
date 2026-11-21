@@ -1,0 +1,21 @@
+product_id: 14612
+url: https://www.euromince.sk/sk/rakusko/14612-20-euro-rakusko-2013-trias-zivot-vo-vode-proof.html
+status: ok
+name: 20 Euro Rakúsko 2013 Trias - Život vo vode (Proof)
+reference: AT2013XC32
+categories: 20 Euro pamätné, Rakúsko
+price_eur: 52
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Rakúsko
+- Rok: 2013
+- Kvalita: Proof
+- Prevedenie: 900 /1000 Ag
+- Hmotnosť: 18 g
+- Balenie: Etui
+- Iné: 34 mm
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14612-1.jpg

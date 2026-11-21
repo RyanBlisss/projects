@@ -1,0 +1,20 @@
+product_id: 17511
+url: https://www.euromince.sk/sk/5-cent-obehove/17511-5-cent-vatikan-2024-bu.html
+status: ok
+name: 5 cent Vatikán 2024 (BU)
+reference: VT2024OC06
+categories: 5 cent obehové
+price_eur: 4
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Vatikan
+- Rok: 2024
+- Náklad: 37.000 BU + 4.000 Proof
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17511-1.jpg

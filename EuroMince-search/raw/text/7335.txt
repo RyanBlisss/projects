@@ -1,0 +1,19 @@
+product_id: 7335
+url: https://www.euromince.sk/sk/luxembursko/7335-2-euro-luxembursko-2018-150-vyrocie-ustavy-so-znackou-lev-unc-karta.html
+status: ok
+name: 2 Euro Luxembursko 2018 - 150. výročie ústavy so značkou "lev" (UNC karta)
+reference: LX2018CK44
+categories: 2 Euro BU karty, Luxembursko
+price_eur: 7.9
+availability: Vypredané
+description_on_page: Na ľavej strane vzoru je znázornená podobizeň Jeho kráľovskej výsosti veľkovojvodu Henriho hľadiaceho vpravo. Na pravej strane vzoru sú uvedené letopočty „1868 – 2018" a text „150 ans" (150 rokov). Pod podobizňou veľkovojvodu sa nachádza text „Constitution du Grand-Duché de Luxembourg" (Ústava Luxemburského veľkovojvodstva) a bočný pohľad na otvorenú knihu. Vo vonkajšom prstenci mince je vyobrazených dvanásť hviezd vlajky Európskej únie.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Luxemb.
+- Rok: 2018
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7335-1.jpg

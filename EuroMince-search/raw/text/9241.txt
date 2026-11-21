@@ -1,0 +1,18 @@
+product_id: 9241
+url: https://www.euromince.sk/sk/katalog/9241-namibia-5-minci-1993-2010-unc.html
+status: ok
+name: Namíbia 5 mincí 1993-2010 (UNC)
+reference: WC30UST169
+categories: none
+price_eur: 6.9
+availability: Na sklade
+description_on_page: 1 dolár = 100 centov je mena Namíbie od 1993. Mince majú nominálnu hodnotu 5, 10, 50 cent, 1, 5 a 10 dolár. Centové mince sú z niklovej ocele, dolárove z mosadze.
+facts:
+- Mena: Dolar (NAD) / cent
+- Krajina: Namibia
+- Rok: 1993-2010
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9241-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9241-2.jpg

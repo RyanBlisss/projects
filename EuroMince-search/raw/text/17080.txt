@@ -1,0 +1,19 @@
+product_id: 17080
+url: https://www.euromince.sk/sk/katalog/17080-2-euro-nemecko-2024-j-mecklenburg-vorpommern-koenigsstuhl-unc.html
+status: ok
+name: 2 Euro Nemecko 2024 "J" - Mecklenburg-Vorpommern - Königsstuhl (UNC)
+reference: GE2024CC05
+categories: none
+price_eur: 3
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Nemecko
+- Rok: 2024
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Hamburg "J"
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17080-1.jpg

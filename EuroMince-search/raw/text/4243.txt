@@ -1,0 +1,20 @@
+product_id: 4243
+url: https://www.euromince.sk/sk/20-cent-obehove/4243-20-cent-belgicko-2012-unc.html
+status: ok
+name: 20 cent Belgicko 2012 (UNC)
+reference: BE2012OC04
+categories: 20 cent obehové
+price_eur: 0.7
+availability: Posledné kusy na sklade
+description_on_page: Národná strana mince vyobrazuje portrét jeho výsosti Alberta II., kráľa Belgicka
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Belgicko
+- Rok: 2012
+- Náklad: 42.350.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4243-1.jpg

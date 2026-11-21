@@ -1,0 +1,3 @@
+product_id: 14600
+url: https://www.euromince.sk/sk/amerika/14600-kuba-5-minci-1963-2017-unc.html
+status: 404, the sitemap lists this URL but the page is gone

@@ -1,0 +1,21 @@
+product_id: 16867
+url: https://www.euromince.sk/sk/2023/16867-2-euro-vatikan-2023-alessandro-manzoni-bu.html
+status: ok
+name: 2 Euro Vatikán 2023 - Alessandro Manzoni (BU)
+reference: VT2023CK03
+categories: 2 Euro BU karty, 2023
+price_eur: 29.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Vatikan
+- Rok: 2023
+- Náklad: 68.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16867-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16867-2.jpg

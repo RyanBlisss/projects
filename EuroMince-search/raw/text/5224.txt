@@ -1,0 +1,19 @@
+product_id: 5224
+url: https://www.euromince.sk/sk/rakusko/5224-rakusko-2012-sada-8-minci-bu.html
+status: ok
+name: Rakúsko 2012 sada 8 mincí (BU)
+reference: AT2012ST01
+categories: Oficiálne sady, Rakúsko
+price_eur: 74.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Rakúsko
+- Rok: 2012
+- Náklad: 50.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5224-1.jpg

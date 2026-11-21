@@ -1,0 +1,3 @@
+product_id: 12639
+url: https://www.euromince.sk/sk/amerika/12639-kanada-6-minci-2003-2019-unc.html
+status: 404, the sitemap lists this URL but the page is gone

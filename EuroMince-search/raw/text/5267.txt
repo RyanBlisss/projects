@@ -1,0 +1,20 @@
+product_id: 5267
+url: https://www.euromince.sk/sk/1-cent-obehove/5267-1-cent-monaco-2017-bu.html
+status: ok
+name: 1 cent Monaco 2017 (BU)
+reference: MC2017OC08
+categories: 1 cent obehové
+price_eur: 45
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Monaco
+- Rok: 2017
+- Náklad: 8.000
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Kapsula
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5267-1.jpg

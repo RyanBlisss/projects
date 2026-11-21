@@ -1,0 +1,20 @@
+product_id: 2830
+url: https://www.euromince.sk/sk/2-euro-obehove/2830-2-euro-luxembursko-2006-unc.html
+status: ok
+name: 2 Euro Luxembursko 2006 (UNC)
+reference: LX2006OC01
+categories: 2 Euro obehové
+price_eur: 5.5
+availability: Vypredané
+description_on_page: Na minci je vyobrazený Henri Albert Guillaume, hlava Luxemburska. Henri je synom veľkovojvodu Jeana Luxemburského a Charlotte.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Luxemb.
+- Rok: 2006
+- Náklad: 2.000.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2830-1.jpg

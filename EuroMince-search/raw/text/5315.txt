@@ -1,0 +1,21 @@
+product_id: 5315
+url: https://www.euromince.sk/sk/2-euro-pamatne/5315-2-euro-litva-2017-vilnius-unc.html
+status: ok
+name: 2 Euro Litva 2017 - Vilnius (UNC)
+reference: LI2017CC01
+categories: 2 Euro pamätné
+price_eur: 3.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Litva
+- Rok: 2017
+- Náklad: 1.000.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Dátum emisie: 31.08.2017
+- Mincovňa: Národná mincovňa Litva - Vilnius
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5315-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5315-2.jpg

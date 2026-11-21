@@ -1,0 +1,22 @@
+product_id: 8645
+url: https://www.euromince.sk/sk/2019/8645-2-euro-san-marino-2019-leonardo-da-vinci-bu-karta.html
+status: ok
+name: 2 Euro San Marino 2019 - Leonardo da Vinci (BU karta)
+reference: SM2019CK01
+categories: 2 Euro BU karty, 2019
+price_eur: 139
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: San Marino
+- Rok: 2019
+- Náklad: 54.150
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 4.4.2019
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8645-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8645-2.jpg

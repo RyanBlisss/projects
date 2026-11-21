@@ -1,0 +1,21 @@
+product_id: 12719
+url: https://www.euromince.sk/sk/2014/12719-2-euro-grecko-2014-150-vyrocie-unia-grecka-a-ionskych-ostrovov-bu.html
+status: ok
+name: 2 Euro Grécko 2014 - 150. výročie únia Grécka a Iónskych ostrovov (BU)
+reference: GR2014CK02
+categories: 2 Euro BU karty, 2014
+price_eur: 15.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Grécko
+- Rok: 2014
+- Náklad: 7500
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12719-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12719-2.jpg

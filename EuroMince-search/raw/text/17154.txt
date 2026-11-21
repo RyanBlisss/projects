@@ -1,0 +1,15 @@
+product_id: 17154
+url: https://www.euromince.sk/sk/katalog/17154-chorvatsko-2024-sada-8-minci-pula-bu.html
+status: ok
+name: Chorvátsko 2024 sada 8 mincí Pula (BU)
+reference: HO2024ST01
+categories: none
+price_eur: 32.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Krajina: Chorvátsko
+- Rok: 2024
+- Kvalita: BU
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17154-1.jpg

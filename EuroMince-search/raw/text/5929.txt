@@ -1,0 +1,19 @@
+product_id: 5929
+url: https://www.euromince.sk/sk/2-cent-obehove/5929-2-cent-rakusko-2018-unc.html
+status: ok
+name: 2 cent Rakúsko 2018 (UNC)
+reference: AT2018OC07
+categories: 2 cent obehové
+price_eur: 0.5
+availability: Vypredané
+description_on_page: Kvet Plesnivec alpínsky (Edelweiss) symbolizuje zodpovednosť Rakúska voči životnému prostrediu. a úlohu Rakúska v tvorbe politiky Spoločenstva v oblasti životného prostredia . Tento malý, biely, národný kvet sa nachádza po celej krajine, aj vo voľnej prírode, aj v záhradách.
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Rakúsko
+- Rok: 2018
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5929-1.jpg

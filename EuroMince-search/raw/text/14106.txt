@@ -1,0 +1,20 @@
+product_id: 14106
+url: https://www.euromince.sk/sk/nemecko/14106-20-euro-nemecko-2019-odvazny-krajcir-unc.html
+status: ok
+name: 20 Euro Nemecko 2019 - Odvážny krajčír (UNC)
+reference: GE2019XC32
+categories: 20 Euro pamätné, Nemecko
+price_eur: 29.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Nemecko
+- Rok: 2019
+- Prevedenie: Ag 925
+- Hmotnosť: 18 g
+- Balenie: Zap. sáčok
+- Iné: "G" - Karlsruhe
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14106-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14106-2.jpg

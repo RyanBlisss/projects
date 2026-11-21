@@ -1,0 +1,20 @@
+product_id: 14664
+url: https://www.euromince.sk/sk/oficialne-sady/14664-finsko-2022-sada-8-eurominci-helsinki-1952-bu.html
+status: ok
+name: Fínsko 2022 - sada 8 euromincí - Helsinki 1952 (BU)
+reference: FI2022ST03
+categories: Oficiálne sady
+price_eur: 49.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Fínsko
+- Rok: 2022
+- Náklad: 1.952
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Suomen Moneta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14664-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14664-2.jpg

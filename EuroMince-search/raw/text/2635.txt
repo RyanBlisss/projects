@@ -1,0 +1,20 @@
+product_id: 2635
+url: https://www.euromince.sk/sk/2-euro-pamatne/2635-2-euro-portugalsko-2016-50-rokov-od-vybudovania-prveho-mostu-spajajuceho-oba-brehy-rieky-tejo-unc.html
+status: ok
+name: 2 Euro Portugalsko 2016 - 50 rokov od vybudovania prvého mostu spájajúceho oba brehy rieky Tejo (UNC)
+reference: PT2016CC02
+categories: 2 Euro pamätné
+price_eur: 4.5
+availability: Na sklade
+description_on_page: Vzor znázorňuje obrázok mosta. V pravej hornej časti je nápis „PORTUGAL". V pravej dolnej časti sú pod sebou uvedené nápisy „PONTE", „25 DE ABRIL", „1966" a „2016". Vľavo dole je uvedená značka mincovne „INCM" a dole v strede je meno autora „JOSÉ AURÉLIO". Vo vonkajšom prstenci mince je vyobrazených dvanásť hviezd vlajky Európskej únie.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Portugalsko
+- Rok: 2016
+- Náklad: 500.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Dátum emisie: 07 / 2016
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2635-1.jpg

@@ -1,0 +1,20 @@
+product_id: 7099
+url: https://www.euromince.sk/sk/2-euro-obehove/7099-2-euro-vatikan-2007-benedikt-xvi-bu.html
+status: ok
+name: 2 Euro Vatikán 2007 Benedikt XVI. (BU)
+reference: VT2007OC01
+categories: 2 Euro obehové
+price_eur: 67
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Vatikan
+- Rok: 2007
+- Náklad: 85.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Kapsula
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7099-1.jpg

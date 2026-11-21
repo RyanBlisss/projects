@@ -1,0 +1,19 @@
+product_id: 2438
+url: https://www.euromince.sk/sk/50-cent-obehove/2438-50-cent-holandsko-2016-kral-willem-alexander-unc.html
+status: ok
+name: 50 cent Holandsko 2016 - Kráľ Willem Alexander (UNC)
+reference: NL2016OC03
+categories: 50 cent obehové
+price_eur: 2.2
+availability: Vypredané
+description_on_page: Euromince s holandským národným motívom sú v obehu od 1. januára 2002 a až do roku 2014 sú bez zmeny. Na všetkých minciach je od roku 2014 portrét kráľa Willema Alexandra. Mincu dizajnoval Erwin Olaf, Ivan Gladkikh a Alexandr Kalachëv pod vedením Alexeya Maslova.
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Holandsko
+- Rok: 2016
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2438-1.jpg

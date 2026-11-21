@@ -1,0 +1,20 @@
+product_id: 7052
+url: https://www.euromince.sk/sk/portugalsko/7052-portugalsko-2018-sada-8-minci-bu.html
+status: ok
+name: Portugalsko 2018 sada 8 mincí (BU)
+reference: PT2018ST02
+categories: Oficiálne sady, Portugalsko
+price_eur: 37.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Portugalsko
+- Rok: 2018
+- Náklad: 8.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7052-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7052-2.jpg

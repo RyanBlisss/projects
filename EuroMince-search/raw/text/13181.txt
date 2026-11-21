@@ -1,0 +1,20 @@
+product_id: 13181
+url: https://www.euromince.sk/sk/nemecko/13181-20-euro-nemecko-2021-sophie-scholl-unc.html
+status: ok
+name: 20 Euro Nemecko 2021 - Sophie Scholl (UNC)
+reference: GE2021XC37
+categories: 20 Euro pamätné, Nemecko
+price_eur: 24.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Nemecko
+- Rok: 2021
+- Prevedenie: Ag 925
+- Hmotnosť: 18 g
+- Balenie: Zap. sáčok
+- Iné: "D" - Mníchov
+- Poznámka: Ø 32,5 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13181-1.jpg

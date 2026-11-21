@@ -1,0 +1,18 @@
+product_id: 3020
+url: https://www.euromince.sk/sk/sypane-sady/3020-portugalsko-2010-sada-8-minci-unc.html
+status: ok
+name: Portugalsko 2010 sada 8 mincí (UNC)
+reference: PT2010SS01
+categories: Sypané sady
+price_eur: 20
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Portugalsko
+- Rok: 2010
+- Kvalita: UNC
+- Balenie: Blister
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3020-1.jpg

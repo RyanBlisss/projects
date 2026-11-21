@@ -1,0 +1,22 @@
+product_id: 10027
+url: https://www.euromince.sk/sk/usa-1-dolar/10027-1-dollar-usa-d-2012-chester-a-arthur-unc.html
+status: ok
+name: 1 dollar USA 2012 Chester A. Arthur "D" (UNC)
+reference: US2012OD100
+categories: Mince z Ameriky, USA 1 dolár
+price_eur: 3.3
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 dolár
+- Krajina: USA
+- Rok: 2012
+- Náklad: 4,060,000
+- Kvalita: UNC
+- Prevedenie: 88,5% Cu - 6% Zn - 3,5% Mn - 2% Ni
+- Hmotnosť: 8,100 g
+- Balenie: Zap. sáčok
+- Iné: 26,49 mm
+- Mincovňa: Denver
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10027-1.jpg

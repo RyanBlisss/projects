@@ -1,0 +1,3 @@
+product_id: 7737
+url: https://www.euromince.sk/sk/slovensko/7737-obal-na-subor-slovenskych-minci-2014-90-start-medzinarmaraton-mieru-v-kosiciach.html
+status: 404, the sitemap lists this URL but the page is gone

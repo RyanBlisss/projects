@@ -1,0 +1,20 @@
+product_id: 2148
+url: https://www.euromince.sk/sk/5-cent-obehove/2148-5-cent-nemecko-f-2005-unc.html
+status: ok
+name: 5 cent Nemecko "F" 2005 (UNC)
+reference: GE2005OC36
+categories: 5 cent obehové
+price_eur: 0.5
+availability: Posledné kusy na sklade
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Nemecko
+- Rok: 2005
+- Náklad: 52.800.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "F" - Stuttgart
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2148-1.jpg

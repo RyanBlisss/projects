@@ -1,0 +1,20 @@
+product_id: 7424
+url: https://www.euromince.sk/sk/holandsko/7424-5-euro-holandsko-2016-hieronymus-bosch-unc-karta.html
+status: ok
+name: 5 Euro Holandsko 2016 Hieronymus Bosch (UNC karta)
+reference: NL2016VC76
+categories: 5 Euro pamätné, Holandsko
+price_eur: 7.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Holandsko
+- Rok: 2016
+- Kvalita: UNC
+- Prevedenie: medená, postriebrená
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7424-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7424-2.jpg

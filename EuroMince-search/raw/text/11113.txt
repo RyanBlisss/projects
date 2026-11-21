@@ -1,0 +1,19 @@
+product_id: 11113
+url: https://www.euromince.sk/sk/2-euro-proof-/11113-2-euro-slovensko-2019-milan-rastislav-stefanik-proof.html
+status: ok
+name: 2 Euro Slovensko 2019 - Milan Rastislav Štefánik (Proof)
+reference: SK2019CP01
+categories: 2 Euro proof
+price_eur: 399
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Slovensko
+- Rok: 2019
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11113-1.jpg

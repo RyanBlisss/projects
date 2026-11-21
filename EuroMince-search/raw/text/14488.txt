@@ -1,0 +1,20 @@
+product_id: 14488
+url: https://www.euromince.sk/sk/slovinsko/14488-slovinsko-500-tolarjev-2003-unc.html
+status: ok
+name: Slovinsko 500 Tolarjev 2003 (UNC)
+reference: WC09EU2021
+categories: Mince z Európy, Slovinsko
+price_eur: 9.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 500
+- Mena: Tolarjev
+- Krajina: Slovinsko
+- Rok: 2003
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km 50
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14488-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14488-2.jpg

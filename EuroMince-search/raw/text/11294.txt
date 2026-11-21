@@ -1,0 +1,20 @@
+product_id: 11294
+url: https://www.euromince.sk/sk/oficialne-sady/11294-luxembursko-2014-sada-9-minci-bu.html
+status: ok
+name: Luxembursko 2014 sada 9 mincí (BU)
+reference: LX2014ST01
+categories: Oficiálne sady
+price_eur: 34.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Luxemb.
+- Rok: 2014
+- Náklad: 7.500
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11294-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11294-2.jpg

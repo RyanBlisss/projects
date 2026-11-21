@@ -1,0 +1,19 @@
+product_id: 2869
+url: https://www.euromince.sk/sk/5-cent-obehove/2869-5-cent-nemecko-a-2003-unc.html
+status: ok
+name: 5 cent Nemecko "A" 2003 (UNC)
+reference: GE2003OC16
+categories: 5 cent obehové
+price_eur: 4.5
+availability: Vypredané
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Nemecko
+- Rok: 2003
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "A" - Berlin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2869-1.jpg

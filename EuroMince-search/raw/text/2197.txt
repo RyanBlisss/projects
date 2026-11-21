@@ -1,0 +1,18 @@
+product_id: 2197
+url: https://www.euromince.sk/sk/sypane-sady/2197-belgicko-2010-sada-8-minci-unc.html
+status: ok
+name: Belgicko 2010 sada 8 mincí (UNC)
+reference: BE2010SS01
+categories: Sypané sady
+price_eur: 29
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Belgicko
+- Rok: 2010
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2197-1.jpg

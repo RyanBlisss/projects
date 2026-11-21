@@ -1,0 +1,21 @@
+product_id: 11374
+url: https://www.euromince.sk/sk/spanielsko/11374-10-euro-spanielsko-2020-la-legion-proof.html
+status: ok
+name: 10 Euro Španielsko 2020 - La legion (Proof)
+reference: SP2020XC16
+categories: 10 Euro pamätné, Španielsko
+price_eur: 199
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Španielsko
+- Rok: 2020
+- Náklad: 5.000
+- Kvalita: Proof
+- Prevedenie: Ag
+- Hmotnosť: 31,41 g
+- Iné: 36 mm
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11374-1.jpg

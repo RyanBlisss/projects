@@ -1,0 +1,23 @@
+product_id: 2312
+url: https://www.euromince.sk/sk/san-marino/2312-5-euro-san-marino-2015-rok-svetla-bu.html
+status: ok
+name: 5 Euro San Marino 2015 - Rok svetla (BU)
+reference: SM2015AG01
+categories: San Marino
+price_eur: 14.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: San Marino
+- Rok: 2015
+- Náklad: 17.000
+- Kvalita: BU
+- Prevedenie: Ag 925/1000
+- Hmotnosť: 18 g
+- Balenie: Zap. sáčok
+- Iné: Diameter 32 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2312-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2312-2.jpg

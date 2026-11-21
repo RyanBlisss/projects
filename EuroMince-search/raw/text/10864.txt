@@ -1,0 +1,19 @@
+product_id: 10864
+url: https://www.euromince.sk/sk/10-cent-obehove/10864-10-cent-vatikan-2016-bu.html
+status: ok
+name: 10 cent Vatikán 2016 (BU)
+reference: VT2016OC05
+categories: 10 cent obehové
+price_eur: 8
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Vatikan
+- Rok: 2016
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10864-1.jpg

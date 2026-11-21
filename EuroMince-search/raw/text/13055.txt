@@ -1,0 +1,19 @@
+product_id: 13055
+url: https://www.euromince.sk/sk/san-marino/13055-san-marino-2021-sada-8-minci-unc.html
+status: ok
+name: San Marino 2021 sada 8 mincí (UNC)
+reference: SM2021SS01
+categories: Sypané sady, San Marino
+price_eur: 39.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: San Marino
+- Rok: 2021
+- Náklad: 21.000
+- Kvalita: UNC
+- Balenie: Blister
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13055-1.jpg

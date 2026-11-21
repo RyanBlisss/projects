@@ -1,0 +1,20 @@
+product_id: 8806
+url: https://www.euromince.sk/sk/2009/8806-sada-6-pamatnych-2-euro-minci-luxembursko-2009-2012-proof.html
+status: ok
+name: Luxembursko 2009-2012 sada 6 pamätných 2 Euro mincí (Proof)
+reference: LX2009SP01
+categories: Oficiálne sady, 2009
+price_eur: 190
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 6 x 2 Euro
+- Krajina: Luxemb.
+- Rok: 2009 - 2012
+- Náklad: 3.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8806-1.jpg

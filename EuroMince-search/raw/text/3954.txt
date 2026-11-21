@@ -1,0 +1,21 @@
+product_id: 3954
+url: https://www.euromince.sk/sk/finsko/3954-5-euro-finsko-2011-tavastia-unc.html
+status: ok
+name: 5 Euro Fínsko 2011 - Tavastia (UNC)
+reference: FI2011VC27
+categories: 5 Euro pamätné, Fínsko
+price_eur: 10.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Fínsko
+- Rok: 2011
+- Kvalita: UNC
+- Hmotnosť: 9,8 g
+- Balenie: Zap. sáčok
+- Iné: 27,25 mm
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3954-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3954-2.jpg

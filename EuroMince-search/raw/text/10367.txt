@@ -1,0 +1,21 @@
+product_id: 10367
+url: https://www.euromince.sk/sk/2020/10367-2-euro-taliansko-2020-narodny-hasicsky-zbor-proof.html
+status: ok
+name: 2 Euro Taliansko 2020 - Národný hasičský zbor (Proof)
+reference: IT2020CP01
+categories: 2 Euro proof, 2020
+price_eur: 69
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2020
+- Náklad: 6.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10367-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10367-2.jpg

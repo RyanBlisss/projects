@@ -1,0 +1,18 @@
+product_id: 16213
+url: https://www.euromince.sk/sk/sypane-sady/16213-finsko-2023-sada-8-eurominci-unc.html
+status: ok
+name: Fínsko 2023 sada 8 euromincí (UNC)
+reference: FI2023SS02
+categories: Sypané sady
+price_eur: 39
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Fínsko
+- Rok: 2023
+- Kvalita: UNC
+- Balenie: Blister
+- Mincovňa: Suomen Moneta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16213-1.jpg

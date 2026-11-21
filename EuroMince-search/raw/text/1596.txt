@@ -1,0 +1,21 @@
+product_id: 1596
+url: https://www.euromince.sk/sk/50-cent-obehove/1596-50-cent-taliansko-2009-unc.html
+status: ok
+name: 50 cent Taliansko 2009 (UNC)
+reference: IT2009OC03
+categories: 50 cent obehové
+price_eur: 3
+availability: Vypredané
+description_on_page: Marcus Aurelius Antoninus Augustus bol rímsky cisár, posledný z " piatich dobrých cisárov ". Je považovaný za jedného z najvýznamnejších filozofov svojej doby. Minca ho vyobrazuje na koni.
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Taliansko
+- Rok: 2009
+- Náklad: 2.500.000 
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Emisná cena: 50 cent
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1596-1.jpg

@@ -1,0 +1,21 @@
+product_id: 8944
+url: https://www.euromince.sk/sk/2019/8944-2-euro-malta-2019-znacka-francuzskej-mincovne-ta-hagrat-bu.html
+status: ok
+name: 2 Euro Malta 2019 - značka francúzskej mincovne - Ta' Hagrat (BU)
+reference: MT2019CK04
+categories: 2 Euro BU karty, 2019
+price_eur: 13.9
+availability: Vypredané
+description_on_page: So značkou francúzskej mincovne, náklad len 20.000 ks.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Malta
+- Rok: 2019
+- Náklad: 20.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8944-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8944-2.jpg

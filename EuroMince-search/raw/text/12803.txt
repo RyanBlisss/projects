@@ -1,0 +1,20 @@
+product_id: 12803
+url: https://www.euromince.sk/sk/2021/12803-2-euro-luxembursko-2021-100-vyrocie-narodenia-velkovojvodu-jeana-znacka-lev-unc.html
+status: ok
+name: 2 Euro Luxembursko 2021 - 100. výročie narodenia veľkovojvodu Jeana značka "Lev" (UNC)
+reference: LX2021CK02
+categories: 2 Euro BU karty, 2021
+price_eur: 13.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Luxemb.
+- Rok: 2021
+- Náklad: 160.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12803-1.jpg

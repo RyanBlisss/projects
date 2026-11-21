@@ -1,0 +1,20 @@
+product_id: 17258
+url: https://www.euromince.sk/sk/katalog/17258-od-242024-2-euro-finsko-2024-hlasujte-za-demokraciu-unc.html
+status: ok
+name: 2 Euro Fínsko 2024 Hlasujte za demokraciu (UNC)
+reference: FI2024CC01
+categories: none
+price_eur: 6.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Fínsko
+- Rok: 2024
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Hmotnosť: 8,5 g
+- Balenie: Zap. sáčok
+- Mincovňa: Suomen Moneta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17258-1.jpg

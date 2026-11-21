@@ -1,0 +1,20 @@
+product_id: 17510
+url: https://www.euromince.sk/sk/2-cent-obehove/17510-2-cent-vatikan-2024-bu.html
+status: ok
+name: 2 cent Vatikán 2024 (BU)
+reference: VT2024OC07
+categories: 2 cent obehové
+price_eur: 4
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Vatikan
+- Rok: 2024
+- Náklad: 37.000 BU + 4.000 Proof
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17510-1.jpg

@@ -1,0 +1,23 @@
+product_id: 3369
+url: https://www.euromince.sk/sk/slovensko/3369-20-euro-slovensko-2012-trencin-bu.html
+status: ok
+name: 20 Euro Slovensko 2012 - Trenčín (BU)
+reference: SK2012AG01
+categories: 20 Euro pamätné, Slovensko
+price_eur: 51
+availability: Vypredané
+description_on_page: Trenčín je najvýznamnejším centrom stredného Považia a sídlom Trenčianskeho samosprávneho kraja. Dominuje mu jedinečná silueta stredovekého hradu, ktorý vyrástol na brale so zachovaným unikátnym rímskym nápisom z roku 179 n.l. Hradná veža sa spája s menom najznámejšieho majiteľa hradu, oligarchu Matúša Čáka, ktorý z neho na prelome 13. a 14. storočia ovládal svoje rozsiahle panstvo. Stredoveké mesto primknuté k hradnému kopcu sa vyvinulo na starobylej obchodnej ceste popri rieke Váh. Vyrástlo okolo cesty rozšírenej do nepravidelného trhového námestia. Po udelení mestských privilégií v roku 1412 si obyvatelia v priebehu 15. storočia vybudovali opevnenie. Pozostatok z neho je Dolná brána, ktorá spolu s gotickým farským Kostolom Narodenia Panny Márie stojacim vo svahu nad mestom a barokovým kostolom a kláštorom sv. Františka Xaverského na námestí patrí k tradičným historickým dominantám niekdajšieho sídla župy. Zachované historické jadro mesta bolo v roku 1987 vyhlásené za pamiatkovú rezerváciu. Lícna strana: Na líci mince je zobrazený Trenčiansky hrad doplnený fragmentom rímskeho nápisu z trenčianskej hradnej skaly a siluetou hradieb. V spodnej časti mincového poľa je štátny znak Slovenskej republiky, nad ktorým je letopočet 2012. Názov štátu SLOVENSKO je v opise pod štátnym znakom. Štylizované iniciálky mena a priezviska autora výtvarného návrhu lícnej strany mince Karola Lička KL sú pri jej pravom okraji. Rubová strana: Na rube mince je zobrazená pamiatková rezervácia Trenčín z nadhľadu s cennými architektonickými pamiatkami vrátane hradu a trojuholníkového námestia. Pri jej ľavom okraji je v opise nápis PAMIATKOVÁ REZERVÁCIA a pri pravom okraji nápis TRENČÍN. Označenie nominálnej hodnoty 20 EURO je v ľavej spodnej časti mincového poľa. Značka Mincovne Kremnica a štylizované iniciálky mena a priezviska autora výtvarného návrhu rubovej strany mince Miroslava Rónaia MR, sú v spodnej časti mincového poľa.
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Slovensko
+- Rok: 2012
+- Náklad: 5.900
+- Kvalita: BU
+- Prevedenie: Ag 925
+- Hmotnosť: 33,63 g
+- Balenie: Kapsula
+- Iné: 40 mm
+- Dátum emisie: 19.3.2012
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3369-1.jpg

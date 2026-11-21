@@ -1,0 +1,19 @@
+product_id: 8232
+url: https://www.euromince.sk/sk/2-euro-bu-karty/8232-2x2-euro-estonsko-2018-ste-vyrocie-nezavislosti-estonska-bu-karta.html
+status: ok
+name: 2x2 Euro Estónsko 2018 - Sté výročie nezávislosti Estónska (BU karta)
+reference: ET2018CK30
+categories: 2 Euro BU karty
+price_eur: 22.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 x 2 Euro
+- Krajina: Estónsko
+- Rok: 2018
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8232-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8232-2.jpg

@@ -1,0 +1,17 @@
+product_id: 2627
+url: https://www.euromince.sk/sk/sypane-sady/2627-luxembursko-2016-sada-8-minci-unc.html
+status: ok
+name: Luxembursko 2016 sada 8 mincí (UNC)
+reference: LX2016SS01
+categories: Sypané sady
+price_eur: 8.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Luxemb.
+- Rok: 2016
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2627-1.jpg

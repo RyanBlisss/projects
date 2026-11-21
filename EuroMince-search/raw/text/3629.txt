@@ -1,0 +1,18 @@
+product_id: 3629
+url: https://www.euromince.sk/sk/2-euro-obehove/3629-2-euro-irsko-2006-unc.html
+status: ok
+name: 2 Euro Írsko 2006  (UNC)
+reference: IR2006OC01
+categories: 2 Euro obehové
+price_eur: 8
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Írsko
+- Rok: 2006
+- Náklad: 5.080.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3629-1.jpg

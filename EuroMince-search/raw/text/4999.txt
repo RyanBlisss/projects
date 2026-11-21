@@ -1,0 +1,3 @@
+product_id: 4999
+url: https://www.euromince.sk/sk/nemecko/4999-poskodena-2-euro-nemecko-f-2017-porynie-falcko-porta-nigra-unc.html
+status: 404, the sitemap lists this URL but the page is gone

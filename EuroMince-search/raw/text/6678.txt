@@ -1,0 +1,18 @@
+product_id: 6678
+url: https://www.euromince.sk/sk/sypane-sady/6678-sada-7-rakuskych-minci-2018-unc.html
+status: ok
+name: Sada 7 rakúskych mincí 2018 (UNC)
+reference: AT2018SS01
+categories: Sypané sady
+price_eur: 4.4
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1,88 Euro
+- Krajina: Rakúsko
+- Rok: 2018
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6678-1.jpg

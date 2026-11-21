@@ -1,0 +1,24 @@
+product_id: 7906
+url: https://www.euromince.sk/sk/rakusko/7906-5-euro-rakusko-2019-novorocna-minca-bu.html
+status: ok
+name: 5 Euro Rakúsko 2019 Novoročná minca (BU)
+reference: AT2019VC04
+categories: 5 Euro pamätné, Rakúsko
+price_eur: 18.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Rakúsko
+- Rok: 2019
+- Náklad: 50.000
+- Kvalita: BU
+- Prevedenie: Ag 925
+- Hmotnosť: 1/4 Oz  (7,78 g) / 8,41 g
+- Balenie: Karta
+- Iné: 28,5 mm
+- Dátum emisie: 5.12.2018
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7906-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7906-2.jpg

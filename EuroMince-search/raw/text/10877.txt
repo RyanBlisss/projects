@@ -1,0 +1,20 @@
+product_id: 10877
+url: https://www.euromince.sk/sk/1-cent-obehove/10877-1-cent-vatikan-2014-bu.html
+status: ok
+name: 1 cent Vatikán 2014 František (BU)
+reference: VT2014OC08
+categories: 1 cent obehové
+price_eur: 8.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Vatikan
+- Rok: 2014
+- Náklad: 85.000
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10877-1.jpg

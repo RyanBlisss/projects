@@ -1,0 +1,20 @@
+product_id: 9149
+url: https://www.euromince.sk/sk/20-cent-obehove/9149-20-cent-san-marino-2019-unc.html
+status: ok
+name: 20 cent San Marino 2019  (UNC)
+reference: SM2019OC04
+categories: 20 cent obehové
+price_eur: 3
+availability: Vypredané
+description_on_page: Tri veže Monte Titano.
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: San Marino
+- Rok: 2019
+- Náklad: 24.150
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9149-1.jpg

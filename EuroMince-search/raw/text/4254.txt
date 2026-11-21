@@ -1,0 +1,21 @@
+product_id: 4254
+url: https://www.euromince.sk/sk/rakusko/4254-25-euro-rakusko-2007-rakuske-letectvo-niob.html
+status: ok
+name: 25 Euro Rakúsko 2007 - Rakúske letectvo (Niob)
+reference: AT2007AG51
+categories: 25 Euro pamätné, Rakúsko
+price_eur: 175
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 Euro
+- Krajina: Rakúsko
+- Rok: 2007
+- Náklad: 65.000
+- Prevedenie: Niob + Ag 900
+- Balenie: Etui
+- Mincovňa: Münze Österreich
+- Poznámka: 9g Ø 34mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4254-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4254-2.jpg

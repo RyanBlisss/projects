@@ -1,0 +1,20 @@
+product_id: 15287
+url: https://www.euromince.sk/sk/san-marino/15287-2-euro-san-marino-2022-antonio-canova-unc.html
+status: ok
+name: 2 Euro San Marino 2022 - Antonio Canova (UNC)
+reference: SM2022CC02
+categories: 2 Euro pamätné, San Marino
+price_eur: 49
+availability: Posledné kusy na sklade
+description_on_page: Antonio Canova (1757-1822) bol taliansky sochár, hlavný predstaviteľ talianskeho klasicizmu. Tvoril diela s antickými a mytologickými témami. Medzi jeho vrcholné diela patrí alabastrová soška bohyne Hebe, oblečená v plisovanom rúchu nariasom v páse, v ľavej ruke drží pohár, pravú ruku má zdvihnutú, vlasy má zachytené pod diadémom a zviazané vzadu. Canova ju vytvoril až v štyroch exemplároch, ktoré sú v Berlíne, Petrohrade, Chatsworthe a Forli. Hebeho sochy sú dnes považované za najvyššie diela neoklasicizmu - na minci je vyobrazená verzia z Petrohradu. Náklad je 55.000 mincí.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: San Marino
+- Rok: 2022
+- Náklad: 55.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Kapsula
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15287-1.jpg

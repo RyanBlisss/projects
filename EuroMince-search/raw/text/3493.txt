@@ -1,0 +1,19 @@
+product_id: 3493
+url: https://www.euromince.sk/sk/slovensko/3493-subor-slovenskych-minci-2014-10vyrocie-vstupu-sr-do-eu.html
+status: ok
+name: Súbor Slovenských mincí 2014 "10.výročie vstupu SR do EÚ"
+reference: SK2014ST45
+categories: Oficiálne sady, Slovensko
+price_eur: 21
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Slovensko
+- Rok: 2014
+- Náklad: 4.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3493-1.jpg

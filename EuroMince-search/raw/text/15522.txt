@@ -1,0 +1,21 @@
+product_id: 15522
+url: https://www.euromince.sk/sk/belgicko/15522-5-euro-belgicko-2022-marsupilami-color-bu-karta.html
+status: ok
+name: 5 Euro Belgicko 2022 Marsupilami color (BU karta)
+reference: BE2022VC52
+categories: 5 Euro pamätné, Belgicko
+price_eur: 15.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Belgicko
+- Rok: 2022
+- Kvalita: BU
+- Prevedenie: CuNi
+- Hmotnosť: 12 g
+- Balenie: Karta
+- Iné: 30 mm
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15522-1.jpg

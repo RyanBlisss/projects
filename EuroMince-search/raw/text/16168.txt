@@ -1,0 +1,19 @@
+product_id: 16168
+url: https://www.euromince.sk/sk/oficialne-bu-sady/16168-san-marino-2023-sada-8-minci-bu.html
+status: ok
+name: San Marino 2023 sada 8 mincí (BU)
+reference: SM2023ST03
+categories: Oficiálne BU sady
+price_eur: 39.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: San Marino
+- Rok: 2023
+- Náklad: 11.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16168-1.jpg

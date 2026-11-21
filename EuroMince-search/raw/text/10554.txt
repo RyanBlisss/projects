@@ -1,0 +1,20 @@
+product_id: 10554
+url: https://www.euromince.sk/sk/oficialne-sady/10554-grecko-2011-sada-minci-s-pamatnou-2-euro-mincou-bu.html
+status: ok
+name: Grécko 2011 sada mincí s pamätnou 2 Euro mincou (BU)
+reference: GR2011ST17
+categories: Oficiálne sady
+price_eur: 49
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Grécko
+- Rok: 2011
+- Náklad: 5.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10554-1.jpg

@@ -1,0 +1,18 @@
+product_id: 9217
+url: https://www.euromince.sk/sk/katalog/9217-juzna-afrika-6-minci-1974-unc.html
+status: ok
+name: Južná Afrika 6 mincí 1974 (UNC)
+reference: WC30UST118
+categories: none
+price_eur: 6.5
+availability: Vypredané
+description_on_page: 1 rand = 100 centov je mena Južnej Afriky od 1961. Prvé mince boli 1 ⁄ 2 , 1, ​ 2 1 ⁄ 2 , 5, 10, 20, a 50 centov. V roku 1965 2 centovú mincu nahradili mincou ​ 2 1 ⁄ 2 . V roku 1973 zrušili 1 ⁄ 2 cent. Od 1989 existuje 2 rand, od 1994 5 rand minca. V roku 2002 prestali robiť 1 a 2 centovú mincu. V roku 2004 prišla nová 2 rand minca.
+facts:
+- Mena: Rand (ZAR) / cent
+- Krajina: Južná Afrika
+- Rok: 1974
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9217-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9217-2.jpg

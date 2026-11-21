@@ -1,0 +1,21 @@
+product_id: 1742
+url: https://www.euromince.sk/sk/katalog/1742-sada-6-pamatnych-2-euro-minci-luxembursko-2013-2015-proof.html
+status: ok
+name: Luxembursko 2013-2015 sada 6 pamätných 2 Euro mincí (Proof)
+reference: LX2015SP01
+categories: none
+price_eur: 109
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 6 x 2 Euro
+- Krajina: Luxemb.
+- Rok: 2013 - 2015
+- Náklad: 2.500
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Dátum emisie: 10. December 2015
+- Emisná cena: 85 Euro
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1742-1.jpg

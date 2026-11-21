@@ -1,0 +1,21 @@
+product_id: 10295
+url: https://www.euromince.sk/sk/2-euro-pamatne/10295-2-euro-nemecko-2020-d-brandenburg-unc.html
+status: ok
+name: 2 Euro Nemecko 2020  "D" Brandenburg (UNC)
+reference: GE2020CC02
+categories: 2 Euro pamätné
+price_eur: 3
+availability: Vypredané
+description_on_page: 14. minca zo série 16 mincí s temou Spolkové krajiny Nemecka.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Nemecko
+- Rok: 2020
+- Náklad: 6.300.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Iné: "D" - Mníchov
+- Dátum emisie: 28.1.2020
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10295-1.jpg

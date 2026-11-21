@@ -1,0 +1,24 @@
+product_id: 12135
+url: https://www.euromince.sk/sk/taliansko/12135-5-euro-taliansko-2020-tiger-proof.html
+status: ok
+name: 5 Euro Taliansko 2020 - Tiger (Proof)
+reference: IT2020VX66
+categories: 5 Euro pamätné, Taliansko
+price_eur: 105
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Taliansko
+- Rok: 2020
+- Náklad: 6.000
+- Kvalita: Proof
+- Prevedenie: Bronz
+- Hmotnosť: 9 g
+- Balenie: Etui
+- Iné: 27 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12135-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12135-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12135-3.jpg

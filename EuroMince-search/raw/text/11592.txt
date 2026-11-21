@@ -1,0 +1,20 @@
+product_id: 11592
+url: https://www.euromince.sk/sk/2020/11592-2-euro-finsko-2020-100-vyrocie-univerzity-v-turku-proof.html
+status: ok
+name: 2 Euro Fínsko 2020 - 100. výročie Univerzity v Turku (Proof)
+reference: FI2020CP01
+categories: 2 Euro proof, 2020
+price_eur: 33.5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Fínsko
+- Rok: 2020
+- Náklad: 5.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11592-1.jpg

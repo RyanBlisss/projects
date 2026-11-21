@@ -1,0 +1,21 @@
+product_id: 17389
+url: https://www.euromince.sk/sk/ukrajina/17389-5-hrivna-ukrajina-2024-rok-draka-proof.html
+status: ok
+name: 5 hrivna Ukrajina 2024 - Rok draka (Proof)
+reference: WC035EU002
+categories: Mince z Európy, Ukrajina
+price_eur: 21.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Krajina: Ukrajina
+- Rok: 2024
+- Náklad: 80.000
+- Kvalita: Proof
+- Prevedenie: nikel striebro
+- Hmotnosť: 16,5 g /  35 mm
+- Balenie: Karta
+- Mincovňa: National Bank of Ukraine
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17389-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17389-2.jpg

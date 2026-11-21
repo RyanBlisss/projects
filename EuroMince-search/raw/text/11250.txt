@@ -1,0 +1,20 @@
+product_id: 11250
+url: https://www.euromince.sk/sk/2020/11250-grecko-2020-sada-minci-lesbos-bu.html
+status: ok
+name: Grécko 2020 sada mincí - Lesbos (BU)
+reference: GR2020ST01
+categories: Oficiálne sady, 2020
+price_eur: 26.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Grécko
+- Rok: 2020
+- Náklad: 10.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11250-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11250-2.jpg

@@ -1,0 +1,19 @@
+product_id: 9208
+url: https://www.euromince.sk/sk/katalog/9208-stredooafricky-frank-6-minci-2003-unc.html
+status: ok
+name: Stredooafrický frank 6 mincí 2003 (UNC)
+reference: WC30UST109
+categories: none
+price_eur: 9.9
+availability: Na sklade
+description_on_page: Stredoafrický CFA frank (XAF) sa používa v 6 nezávislých štátoch: Kamerun, Stredoafrická republika, Čad, Kongo, Rovníková Guinea a Gabon. Oficiálne je 1 frank = 100 centimes , mince ale nikdy neboli vydané. Prvé mince boli 1 a 2 franky v 1948, v roku 1958 pribudli 5, 10 a 25 frankové mince. 1961 je rokom niklovej 50ky a v roku 1966 uzavrela sadu 100 franková minca. Od roku 1976 existuje aj 500 franková minca, ktorá sa zmenila v roku 1998. Od 2006 je oceľová 2 franková minca.
+facts:
+- Mena: Franc (XAF)
+- Krajina: Stredoafrické štáty
+- Rok: 2003
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.7-13
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9208-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9208-2.jpg

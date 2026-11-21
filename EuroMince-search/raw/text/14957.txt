@@ -1,0 +1,21 @@
+product_id: 14957
+url: https://www.euromince.sk/sk/2-euro-pamatne/14957-2-euro-luxembursko-2022-vlajka-luxemburska-bu-so-znackou-mdp.html
+status: ok
+name: 2 Euro Luxembursko 2022 - Vlajka Luxemburska (BU so značkou MdP)
+reference: LX2022CC12
+categories: 2 Euro pamätné
+price_eur: 45
+availability: Vypredané
+description_on_page: Luxembursko bolo väčšinu 19. storočia súčasťou Holandska, svoju nezávislosť získalo až v roku 1890. Vlastnú vlajku tým pádom nemali až do roku 1830, keď skupina vlastencov začala používať národne farby. Finálna podoba bola zakotvená v roku 1848 ako vodorovné, červeno-bielo-modré pásy. Trikolóra bola oficiálne uznaná až v roku 1972, teda pred 50 rokmi. Nová 2 Euro minca je vydaná v náklade 250.000 mincí v UNC kvalite, z toho 7.500 BU kariet so značkou Monnaie de Paris.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Luxemb.
+- Rok: 2022
+- Náklad: 7.500
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Kapsula
+- Dátum emisie: 1.7.2022
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14957-1.jpg

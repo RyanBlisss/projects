@@ -1,0 +1,24 @@
+product_id: 1808
+url: https://www.euromince.sk/sk/slovensko/1808-10-euro-slovensko-2016-ladislav-nadasi-jege-bu.html
+status: ok
+name: 10 Euro Slovensko 2016 Ladislav Nádaši-Jégé (BU)
+reference: SK2016AG03
+categories: 10 Euro pamätné, Slovensko
+price_eur: 26
+availability: Vypredané
+description_on_page: Ladislav Nádaši-Jégé (12. 2. 1866 – 2. 7. 1940) je jedným z ťažiskových autorov slovenskej medzivojnovej literatúry a kľúčovým predstaviteľom slovenského literárneho naturalizmu. Prvé obdobie jeho tvorby z prelomu osemdesiatych a deväťdesiatych rokov 19. storočia predstavujú satirické prózy Žart, Vada, Výhody spoločenského života, Omyl, Kúra, Pomsta. Druhé obdobie tvorby v dvadsiatych a tridsiatych rokoch 20. storočia charakterizuje príklon k historizmu a postupný prechod od poviedok a noviel k románom – Wieniawského legenda (1922), Adam Šangala (1924), Kuruci (1925), Magister rytier Donč, Horymír (1926), Svätopluk (1928). Okrem prózy písal aj divadelné hry, zdravotno-osvetové články a venoval sa literárnej publicistike. V románe Cesta životom (1930), sa vrátil k aktuálnejšej téme, k obrazu malomeštiackej slovenskej spoločnosti od deväťdesiatych rokov 19. storočia do roku 1918 a rozvinul v ňom svoje pesimistické a ironické vnímanie sveta. Osobité miesto v Jégého diele majú humoristické prózy z dedinského prostredia z posledných rokov jeho tvorby. Lícna strana: Na líci mince je zobrazená kniha s názvami najznámejších diel Ladislava Nádašiho-Jégého, ktorá je v pravom spodnom rohu doplnená historickou postavou sediaceho bojovníka. Vľavo od knihy je štátny znak Slovenskej republiky a vpravo od nej je označenie nominálnej hodnoty 10 EURO. Názov štátu SLOVENSKO je v spodnej časti mincového poľa. Pod ním je letopočet 2016. Značka Mincovne Kremnica je vľavo od letopočtu a značka autora výtvarného návrhu mince Asamata Baltaeva je vpravo od neho. Rubová strana: Na rube mince je v rámiku zobrazený portrét Ladislava Nádašiho-Jégého. Pod portrétom je v dvoch riadkoch meno a priezvisko LADISLAV NÁDAŠI-JÉGÉ a pod nimi sú letopočty jeho narodenia a úmrtia 1866 – 1940. Viac informácií
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Slovensko
+- Rok: 2016
+- Náklad: 3200
+- Kvalita: BU
+- Prevedenie: Ag 900/1000
+- Hmotnosť: 18 g
+- Balenie: Kapsula
+- Dátum emisie: 23.10.2015
+- Emisná cena: 18,30 Euro
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1808-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1808-2.jpg

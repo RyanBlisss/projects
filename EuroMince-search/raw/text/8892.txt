@@ -1,0 +1,3 @@
+product_id: 8892
+url: https://www.euromince.sk/sk/oceania/8892-indonezia-4-mince-2016-unc.html
+status: 404, the sitemap lists this URL but the page is gone

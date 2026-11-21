@@ -1,0 +1,16 @@
+product_id: 17143
+url: https://www.euromince.sk/sk/katalog/17143-cina-10-yuan-2018-vlak-unc.html
+status: ok
+name: Čína 10 yuan 2018 Vlak (UNC)
+reference: WC34AZ0006
+categories: none
+price_eur: 5.75
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Krajina: Čína
+- Rok: 2018
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17143-1.jpg

@@ -1,0 +1,21 @@
+product_id: 13575
+url: https://www.euromince.sk/sk/15-euro-pamatne/13575-15-euro-irsko-2010-kon-proof.html
+status: ok
+name: 15 Euro Írsko 2010 - Kôň (Proof)
+reference: IR2010XC01
+categories: 15 Euro pamätné
+price_eur: 42
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 15 Euro
+- Krajina: Írsko
+- Rok: 2010
+- Náklad: 15.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 28,28 g
+- Balenie: Etui
+- Iné: Diameter 38,61mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13575-1.jpg

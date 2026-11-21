@@ -1,0 +1,20 @@
+product_id: 3861
+url: https://www.euromince.sk/sk/50-cent-obehove/3861-50-cent-spanielsko-2014-unc.html
+status: ok
+name: 50 cent Španielsko 2014 (UNC)
+reference: SP2014OC03
+categories: 50 cent obehové
+price_eur: 1.5
+availability: Vypredané
+description_on_page: Minca vo všetkých ročníkoch vyobrazuje španielskeho novelistu, poeta Miguel de Cervantes, autora slávneho Don Quijote.
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Španielsko
+- Rok: 2014
+- Náklad: 3.800.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3861-1.jpg

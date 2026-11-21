@@ -1,0 +1,24 @@
+product_id: 5610
+url: https://www.euromince.sk/sk/novinky/5610-20-euro-finsko-2017-finska-priroda-proof.html
+status: ok
+name: 20 Euro Fínsko 2017 - Fínska príroda (Proof)
+reference: FI2017XC01
+categories: none
+price_eur: 59
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Fínsko
+- Rok: 2017
+- Náklad: 5.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 25.5 g
+- Balenie: Blister
+- Iné: 38.6 mm
+- Dátum emisie: 18.09.2017
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5610-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5610-2.jpg

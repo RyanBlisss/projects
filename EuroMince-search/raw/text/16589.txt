@@ -1,0 +1,20 @@
+product_id: 16589
+url: https://www.euromince.sk/sk/2-euro-pamatne/16589-2-euro-finsko-2023-socialne-a-zdravotne-sluzby-unc.html
+status: ok
+name: 2 Euro Fínsko 2023 - Sociálne a zdravotné služby (UNC)
+reference: FI2023CC02
+categories: 2 Euro pamätné
+price_eur: 6.9
+availability: Na sklade
+description_on_page: Vo Fínsku sú sociálne a zdravotné služby zárukou blahobytu občanov. Od začiatku roku 2023 sa zodpovednosť za organizáciu sociálnej, zdravotnej starostlivosti a záchranných operácií presunula na nové sociálne oblasti. Cieľom tejto unikátnej inovácie je zabezpečiť a ďalej zlepšovať blaho Fínov. Na minci vidíme niť do tvaru Fínska, čo ilustruje dosah siete sociálnych a zdravotných služieb v celej krajine.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Fínsko
+- Rok: 2023
+- Náklad: 793.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16589-1.jpg

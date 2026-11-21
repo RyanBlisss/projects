@@ -1,0 +1,19 @@
+product_id: 15494
+url: https://www.euromince.sk/sk/sypane-sady/15494-rakusko-2002-2003-2004-sada-3x8-minci-bu.html
+status: ok
+name: Rakúsko 2002-2003-2004 sada 3x8 mincí  (BU)
+reference: AT2002SS99
+categories: Sypané sady
+price_eur: 39
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3 x 3,88
+- Krajina: Rakúsko
+- Rok: 2002-2003-2004
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15494-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15494-2.jpg

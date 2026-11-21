@@ -1,0 +1,23 @@
+product_id: 14721
+url: https://www.euromince.sk/sk/10-euro-pamatne/14721-10-euro-finsko-2004-j-l-runeberg-proof.html
+status: ok
+name: 10 Euro Fínsko 2004 - J. L. Runeberg (Proof)
+reference: FI2004XC32
+categories: 10 Euro pamätné
+price_eur: 19.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Fínsko
+- Rok: 2004
+- Náklad: 30.000  (22.700 proof)
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 25,5 g
+- Balenie: Kapsula
+- Iné: 38.6 mm
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14721-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14721-2.jpg

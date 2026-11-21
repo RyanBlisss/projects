@@ -1,0 +1,21 @@
+product_id: 5547
+url: https://www.euromince.sk/sk/2-euro-pamatne/5547-2-euro-san-marino-2017-svetovy-rok-turizmu-unc.html
+status: ok
+name: 2 Euro San Marino 2017 - Svetový rok turizmu (UNC)
+reference: SM2017CC07
+categories: 2 Euro pamätné
+price_eur: 37.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: San Marino
+- Rok: 2017
+- Náklad: 70.400
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: August 2017
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5547-1.jpg

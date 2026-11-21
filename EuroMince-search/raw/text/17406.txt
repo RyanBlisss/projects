@@ -1,0 +1,17 @@
+product_id: 17406
+url: https://www.euromince.sk/sk/panama/17406-panama-5x-14-balboa-2016-2018-unc.html
+status: ok
+name: Panama 5x 1/4 balboa 2016-2018 (UNC)
+reference: WC034AM0101
+categories: Mince z Ameriky, Panama
+price_eur: 11.5
+availability: Na sklade
+description_on_page: 1 balboa = 100 centésimos nahradila kolumbijské peso v roku 1904. Mince sú: 1 centésimo 1935-1982 Cu resp. od 1983 doteraz Zn. 5 centésimo 1929- 10 a 25 centésimo od roku 1966 50 centésimo od roku 1973 1 balboa má dve verzie: Cu medzi 1973–2010 a bimetal od 2011
+facts:
+- Mena: Balboa (PAB) / centesimo
+- Krajina: Panama
+- Rok: 2016-2018
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17406-1.jpg

@@ -1,0 +1,22 @@
+product_id: 11240
+url: https://www.euromince.sk/sk/rakusko/11240-25-euro-rakusko-2005-strieborna-niobium-minca-50-rokov-televizie-unc.html
+status: ok
+name: 25 Euro Rakúsko 2005 - strieborná niobium minca 50 rokov televízie (UNC)
+reference: AT2005AG01
+categories: 25 Euro pamätné, Rakúsko
+price_eur: 159
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 Euro
+- Krajina: Rakúsko
+- Rok: 2005
+- Náklad: 65.000
+- Kvalita: UNC
+- Prevedenie: Niob + Ag 900
+- Balenie: Etui
+- Mincovňa: Münze Österreich
+- Poznámka: 16,5g Ø 34mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11240-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11240-2.jpg

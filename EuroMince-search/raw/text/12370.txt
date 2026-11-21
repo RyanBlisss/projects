@@ -1,0 +1,20 @@
+product_id: 12370
+url: https://www.euromince.sk/sk/2-euro-bu-karty/12370-2-euro-nemecko-2015-hessen-kostol-sv-pavla-bu-karta.html
+status: ok
+name: 2 Euro Nemecko 2015 - Hessen: kostoľ sv. Pavla (BU karta)
+reference: GE2015CK06
+categories: 2 Euro BU karty
+price_eur: 27.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Nemecko
+- Rok: 2015
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Iné: ADFGJ sada
+- Dátum emisie: 30.1.2015
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12370-1.jpg

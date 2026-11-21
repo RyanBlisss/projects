@@ -1,0 +1,18 @@
+product_id: 17205
+url: https://www.euromince.sk/sk/oficialne-sady/17205-holandsko-2016-svadobna-sada-8-minci-bu.html
+status: ok
+name: Holandsko 2016 Svadobná sada 8 mincí (BU)
+reference: NL2016ST31
+categories: Oficiálne sady
+price_eur: 19.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Holandsko
+- Rok: 2016
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17205-1.jpg

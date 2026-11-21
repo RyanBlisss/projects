@@ -1,0 +1,19 @@
+product_id: 4257
+url: https://www.euromince.sk/sk/oficialne-sady/4257-sada-8-minci-holandsko-2017-unc-karta.html
+status: ok
+name: Holandsko 2017 sada 8 mincí (UNC karta)
+reference: NL2017ST53
+categories: Oficiálne sady
+price_eur: 17.9
+availability: Vypredané
+description_on_page: Nová séria Holandských sád, spolu bude 5 sád: Amsterdam, Den Haag, Maastricht, Rotterdam a Utrecht. Nízky náklad.
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Holandsko
+- Rok: 2017
+- Náklad: 15.000
+- Kvalita: UNC
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4257-1.jpg

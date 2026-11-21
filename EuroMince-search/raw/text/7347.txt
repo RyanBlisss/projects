@@ -1,0 +1,24 @@
+product_id: 7347
+url: https://www.euromince.sk/sk/taliansko/7347-10-euro-taliansko-2008-andrea-palladio-proof.html
+status: ok
+name: 10 Euro Taliansko 2008 - Andrea Palladio (Proof)
+reference: IT2008XC21
+categories: 10 Euro pamätné, Taliansko
+price_eur: 37.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Taliansko
+- Rok: 2008
+- Náklad: 16.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 22 g
+- Balenie: Etui
+- Iné: 34 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7347-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7347-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7347-3.jpg

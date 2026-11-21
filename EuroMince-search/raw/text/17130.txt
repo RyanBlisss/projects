@@ -1,0 +1,12 @@
+product_id: 17130
+url: https://www.euromince.sk/sk/katalog/17130-2-euro-2023-listy-do-albumu-leuchtturm-optima.html
+status: ok
+name: 2 Euro 2023 listy do albumu Leuchtturm OPTIMA
+reference: LM370471AC
+categories: none
+price_eur: 14.9
+availability: Vypredané
+description_on_page: none
+facts:
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17130-1.jpg

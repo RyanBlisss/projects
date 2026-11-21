@@ -1,0 +1,20 @@
+product_id: 1519
+url: https://www.euromince.sk/sk/2014/1519-2-euro-slovensko-2014-karta-10-rokov-v-eu-unc.html
+status: ok
+name: 2 Euro Slovensko 2014 - Karta 10 rokov v EU (UNC)
+reference: SK2014CK41
+categories: 2 Euro BU karty, 2014
+price_eur: 12.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Slovensko
+- Rok: 2014
+- Náklad: 7.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1519-1.jpg

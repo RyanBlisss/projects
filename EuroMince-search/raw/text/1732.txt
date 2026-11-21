@@ -1,0 +1,19 @@
+product_id: 1732
+url: https://www.euromince.sk/sk/1-euro-obehove/1732-1-euro-portugalsko-2014-unc.html
+status: ok
+name: 1 Euro Portugalsko 2014 (UNC)
+reference: PT2014OC02
+categories: 1 Euro obehové
+price_eur: 2.5
+availability: Posledné kusy na sklade
+description_on_page: Portugalské euromince majú tri rôzne návrhy, aj keď na prvý pohľad sa môžu zdať rovnaké; vyobrazujú staré portugalské kráľovské pečate. Ide o kruh so siedmymi hradmi a piatimi štátnymi znakmi (rovnako ako na vlajke Portugalska) a nápis PORTUGAL. Všetky dizajny navrhol Vítor Manuel Fernandes dos Santos. Na obvode je 12 hviezd Európskej únie a rok vyrazenia. Na 1 Eurovej minci je kráľovská pečať z roku 1144.
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Portugalsko
+- Rok: 2014
+- Kvalita: UNC
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1732-1.jpg

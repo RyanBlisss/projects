@@ -1,0 +1,22 @@
+product_id: 14793
+url: https://www.euromince.sk/sk/5-euro-pamatne/14793-5-euro-grecko-2014-filiki-eteria-bu-karta.html
+status: ok
+name: 5 Euro Grécko 2014 - Filiki Eteria (BU karta)
+reference: GR2014VC41
+categories: 5 Euro pamätné
+price_eur: 16.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Grécko
+- Rok: 2014
+- Náklad: 7.500
+- Kvalita: BU
+- Prevedenie: CuZn18Ni12
+- Balenie: Karta
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14793-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14793-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14793-3.jpg

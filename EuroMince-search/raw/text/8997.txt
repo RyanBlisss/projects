@@ -1,0 +1,17 @@
+product_id: 8997
+url: https://www.euromince.sk/sk/katalog/8997-jordansko-4-minci-2000-unc.html
+status: ok
+name: Jordánsko 4 mincí 2000 (UNC)
+reference: WC30UST036
+categories: none
+price_eur: 6.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Krajina: Jordánsko
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.73-79
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8997-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8997-2.jpg

@@ -1,0 +1,21 @@
+product_id: 12399
+url: https://www.euromince.sk/sk/2-euro-pamatne/12399-2-euro-spanielsko-2021-toledo-unc.html
+status: ok
+name: 2 Euro Španielsko 2021 -  Toledo (UNC)
+reference: SP2021CC01
+categories: 2 Euro pamätné
+price_eur: 3.5
+availability: Na sklade
+description_on_page: V 13. storočí boli mnohé významné stavby Španielska budované v tzv. mudejarskom štýle. Mudejari boli moslimovia, ktorí po kresťanskom dobytí ostali žiť na španielskom území a nevzdali sa svojho náboženstva. Zachovali si vlastný jazyk a kultúru a vytvorili svojrázny architektonický štýl, ktorý je kombináciou rôznych prvkov európskeho a islamského umenia. Motív: Pamiatky svetového kultúrneho a prírodného dedičstva UNESCO – Aragónsko a Mudejarská architektúra v Aragónsku Vecný opis vzoru: Na vzore je vyobrazená veža El Salvador de Teruel. Na ľavej strane sa nachádza veľkými písmenami napísané slovo „ESPAÑA“, na pravej strane je značka mincovne a pod ňou rok vydania 2020. V hornej časti v strede je veľkými písmenami v kruhu uvedená legenda „ARQUITECTURA MUDEJAR DE ARAGÓN“. Vo vonkajšom prstenci mince je vyobrazených dvanásť hviezd vlajky Európskej únie.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Španielsko
+- Rok: 2021
+- Náklad: 4.000.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 03/2021
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12399-1.jpg

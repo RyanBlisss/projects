@@ -1,0 +1,3 @@
+product_id: 14514
+url: https://www.euromince.sk/sk/amerika/14514-holandske-antily-1-a-25-gulden-1980-unc.html
+status: 404, the sitemap lists this URL but the page is gone

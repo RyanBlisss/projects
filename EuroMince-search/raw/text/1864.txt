@@ -1,0 +1,18 @@
+product_id: 1864
+url: https://www.euromince.sk/sk/sypane-sady/1864-portugalsko-2005-sada-8-minci-unc.html
+status: ok
+name: Portugalsko 2005 sada 8 mincí (UNC)
+reference: PT2005SS01
+categories: Sypané sady
+price_eur: 15
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Portugalsko
+- Rok: 2005
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1864-1.jpg

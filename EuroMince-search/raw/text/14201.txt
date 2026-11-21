@@ -1,0 +1,21 @@
+product_id: 14201
+url: https://www.euromince.sk/sk/slovinsko/14201-3-euro-slovinsko-2022-matija-jama-unc.html
+status: ok
+name: 3 Euro Slovinsko 2022 - Matija Jama (UNC)
+reference: SL2022OC52
+categories: 3 Euro pamätné, Slovinsko
+price_eur: 3.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3 Euro
+- Krajina: Slovinsko
+- Rok: 2022
+- Náklad: 50.000
+- Kvalita: UNC
+- Hmotnosť: 15 g
+- Balenie: Zap. sáčok
+- Emisná cena: 3 Euro
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14201-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14201-2.jpg

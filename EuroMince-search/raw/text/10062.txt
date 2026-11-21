@@ -1,0 +1,22 @@
+product_id: 10062
+url: https://www.euromince.sk/sk/usa-1-dolar/10062-1-dollar-usa-2016-richard-m-nixon-p-unc.html
+status: ok
+name: 1 dollar USA 2016 Richard M. Nixon "P" (UNC)
+reference: US2016OD100
+categories: Mince z Ameriky, USA 1 dolár
+price_eur: 3.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 dolár
+- Krajina: USA
+- Rok: 2016
+- Náklad: 5,460,000
+- Kvalita: UNC
+- Prevedenie: 88,5% Cu - 6% Zn - 3,5% Mn - 2% Ni
+- Hmotnosť: 8,100 g
+- Balenie: Zap. sáčok
+- Iné: 26,49 mm
+- Mincovňa: Philadelphia
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10062-1.jpg

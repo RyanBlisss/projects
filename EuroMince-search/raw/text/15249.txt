@@ -1,0 +1,20 @@
+product_id: 15249
+url: https://www.euromince.sk/sk/vatikan/15249-2-euro-vatikan-2022-matka-tereza-unc.html
+status: ok
+name: 2 Euro Vatikán 2022 - Matka Tereza (UNC)
+reference: VT2022CC01
+categories: 2 Euro pamätné, Vatikán
+price_eur: 32.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Vatikan
+- Rok: 2022
+- Náklad: 68.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Kapsula
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15249-1.jpg

@@ -1,0 +1,20 @@
+product_id: 14650
+url: https://www.euromince.sk/sk/san-marino/14650-2-euro-san-marino-2022-piero-della-francesca-unc.html
+status: ok
+name: 2 Euro San Marino 2022 - Piero Della Francesca (UNC)
+reference: SM2022CC01
+categories: 2 Euro pamätné, San Marino
+price_eur: 44.5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: San Marino
+- Rok: 2022
+- Náklad: 54.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Kapsula
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14650-1.jpg

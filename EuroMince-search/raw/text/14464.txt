@@ -1,0 +1,12 @@
+product_id: 14464
+url: https://www.euromince.sk/sk/na-viac-minci/14464-leuchtturm-volterra-trio-na-3x20-minci-az-do-41-mm.html
+status: ok
+name: Leuchtturm Volterra Trio na 3x20 mincí až do 41 mm
+reference: LM318214AC
+categories: Zbieram iné, Na viac mincí
+price_eur: 75
+availability: Posledné kusy na sklade
+description_on_page: Luxusná drevená kazeta. Kapsule nie sú súčasťou balenia. Ideálne riešenie na 1 oz strieborné mince.
+facts:
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14464-1.jpg

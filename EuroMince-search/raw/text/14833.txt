@@ -1,0 +1,19 @@
+product_id: 14833
+url: https://www.euromince.sk/sk/5-cent-obehove/14833-5-cent-holandsko-2022-kral-willem-alexander-unc.html
+status: ok
+name: 5 cent Holandsko 2022 - Kráľ Willem Alexander (UNC)
+reference: NL2022OC06
+categories: 5 cent obehové
+price_eur: 1.3
+availability: Posledné kusy na sklade
+description_on_page: Euromince s holandským národným motívom sú v obehu od 1. januára 2002 a až do roku 2014 sú bez zmeny. Na všetkých minciach je od roku 2014 portrét kráľa Willema Alexandra. Mincu dizajnoval Erwin Olaf, Ivan Gladkikh a Alexandr Kalachëv pod vedením Alexeya Maslova.
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Holandsko
+- Rok: 2022
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14833-1.jpg

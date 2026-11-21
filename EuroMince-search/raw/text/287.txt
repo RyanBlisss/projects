@@ -1,0 +1,19 @@
+product_id: 287
+url: https://www.euromince.sk/sk/san-marino/287-san-marino-2012-oficialna-sada-9-minci-bu.html
+status: ok
+name: San Marino 2012 oficiálna sada 9 mincí (BU)
+reference: SM2012ST01
+categories: Oficiálne sady, San Marino
+price_eur: 45
+availability: Vypredané
+description_on_page: Oficiálna sada 9 mincí miništátu San Marino z roku 2012 v BU kvalite: od 1 centu po 2 Euro mincu a k tomu strieborná 5 Euro minca s motívom "Giovanni Pascoli". Giovanni Pascoli (1855 - 1912) bol Taliasnky poet.
+facts:
+- Nominálna hodnota: 8,88 Euro
+- Krajina: San Marino
+- Rok: 2012
+- Náklad: 45.000
+- Kvalita: BU
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/287-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/287-2.jpg

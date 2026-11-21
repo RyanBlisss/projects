@@ -1,0 +1,19 @@
+product_id: 16700
+url: https://www.euromince.sk/sk/oficialne-sady/16700-holandsko-2023-sada-8-minci-themaset-bu.html
+status: ok
+name: Holandsko 2023 sada 8 mincí - Themaset (BU) 
+reference: NL2023ST08
+categories: Oficiálne sady
+price_eur: 29.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Holandsko
+- Rok: 2023
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16700-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16700-2.jpg

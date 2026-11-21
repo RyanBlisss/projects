@@ -1,0 +1,23 @@
+product_id: 1401
+url: https://www.euromince.sk/sk/2-euro-bu-karty/1401-2-euro-portugalsko-2015-150-rokov-portugalskeho-cerveneho-kriza-bu.html
+status: ok
+name: 2 Euro Portugalsko 2015 - 150 rokov portugalského Červeného kríža (BU)
+reference: PT2015CK11
+categories: 2 Euro BU karty
+price_eur: 12.5
+availability: Vypredané
+description_on_page: Minca vyobrazuje ruku, ako symbol humanitárnej práce organizácie. Na pravej strane sú dva kríže - symbol Červeného kríža. Hore je znak Portugalska, vľavo je text CRUZ VERMELHA PORTUGUESA • 1865 • 2015.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Portugalsko
+- Rok: 2015
+- Náklad: 10.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 15.04.2015
+- Emisná cena: 2 Euro
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1401-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1401-2.jpg

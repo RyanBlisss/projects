@@ -1,0 +1,18 @@
+product_id: 982
+url: https://www.euromince.sk/sk/sypane-sady/982-grecko-2008-sada-8-eurominci-unc.html
+status: ok
+name: Grécko 2008 sada 8 euromincí (UNC)
+reference: GR2008SS01
+categories: Sypané sady
+price_eur: 9.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Grécko
+- Rok: 2008
+- Kvalita: UNC
+- Balenie: Blister
+- Mincovňa: Finsko, Španielsko, Francúzsko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/982-1.jpg

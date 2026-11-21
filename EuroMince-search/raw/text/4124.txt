@@ -1,0 +1,20 @@
+product_id: 4124
+url: https://www.euromince.sk/sk/5-cent-obehove/4124-5-cent-vatikan-2017-bu.html
+status: ok
+name: 5 cent Vatikán 2017 (BU)
+reference: VT2017OC06
+categories: 5 cent obehové
+price_eur: 4.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Vatikan
+- Rok: 2017
+- Náklad: 70.000
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4124-1.jpg

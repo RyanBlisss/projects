@@ -1,0 +1,21 @@
+product_id: 7538
+url: https://www.euromince.sk/sk/1-euro-obehove/7538-1-euro-belgicko-2013-unc.html
+status: ok
+name: 1 Euro Belgicko 2013 (UNC)
+reference: BE2013OC02
+categories: 1 Euro obehové
+price_eur: 7.9
+availability: Vypredané
+description_on_page: Národná strana mince vyobrazuje portrét jeho výsosti Alberta II., kráľa Belgicka
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Belgicko
+- Rok: 2013
+- Náklad: 34.500
+- Kvalita: BU
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Mincovňa: Belgická kráľovská mincovňa
+- Poznámka: Dostupná len v ofic.sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7538-1.jpg

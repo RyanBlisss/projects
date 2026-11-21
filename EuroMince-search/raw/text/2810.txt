@@ -1,0 +1,20 @@
+product_id: 2810
+url: https://www.euromince.sk/sk/20-cent-obehove/2810-20-cent-finsko-2003-unc.html
+status: ok
+name: 20 cent Fínsko 2003 (UNC)
+reference: FI2003OC04
+categories: 20 cent obehové
+price_eur: 4.9
+availability: Vypredané
+description_on_page: Výroba fínskych e uromincí začala na jeseň 1998 . Za design 20 centovej mince bola zodpovedná Heikki Haivaoja. a v rokoch 1998- 2013 bola len jedna malá zmena , keď v roku 2006 sa značka mincovne zmenila z M ( podľa riaditeľa mincovne - Raimo Makkonen ) na Fi . Na minci je vyobrazaný heraldický lev Fínska, ktorý sa na fínskych minciach objavuje už od šestdesiatich rokov.
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Fínsko
+- Rok: 2003
+- Náklad: 790.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2810-1.jpg

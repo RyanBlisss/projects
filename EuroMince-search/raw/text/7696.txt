@@ -1,0 +1,18 @@
+product_id: 7696
+url: https://www.euromince.sk/sk/oficialne-sady/7696-benelux-2017-sada-24-eurominci-bu.html
+status: ok
+name: BeNeLux 2017 - sada 24 euromincí (BU)
+reference: BX2017ST01
+categories: Oficiálne sady
+price_eur: 59
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3 x 3,88 Euro
+- Krajina: Belgicko
+- Rok: 2017
+- Náklad: 7.500
+- Kvalita: BU
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7696-1.jpg

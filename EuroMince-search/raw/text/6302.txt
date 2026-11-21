@@ -1,0 +1,20 @@
+product_id: 6302
+url: https://www.euromince.sk/sk/10-cent-obehove/6302-10-cent-finsko-2018-unc.html
+status: ok
+name: 10 cent Fínsko 2018 (UNC)
+reference: FI2018OC05
+categories: 10 cent obehové
+price_eur: 1.4
+availability: Vypredané
+description_on_page: Výroba fínskych e uromincí začala na jeseň 1998 . Za design 50 centovej mince bola zodpovedná Heikki Haivaoja. a v rokoch 1998- 2013 bola len jedna malá zmena , keď v roku 2006 sa značka mincovne zmenila z M ( podľa riaditeľa mincovne - Raimo Makkonen ) na Fi . Na minci je vyobrazaný heraldický lev Fínska, ktorý sa na fínskych minciach objavuje už od šestdesiatich rokov.
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Fínsko
+- Rok: 2018
+- Náklad: 100.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6302-1.jpg

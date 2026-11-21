@@ -1,0 +1,21 @@
+product_id: 17452
+url: https://www.euromince.sk/sk/katalog/17452-50-cent-vatikan-2024-oficialna-karta-no-15-bu.html
+status: ok
+name: 50 cent Vatikán 2024 oficiálna karta No. 15 (BU)
+reference: VT2024OCK71
+categories: none
+price_eur: 6.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Vatikan
+- Rok: 2024
+- Náklad: 35.000
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Karta
+- Iné: 85,5 x 54 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17452-1.jpg

@@ -1,0 +1,19 @@
+product_id: 11835
+url: https://www.euromince.sk/sk/2-euro-bu-karty/11835-2-euro-nemecko-2011-severne-porynie-vestfalsko-dom-v-koline-bu-karta.html
+status: ok
+name: 2 Euro Nemecko 2011 - Severné Porýnie Vestfálsko: Dóm v Kolíne (BU karta)
+reference: GE2011CK06
+categories: 2 Euro BU karty
+price_eur: 27.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5x 2 Euro
+- Krajina: Nemecko
+- Rok: 2011
+- Náklad: 47.000
+- Kvalita: BU
+- Balenie: Karta
+- Iné: ADFGJ sada
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11835-1.jpg

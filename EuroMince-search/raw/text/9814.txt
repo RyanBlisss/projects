@@ -1,0 +1,22 @@
+product_id: 9814
+url: https://www.euromince.sk/sk/san-marino/9814-5-euro-san-marino-2019-5g-unc.html
+status: ok
+name: 5 Euro San Marino 2019 - 5G (UNC)
+reference: SM2019VC01
+categories: 5 Euro pamätné, San Marino
+price_eur: 6.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: San Marino
+- Rok: 2019
+- Náklad: 15.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Dátum emisie: 4.4.2019
+- Emisná cena: 5 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9814-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9814-2.jpg

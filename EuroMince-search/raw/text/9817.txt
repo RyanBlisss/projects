@@ -1,0 +1,20 @@
+product_id: 9817
+url: https://www.euromince.sk/sk/2011/9817-2-euro-slovensko-2011-20-vyrocie-vzniku-visegradskej-skupiny-bu-karta.html
+status: ok
+name: 2 Euro Slovensko 2011 - 20. výročie vzniku Visegradskej skupiny (BU karta)
+reference: SK2011CK01
+categories: 2 Euro BU karty, 2011
+price_eur: 13.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Slovensko
+- Rok: 2011
+- Náklad: 7.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9817-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9817-2.jpg

@@ -1,0 +1,21 @@
+product_id: 9100
+url: https://www.euromince.sk/sk/2019/9100-2-euro-spanielsko-2019-unesco-avila-proof.html
+status: ok
+name: 2 Euro Španielsko 2019 -  UNESCO: Ávila (Proof)
+reference: SP2019CP01
+categories: 2 Euro proof, 2019
+price_eur: 25.9
+availability: Vypredané
+description_on_page: Motív : Pamiatky svetového kultúrneho a prírodného dedičstva Unesco – staré mesto v Ávile a jeho kostoly za hradbami Vecný opis vzoru : Mesto Ávila si zachovalo jednoduchosť a čistotu stredovekého štýlu a obkolesujú ho najzachovalejšie hradby v Španielsku. Uprostred vzoru je vyobrazený detail ávilských hradieb. V hornej časti sa nachádza slovo „ESPAÑA" vpísané po obvode kruhu, rok vydania „2019" a značka mincovne. Vo vonkajšom prstenci mince je vyobrazených dvanásť hviezd vlajky Európskej únie.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Španielsko
+- Rok: 2019
+- Náklad: 7500
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9100-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9100-2.jpg

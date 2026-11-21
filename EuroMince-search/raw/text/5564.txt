@@ -1,0 +1,21 @@
+product_id: 5564
+url: https://www.euromince.sk/sk/2013/5564-sada-9-minci-san-marino-2013-proof.html
+status: ok
+name: Sada 9 mincí San Marino 2013 (Proof)
+reference: SM2013PS01
+categories: Oficiálne sady, 2013
+price_eur: 139
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: San Marino
+- Rok: 2013
+- Náklad: 4.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5564-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5564-2.jpg

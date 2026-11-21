@@ -1,0 +1,19 @@
+product_id: 8503
+url: https://www.euromince.sk/sk/2-cent-obehove/8503-2-cent-nemecko-j-2019-unc.html
+status: ok
+name: 2 cent Nemecko "J" 2019 (UNC)
+reference: GE2019OC57
+categories: 2 cent obehové
+price_eur: 2
+availability: Posledné kusy na sklade
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Nemecko
+- Rok: 2019
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "J" - Hamburg
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8503-1.jpg

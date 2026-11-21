@@ -1,0 +1,19 @@
+product_id: 561
+url: https://www.euromince.sk/sk/20-cent-obehove/561-20-cent-monaco-2014-bu.html
+status: ok
+name: 20 cent Monaco 2014 (BU)
+reference: MC2014OC15
+categories: 20 cent obehové
+price_eur: 25
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Monaco
+- Rok: 2014
+- Náklad: 8.000
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/561-1.jpg

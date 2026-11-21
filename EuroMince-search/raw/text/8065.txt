@@ -1,0 +1,19 @@
+product_id: 8065
+url: https://www.euromince.sk/sk/vatikan/8065-sada-8-minci-vatikan-2009-ag-medaila-proof.html
+status: ok
+name: Vatikán 2009 sada 8 mincí + Ag medaila (Proof)
+reference: VT2009ST51
+categories: Oficiálne sady, Vatikán
+price_eur: 169
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Vatikan
+- Rok: 2009
+- Náklad: 15.000
+- Kvalita: Proof
+- Balenie: Etui
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8065-1.jpg

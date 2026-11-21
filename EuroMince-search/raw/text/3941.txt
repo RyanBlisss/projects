@@ -1,0 +1,20 @@
+product_id: 3941
+url: https://www.euromince.sk/sk/holandsko/3941-5-euro-holandsko-2013-400-rokov-utrechtskeho-mieru-bu-karta.html
+status: ok
+name: 5 Euro Holandsko 2013 - 400 rokov utrechtského mieru (BU karta)
+reference: NL2013VC01
+categories: 5 Euro pamätné, Holandsko
+price_eur: 7.4
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Holandsko
+- Rok: 2013
+- Kvalita: UNC
+- Prevedenie: medená, postriebrená
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3941-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3941-2.jpg

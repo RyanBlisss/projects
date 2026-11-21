@@ -1,0 +1,21 @@
+product_id: 14257
+url: https://www.euromince.sk/sk/2021/14257-2-euro-slovensko-2021-alexander-dubcek-100-vyrocie-narodenia-proof.html
+status: ok
+name: 2 Euro Slovensko 2021 - Alexander Dubček – 100. výročie narodenia (Proof)
+reference: SK2021CP01
+categories: 2 Euro proof, 2021
+price_eur: 439
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Slovensko
+- Rok: 2021
+- Náklad: 4.200
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Dátum emisie: 26.11.2021
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14257-1.jpg

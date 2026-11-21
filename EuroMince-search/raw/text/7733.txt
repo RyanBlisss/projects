@@ -1,0 +1,3 @@
+product_id: 7733
+url: https://www.euromince.sk/sk/slovensko/7733-obal-na-subor-slovenskych-minci-2010-historicke-regiony-slovenska-turiec-tekov-podsitniansko.html
+status: 404, the sitemap lists this URL but the page is gone

@@ -1,0 +1,23 @@
+product_id: 11845
+url: https://www.euromince.sk/sk/10-euro-pamatne/11845-10-euro-monaco-2014-hercules-proof.html
+status: ok
+name: 10 Euro Monaco 2014 Hercules  (Proof)
+reference: MC2014AG01
+categories: 10 Euro pamätné
+price_eur: 149
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Monaco
+- Rok: 2014
+- Náklad: 3.000
+- Kvalita: Proof
+- Prevedenie: Ag 900/1000
+- Hmotnosť: 25 g
+- Balenie: Kapsula
+- Iné: 37 mm
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11845-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11845-2.jpg

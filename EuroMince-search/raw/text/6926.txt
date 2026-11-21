@@ -1,0 +1,19 @@
+product_id: 6926
+url: https://www.euromince.sk/sk/1-cent-obehove/6926-1-cent-san-marino-2013-unc.html
+status: ok
+name: 1 cent San Marino 2013 (UNC)
+reference: SM2013OC08
+categories: 1 cent obehové
+price_eur: 4.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: San Marino
+- Rok: 2013
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6926-1.jpg

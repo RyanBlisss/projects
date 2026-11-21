@@ -1,0 +1,22 @@
+product_id: 10637
+url: https://www.euromince.sk/sk/usa-stvrtaky/10637-25-cent-usa-2001-rhode-island-p-unc.html
+status: ok
+name: 25 cent USA 2001 Rhode Island "P" (UNC)
+reference: US2001QD083
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 1.65
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 2001
+- Náklad: 423.000.000
+- Kvalita: UNC
+- Prevedenie: 91,67% Copper - 8,33% Nickel
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm
+- Mincovňa: Philadelphia
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10637-1.jpg

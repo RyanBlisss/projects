@@ -1,0 +1,3 @@
+product_id: 17568
+url: https://www.euromince.sk/sk/katalog/17568-2-euro-luxembursko-2017-velkovojvoda-viliam-iii-vfarebna-unc.html
+status: 404, the sitemap lists this URL but the page is gone

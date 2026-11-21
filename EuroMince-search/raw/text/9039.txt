@@ -1,0 +1,25 @@
+product_id: 9039
+url: https://www.euromince.sk/sk/taliansko/9039-5-euro-taliansko-2019-prvy-clovek-na-mesiaci-proof.html
+status: ok
+name: 5 Euro Taliansko 2019 - Prvý človek na Mesiaci (Proof)
+reference: IT2019VXC82
+categories: 5 Euro pamätné, Taliansko
+price_eur: 52
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Taliansko
+- Rok: 2019
+- Náklad: 6.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 18 g
+- Balenie: Etui
+- Iné: 32 mm
+- Emisná cena: 47 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9039-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9039-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9039-3.jpg

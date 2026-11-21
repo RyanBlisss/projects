@@ -1,0 +1,17 @@
+product_id: 392
+url: https://www.euromince.sk/sk/sypane-sady/392-sada-8-eurominci-estonsko-2011-unc.html
+status: ok
+name: Sada 8 euromincí Estónsko 2011 (UNC)
+reference: ET2011SS01
+categories: Sypané sady
+price_eur: 8.3
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Estónsko
+- Rok: 2011
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/392-1.jpg

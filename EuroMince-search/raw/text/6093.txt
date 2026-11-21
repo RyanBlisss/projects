@@ -1,0 +1,19 @@
+product_id: 6093
+url: https://www.euromince.sk/sk/10-cent-obehove/6093-10-cent-taliansko-2014-unc.html
+status: ok
+name: 10 cent Taliansko 2014 (UNC)
+reference: IT2014OC05
+categories: 10 cent obehové
+price_eur: 1
+availability: Vypredané
+description_on_page: Minca vyobrazuje hlavu bohyne Venuša podľa maľby slávneho maliara Sandra Botticelliho, ako sa vynorila z mora ako dospelá žena.
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Taliansko
+- Rok: 2014
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6093-1.jpg

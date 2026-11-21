@@ -1,0 +1,19 @@
+product_id: 11276
+url: https://www.euromince.sk/sk/oficialne-sady/11276-irsko-2020-sada-8-minci-bu.html
+status: ok
+name: Írsko 2020 sada 8 mincí (BU)
+reference: IR2020ST01
+categories: Oficiálne sady
+price_eur: 36.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Írsko
+- Rok: 2020
+- Náklad: 8.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Írska mincovňa Dublin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11276-1.jpg

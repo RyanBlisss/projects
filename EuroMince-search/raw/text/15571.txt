@@ -1,0 +1,20 @@
+product_id: 15571
+url: https://www.euromince.sk/sk/oficialne-sady/15571-finsko-2022-sada-9-eurominci-styri-rocne-obdobia-bu.html
+status: ok
+name: Fínsko 2022 - sada 9 euromincí - Štyri ročné obdobia (BU)
+reference: FI2022ST09
+categories: Oficiálne sady
+price_eur: 42.5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Fínsko
+- Rok: 2022
+- Náklad: 3.500
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Suomen Moneta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15571-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15571-2.jpg

@@ -1,0 +1,19 @@
+product_id: 14353
+url: https://www.euromince.sk/sk/5-cent-obehove/14353-5-cent-spanielsko-2022-unc.html
+status: ok
+name: 5 cent Španielsko 2022 (UNC)
+reference: SP2022OC06
+categories: 5 cent obehové
+price_eur: 0.5
+availability: Posledné kusy na sklade
+description_on_page: Na minci je vyobrazená Katedrála v Santiagu de Compostela, najslávnejšia budova španielskej románskej architektúry. Motív je dielom Garcilasa Rollána. Na obvode je vyobrazených 12 hviezd európskej vlajky a slovo España, čo znamená v španielčine Španielsko.
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Španielsko
+- Rok: 2022
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14353-1.jpg

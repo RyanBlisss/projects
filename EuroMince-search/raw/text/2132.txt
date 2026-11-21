@@ -1,0 +1,12 @@
+product_id: 2132
+url: https://www.euromince.sk/sk/na-1-sadu/2132-215-mm-leuchtturm-kapsula-na-5-centovu-mincu-10-ks.html
+status: ok
+name: 21,5 mm Leuchtturm kapsula na 5 centovú mincu (10 ks)
+reference: LM336560AC
+categories: Zbieram sady, Na 1 sadu
+price_eur: 3.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2132-1.jpg

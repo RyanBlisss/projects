@@ -1,0 +1,3 @@
+product_id: 17016
+url: https://www.euromince.sk/sk/katalog/17016-2-euro-slovinsko-2023-josip-plemelj-iv-farebna-unc.html
+status: 404, the sitemap lists this URL but the page is gone

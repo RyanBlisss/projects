@@ -1,0 +1,20 @@
+product_id: 4405
+url: https://www.euromince.sk/sk/vatikan/4405-vatikan-2017-sada-8-eurominci-bu.html
+status: ok
+name: Vatikán 2017 sada 8 euromincí (BU)
+reference: VT2017ST01
+categories: Oficiálne sady, Vatikán
+price_eur: 59.9
+availability: Posledné kusy na sklade
+description_on_page: Prvá sada s novým motívom - znakom štátu Vatikán.
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Vatikan
+- Rok: 2017
+- Náklad: 70.000
+- Kvalita: BU
+- Balenie: Folder
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4405-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4405-2.jpg

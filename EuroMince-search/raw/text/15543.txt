@@ -1,0 +1,19 @@
+product_id: 15543
+url: https://www.euromince.sk/sk/proof-sady/15543-luxembursko-2022-sada-10-minci-proof.html
+status: ok
+name: Luxembursko 2022 sada 10 mincí (Proof)
+reference: LX2022SP02
+categories: none
+price_eur: 399
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 7,88 Euro
+- Krajina: Luxemb.
+- Rok: 2022
+- Náklad: 1.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15543-1.jpg

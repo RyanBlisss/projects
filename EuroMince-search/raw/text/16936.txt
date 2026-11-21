@@ -1,0 +1,17 @@
+product_id: 16936
+url: https://www.euromince.sk/sk/katalog/16936-2-euro-finsko-2004-rozsirenie-eu-o-10-novych-krajin-pozlatena-unc.html
+status: ok
+name: 2 Euro Fínsko 2004 - Rozšírenie EU o 10 nových krajín (pozlátená UNC)
+reference: FI2004GC01
+categories: none
+price_eur: 45
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Fínsko
+- Rok: 2004
+- Prevedenie: Farebné (vnútorná časť národnej strany farebne zvýraznená)
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16936-1.jpg

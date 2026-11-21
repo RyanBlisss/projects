@@ -1,0 +1,19 @@
+product_id: 14471
+url: https://www.euromince.sk/sk/europa/14471-bulharsko-2-leva-2015-unc.html
+status: ok
+name: Bulharsko 2 Leva 2015 (UNC)
+reference: WC09EU2020
+categories: Mince z Európy
+price_eur: 4.75
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2
+- Mena: Leva
+- Krajina: Bulharsko
+- Rok: 2015
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.337
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14471-1.jpg

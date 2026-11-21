@@ -1,0 +1,20 @@
+product_id: 8448
+url: https://www.euromince.sk/sk/portugalsko/8448-150-euro-portugalsko-2009-morabitino-of-sancho-ii-unc.html
+status: ok
+name: 1,50 Euro Portugalsko 2009 - Morabitino of Sancho II. (UNC)
+reference: PT2009XC01
+categories: 1,50 Euro pamätné, Portugalsko
+price_eur: 4.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1,50 Euro
+- Krajina: Portugalsko
+- Rok: 2009
+- Kvalita: UNC
+- Prevedenie: CuNi
+- Balenie: Zap. sáčok
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8448-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8448-2.jpg

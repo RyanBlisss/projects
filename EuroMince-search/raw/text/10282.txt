@@ -1,0 +1,18 @@
+product_id: 10282
+url: https://www.euromince.sk/sk/katalog/10282-bulharsko-7-minci-1999-2002-unc.html
+status: ok
+name: Bulharsko 7 mincí 1999-2002 (UNC)
+reference: WC01EU2041
+categories: none
+price_eur: 6
+availability: Vypredané
+description_on_page: none
+facts:
+- Krajina: Bulharsko
+- Rok: 1999-2002
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km 237,238,239,240,241,242,254
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10282-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10282-2.jpg

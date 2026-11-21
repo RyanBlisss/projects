@@ -1,0 +1,20 @@
+product_id: 10851
+url: https://www.euromince.sk/sk/10-cent-obehove/10851-10-cent-vatikan-2020-bu.html
+status: ok
+name: 10 cent Vatikán 2020 (BU)
+reference: VT2020OC05
+categories: 10 cent obehové
+price_eur: 4
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Vatikan
+- Rok: 2020
+- Náklad: 43.000
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10851-1.jpg

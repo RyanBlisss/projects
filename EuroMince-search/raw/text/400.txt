@@ -1,0 +1,19 @@
+product_id: 400
+url: https://www.euromince.sk/sk/2-euro-proof-/400-2-euro-slovinsko-2014-600-vyrocie-korunovania-barbory-celjska-proof.html
+status: ok
+name: 2 Euro Slovinsko 2014 - 600. výročie korunovania Barbory Celjska (Proof)
+reference: SL2014CP01
+categories: 2 Euro proof
+price_eur: 16.9
+availability: Vypredané
+description_on_page: Barbora Celjská bola druhá manželka uhorského kráľa Žigmunda Luxemburského. Napriek tomu, že nepochádzala z kráľovskej rodiny, mladá grófka bola korunovaná za kráľovnú Uhorska, cisárovnou rímskonemeckej ríše, rímskonemeckou kráľovnou (8. novembra 1414) a českou kráľovnou. Po smrti cisára žila v českom meste Mělníku, zomrela v roku 1451 v Pešti. Prvá Slovinská minca v roku 2014 je práve na počesť 600. výročia jej korunovania za rímskonemeckú kráľovnu v Aachene.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Slovinsko
+- Rok: 2014
+- Náklad: 5.000
+- Kvalita: Proof
+- Balenie: Kapsula
+- Dátum emisie: 17.11.2014
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/400-1.jpg

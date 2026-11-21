@@ -1,0 +1,17 @@
+product_id: 11417
+url: https://www.euromince.sk/sk/katalog/11417-gambia-6-minci-1998-unc.html
+status: ok
+name: Gambia 6 mincí 1998 (UNC)
+reference: WC30UST019
+categories: none
+price_eur: 6.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Krajina: Gambia
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.54-59
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11417-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11417-2.jpg

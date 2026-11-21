@@ -1,0 +1,23 @@
+product_id: 7900
+url: https://www.euromince.sk/sk/rakusko/7900-10-euro-rakusko-2008-klosterneuburg-bu.html
+status: ok
+name: 10 Euro Rakúsko 2008 - Klosterneuburg (BU)
+reference: AT2008XC70
+categories: 10 Euro pamätné, Rakúsko
+price_eur: 19
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Rakúsko
+- Rok: 2008
+- Náklad: max. 40.000
+- Kvalita: BU
+- Prevedenie: Ag 925
+- Hmotnosť: 16 g
+- Balenie: Karta
+- Iné: 32 mm
+- Dátum emisie: 16.4.2008
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7900-1.jpg

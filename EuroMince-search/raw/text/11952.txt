@@ -1,0 +1,19 @@
+product_id: 11952
+url: https://www.euromince.sk/sk/2-euro-bu-karty/11952-2-euro-nemecko-adfgj-2020-varsavske-poklaknutie-bu.html
+status: ok
+name: 2 Euro Nemecko "ADFGJ" 2020 - Varšavské pokľaknutie (BU)
+reference: GE2020CK02
+categories: 2 Euro BU karty
+price_eur: 24.5
+availability: Vypredané
+description_on_page: Willy Brandt (1913-1992) bol nemecký ľavicový politik, kancelár NSR od roku 1969 do 1974. Jeho politika bola v duchu zbližovania sa s Nemeckou Demokratickou republikou, Poľskom a Sovietskym zväzom, resp. s ostatnými krajinami východného bloku. Svet si ho pamätá hlavne vďaka návševy Poľska v decembri 1970. Brandt položil k Pamätníku hrdinov Varšavského geta kvety a spontánne pred ním pokľakol. Toto gesto bolo prvé oficiálne ospravedlnenie sa Nemcov za nacistickú politiku. V roku 1970 sa stal osobnosťou roka podľa magazínu TIME a získal Nobelovu cenu za mier. Po odstúpení ho nahradil sociálny demokrat Helmut Schmidt.
+facts:
+- Nominálna hodnota: 5 x 2 Euro
+- Krajina: Nemecko
+- Rok: 2020
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Iné: ADFGJ sada
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11952-1.jpg

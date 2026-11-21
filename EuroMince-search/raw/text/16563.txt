@@ -1,0 +1,18 @@
+product_id: 16563
+url: https://www.euromince.sk/sk/2013/16563-nemecko-sada-9-minci-2013-a-proof.html
+status: ok
+name: Nemecko 2013 "A" sada 9 mincí (Proof)
+reference: GE2013ST51
+categories: Oficiálne sady, 2013
+price_eur: 19.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Nemecko
+- Rok: 2013
+- Kvalita: Proof
+- Balenie: Karta
+- Iné: "A" - Berlin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16563-1.jpg

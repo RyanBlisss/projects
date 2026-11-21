@@ -1,0 +1,22 @@
+product_id: 14739
+url: https://www.euromince.sk/sk/50-cent-karty/14739-50-cent-vatikan-2022-oficialna-karta-no-13-bu.html
+status: ok
+name: 50 cent Vatikán 2022 oficiálna karta No. 13 (BU)
+reference: VT2022OCK71
+categories: 50 cent karty
+price_eur: 6.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Vatikan
+- Rok: 2022
+- Náklad: 25.000
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Karta
+- Iné: 85,5 x 54 mm
+- Emisná cena: 4 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14739-1.jpg

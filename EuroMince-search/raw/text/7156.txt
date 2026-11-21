@@ -1,0 +1,19 @@
+product_id: 7156
+url: https://www.euromince.sk/sk/50-cent-karty/7156-50-cent-vatikan-2018-oficialna-karta-so-znamkou-no-21-bu.html
+status: ok
+name: 50 cent Vatikán 2018 oficiálna karta so známkou No. 21 (BU)
+reference: VT2018OCZ52
+categories: 50 cent karty
+price_eur: 7.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Vatikan
+- Rok: 2018
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7156-1.jpg

@@ -1,0 +1,20 @@
+product_id: 13978
+url: https://www.euromince.sk/sk/50-cent-obehove/13978-50-cent-francuzsko-2022-unc.html
+status: ok
+name: 50 cent Francúzsko 2022 (UNC)
+reference: FR2022OC03
+categories: 50 cent obehové
+price_eur: 8.5
+availability: Vypredané
+description_on_page: Francúzske euromince vstúpili do platnosti 1. januára 2002. Mince 10, 20 a 50 centov navrhol Laurent Jorio a je na nich rozsievačka (motív prevzatý z bývalého franku) ktorá prechádza pred lúčmi slnka a seje semená šťastia pre svoju krajinu na úsvit nového dňa. Tento moderný a nadčasový grafický design reprezentuje Francúzsko - krajinu, ktorá zostáva verná sama sebe, pričom sa integruje do spoločnej Európy. Hlavný motív doplňa 12 hviezd symbolizujúcich Európsku úniu, písmená RF - République Francaise a rok vyrazenia mince.
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Francúzsko
+- Rok: 2022
+- Náklad: 25.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13978-1.jpg

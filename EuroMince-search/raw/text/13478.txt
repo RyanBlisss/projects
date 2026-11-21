@@ -1,0 +1,20 @@
+product_id: 13478
+url: https://www.euromince.sk/sk/finsko/13478-finsko-2013-ii-sada-9-eurominci-bu.html
+status: ok
+name: Fínsko 2013-II sada 9 euromincí (BU)
+reference: FI2013ST05
+categories: Oficiálne sady, Fínsko
+price_eur: 32
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 7,88 Euro
+- Krajina: Fínsko
+- Rok: 2013
+- Náklad: 12.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13478-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13478-2.jpg

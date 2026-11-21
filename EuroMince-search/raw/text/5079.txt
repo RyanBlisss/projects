@@ -1,0 +1,23 @@
+product_id: 5079
+url: https://www.euromince.sk/sk/10-euro-pamatne/5079-10-euro-nemecko-d-2013-richard-wagner-unc.html
+status: ok
+name: 10 Euro Nemecko "D" 2013 Richard Wagner (UNC)
+reference: GE2013XC11
+categories: 10 Euro pamätné
+price_eur: 15
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Nemecko
+- Rok: 2013
+- Náklad: 1.255.000
+- Kvalita: UNC
+- Prevedenie: CuNi 
+- Hmotnosť: 14,2 g
+- Balenie: Kapsula
+- Iné: "D" - Mníchov
+- Poznámka: 32,5 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5079-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5079-2.jpg

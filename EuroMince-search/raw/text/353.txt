@@ -1,0 +1,20 @@
+product_id: 353
+url: https://www.euromince.sk/sk/2-euro-bu-karty/353-2-euro-vatikan-2005-20-svetovy-den-mladeze-kolin-ad-rynom-bu.html
+status: ok
+name: 2 Euro Vatikán 2005 - 20. svetový deň mládeže - Kolín ad Rýnom (BU)
+reference: VT2005CK02
+categories: 2 Euro BU karty
+price_eur: 282
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Vatikan
+- Rok: 2005
+- Náklad: 100.000
+- Kvalita: BU
+- Balenie: Folder
+- Dátum emisie: 6.12.2005
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/353-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/353-2.jpg

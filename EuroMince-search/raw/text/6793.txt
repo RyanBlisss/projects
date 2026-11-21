@@ -1,0 +1,21 @@
+product_id: 6793
+url: https://www.euromince.sk/sk/2-euro-pamatne/6793-2-euro-belgicko-2018-1968-unc.html
+status: ok
+name: 2 Euro Belgicko 2018 - 1968 (UNC)
+reference: BE2018CC01
+categories: 2 Euro pamätné
+price_eur: 16.9
+availability: Posledné kusy na sklade
+description_on_page: Motív: 50. výročie udalostí z mája 1968 v Belgicku Vecný opis vzoru: Vzor zobrazuje študentov s pamfletom a vlajkou v rukách a odkazuje na študentské demonštrácie, ktoré v Belgicku prebiehali v máji 1968 v súvislosti so spoločensko-kultúrnymi zmenami. Od týchto dôležitých národných udalostí, ktoré v Belgicku formovali celoštátnu politiku a následne ovplyvnili vládne reformy, v súčasnosti uplynie 50 rokov. Značka utrechtskej mincovne (Hermova palica) sa spoločne s úradnou značkou belgickej mincovne (erbom mesta Herzele), nachádzajú na ľavej strane mince. Vročenie 2018 a kód krajiny BE sa takisto nachádzajú na ľavej strane, rovnako ako iniciálky autora mince LL, pána Luca Luycxa. Auditórium na pozadí symbolizuje študentský pohyb. Vo vonkajšom prstenci mince je vyobrazených dvanásť hviezd vlajky Európskej únie. Náklad: 260 000 mincí
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Belgicko
+- Rok: 2018
+- Náklad: 250.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 06 / 2018
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6793-1.jpg

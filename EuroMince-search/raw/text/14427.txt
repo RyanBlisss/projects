@@ -1,0 +1,18 @@
+product_id: 14427
+url: https://www.euromince.sk/sk/2001/14427-sada-8-minci-spanielsko-2001-unc.html
+status: ok
+name: Sada 8 mincí Španielsko 2001 (UNC)
+reference: SP2001ST91
+categories: Oficiálne sady, 2001
+price_eur: 12
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Španielsko
+- Rok: 2001
+- Kvalita: UNC
+- Balenie: Karta
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14427-1.jpg

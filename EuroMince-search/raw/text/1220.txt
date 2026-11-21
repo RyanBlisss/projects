@@ -1,0 +1,21 @@
+product_id: 1220
+url: https://www.euromince.sk/sk/2-euro-obehove/1220-2-euro-finsko-2011-unc.html
+status: ok
+name: 2 Euro Fínsko 2011 (UNC)
+reference: FI2011OC01
+categories: 2 Euro obehové
+price_eur: 4
+availability: Vypredané
+description_on_page: Na minci je ostružina morušková alebo moruška. Ide o krík, ktorý dorastá do výšky 20 až 30 centimetrov. Na každej rastline vyrastie len jeden biely kvet a vytvorí sa jeden plod. Tento plod je v severských krajinách veľmi populárny. Design: Raimo Heino
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Fínsko
+- Rok: 2011
+- Náklad: 5.200.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Emisná cena: 2 Euro
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1220-1.jpg

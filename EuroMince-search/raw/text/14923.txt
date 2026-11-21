@@ -1,0 +1,24 @@
+product_id: 14923
+url: https://www.euromince.sk/sk/spanielsko/14923-10-euro-spanielsko-2022-antonio-de-nebrija-proof.html
+status: ok
+name: 10 Euro Španielsko 2022 - Antonio de Nebrija (Proof)
+reference: SP2022XC02
+categories: 10 Euro pamätné, Španielsko
+price_eur: 65
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Španielsko
+- Rok: 2022
+- Náklad: 7.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 27 g
+- Balenie: Etui
+- Iné: 40 mm
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14923-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14923-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14923-3.jpg

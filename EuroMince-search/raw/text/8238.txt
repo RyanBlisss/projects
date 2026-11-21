@@ -1,0 +1,20 @@
+product_id: 8238
+url: https://www.euromince.sk/sk/2007/8238-2-euro-irsko-2007-50-rokov-rimskej-zmluvy-bu.html
+status: ok
+name: 2 Euro Írsko 2007 - 50 rokov Rímskej zmluvy (BU)
+reference: IR2007CK01
+categories: 2 Euro BU karty, 2007
+price_eur: 12.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Írsko
+- Rok: 2007
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 26.03.2007
+- Mincovňa: Írska mincovňa Dublin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8238-1.jpg

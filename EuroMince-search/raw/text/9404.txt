@@ -1,0 +1,22 @@
+product_id: 9404
+url: https://www.euromince.sk/sk/usa-stvrtaky/9404-25-cent-usa-2005-minnesota-d-unc.html
+status: ok
+name: 25 cent USA 2005 Minnesota "D" (UNC)
+reference: US2005QD010
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 1.45
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 2005
+- Náklad: 248.400.000
+- Kvalita: UNC
+- Prevedenie: 91,67% Copper - 8,33% Nickel
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm
+- Mincovňa: Denver
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9404-1.jpg

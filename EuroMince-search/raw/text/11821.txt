@@ -1,0 +1,20 @@
+product_id: 11821
+url: https://www.euromince.sk/sk/2-euro-bu-karty/11821-2-euro-nemecko-2006-holstentor-v-lubecku-schleswig-holstein-bu-karta.html
+status: ok
+name: 2 Euro Nemecko 2006 - Holstentor v Lübecku / Schleswig-Holstein (BU karta)
+reference: GE2006CK30
+categories: 2 Euro BU karty
+price_eur: 45
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Nemecko
+- Rok: 2006
+- Náklad: 60.000
+- Kvalita: BU
+- Balenie: Karta
+- Iné: ADFGJ sada
+- Dátum emisie: 03.02.2006
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11821-1.jpg

@@ -1,0 +1,21 @@
+product_id: 11179
+url: https://www.euromince.sk/sk/2015/11179-2-euro-spanielsko-2015-unesco-jaskyne-altamiry-proof.html
+status: ok
+name: 2 Euro Španielsko 2015 - UNESCO: Jaskyne Altamiry (Proof)
+reference: SP2015CP01
+categories: 2 Euro proof, 2015
+price_eur: 26.9
+availability: Vypredané
+description_on_page: Altamira je jaskyňa v severnom Španielsku známa svojimi jaskynnými maľbami. Leží asi 30 km západne od mesta Santander.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Španielsko
+- Rok: 2015
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: Febr. 2015
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11179-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11179-2.jpg

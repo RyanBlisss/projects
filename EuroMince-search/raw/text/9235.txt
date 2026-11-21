@@ -1,0 +1,19 @@
+product_id: 9235
+url: https://www.euromince.sk/sk/katalog/9235-estonsko-6-minci-1991-2008-unc.html
+status: ok
+name: Estónsko 6 mincí 1991-2008  (UNC)
+reference: WC30UST160
+categories: none
+price_eur: 8.5
+availability: Na sklade
+description_on_page: 1 kroon = 100 cent bola oficiálna mena Estónska od 1928 do 2011. Druhá generácia meny bola predstavená v roku 1992, keď nahradila ruský rubeľ (1 kroon=10 rubľov). Nominálna hodnota mincí bola 5, 10, 20 a 50 senti (Al-bronz) a 1 kroon (CuNi). V roku 1997 predstavili 20 senti z niklovej ocele a o rok neskôr 1 kroon Al-bronze. V 1994 zrušili 5 senti mincu, ale zostala v obehu. Kvôli podobnosti s nemeckou markou v roku 1998 demonetizovali 1 kroon mincu 1992, 1993 a 1995 a vydali novú mincu. Existujú aj pamätné 5 kroon mince, ale v obehu sú veľkou raritou. Posledná sada pred eurom bola teda: 5 senti (1991, 1992, 1995) 10 senti (1991, 1992, 1994, 1996, 1997, 1998, 2002, 2006, 2008) 20 senti (1992, 1996, 1997, 1999, 2003, 2004, 2006, 2008) 50 senti (1992, 2004, 2006, 2007) 1 kroon (1992, 1993, 1995, 1998, 2000, 2001, 2003, 2006, 2008) 5 krooni (1993, 1994).
+facts:
+- Mena: Kroon (EEK) / senti
+- Krajina: Estónsko
+- Rok: 1991-2008
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.21-44
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9235-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9235-2.jpg

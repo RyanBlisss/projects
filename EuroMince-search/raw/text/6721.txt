@@ -1,0 +1,18 @@
+product_id: 6721
+url: https://www.euromince.sk/sk/2-euro-bu-karty/6721-2-euro-slovinsko-2011-100-vyrocie-narodenia-franca-rozmana-proof.html
+status: ok
+name: 2 Euro Slovinsko 2011 - 100. výročie narodenia Franca Rozmana (Proof)
+reference: SL2011CK01
+categories: 2 Euro BU karty
+price_eur: 75
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Slovinsko
+- Rok: 2011
+- Náklad: 2.000
+- Kvalita: Proof
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6721-1.jpg

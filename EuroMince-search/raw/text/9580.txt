@@ -1,0 +1,20 @@
+product_id: 9580
+url: https://www.euromince.sk/sk/2-euro-pamatne/9580-2-euro-nemecko-2019-d-30-vyrocie-padu-berlinskeho-muru-unc.html
+status: ok
+name: 2 Euro Nemecko 2019 "D" 30. výročie pádu berlínskeho múru (UNC)
+reference: GE2019CC52
+categories: 2 Euro pamätné
+price_eur: 3
+availability: Vypredané
+description_on_page: Berlínsky múr rozdeľoval Berlín od roku 1961 do roku 1989. Jeho demolácia sa oficiálne začala 13. júna 1990 a bola dokončená v roku 1992. Súčasťou bariéry boli ochranné veže umiestnené pozdĺž veľkých betónových múrov, ktoré ohraničovali oblasť známu ako „pás smrti“. Úrady NDR oficiálne označili Berlínsky múr za „protifašistický ochranný múr“, kým druhá strana hovorila skôr o „múre hanby“, ktorý obmedzoval slobodu pohybu berlínčanov. Minca je spoločná s Francúzskou mincou 2019, ale text na ľavej strane mince je oproti francúzskej minci zjednodušený.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Nemecko
+- Rok: 2019
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Iné: "D" - Mníchov
+- Dátum emisie: 10.10.2019
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9580-1.jpg

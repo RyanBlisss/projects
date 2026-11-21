@@ -1,0 +1,18 @@
+product_id: 15989
+url: https://www.euromince.sk/sk/belgicko/15989-25-euro-belgicko-2023-cyklistika-v-belgicku-bu-francuzska-strana.html
+status: ok
+name: 2,5 Euro Belgicko 2023 - Cyklistika v Belgicku (BU - francúzska strana)
+reference: BE2023TC54
+categories: 2,50 Euro pamätné, Belgicko
+price_eur: 9.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2,50 Euro
+- Krajina: Belgicko
+- Rok: 2023
+- Kvalita: UNC
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15989-1.jpg

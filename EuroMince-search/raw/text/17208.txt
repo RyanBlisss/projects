@@ -1,0 +1,18 @@
+product_id: 17208
+url: https://www.euromince.sk/sk/oficialne-sady/17208-holandsko-2003-baby-sada-8-minci-bu.html
+status: ok
+name: Holandsko 2003 Baby sada 8 mincí (BU)
+reference: NL2003ST08
+categories: Oficiálne sady
+price_eur: 12.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Holandsko
+- Rok: 2003
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17208-1.jpg

@@ -1,0 +1,23 @@
+product_id: 12348
+url: https://www.euromince.sk/sk/usa-ostatne/12348-half-dollar-usa-1986-socha-slobody-s-proof.html
+status: ok
+name: Half dollar USA 1986 Socha slobody "S" (Proof)
+reference: US1986HD104
+categories: Mince z Ameriky, USA ostatné
+price_eur: 7.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1/2 dollar
+- Krajina: USA
+- Rok: 1986
+- Náklad: 6.925.627
+- Kvalita: Proof
+- Prevedenie: 91.67% Cu - 8.33% Ni
+- Hmotnosť: 11,34 g
+- Balenie: Kapsula
+- Iné: 30,6 mm
+- Mincovňa: San Francisco
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12348-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12348-2.jpg

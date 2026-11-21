@@ -1,0 +1,23 @@
+product_id: 13872
+url: https://www.euromince.sk/sk/grecko/13872-10-euro-grecko-2003-proof.html
+status: ok
+name: 10 Euro Grécko 2003 (Proof)
+reference: GR2003XC01
+categories: 10 Euro pamätné, Grécko
+price_eur: 35
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Grécko
+- Rok: 2003
+- Náklad: 50.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 9,75 g
+- Balenie: Etui
+- Iné: 28,25 mm
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13872-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13872-2.jpg

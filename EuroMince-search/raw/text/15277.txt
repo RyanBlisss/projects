@@ -1,0 +1,19 @@
+product_id: 15277
+url: https://www.euromince.sk/sk/oficialne-sady/15277-irsko-2022-sada-8-minci-bu.html
+status: ok
+name: Írsko 2022 sada 8 mincí (BU)
+reference: IR2022ST01
+categories: Oficiálne sady
+price_eur: 36.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Írsko
+- Rok: 2022
+- Náklad: 5.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Írska mincovňa Dublin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15277-1.jpg

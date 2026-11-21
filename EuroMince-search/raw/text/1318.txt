@@ -1,0 +1,19 @@
+product_id: 1318
+url: https://www.euromince.sk/sk/50-cent-obehove/1318-50-cent-vatikan-2015-unc.html
+status: ok
+name: 50 cent Vatikán 2015 (UNC)
+reference: VT2015OC16
+categories: 50 cent obehové
+price_eur: 2.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Vatikan
+- Rok: 2015
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1318-1.jpg

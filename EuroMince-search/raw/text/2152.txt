@@ -1,0 +1,19 @@
+product_id: 2152
+url: https://www.euromince.sk/sk/1-euro-obehove/2152-1-euro-luxembursko-2015-unc.html
+status: ok
+name: 1 Euro Luxembursko 2015 (UNC)
+reference: LX2015OC02
+categories: 1 Euro obehové
+price_eur: 2.4
+availability: Na sklade
+description_on_page: Na minci je vyobrazený Henri Albert Guillaume, hlava Luxemburska. Henri je synom veľkovojvodu Jeana Luxemburského a Charlotte.
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Luxemb.
+- Rok: 2015
+- Kvalita: UNC
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2152-1.jpg

@@ -1,0 +1,21 @@
+product_id: 8570
+url: https://www.euromince.sk/sk/2019/8570-2-euro-belgicko-2019-25-vyrocie-europskeho-menoveho-institutu-bu-francuzska-strana.html
+status: ok
+name: 2 Euro Belgicko 2019 - 25. výročie Európskeho menového inštitútu (BU - francúzska strana)
+reference: BE2019CK06
+categories: 2 Euro BU karty, 2019
+price_eur: 13.9
+availability: Vypredané
+description_on_page: Vecný opis vzoru: Vo vnútornej časti mince je na pravej strane vyobrazený portrét prvého prezidenta EMI Alexandra Lamfalussyho, pod ktorým je uvedené jeho meno. Na ľavej strane sa uprostred nachádza skratka EMI a nad ňou rok 1994, kedy bol založený inštitút a Lamfalussy sa stal jeho prvým prezidentom. Pod nápisom „EMI“ je vyobrazených niekoľko mincí padajúcich jedna na druhú, na ktorých sa v smere zhora nadol nachádzajú nápisy „€“, „ECU“ a „BEF“. Keďže mincu vydáva Belgicko, rozhodli sme sa pre nápis „BEF“, teda skratku bývalej belgickej národnej meny. Vzor má symbolizovať prechod od národných mien k jednotnej európskej mene euro, keďže EMI sa sústreďovalo predovšetkým na vytvorenie Európskeho systému centrálnych bánk vrátane ECB a novej meny. V hornej časti mince je vľavo umiestnený nápis „European Monetary Institute“. Keďže mince bude raziť spoločnosť Royal Dutch Mint, na ľavej strane sa nachádza značka utrechtskej mincovne Merkúrova palica spoločne s úradnou značkou belgickej mincovne, erbom mesta Herzele. V spodnej časti je umiestnený kód krajiny BE a označenie roka 2019. Napravo sú vpísané iniciály LL autora mince pána Luca Luycxa. Vo vonkajšom prstenci mince je vyobrazených dvanásť hviezd vlajky Európskej únie.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Belgicko
+- Rok: 2019
+- Náklad: 150.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 05/2019
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8570-1.jpg

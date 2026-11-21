@@ -1,0 +1,20 @@
+product_id: 4392
+url: https://www.euromince.sk/sk/1-euro-obehove/4392-1-euro-spanielsko-2003-unc.html
+status: ok
+name: 1 Euro Španielsko 2003 (UNC)
+reference: SP2003OC02
+categories: 1 Euro obehové
+price_eur: 2.5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Španielsko
+- Rok: 2003
+- Náklad: 297.400.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4392-1.jpg

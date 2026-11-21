@@ -1,0 +1,21 @@
+product_id: 6004
+url: https://www.euromince.sk/sk/2-euro-pamatne/6004-2-euro-nemecko-2018-a-helmut-schmidt-unc.html
+status: ok
+name: 2 Euro Nemecko 2018  "A" Helmut Schmidt (UNC)
+reference: GE2018CC11
+categories: 2 Euro pamätné
+price_eur: 3.3
+availability: Vypredané
+description_on_page: Motív : 100-té výročie narodenia veľkého nemeckého štátnika a kancelára Helmuta Schmidta (1918 – 2015) Vecný opis vzoru : Na minci je vyobrazený Helmut Schmidt v charakteristickej póze, keď sa s niekým zhovára. Vpravo hore je v polkruhu uvedený nápis „HELMUT SCHMIDT" a vyobrazenia sú uvedené roky „1918 – 2015". Značka príslušnej mincovne sa nachádza pod rokmi. Na ľavej strane je uvedený kód vydávajúcej krajiny „D" a pod ním je rok vydania „2018". V dolnej časti sú uvedené iniciály umelca. Vo vonkajšom prstenci mince je vyobrazených dvanásť hviezd vlajky Európskej únie.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Nemecko
+- Rok: 2018
+- Náklad: 6.000.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Iné: "A" - Berlin
+- Dátum emisie: 30.1.2018
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6004-1.jpg

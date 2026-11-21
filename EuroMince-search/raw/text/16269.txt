@@ -1,0 +1,19 @@
+product_id: 16269
+url: https://www.euromince.sk/sk/1-euro-obehove/16269-1-euro-vatikan-2023-karta-c-2-bu.html
+status: ok
+name: 1 Euro Vatikán 2023 - karta č. 2 (BU)
+reference: VT2023OC52
+categories: 1 Euro obehové
+price_eur: 9.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Vatikan
+- Rok: 2023
+- Kvalita: BU
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16269-1.jpg

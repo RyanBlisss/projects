@@ -1,0 +1,18 @@
+product_id: 2229
+url: https://www.euromince.sk/sk/sypane-sady/2229-sada-7-rakuskych-minci-2016-unc.html
+status: ok
+name: Sada 7 rakúskych mincí 2016 (UNC)
+reference: AT2016SS01
+categories: Sypané sady
+price_eur: 30
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1,88 Euro
+- Krajina: Rakúsko
+- Rok: 2016
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2229-1.jpg

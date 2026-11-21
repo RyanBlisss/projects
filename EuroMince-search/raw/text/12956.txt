@@ -1,0 +1,18 @@
+product_id: 12956
+url: https://www.euromince.sk/sk/sypane-sady/12956-sada-8-rakuskych-minci-2021-unc.html
+status: ok
+name: Sada 8 rakúskych mincí 2021 (UNC)
+reference: AT2021SS01
+categories: Sypané sady
+price_eur: 6.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Rakúsko
+- Rok: 2021
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12956-1.jpg

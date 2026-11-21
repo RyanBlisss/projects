@@ -1,0 +1,21 @@
+product_id: 1682
+url: https://www.euromince.sk/sk/10-cent-obehove/1682-10-cent-holandsko-1999-unc.html
+status: ok
+name: 10 cent Holandsko 1999 (UNC)
+reference: NL1999OC05
+categories: 10 cent obehové
+price_eur: 0.5
+availability: Vypredané
+description_on_page: Euromince s holandským národným motívom sú v obehu od 1. januára 2002. Na všetkých minciach až do roku 2013 je portrét kráľovnej Beatrix od autora Bruno Ninaber van Eyben. Portrét je uprostred mince a na obvode mince je nápis „Beatrix Konigin der Nederlanden“ (holandská kráľovna Beatrix). Na minciach je zobrazený aj rok emisie mince a 12 hviezd Európskej únie.
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Holandsko
+- Rok: 1999
+- Náklad: 149.700.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Emisná cena: 50 cent
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1682-1.jpg

@@ -1,0 +1,18 @@
+product_id: 513
+url: https://www.euromince.sk/sk/sypane-sady/513-finsko-2004-sada-8-eurominci-unc.html
+status: ok
+name: Fínsko 2004 sada 8 euromincí (UNC)
+reference: FI2004SS01
+categories: Sypané sady
+price_eur: 12.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Fínsko
+- Rok: 2004
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/513-1.jpg

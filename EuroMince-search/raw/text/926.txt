@@ -1,0 +1,18 @@
+product_id: 926
+url: https://www.euromince.sk/sk/sypane-sady/926-sada-8-talianskych-minci-2014-unc.html
+status: ok
+name: Sada 8 talianskych mincí 2014 (UNC)
+reference: IT2014SS01
+categories: Sypané sady
+price_eur: 14
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Taliansko
+- Rok: 2014
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/926-1.jpg

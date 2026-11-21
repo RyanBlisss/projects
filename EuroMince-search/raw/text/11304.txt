@@ -1,0 +1,14 @@
+product_id: 11304
+url: https://www.euromince.sk/sk/vatikan/11304-obal-na-2-euro-vatikan-2011-xxvi-svetove-stretnutie-mladeze-v-madride.html
+status: ok
+name: Obal na 2 Euro Vatikán 2011 - XXVI. svetové stretnutie mládeže v Madride
+reference: VT2011PB01
+categories: Zbieram iné, Originálne púzdra, Vatikán - 2 Euro
+price_eur: 3
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Krajina: Vatikan
+- Rok: 2011
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11304-1.jpg

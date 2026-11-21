@@ -1,0 +1,14 @@
+product_id: 11300
+url: https://www.euromince.sk/sk/vatikan/11300-obal-na-2-euro-vatikan-2019-sixtinska-kaplnka.html
+status: ok
+name: Obal na 2 Euro Vatikán 2019 - Sixtínska kaplnka
+reference: VT2019PB02
+categories: Zbieram iné, Originálne púzdra, Vatikán - 2 Euro
+price_eur: 1.5
+availability: Vypredané
+description_on_page: Sixtínska kaplnka je súčasťou Apoštolského paláca vo Vatikáne. Kaplnku si dal postaviť pápež Sixtus IV. v rokoch 1473 – 1484 ako vlastnú, súkromnú kaplnku. Ako podklad pre stavbu slúžili plány Giovanniho de Dolciho a Baccia Pontelliho. Sixtínska kaplnka je preslávená najmä freskovou výzdobou stien a stropu dielami talianskych renesančných umelcov ako Pinturicchio, Sandro Botticelli, Cosimo Roselli, ... Zároveň je aj živým sakrálnym priestorom, od roku 1870 je totiž pravidelným miestom konania tzv. konkláve, t. j. voľby nového pontifika.
+facts:
+- Krajina: Vatikan
+- Rok: 2019
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11300-1.jpg

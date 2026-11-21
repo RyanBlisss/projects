@@ -1,0 +1,20 @@
+product_id: 11326
+url: https://www.euromince.sk/sk/oficialne-sady/11326-monaco-2002-sada-8-minci-bu.html
+status: ok
+name: Monaco 2002 sada 8 mincí (BU)
+reference: MC2002ST01
+categories: Oficiálne sady
+price_eur: 275
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Monaco
+- Rok: 2002
+- Náklad: 40.000
+- Kvalita: BU
+- Balenie: Folder
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11326-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11326-2.jpg

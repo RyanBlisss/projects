@@ -1,0 +1,20 @@
+product_id: 8126
+url: https://www.euromince.sk/sk/2018/8126-sada-10-minci-spanielsko-2018-bu.html
+status: ok
+name: Sada 10 mincí Španielsko 2018 (BU)
+reference: SP2018ST01
+categories: Oficiálne sady, 2018
+price_eur: 32
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 7,88 Euro
+- Krajina: Španielsko
+- Rok: 2018
+- Náklad: 20.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8126-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8126-2.jpg

@@ -1,0 +1,21 @@
+product_id: 14072
+url: https://www.euromince.sk/sk/san-marino/14072-10-euro-san-marino-2021-prva-medaila-na-oh-unc.html
+status: ok
+name: 10 Euro San Marino 2021 - Prvá medaila na OH (UNC)
+reference: SM2021XC41
+categories: 10 Euro pamätné, San Marino
+price_eur: 45.9
+availability: Vypredané
+description_on_page: Prvú olympijské medailu pre San Maríno získala Alessandra Perilli, v spolupráci s Gianom Marcom Bertim 31. júla 2021 získala striebornú medailu vo finálovom zápase proti Španielsku v súťaži zmiešaných tímov. Zlatá medaila im ušla len o jediný terč. Na rube mince sú zobrazené busty dvoch športovcov so zbraňami - na puške je pridaná farba, ktorá pripomína bronzovú medailu.
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: San Marino
+- Rok: 2021
+- Náklad: 4.000
+- Kvalita: UNC
+- Prevedenie: Ag
+- Balenie: Etui
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14072-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14072-2.jpg

@@ -1,0 +1,21 @@
+product_id: 14812
+url: https://www.euromince.sk/sk/1-cent-obehove/14812-1-cent-san-marino-2022-novy-design-unc.html
+status: ok
+name: 1 cent San Marino 2022 (UNC)
+reference: SM2022OC08
+categories: 1 cent obehové
+price_eur: 8
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: San Marino
+- Rok: 2022
+- Náklad: 21.000
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+- Poznámka: dostupnosť len v sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14812-1.jpg

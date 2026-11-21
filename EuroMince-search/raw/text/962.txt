@@ -1,0 +1,19 @@
+product_id: 962
+url: https://www.euromince.sk/sk/2-euro-pamatne/962-2-euro-malta-2015-prvy-let-unc.html
+status: ok
+name: 2 Euro Malta 2015 - Prvý let (UNC)
+reference: MT2015CC01
+categories: 2 Euro pamätné
+price_eur: 9.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Malta
+- Rok: 2015
+- Náklad: 300.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Dátum emisie: 25.05.2015
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/962-1.jpg

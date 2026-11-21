@@ -1,0 +1,20 @@
+product_id: 10403
+url: https://www.euromince.sk/sk/50-cent-karty/10403-50-cent-vatikan-2020-oficialna-karta-so-znamkou-no-33-bu.html
+status: ok
+name: 50 cent Vatikán 2020 oficiálna karta so známkou No. 33 (BU)
+reference: VT2020OCZ05
+categories: 50 cent karty
+price_eur: 7.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Vatikan
+- Rok: 2020
+- Náklad: 12.000
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10403-1.jpg

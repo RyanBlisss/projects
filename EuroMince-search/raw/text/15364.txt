@@ -1,0 +1,13 @@
+product_id: 15364
+url: https://www.euromince.sk/sk/na-viac-minci/15364-leuchtturm-volterra-drevena-kazeta-na-nemecke-20-euro-mince.html
+status: ok
+name: Leuchtturm Volterra drevená kazeta na nemecké 20 euro mince
+reference: LM350494AC
+categories: Zbieram iné, Na viac mincí
+price_eur: 49
+availability: Posledné kusy na sklade
+description_on_page: Prémiová, vysokokvalitná, mahagónová kazeta na 30 ks mincí - napríklad na Nemecké 20-eurové pamätné mince v kapsuli 38 mm Celková rozmer: 305 x 30 x 245 mm. Kapsule nie sú súčasťou balenia.
+facts:
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15364-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15364-2.jpg

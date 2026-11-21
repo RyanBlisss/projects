@@ -1,0 +1,19 @@
+product_id: 9589
+url: https://www.euromince.sk/sk/sypane-sady/9589-portugalsko-2019-sada-8-minci-unc.html
+status: ok
+name: Portugalsko 2019 sada 8 mincí (UNC)
+reference: PT2019SS01
+categories: Sypané sady
+price_eur: 29.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Portugalsko
+- Rok: 2019
+- Náklad: 18.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9589-1.jpg

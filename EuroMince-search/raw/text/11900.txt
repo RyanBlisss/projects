@@ -1,0 +1,24 @@
+product_id: 11900
+url: https://www.euromince.sk/sk/rakusko/11900-5-euro-rakusko-2021-novorocna-minca-janus-bu.html
+status: ok
+name: 5 Euro Rakúsko 2021 - Novoročná minca Janus (BU)
+reference: AT2021VC02
+categories: 5 Euro pamätné, Rakúsko
+price_eur: 19
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Rakúsko
+- Rok: 2021
+- Náklad: 50.000
+- Kvalita: BU
+- Prevedenie: Ag 925
+- Hmotnosť: 7.78 g / 0.25 oz 
+- Balenie: Karta
+- Iné: 28,5 mm
+- Dátum emisie: 2.12.2020
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11900-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11900-2.jpg

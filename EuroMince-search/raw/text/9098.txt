@@ -1,0 +1,19 @@
+product_id: 9098
+url: https://www.euromince.sk/sk/sypane-sady/9098-sada-slovenskych-minci-2009-unc.html
+status: ok
+name: Sada Slovenských mincí 2009 (UNC)
+reference: SK2009SS5
+categories: Sypané sady
+price_eur: 8
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovensko
+- Rok: 2009
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9098-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9098-2.jpg

@@ -1,0 +1,19 @@
+product_id: 5275
+url: https://www.euromince.sk/sk/1-euro-obehove/5275-1-euro-grecko-2013-unc.html
+status: ok
+name: 1 Euro Grécko 2013 (UNC)
+reference: GR2013OC02
+categories: 1 Euro obehové
+price_eur: 7
+availability: Posledné kusy na sklade
+description_on_page: Sova je symbolom bohyne Athény. Bola vyobrazená už aj na starovekej gréckej tetradrachme v 5. storočí pred našim letopočtom. Athéna je v gréckej mytologii dcérou najvyššieho boha Dia. Je bohyňou múdrosti, víťaznej vojny, ochránkyňa statočnosti, práva, spravodlivosti a umenia.
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Grécko
+- Rok: 2013
+- Kvalita: UNC
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5275-1.jpg

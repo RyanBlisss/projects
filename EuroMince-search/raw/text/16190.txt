@@ -1,0 +1,18 @@
+product_id: 16190
+url: https://www.euromince.sk/sk/2023/16190-2-euro-luxembursko-2023-175-vyrocie-vzniku-poslaneckej-snemovne-ii-farebna-unc.html
+status: ok
+name: 2 Euro Luxembursko 2023 - 175. výročie vzniku Poslaneckej snemovne II. (farebná UNC)
+reference: LX2023FCT05
+categories: 2 Euro farebné, 2023
+price_eur: 15.9
+availability: Na sklade
+description_on_page: 175. výročie vzniku Poslaneckej snemovne a prvej ústavy v roku 1848
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Luxemb.
+- Rok: 2023
+- Kvalita: UNC
+- Prevedenie: Farebné (vnútorná časť národnej strany farebne zvýraznená)
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16190-1.jpg

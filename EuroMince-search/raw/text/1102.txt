@@ -1,0 +1,20 @@
+product_id: 1102
+url: https://www.euromince.sk/sk/sypane-sady/1102-sada-8-eurominci-malta-2013-bu.html
+status: ok
+name: Sada 8 euromincí Malta 2013 (BU)
+reference: MT2013SS02
+categories: Sypané sady
+price_eur: 16
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Malta
+- Rok: 2013
+- Náklad: 35.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Blister
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1102-1.jpg

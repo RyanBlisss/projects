@@ -1,0 +1,12 @@
+product_id: 17127
+url: https://www.euromince.sk/sk/katalog/17127-cierne-rukavice-z-mikrovlakna-velkost-s-1-par.html
+status: ok
+name: Čierne rukavice z mikrovlákna, veľkosť S (1 pár)
+reference: LM367873AC
+categories: none
+price_eur: 9.9
+availability: Na sklade
+description_on_page: none
+facts:
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17127-1.jpg

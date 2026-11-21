@@ -1,0 +1,3 @@
+product_id: 17284
+url: https://www.euromince.sk/sk/katalog/17284-cad-2024-5000-frankov-mysiarka-1-oz-999-ag.html
+status: 404, the sitemap lists this URL but the page is gone

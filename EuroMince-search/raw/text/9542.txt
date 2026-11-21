@@ -1,0 +1,21 @@
+product_id: 9542
+url: https://www.euromince.sk/sk/10-cent-obehove/9542-10-cent-san-marino-2017-novy-design-unc.html
+status: ok
+name: 10 cent San Marino 2017 - Nový design  (UNC)
+reference: SM2017OC05
+categories: 10 cent obehové
+price_eur: 15
+availability: Vypredané
+description_on_page: Kostol Sv.Františka
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: San Marino
+- Rok: 2017
+- Náklad: 36.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+- Poznámka: dostupnosť len v sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9542-1.jpg

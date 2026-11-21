@@ -1,0 +1,18 @@
+product_id: 10529
+url: https://www.euromince.sk/sk/nemecko/10529-5-euro-nemecko-f-2016-planeta-zem-numizmaticka-obalka-unc.html
+status: ok
+name: 5 Euro Nemecko 2016 "F" Planéta Zem numizmatická obálka  (UNC)
+reference: GE2016VC09
+categories: 5 Euro pamätné, Nemecko
+price_eur: 49
+availability: Vypredané
+description_on_page: Zvláštnosťou mince je oddelenie dvoch kovových častí zo zliatín medi a niklu prúžkom z priehľadného modrého polyméru. Stred symbolizuje Zem, vonkajší prstenec zo zliatiny s mierne odlišným pomerom medi a niklu okolitý vesmír. Polymér bol vyvinutý v Leibnizovom inštitúte pre interaktívne materiály obsahuje podľa tvorcov čiastočky tekutých kryštálov, pri podsvietení mince z opačnej strany sa následne prúžok jagá. Podľa nemeckých úradov má riešenie dostatočné parametre odolnosti aj bezpečnosti na výrobu mincí. Hmotnosť mince je 9 gramov a jej priemer je 27.25 mm. Náklad je 2.25 miliónov kusov, dva milióny v UNC a 250 tisíc v Proof kvalite.
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Nemecko
+- Rok: 2016
+- Kvalita: UNC
+- Balenie: Karta
+- Iné: "F" - Stuttgart
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10529-1.jpg

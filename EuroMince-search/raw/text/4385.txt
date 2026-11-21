@@ -1,0 +1,20 @@
+product_id: 4385
+url: https://www.euromince.sk/sk/20-cent-obehove/4385-20-cent-belgicko-2011-unc.html
+status: ok
+name: 20 cent Belgicko 2011 (UNC)
+reference: BE2011OC04
+categories: 20 cent obehové
+price_eur: 0.6
+availability: Vypredané
+description_on_page: Národná strana mince vyobrazuje portrét jeho výsosti Alberta II., kráľa Belgicka
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Belgicko
+- Rok: 2011
+- Náklad: 40.250.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4385-1.jpg

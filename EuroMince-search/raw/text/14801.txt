@@ -1,0 +1,24 @@
+product_id: 14801
+url: https://www.euromince.sk/sk/rakusko/14801-10-euro-rakusko-2015-burgenland-bu.html
+status: ok
+name: 10 Euro Rakúsko 2015 Burgenland (BU)
+reference: AT2015XC73
+categories: 10 Euro pamätné, Rakúsko
+price_eur: 17.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Rakúsko
+- Rok: 2015
+- Náklad: 40.000
+- Kvalita: BU
+- Prevedenie: Ag 925
+- Hmotnosť: 16 g / 17,3 g
+- Balenie: Karta
+- Iné: 32 mm
+- Dátum emisie: 7.10.2015
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14801-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14801-2.jpg

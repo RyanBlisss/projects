@@ -1,0 +1,23 @@
+product_id: 12377
+url: https://www.euromince.sk/sk/10-euro-pamatne/12377-10-euro-francuzsko-2019-asterix-proof.html
+status: ok
+name: 10 Euro Francúzsko 2019 - Asterix (Proof)
+reference: FR2019XC85
+categories: 10 Euro pamätné
+price_eur: 69
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Francúzsko
+- Rok: 2019
+- Náklad: 3.000
+- Kvalita: Proof
+- Prevedenie: Ag 900
+- Hmotnosť: 22,2 g
+- Balenie: Etui
+- Iné: 37 mm
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12377-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12377-2.jpg

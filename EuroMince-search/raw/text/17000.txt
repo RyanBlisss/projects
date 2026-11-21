@@ -1,0 +1,21 @@
+product_id: 17000
+url: https://www.euromince.sk/sk/katalog/17000-5-libier-velka-britania-2021-mr-man-bu.html
+status: ok
+name: 5 libier Veľká Británia 2021 - Mr. Man (BU)
+reference: UK2021P5N3
+categories: none
+price_eur: 16.5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: £5
+- Krajina: Veľká Británia
+- Rok: 2021
+- Kvalita: BU
+- Prevedenie: CuNi
+- Hmotnosť: 28.28 g
+- Balenie: Karta
+- Iné: 38.61 mm
+- Mincovňa: The Royal Mint
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17000-1.jpg

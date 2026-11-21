@@ -1,0 +1,21 @@
+product_id: 9925
+url: https://www.euromince.sk/sk/usa-1-dolar/9925-1-dollar-usa-d-2019-new-jersey-unc.html
+status: ok
+name: 1 dollar USA 2019 New Jersey "D" (UNC)
+reference: US2019OD024
+categories: Mince z Ameriky, USA 1 dolár
+price_eur: 2.75
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 dolár
+- Krajina: USA
+- Rok: 2019
+- Kvalita: UNC
+- Prevedenie: 88,5% Cu - 6% Zn - 3,5% Mn - 2% Ni
+- Hmotnosť: 8,100 g
+- Balenie: Zap. sáčok
+- Iné: 26,49 mm
+- Mincovňa: Denver
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9925-1.jpg

@@ -1,0 +1,22 @@
+product_id: 2535
+url: https://www.euromince.sk/sk/2-euro-farebne/2535-2-euro-finsko-2015-jean-sibelius-iii-farebna-unc.html
+status: ok
+name: 2 Euro Fínsko 2015 - Jean Sibelius III. (farebná UNC)
+reference: FI2015FCV22
+categories: 2 Euro farebné
+price_eur: 9.9
+availability: Posledné kusy na sklade
+description_on_page: Prvá fínska 2 Euro pamätná minca je venovaná fínskemu skladateľovi Jean Sibeliusovi, ktorý sa narodil pred 150 rokmi (12.8.1865). Národná strana navrhnutá Norou Tapper , ukazuje hviezdnu oblohu z Ainol , z rodiska Sibelia a borovicový les .
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Fínsko
+- Rok: 2015
+- Náklad: 1.000.000
+- Kvalita: UNC
+- Prevedenie: Farebné (vnútorná časť národnej strany farebne zvýraznená)
+- Balenie: Kapsula
+- Dátum emisie: 18.2.2015
+- Emisná cena: 2 Euro
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2535-1.jpg

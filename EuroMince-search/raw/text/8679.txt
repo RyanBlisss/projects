@@ -1,0 +1,18 @@
+product_id: 8679
+url: https://www.euromince.sk/sk/2019/8679-nemecko-2019-f-sada-8-minci-unc.html
+status: ok
+name: Nemecko 2019 "F" sada 8 mincí (UNC)
+reference: GE2019SS03
+categories: Sypané sady, 2019
+price_eur: 13.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Nemecko
+- Rok: 2019
+- Kvalita: UNC
+- Balenie: Blister
+- Iné: "F" - Stuttgart
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8679-1.jpg

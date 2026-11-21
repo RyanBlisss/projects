@@ -1,0 +1,22 @@
+product_id: 14465
+url: https://www.euromince.sk/sk/10-euro-pamatne/14465-10-euro-francuzsko-2022-rok-tigra-proof.html
+status: ok
+name: 10 Euro Francúzsko 2022 - Rok tigra (Proof)
+reference: FR2022XC89
+categories: 10 Euro pamätné
+price_eur: 71
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Francúzsko
+- Rok: 2022
+- Kvalita: Proof
+- Prevedenie: Ag 999
+- Hmotnosť: 22,2 g
+- Balenie: Etui
+- Iné: 37 mm
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14465-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14465-2.jpg

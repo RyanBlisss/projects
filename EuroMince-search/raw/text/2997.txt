@@ -1,0 +1,22 @@
+product_id: 2997
+url: https://www.euromince.sk/sk/san-marino/2997-5-euro-san-marino-2003-olympijske-hry-proof.html
+status: ok
+name: 5 Euro San Marino 2003 - Olympijské hry (Proof)
+reference: SM2003AG01
+categories: San Marino
+price_eur: 21
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: San Marino
+- Rok: 2003
+- Náklad: 37.000
+- Kvalita: Proof
+- Prevedenie: Ag 925/1000
+- Hmotnosť: 18 g
+- Balenie: Kapsula
+- Iné: Diameter 32 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2997-1.jpg

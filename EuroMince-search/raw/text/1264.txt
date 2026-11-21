@@ -1,0 +1,19 @@
+product_id: 1264
+url: https://www.euromince.sk/sk/oficialne-sady/1264-nemecko-2002-j-sada-8-eurominci-bu.html
+status: ok
+name: Nemecko 2002 "J" sada 8 euromincí (BU)
+reference: GE2002ST05
+categories: Oficiálne sady
+price_eur: 10
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Nemecko
+- Rok: 2002
+- Náklad: 135.000
+- Kvalita: BU
+- Balenie: Karta
+- Iné: "J" - Hamburg
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1264-1.jpg

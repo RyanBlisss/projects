@@ -1,0 +1,3 @@
+product_id: 12941
+url: https://www.euromince.sk/sk/afrika/12941-liberia-2-mince-2000-unc.html
+status: 404, the sitemap lists this URL but the page is gone

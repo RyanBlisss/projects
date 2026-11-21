@@ -1,0 +1,22 @@
+product_id: 13542
+url: https://www.euromince.sk/sk/strieborne-a-zlate/13542-10-euro-nemecko-d-2021-vo-vode-unc.html
+status: ok
+name: 10 Euro Nemecko 2021 "D" Vo vode (UNC)
+reference: GE2021XC12
+categories: none
+price_eur: 14.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Nemecko
+- Rok: 2021
+- Náklad: 5 x 300.000
+- Kvalita: UNC
+- Prevedenie: CuNi + polymer
+- Hmotnosť: 9.8g Ø
+- Balenie: Zap. sáčok
+- Iné: "D" - Mníchov
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13542-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13542-2.jpg

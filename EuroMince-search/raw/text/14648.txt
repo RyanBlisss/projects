@@ -1,0 +1,20 @@
+product_id: 14648
+url: https://www.euromince.sk/sk/2-euro-pamatne/14648-2-euro-litva-2022-basketbal-unc.html
+status: ok
+name: 2 Euro Litva 2022 - Basketbal (UNC)
+reference: LI2022CC01
+categories: 2 Euro pamätné
+price_eur: 3
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Litva
+- Rok: 2022
+- Náklad: 500.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Dátum emisie: 21.4.2022
+- Mincovňa: Národná mincovňa Litva - Vilnius
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14648-1.jpg

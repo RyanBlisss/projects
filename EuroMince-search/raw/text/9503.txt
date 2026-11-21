@@ -1,0 +1,19 @@
+product_id: 9503
+url: https://www.euromince.sk/sk/taliansko/9503-5-euro-taliansko-2019-fausto-coppi-bu.html
+status: ok
+name: 5 Euro Taliansko 2019 - Fausto Coppi (BU)
+reference: IT2019VXC76
+categories: 5 Euro pamätné, Taliansko
+price_eur: 24.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Taliansko
+- Rok: 2019
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9503-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9503-2.jpg

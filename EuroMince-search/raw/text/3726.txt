@@ -1,0 +1,19 @@
+product_id: 3726
+url: https://www.euromince.sk/sk/2015/3726-sada-9-eurominci-lotyssko-2015-proof.html
+status: ok
+name: Lotyšsko 2015 sada 9 euromincí (Proof)
+reference: LT2015ST31
+categories: Oficiálne sady, 2015
+price_eur: 85
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Lotyšsko
+- Rok: 2015
+- Náklad: 5.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3726-1.jpg

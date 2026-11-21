@@ -1,0 +1,3 @@
+product_id: 17051
+url: https://www.euromince.sk/sk/europa/17051-francuzsko-5-frankov-1949-au.html
+status: 404, the sitemap lists this URL but the page is gone

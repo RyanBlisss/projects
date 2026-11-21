@@ -1,0 +1,23 @@
+product_id: 16631
+url: https://www.euromince.sk/sk/rakusko/16631-3-euro-rakusko-2023-certotvare-ryby-unc.html
+status: ok
+name: 3 Euro Rakúsko 2023 - Čertotvaré ryby (UNC)
+reference: AT2023XC91
+categories: 3 Euro pamätné, Rakúsko
+price_eur: 16.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3 Euro
+- Krajina: Rakúsko
+- Rok: 2023
+- Náklad: 65.000
+- Kvalita: BU
+- Prevedenie: CuNi 25
+- Hmotnosť: 16 g
+- Iné: 34 mm
+- Dátum emisie: 13.9.2023
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16631-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16631-2.jpg

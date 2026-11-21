@@ -1,0 +1,20 @@
+product_id: 6823
+url: https://www.euromince.sk/sk/2012/6823-2-euro-grecko-2012-10-vyrocia-vzniku-eura-bu.html
+status: ok
+name: 2 Euro Grécko 2012 - 10. výročia vzniku Eura (BU)
+reference: GR2012CK01
+categories: 2 Euro BU karty, 2012
+price_eur: 19.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Grécko
+- Rok: 2012
+- Náklad: 5000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6823-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6823-2.jpg

@@ -1,0 +1,22 @@
+product_id: 16822
+url: https://www.euromince.sk/sk/belgicko/16822-10-euro-belgicko-2023-hanzovne-mesta-v-belgicku-proof.html
+status: ok
+name: 10 Euro Belgicko 2023 - Hanzovné mestá v Belgicku (Proof)
+reference: BE2023XC06
+categories: 10 Euro pamätné, Belgicko
+price_eur: 59
+availability: Vypredané
+description_on_page: Vedeli ste, že obchodná sieť Hanzy sa rozprestierala vo viac ako 200 mestách v Európe: od malých, pôvabných provinčných mestečiek až po hrdé metropoly, ktoré sa stále počítajú medzinárodnom obchode? Len si spomeňte na Hamburg, Kolín a Frankfurt... Štokholm vo Švédsku alebo Krakov v Poľsku... alebo – nám bližšie – holandské mesto Kampen a Benátky severu: romantické Bruggy!
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Belgicko
+- Rok: 2023
+- Náklad: 5.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 18.75 g
+- Balenie: Etui
+- Iné: 33 mm
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16822-1.jpg

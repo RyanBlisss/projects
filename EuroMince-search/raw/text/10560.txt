@@ -1,0 +1,20 @@
+product_id: 10560
+url: https://www.euromince.sk/sk/2010/10560-grecko-2010-sada-biodiversity-s-10-euro-ag-mincou-bu.html
+status: ok
+name: Grécko 2010 sada Biodiversity s 10 Euro Ag mincou (BU)
+reference: GR2010ST09
+categories: Oficiálne sady, 2010
+price_eur: 59
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 13,88 Euro
+- Krajina: Grécko
+- Rok: 2010
+- Náklad: 5.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10560-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10560-2.jpg

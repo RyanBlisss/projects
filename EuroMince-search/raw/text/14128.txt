@@ -1,0 +1,20 @@
+product_id: 14128
+url: https://www.euromince.sk/sk/2004/14128-francuzsko-2004-maly-princ-sada-8-eurominci-bu.html
+status: ok
+name: Francúzsko 2004 Malý princ - sada 8 euromincí (BU)
+reference: FR2004ST08
+categories: Oficiálne sady, 2004
+price_eur: 42
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Francúzsko
+- Rok: 2004
+- Náklad: 5.399
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14128-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14128-2.jpg

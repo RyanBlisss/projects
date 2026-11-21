@@ -1,0 +1,20 @@
+product_id: 10868
+url: https://www.euromince.sk/sk/20-cent-obehove/10868-20-cent-vatikan-2013-bu.html
+status: ok
+name: 20 cent Vatikán 2013 (BU)
+reference: VT2013OC04
+categories: 20 cent obehové
+price_eur: 6
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Vatikan
+- Rok: 2013
+- Náklad: 84.000
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10868-1.jpg

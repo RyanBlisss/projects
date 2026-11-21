@@ -1,0 +1,20 @@
+product_id: 7344
+url: https://www.euromince.sk/sk/1-euro-obehove/7344-1-euro-vatikan-2016-frantisek-bu.html
+status: ok
+name: 1 Euro Vatikán 2016 František (BU)
+reference: VT2016OC02
+categories: 1 Euro obehové
+price_eur: 15
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Vatikan
+- Rok: 2016
+- Náklad: 88.000
+- Kvalita: BU
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Kapsula
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7344-1.jpg

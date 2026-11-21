@@ -1,0 +1,21 @@
+product_id: 17388
+url: https://www.euromince.sk/sk/ukrajina/17388-5-hrivna-ukrajina-2023-ochrankyne-proof.html
+status: ok
+name: 5 hrivna Ukrajina 2023 - Ochrankyne (Proof)
+reference: WC035EU001
+categories: Mince z Európy, Ukrajina
+price_eur: 22.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Krajina: Ukrajina
+- Rok: 2023
+- Náklad: 50.000
+- Kvalita: Proof
+- Prevedenie: nikel striebro
+- Hmotnosť: 16,5 g /  35 mm
+- Balenie: Karta
+- Mincovňa: National Bank of Ukraine
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17388-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17388-2.jpg

@@ -1,0 +1,3 @@
+product_id: 9026
+url: https://www.euromince.sk/sk/amerika/9026-ekvador-5-minci-2000-unc.html
+status: 404, the sitemap lists this URL but the page is gone

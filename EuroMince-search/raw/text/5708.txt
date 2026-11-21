@@ -1,0 +1,22 @@
+product_id: 5708
+url: https://www.euromince.sk/sk/2-euro-proof-/5708-2-euro-finsko-2017-finska-priroda-proof.html
+status: ok
+name: 2 Euro Fínsko 2017 - Fínska príroda (Proof)
+reference: FI2017CP45
+categories: 2 Euro proof
+price_eur: 22.9
+availability: Vypredané
+description_on_page: Na vnútornej strane mince je motív, ktorý tvorí kartografická podoba Mesiaca, ako ho vidieť z ostrova Harmaja, Fínsko. V hornej časti Mesiaca je vrana, ktorá sedí na konári. Rok vydania „2017“ je umiestnený dolu v strede. Vľavo v strede sa nachádza označenie vydávajúcej krajiny „FI“. Vpravo v strede sa nachádza značka mincovne. Vo vonkajšom prstenci mince je vyobrazených dvanásť hviezd vlajky Európskej únie.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Fínsko
+- Rok: 2017
+- Náklad: 11.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Folder
+- Dátum emisie: 23.10.2017
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5708-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5708-2.jpg

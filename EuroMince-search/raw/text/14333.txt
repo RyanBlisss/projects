@@ -1,0 +1,23 @@
+product_id: 14333
+url: https://www.euromince.sk/sk/holandsko/14333-5-euro-holandsko-2006-australia-proof-karta.html
+status: ok
+name: 5 Euro Holandsko 2006 - Australia (Proof karta)
+reference: NL2006VC63
+categories: 5 Euro pamätné, Holandsko
+price_eur: 25
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Holandsko
+- Rok: 2006
+- Náklad: 22.500
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 11,9 g
+- Balenie: Karta
+- Iné: 29 mm
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14333-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14333-2.jpg

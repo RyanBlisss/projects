@@ -1,0 +1,21 @@
+product_id: 1166
+url: https://www.euromince.sk/sk/2015-vlajka/1166-2-euro-slovensko-2015-30-rokov-europskej-vlajky-25xunc.html
+status: ok
+name: 2 Euro Slovensko 2015 - 30 rokov Europskej vlajky  (25xUNC)
+reference: SK2015RC01
+categories: 2 Euro pamätné, 2015 Vlajka
+price_eur: 55
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Slovensko
+- Rok: 2015
+- Náklad: 1.000.000
+- Kvalita: UNC
+- Balenie: Rolka
+- Dátum emisie: 15.9.2015
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1166-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1166-2.jpg

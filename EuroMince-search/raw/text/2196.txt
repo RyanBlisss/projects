@@ -1,0 +1,18 @@
+product_id: 2196
+url: https://www.euromince.sk/sk/sypane-sady/2196-sada-8-eurominci-grecko-2011-unc.html
+status: ok
+name: Grécko 2011 sada 8 euromincí (UNC)
+reference: GR2011SS01
+categories: Sypané sady
+price_eur: 47
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Grécko
+- Rok: 2011
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2196-1.jpg

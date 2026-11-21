@@ -1,0 +1,20 @@
+product_id: 4062
+url: https://www.euromince.sk/sk/2-cent-obehove/4062-2-cent-irsko-2013-unc.html
+status: ok
+name: 2 cent Írsko 2013 (UNC)
+reference: IR2013OC07
+categories: 2 cent obehové
+price_eur: 1.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Írsko
+- Rok: 2013
+- Náklad: 34.799.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Írska mincovňa Dublin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4062-1.jpg

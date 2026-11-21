@@ -1,0 +1,25 @@
+product_id: 14441
+url: https://www.euromince.sk/sk/rakusko/14441-10-euro-rakusko-2022-pupavka-bu.html
+status: ok
+name: 10 Euro Rakúsko 2022 - Púpavka (BU)
+reference: AT2022XC22
+categories: 10 Euro pamätné, Rakúsko
+price_eur: 34.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Rakúsko
+- Rok: 2022
+- Náklad: 30.000
+- Kvalita: BU
+- Prevedenie: Ag 925
+- Hmotnosť: 0,5 oz
+- Balenie: Karta
+- Iné: 32 mm
+- Dátum emisie: 6.4.2022
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14441-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14441-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14441-3.jpg

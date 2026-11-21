@@ -1,0 +1,22 @@
+product_id: 14985
+url: https://www.euromince.sk/sk/8-euro-pamatne/14985-8-euro-portugalsko-2003-futbal-je-oslava-unc.html
+status: ok
+name: 8 Euro Portugalsko 2003 - Futbal je oslava (UNC)
+reference: PT2003VC14
+categories: 8 Euro pamätné
+price_eur: 11.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Portugalsko
+- Rok: 2003
+- Kvalita: UNC
+- Prevedenie: Ag 500
+- Hmotnosť: 21 g
+- Balenie: Zap. sáčok
+- Iné: Ø 36 mm
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14985-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14985-2.jpg

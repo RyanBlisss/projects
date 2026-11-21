@@ -1,0 +1,21 @@
+product_id: 10329
+url: https://www.euromince.sk/sk/2020/10329-2-euro-estonsko-2020-100-vyrocie-mierovej-zmluvy-s-ruskom-bu-karta.html
+status: ok
+name: 2 Euro Estónsko 2020 - 100. výročie mierovej zmluvy s Ruskom (BU karta)
+reference: ET2020CK01
+categories: 2 Euro BU karty, 2020
+price_eur: 16.9
+availability: Vypredané
+description_on_page: Nová dvojeurová minca na počesť stého výročia mierovej zmluvy podpísanej v Tartu medzi Estónskom a Sovietskym zväzom 2. februára 1920. Zmluva stanovila východnú hranicu Estónska, čím sa ukončila do vojny za nezávislosť.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Estónsko
+- Rok: 2020
+- Náklad: 10.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 2.2.2020
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10329-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10329-2.jpg

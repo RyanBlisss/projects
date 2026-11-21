@@ -1,0 +1,22 @@
+product_id: 6288
+url: https://www.euromince.sk/sk/portugalsko/6288-25-euro-portugalsko-2014-vojenske-letectvo-unc.html
+status: ok
+name: 2,5 Euro Portugalsko 2014 - Vojenske letectvo (UNC)
+reference: PT2014VC58
+categories: 2,50 Euro pamätné, Portugalsko
+price_eur: 4.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2,50 Euro
+- Krajina: Portugalsko
+- Rok: 2014
+- Náklad: 75.000
+- Kvalita: UNC
+- Hmotnosť: 12 g
+- Balenie: Zap. sáčok
+- Iné: Diameter 28 mm
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6288-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6288-2.jpg

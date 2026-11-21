@@ -1,0 +1,23 @@
+product_id: 10110
+url: https://www.euromince.sk/sk/usa-ostatne/10110-half-dollar-usa-2010-d-unc.html
+status: ok
+name: Half dollar USA 2010 "D" (UNC)
+reference: US2010HD101
+categories: Mince z Ameriky, USA ostatné
+price_eur: 1.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1/2 dollar
+- Krajina: USA
+- Rok: 2010
+- Náklad: 1.700.000
+- Kvalita: UNC
+- Prevedenie: 91.67% Cu - 8.33% Ni
+- Hmotnosť: 11,34 g
+- Balenie: Zap. sáčok
+- Iné: 30,6 mm
+- Mincovňa: Denver
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10110-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10110-2.jpg

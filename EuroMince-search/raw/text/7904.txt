@@ -1,0 +1,23 @@
+product_id: 7904
+url: https://www.euromince.sk/sk/rakusko/7904-10-euro-rakusko-2008-seckau-bu.html
+status: ok
+name: 10 Euro Rakúsko 2008 - Seckau (BU)
+reference: AT2008XC73
+categories: 10 Euro pamätné, Rakúsko
+price_eur: 19
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Rakúsko
+- Rok: 2008
+- Náklad: max. 40.000
+- Kvalita: BU
+- Prevedenie: Ag 925
+- Hmotnosť: 16 g
+- Balenie: Karta
+- Iné: 32 mm
+- Dátum emisie: 8.10.2008
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7904-1.jpg

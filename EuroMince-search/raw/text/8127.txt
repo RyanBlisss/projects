@@ -1,0 +1,20 @@
+product_id: 8127
+url: https://www.euromince.sk/sk/spanielsko/8127-sada-9-minci-spanielsko-2019-bu.html
+status: ok
+name: Sada 9 mincí Španielsko 2019 (BU)
+reference: SP2019ST01
+categories: Oficiálne sady, Španielsko
+price_eur: 28.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Španielsko
+- Rok: 2019
+- Náklad: 15.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8127-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8127-2.jpg

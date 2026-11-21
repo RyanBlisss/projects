@@ -1,0 +1,20 @@
+product_id: 16267
+url: https://www.euromince.sk/sk/vatikan/16267-2-euro-vatikan-2023-perugino-bu.html
+status: ok
+name: 2 Euro Vatikán 2023 - Perugino (BU)
+reference: VT2023CK02
+categories: 2 Euro BU karty, Vatikán
+price_eur: 29.9
+availability: Posledné kusy na sklade
+description_on_page: Pietro Perugino (1450-1523) bol taliansky maliar činný v Perugii, Florencii a v Ríme na prelome 15. a 16. storočia. Jeho diela patria k významným dielam vrcholnej renesancie. V roku 1481 bol poverený výzdobou stien Sixtínskej kaplnky. Bol učiteľom Raffaela Santiho. 500. výročie smrti Perugina si zvolili za tému hneď v dvoch miništátoch: Maria Angela Cassol si vybrala za motív mince zo San Marina jeho dielo „Madona s dieťaťom, svätý Sebastián a svätý Ján Krstiteľ“, kým Daniela Fusco na Vatikánskej mincí skombinovala dve diela: autoportrét umelca a "Krst Krista" zo severnej strany Sixtínskej kaplnky.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Vatikan
+- Rok: 2023
+- Náklad: 68.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Folder
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16267-1.jpg

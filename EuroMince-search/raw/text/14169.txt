@@ -1,0 +1,19 @@
+product_id: 14169
+url: https://www.euromince.sk/sk/sypane-sady/14169-slovinsko-2022-sada-8-minci-unc.html
+status: ok
+name: Slovinsko 2022 sada 8 mincí (UNC)
+reference: SL2022SS01
+categories: Sypané sady
+price_eur: 29.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovinsko
+- Rok: 2022
+- Náklad: 6.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14169-1.jpg

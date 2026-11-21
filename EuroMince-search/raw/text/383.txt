@@ -1,0 +1,19 @@
+product_id: 383
+url: https://www.euromince.sk/sk/1-euro-obehove/383-1-euro-litva-2015-unc.html
+status: ok
+name: 1 Euro Litva 2015 (UNC)
+reference: LI2015OC02
+categories: 1 Euro obehové
+price_eur: 2.4
+availability: Vypredané
+description_on_page: Litva (oficiálne Litovská republika), je 3 miliónová krajina na pobreží Baltského mora. Od 1. mája 2004 sú členmi Európskej únie. Podľa pôvodneho plánu chceli prijať euro namiesto litas od 1. januára 2007, ale komisii uznala len štyri z piatich kritérií prijatia eura (miera inflácie bola príliš vysoká) a žiadosť zamietli. V histórii eura sa stalo prvý krát, že žiadosť niektorého členského štátu EÚ bola zamietnutá. Po voľbách, litovský parlament označil za jeden z hlavných cieľov, aby bola nová mena úspešne zavedená. V roku 2013 stanovili nový dátum zavedenia na 1. januára 2015 a tento dátum bol odsúhlasený zo všetkých strán. Litva sa stala 19. členom eurozóny. Euro má zhruba 50%-nú podporu obyvateľstva. Týmto krokom všetky tri pobaltské krajiny úspešne prešli na novú menu (2011 Estónsko, 2014 Lotyšsko). Kurz bol stanovený na 1 EUR = 3,45280 litas. O nové mince sa postará litovská národná mincovňa. Národná strana mincí bola navrhnutá sochárom Antanasom Žukauskasom. Mince zobrazuju symbol Litvy - Vytis. Okolo je text LIETUVA (Litva), rok emisie 2015 a 12 hviezd. Na 1 a 2 Euro minciach je pozadie zvýraznené vertikálnymi čiarami, na 10, 20, 50 centových horizontálnymi čiarami. 1, 2 a 5 centové mince sú bez zvýraznenia. Na okraji mincí sú tri slová: LAISVĖ, VIENYBĖ, GEROVĖ ( Sloboda, Jednota, Blahobyt ).
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Litva
+- Rok: 2015
+- Kvalita: UNC
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Emisná cena: 1 Euro
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/383-1.jpg

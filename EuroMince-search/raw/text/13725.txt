@@ -1,0 +1,22 @@
+product_id: 13725
+url: https://www.euromince.sk/sk/slovinsko/13725-3-euro-slovinsko-2021-30-vyrocie-statnosti-unc.html
+status: ok
+name: 3 Euro Slovinsko 2021 - 30. výročie štátnosti (UNC)
+reference: SL2021OC52
+categories: 3 Euro pamätné, Slovinsko
+price_eur: 5.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3 Euro
+- Krajina: Slovinsko
+- Rok: 2021
+- Náklad: 50.000
+- Kvalita: UNC
+- Hmotnosť: 15 g
+- Balenie: Zap. sáčok
+- Emisná cena: 3 Euro
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13725-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13725-2.jpg

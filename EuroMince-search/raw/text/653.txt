@@ -1,0 +1,22 @@
+product_id: 653
+url: https://www.euromince.sk/sk/slovinsko/653-pamatne-minca-3-euro-slovinsko-2009-unc.html
+status: ok
+name: 3 Euro Slovinsko 2009 - Prvý let (UNC)
+reference: SL2009OC51
+categories: 3 Euro pamätné, Slovinsko
+price_eur: 5.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3 Euro
+- Krajina: Slovinsko
+- Rok: 2009
+- Náklad: 300.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Dátum emisie: 1 June 2009
+- Emisná cena: 3 Euro
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/653-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/653-2.jpg

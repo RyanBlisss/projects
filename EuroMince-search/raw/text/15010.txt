@@ -1,0 +1,18 @@
+product_id: 15010
+url: https://www.euromince.sk/sk/belgicko/15010-25-euro-belgicko-2022-ochrana-vtakov-bu-francuzsky-text.html
+status: ok
+name: 2,5 Euro Belgicko 2022 - Ochrana vtákov (BU / francúzsky text)
+reference: BE2022TC04
+categories: 2,50 Euro pamätné, Belgicko
+price_eur: 9.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2,50 Euro
+- Krajina: Belgicko
+- Rok: 2022
+- Kvalita: UNC
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15010-1.jpg

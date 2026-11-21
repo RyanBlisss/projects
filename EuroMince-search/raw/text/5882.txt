@@ -1,0 +1,20 @@
+product_id: 5882
+url: https://www.euromince.sk/sk/20-cent-obehove/5882-20-cent-spanielsko-2011-unc.html
+status: ok
+name: 20 cent Španielsko 2011 (UNC)
+reference: SP2011OC04
+categories: 20 cent obehové
+price_eur: 0.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Španielsko
+- Rok: 2011
+- Náklad: 4.000.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5882-1.jpg

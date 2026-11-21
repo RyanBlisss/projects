@@ -1,0 +1,19 @@
+product_id: 16805
+url: https://www.euromince.sk/sk/50-cent-karty/16805-50-cent-holandsko-2023-van-gogh-museum-bu.html
+status: ok
+name: 50 cent Holandsko 2023 Van Gogh Museum (BU)
+reference: NL2023OCK71
+categories: 50 cent karty
+price_eur: 12.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Holandsko
+- Rok: 2023
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16805-1.jpg

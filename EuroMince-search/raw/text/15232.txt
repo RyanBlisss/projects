@@ -1,0 +1,21 @@
+product_id: 15232
+url: https://www.euromince.sk/sk/nemecko/15232-20-euro-nemecko-2017-joachim-winckelmann-unc.html
+status: ok
+name: 20 Euro Nemecko 2017 - Joachim Winckelmann (UNC)
+reference: GE2017XC31
+categories: 20 Euro pamätné, Nemecko
+price_eur: 26.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Nemecko
+- Rok: 2017
+- Prevedenie: Ag 925
+- Hmotnosť: 18 g
+- Balenie: Zap. sáčok
+- Iné: "F" - Stuttgart
+- Dátum emisie: 12.10.2022
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15232-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15232-2.jpg

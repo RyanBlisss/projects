@@ -1,0 +1,23 @@
+product_id: 3125
+url: https://www.euromince.sk/sk/rakusko/3125-5-euro-rakusko-2014-abenteuer-arktis-unc.html
+status: ok
+name: 5 Euro Rakúsko 2014 Abenteuer Arktis (UNC)
+reference: AT2014VC03
+categories: 5 Euro pamätné, Rakúsko
+price_eur: 6.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Rakúsko
+- Rok: 2014
+- Náklad: 200.000
+- Kvalita: UNC
+- Prevedenie: 999/1000 Cu
+- Hmotnosť: 8,9 g
+- Balenie: Zap. sáčok
+- Iné: 28,5 mm
+- Dátum emisie: 09.04.2014
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3125-1.jpg

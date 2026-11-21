@@ -1,0 +1,20 @@
+product_id: 10582
+url: https://www.euromince.sk/sk/2014/10582-lotyssko-2014-oficialna-sada-bu.html
+status: ok
+name: Lotyšsko 2014 oficiálna sada (BU)
+reference: LT2014ST01
+categories: Oficiálne sady, 2014
+price_eur: 23.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Lotyšsko
+- Rok: 2014
+- Náklad: 30.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10582-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10582-2.jpg

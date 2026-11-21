@@ -1,0 +1,18 @@
+product_id: 3093
+url: https://www.euromince.sk/sk/sypane-sady/3093-sada-8-nemeckych-minci-a-2016-unc.html
+status: ok
+name: Sada 8 nemeckých mincí "A" 2016 (UNC)
+reference: GE2016SS11
+categories: Sypané sady
+price_eur: 14.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Nemecko
+- Rok: 2016
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: "A" - Berlin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3093-1.jpg

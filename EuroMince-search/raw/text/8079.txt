@@ -1,0 +1,20 @@
+product_id: 8079
+url: https://www.euromince.sk/sk/finsko/8079-finsko-2008-sada-9-eurominci-bu.html
+status: ok
+name: Fínsko 2008 - sada 9 euromincí (BU)
+reference: FI2008ST04
+categories: Oficiálne sady, Fínsko
+price_eur: 29
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Fínsko
+- Rok: 2008
+- Náklad: 20.000
+- Kvalita: BU
+- Balenie: Blister
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8079-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8079-2.jpg

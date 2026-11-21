@@ -1,0 +1,20 @@
+product_id: 3802
+url: https://www.euromince.sk/sk/2-cent-obehove/3802-2-cent-grecko-f-2002-unc.html
+status: ok
+name: 2 cent Grécko "F" 2002 (UNC)
+reference: GR2002OC57
+categories: 2 cent obehové
+price_eur: 2.5
+availability: Vypredané
+description_on_page: Korveta je malá, obratná, ľahko vyzbrojená loď. Grécko ju používalo najmä v dobe gréckej vojny za nezávislosť (1821-1827).
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Grécko
+- Rok: 2002
+- Náklad: 18.000.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3802-1.jpg

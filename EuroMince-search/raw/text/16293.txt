@@ -1,0 +1,3 @@
+product_id: 16293
+url: https://www.euromince.sk/sk/taliansko/16293-poskodena-2-euro-taliansko-2023-talianske-vzdusne-sily-unc.html
+status: 404, the sitemap lists this URL but the page is gone

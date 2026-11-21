@@ -1,0 +1,18 @@
+product_id: 4559
+url: https://www.euromince.sk/sk/1-euro-obehove/4559-1-euro-lotyssko-2016-unc.html
+status: ok
+name: 1 Euro Lotyšsko 2016 (UNC)
+reference: LT2016OC02
+categories: 1 Euro obehové
+price_eur: 2.2
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Lotyšsko
+- Rok: 2016
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4559-1.jpg

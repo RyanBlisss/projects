@@ -1,0 +1,24 @@
+product_id: 9545
+url: https://www.euromince.sk/sk/slovensko/9545-10-euro-slovensko-2019-150-vyrocie-narodenia-michala-bosaka-proof.html
+status: ok
+name: 10 Euro Slovensko 2019 -  150. výročie narodenia Michala Bosáka (Proof)
+reference: SK2019AG16
+categories: 10 Euro pamätné, Slovensko
+price_eur: 29.5
+availability: Vypredané
+description_on_page: Strieborná zberateľská eurominca v hodnote 10 eur k 150. výročiu narodenia Michala Bosáka Michal Bosák (10. 12. 1869 – 18. 2. 1937) – americký bankár zo Šariša – patril medzi najvýznamnejších predstaviteľov komunity amerických Slovákov. Po odchode do Ameriky sa cez rôzne podnikateľské aktivity dopracoval až k založeniu vlastnej súkromnej banky Michal Bosak Privat Bank v meste Olyphant. Zároveň sa podieľal na budovaní ďalších bánk a peňažných ústavov v Pensylvánii. Paralelne s podnikaním sa angažoval v národnom hnutí amerických Slovákov a bol aj signatárom Pitsburskej dohody. Po skončení vojny a vzniku ČSR viackrát navštívil národne oslobodené Slovensko a finančne podporil viacero projektov. V roku 1920 založil v Bratislave Americko-slovenskú banku, ktorá postupne otvorila v Prahe a na ostatnom území ČSR spolu 12 pobočiek. V Prešove nechal pre banku postaviť reprezentatívne sídlo, dodnes známe ako Bosákova banka. Lícna strana: Na líci zberateľskej euromince je vyobrazená bankovka v nominálnej hodnote 10 dolárov s podpisom Michala Bosáka. V hornej časti je doplnená fragmentom originálu Pittsburskej dohody, ktorej bol Michal Bosák signatárom a Bosákovým domom v Prešove. Štátny znak Slovenskej republiky je v hornej časti mincového poľa. Názov štátu SLOVENSKO je v spodnej časti mincového poľa. Pod ním je letopočet 2019. Označenie nominálnej hodnoty zberateľskej euromince 10 EURO je v dvoch riadkoch pri pravom okraji zberateľskej euromince. Značka Mincovne Kremnica, štátny podnik, ktorú tvorí skratka MK umiestnená medzi dvoma razidlami a štylizované iniciálky autora zberateľskej euromince Mgr. art. Romana Lugára LR sú pod letopočtom. Rubová strana: Na rube zberateľskej euromince je vyobrazený portrét Michala Bosáka kompozične doplnený budovou Bosákovej štátnej banky v Scrantone a jej logom. V spodnej časti mincového poľa je meno a priezvisko MICHAL BOSÁK a pod ním letopočty narodenia a úmrtia 1869 – 1937. Údaje o minci Autor: Mgr. art. Roman Lugár Materiál: Ag 900, Cu 100 Hmotnosť: 18 g Priemer: 34 mm Hrana: • AMERICKO-SLOVENSKÝ BANKÁR Výrobca: Mincovňa Kremnica Rytec: Dalibor Schmidt Náklad: v bežnom vyhotovení 3 000 ks v proof vyhotovení 6 150 ks Emisia: 10. 10. 2019 Zdroj: nbs.sk
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Slovensko
+- Rok: 2019
+- Náklad: 6.150
+- Kvalita: Proof
+- Prevedenie: Ag 900/1000
+- Hmotnosť: 18 g
+- Balenie: Etui
+- Iné: 34 mm
+- Dátum emisie: 10.10.2019
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9545-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9545-2.jpg

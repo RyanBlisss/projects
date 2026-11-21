@@ -1,0 +1,20 @@
+product_id: 5999
+url: https://www.euromince.sk/sk/2-euro-pamatne/5999-2-euro-nemecko-2018-d-berlin-scharlottenburg-unc.html
+status: ok
+name: 2 Euro Nemecko 2018 "D" Berlin:  Scharlottenburg (UNC)
+reference: GE2018CC02
+categories: 2 Euro pamätné
+price_eur: 3.3
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Nemecko
+- Rok: 2018
+- Náklad: 6.300.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Iné: "D" - Mníchov
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5999-1.jpg

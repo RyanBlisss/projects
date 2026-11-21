@@ -1,0 +1,20 @@
+product_id: 12499
+url: https://www.euromince.sk/sk/14-euro-pamatne-/12499-1-4-euro-francuzsko-2002-detske-euro-unc.html
+status: ok
+name: 1/4 Euro Francúzsko 2002 - Detske euro (UNC)
+reference: FR2002XC01
+categories: 1/4 Euro pamätné
+price_eur: 4.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1/4 Euro
+- Krajina: Francúzsko
+- Rok: 2002
+- Kvalita: BU
+- Prevedenie: CuNi
+- Balenie: Karta
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12499-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12499-2.jpg

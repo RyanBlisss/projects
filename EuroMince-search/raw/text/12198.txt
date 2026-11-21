@@ -1,0 +1,21 @@
+product_id: 12198
+url: https://www.euromince.sk/sk/2-euro-proof-/12198-2-euro-portugalsko-2021-portugalske-predsednictvo-eu-proof.html
+status: ok
+name: 2 Euro Portugalsko 2021 - Portugalské predsedníctvo EÚ (Proof)
+reference: PT2021CP01
+categories: 2 Euro proof
+price_eur: 24.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Portugalsko
+- Rok: 2021
+- Náklad: 5.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 4.1.2021
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12198-1.jpg

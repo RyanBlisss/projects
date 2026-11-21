@@ -1,0 +1,3 @@
+product_id: 17146
+url: https://www.euromince.sk/sk/katalog/17146-dzibutsko-500-frankov-2010-unc.html
+status: 404, the sitemap lists this URL but the page is gone

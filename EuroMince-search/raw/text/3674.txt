@@ -1,0 +1,21 @@
+product_id: 3674
+url: https://www.euromince.sk/sk/2-euro-pamatne/3674-2-euro-slovensko-2017-univerzita-istropolitana-unc.html
+status: ok
+name: 2 Euro Slovensko 2017 - Univerzita Istropolitana (UNC)
+reference: SK2017CC01
+categories: 2 Euro pamätné
+price_eur: 2.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Slovensko
+- Rok: 2017
+- Náklad: 1.000.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 04.01.2017
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3674-1.jpg

@@ -1,0 +1,3 @@
+product_id: 16510
+url: https://www.euromince.sk/sk/2004/16510-francuzsko-maly-princ-zeton.html
+status: 404, the sitemap lists this URL but the page is gone

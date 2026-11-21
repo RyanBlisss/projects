@@ -1,0 +1,18 @@
+product_id: 8799
+url: https://www.euromince.sk/sk/oficialne-sady/8799-francuzsko-2000-sada-8-eurominci-bu.html
+status: ok
+name: Francúzsko 2000 sada 8 euromincí (BU)
+reference: FR2000ST01
+categories: Oficiálne sady
+price_eur: 59
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Francúzsko
+- Rok: 2000
+- Náklad: 35.000
+- Kvalita: BU
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8799-1.jpg

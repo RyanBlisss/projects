@@ -1,0 +1,23 @@
+product_id: 13101
+url: https://www.euromince.sk/sk/san-marino/13101-5-euro-san-marino-2018-svetovy-den-prirody-bu.html
+status: ok
+name: 5 Euro San Marino 2018 - Svetový deň prírody (BU)
+reference: SM2018AG11
+categories: 5 Euro pamätné, San Marino
+price_eur: 14.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: San Marino
+- Rok: 2018
+- Náklad: 12.000
+- Kvalita: BU
+- Prevedenie: Ag 925/1000
+- Hmotnosť: 18 g
+- Balenie: Zap. sáčok
+- Iné: Diameter 32 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13101-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13101-2.jpg

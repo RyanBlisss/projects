@@ -1,0 +1,17 @@
+product_id: 7694
+url: https://www.euromince.sk/sk/oficialne-sady/7694-benelux-2015-sada-24-eurominci-medaila-bu.html
+status: ok
+name: BeNeLux 2015 - sada 24 euromincí + medaila (BU)
+reference: BX2015ST01
+categories: Oficiálne sady
+price_eur: 59
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3 x 3,88 Euro
+- Rok: 2015
+- Náklad: 10.000
+- Kvalita: BU
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7694-1.jpg

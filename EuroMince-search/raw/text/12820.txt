@@ -1,0 +1,20 @@
+product_id: 12820
+url: https://www.euromince.sk/sk/2-euro-pamatne/12820-2-euro-finsko-2021-zurnalistika-unc.html
+status: ok
+name: 2 Euro Fínsko 2021 - Žurnalistika (UNC)
+reference: FI2021CC01
+categories: 2 Euro pamätné
+price_eur: 6.5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Fínsko
+- Rok: 2021
+- Náklad: 795.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12820-1.jpg

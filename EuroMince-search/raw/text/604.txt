@@ -1,0 +1,19 @@
+product_id: 604
+url: https://www.euromince.sk/sk/sypane-sady/604-sada-8-minci-spanielsko-2015-unc.html
+status: ok
+name: Sada 8 mincí Španielsko 2015 (UNC)
+reference: SP2015SS01
+categories: Sypané sady
+price_eur: 7.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Španielsko
+- Rok: 2015
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Dátum emisie: Feb 2015
+- Emisná cena: 3,88 Euro
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/604-1.jpg

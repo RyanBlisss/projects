@@ -1,0 +1,19 @@
+product_id: 2784
+url: https://www.euromince.sk/sk/50-cent-obehove/2784-50-cent-irsko-2012-unc.html
+status: ok
+name: 50 cent Írsko 2012 (UNC)
+reference: IR2012OC03
+categories: 50 cent obehové
+price_eur: 2.4
+availability: Vypredané
+description_on_page: Všetky írske euromince majú povnaký design podľa Jarlatha Hayesa. Vyobrazujú keltskú harfu , tradičný symbol Írska od stredoveku. Ide o harfu kráľa Briana Boru, ktorý je aj v štátnom znaku Írska. Na minciach je írske označenie krajiny EIRE typickým písmom a z druhej strany rok vydania mince. Írske euromince existujú od roku 2002.
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Írsko
+- Rok: 2012
+- Náklad: 990.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2784-1.jpg

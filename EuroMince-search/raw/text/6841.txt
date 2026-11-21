@@ -1,0 +1,18 @@
+product_id: 6841
+url: https://www.euromince.sk/sk/2018/6841-sada-8-minci-holandsko-2018-unc.html
+status: ok
+name: Holandsko 2018 sada 8 mincí (UNC)
+reference: NL2018ST53
+categories: Oficiálne sady, 2018
+price_eur: 16.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Holandsko
+- Rok: 2018
+- Kvalita: UNC
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6841-1.jpg

@@ -1,0 +1,19 @@
+product_id: 13458
+url: https://www.euromince.sk/sk/1-cent-obehove/13458-1-cent-holandsko-2021-kral-willem-alexander-unc.html
+status: ok
+name: 1 cent Holandsko 2021 - Kráľ Willem Alexander (UNC)
+reference: NL2021OC08
+categories: 1 cent obehové
+price_eur: 1.9
+availability: Vypredané
+description_on_page: Euromince s holandským národným motívom sú v obehu od 1. januára 2002 a až do roku 2014 sú bez zmeny. Na všetkých minciach je od roku 2014 portrét kráľa Willema Alexandra. Mincu dizajnoval Erwin Olaf, Ivan Gladkikh a Alexandr Kalachëv pod vedením Alexeya Maslova.
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Holandsko
+- Rok: 2021
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13458-1.jpg

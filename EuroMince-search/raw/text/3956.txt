@@ -1,0 +1,19 @@
+product_id: 3956
+url: https://www.euromince.sk/sk/finsko/3956-5-euro-finsko-2011-uusimaa-unc.html
+status: ok
+name: 5 Euro Fínsko 2011 - Uusimaa (UNC)
+reference: FI2011VC63
+categories: 5 Euro pamätné, Fínsko
+price_eur: 9.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Fínsko
+- Rok: 2011
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3956-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3956-2.jpg

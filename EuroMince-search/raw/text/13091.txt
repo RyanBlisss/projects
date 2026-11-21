@@ -1,0 +1,23 @@
+product_id: 13091
+url: https://www.euromince.sk/sk/10-euro-pamatne/13091-10-euro-francuzsko-2021-harry-potter-hedwig-proof.html
+status: ok
+name: 10 Euro Francúzsko 2021 - Harry Potter - Hedwig (Proof)
+reference: FR2021XC13
+categories: 10 Euro pamätné
+price_eur: 125
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Francúzsko
+- Rok: 2021
+- Náklad: 5.000
+- Kvalita: Proof
+- Prevedenie: Ag 999
+- Hmotnosť: 22,2 g
+- Balenie: Etui
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13091-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13091-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13091-3.jpg

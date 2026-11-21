@@ -1,0 +1,24 @@
+product_id: 15220
+url: https://www.euromince.sk/sk/slovensko/15220-100-euro-slovensko-2022-450-vyrocie-korunovania-rudolfa-proof.html
+status: ok
+name: 100 Euro Slovensko 2022 - 450. výročie korunovania Rudolfa (Proof)
+reference: SK2022AU01
+categories: 100 Euro pamätné, Slovensko
+price_eur: 639
+availability: Vypredané
+description_on_page: Termín emisie: 20. júla 2022 Náklad: 4 200 euromincí v proof vyhotovení Autor výtvarného návrhu: Karol Ličko
+facts:
+- Nominálna hodnota: 100 Euro
+- Krajina: Slovensko
+- Rok: 2022
+- Náklad: 4.200
+- Kvalita: Proof
+- Prevedenie: Au 900, Ag 75, Cu 25
+- Hmotnosť: 9,5 g
+- Balenie: Etui
+- Dátum emisie: 20.7.2022
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+- Poznámka: Diameter 26 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15220-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15220-2.jpg

@@ -1,0 +1,23 @@
+product_id: 3339
+url: https://www.euromince.sk/sk/rakusko/3339-5-euro-rakusko-2013-land-des-wassers-bu.html
+status: ok
+name: 5 Euro Rakúsko 2013 Land des Wassers (BU)
+reference: AT2013VC81
+categories: 5 Euro pamätné, Rakúsko
+price_eur: 17.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Rakúsko
+- Rok: 2013
+- Náklad: 50.000
+- Kvalita: BU
+- Prevedenie: 850 /1000 Cu
+- Hmotnosť: 8 g
+- Balenie: Karta
+- Iné: 28,5 mm
+- Dátum emisie: 5.6.2013
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3339-1.jpg

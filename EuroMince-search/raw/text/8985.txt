@@ -1,0 +1,17 @@
+product_id: 8985
+url: https://www.euromince.sk/sk/katalog/8985-island-5-minci-2005-2011-unc.html
+status: ok
+name: Island 5 mincí 2005-2011 (UNC)
+reference: WC30UST024
+categories: none
+price_eur: 5.5
+availability: Posledné kusy na sklade
+description_on_page: Króna je oficiálnou menou Islandu od 1922. Je druhá najmenšia mena na svete z pohľadu počtu obyvateľov po Seychellských ostrovoch. Prvé mince boli 10 a 25 aurar (haliere). V 1925 predstavili 1 a 2 krona a o rok neskôr 1, 2 a 5 aurar. Ziskanie nezávislosti od Dánska v 1944 nasledovala zmena dizájnu mincí - od 1946 už nie je na minciach monogram CXR. Od 1967 boli predstavené nové mince kvôli pádu meny. Najprv 10 krona, potom postupne 50 aurar, v 1969 5 krona a o rok neskôr 50 krona.
+facts:
+- Krajina: Island
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km. 27a-35
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8985-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8985-2.jpg

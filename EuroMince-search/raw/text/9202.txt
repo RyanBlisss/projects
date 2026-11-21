@@ -1,0 +1,18 @@
+product_id: 9202
+url: https://www.euromince.sk/sk/katalog/9202-nova-kaledonia-6-minci-mix-rocnikov-vf-unc.html
+status: ok
+name: Nová Kaledónia 6 mincí mix ročníkov (VF-UNC)
+reference: WC30UST103
+categories: none
+price_eur: 6.9
+availability: Posledné kusy na sklade
+description_on_page: 1 Franc = 100 centimes. V roku 1949 predstavili najprv hliníkové 50 centimes, 1 a 2 franc, následne v roku 1952 hliníkový 5 franc. 1967 znamenal príchod niklových 10, 20, 50 franc a nakoniec v roku 1976 predstavili niklovo-bronzový 100 franc.
+facts:
+- Mena: CFP franc (XPF) / centimes
+- Krajina: Nová Kaledonia
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.10-15
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9202-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9202-2.jpg

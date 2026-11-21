@@ -1,0 +1,19 @@
+product_id: 7516
+url: https://www.euromince.sk/sk/5-cent-obehove/7516-5-cent-nemecko-f-2013-unc.html
+status: ok
+name: 5 cent Nemecko "F" 2013 (UNC)
+reference: GE2013OC36
+categories: 5 cent obehové
+price_eur: 0.5
+availability: Vypredané
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Nemecko
+- Rok: 2013
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "F" - Stuttgart
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7516-1.jpg

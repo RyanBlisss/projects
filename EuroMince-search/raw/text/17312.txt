@@ -1,0 +1,22 @@
+product_id: 17312
+url: https://www.euromince.sk/sk/katalog/17312-10-euro-spanielsko-2024-mdz-margarita-salas-proof.html
+status: ok
+name: 10 Euro Španielsko 2024 - MDŽ: Margarita Salas (Proof)
+reference: SP2024XC05
+categories: none
+price_eur: 65
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Španielsko
+- Rok: 2024
+- Náklad: 7.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 27 g / 40 mm
+- Balenie: Etui
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17312-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17312-2.jpg

@@ -1,0 +1,20 @@
+product_id: 8860
+url: https://www.euromince.sk/sk/oficialne-sady/8860-sada-8-irskych-minci-2012-bu.html
+status: ok
+name: Írsko 2012 sada 8 mincí (BU)
+reference: IR2012ST01
+categories: Oficiálne sady
+price_eur: 29
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Írsko
+- Rok: 2012
+- Náklad: 17.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Írska mincovňa Dublin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8860-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8860-2.jpg

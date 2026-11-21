@@ -1,0 +1,20 @@
+product_id: 10428
+url: https://www.euromince.sk/sk/2020/10428-2-euro-san-marino-2020-raffaello-bu.html
+status: ok
+name: 2 Euro San Marino 2020 - Raffaello (BU)
+reference: SM2020CC01
+categories: 2 Euro pamätné, 2020
+price_eur: 138
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: San Marino
+- Rok: 2020
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 5.3.2020
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10428-1.jpg

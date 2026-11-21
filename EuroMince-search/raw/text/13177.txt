@@ -1,0 +1,21 @@
+product_id: 13177
+url: https://www.euromince.sk/sk/holandsko/13177-5-euro-holandsko-2021-anton-geesink-unc.html
+status: ok
+name: 5 Euro Holandsko 2021 - Anton Geesink (UNC)
+reference: NL2021VC01
+categories: 5 Euro pamätné, Holandsko
+price_eur: 6.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Holandsko
+- Rok: 2021
+- Kvalita: UNC
+- Prevedenie: Ag
+- Hmotnosť: 10,50 g
+- Balenie: Karta
+- Iné: 29 mm
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13177-1.jpg

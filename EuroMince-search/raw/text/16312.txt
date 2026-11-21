@@ -1,0 +1,20 @@
+product_id: 16312
+url: https://www.euromince.sk/sk/vatikan/16312-vatikan-2019-sada-8-minci-20-euro-ag-minca-proof.html
+status: ok
+name: Vatikán 2019 sada 8 mincí + 20 Euro Ag minca (Proof)
+reference: VT2019ST201
+categories: Oficiálne sady, Vatikán
+price_eur: 205
+availability: Vypredané
+description_on_page: Proof Version Number of coins: 8 Sculptor: Daniela Longo Engravers: U. Pernazza (1 Eurocent) - M.A. Cassol (2 Eurocent) L. De Simoni (5 Eurocent) - M.G. Urbani (10 Eurocent) S. Petrassi (20 Eurocent) - E.L. Frapiccini (50 Eurocent) M.C. Colaneri (1 Euro) - C.Momoni (2 Euro) Mintage: 9,930 series 20 Euro Silver coin Nominal value: 20 Euro Title: Ag 925/1000 Diameter: 36 mm - Weight: 26 g Outer rim: Milled Version: Proof Sculptor: Marco Ventura - Engraver: Valerio De Seta Mintage: 8,500 coins Price of the serie: Euro 160.00 Mint: IPZS (Italy)
+facts:
+- Nominálna hodnota: 23,88 Euro
+- Krajina: Vatikan
+- Rok: 2019
+- Náklad: 8.500
+- Kvalita: Proof
+- Balenie: Etui
+- Emisná cena: 160 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16312-1.jpg

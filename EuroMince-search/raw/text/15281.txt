@@ -1,0 +1,19 @@
+product_id: 15281
+url: https://www.euromince.sk/sk/francuzsko/15281-2-euro-francuzsko-2022-olympijske-hry-pariz-2024-cervena-karta.html
+status: ok
+name: 2 Euro Francúzsko 2022 - Olympijské hry Paríž 2024 (červená karta)
+reference: FR2022CK14
+categories: 2 Euro BU karty, Francúzsko
+price_eur: 12.5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Francúzsko
+- Rok: 2022
+- Náklad: 100.000
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15281-1.jpg

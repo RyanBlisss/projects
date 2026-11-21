@@ -1,0 +1,3 @@
+product_id: 17506
+url: https://www.euromince.sk/sk/2-euro-obehove/17506-2-euro-francuzsko-2024-unc.html
+status: 404, the sitemap lists this URL but the page is gone

@@ -1,0 +1,20 @@
+product_id: 12314
+url: https://www.euromince.sk/sk/oficialne-sady/12314-finsko-2004-2009-sada-7-pamatnych-eurominci-bu.html
+status: ok
+name: Fínsko 2004-2009 sada 7 pamätných euromincí (BU)
+reference: FI2009SS99
+categories: Oficiálne sady
+price_eur: 90
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 7 x 2 Euro
+- Krajina: Fínsko
+- Rok: 2004-2009
+- Náklad: 9.600
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12314-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12314-2.jpg

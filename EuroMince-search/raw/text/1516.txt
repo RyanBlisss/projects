@@ -1,0 +1,21 @@
+product_id: 1516
+url: https://www.euromince.sk/sk/slovensko/1516-subor-9-slovenskych-minci-2015-ludovit-stur.html
+status: ok
+name: Súbor 9 Slovenských mincí 2015 "Ľudovíť Štúr"
+reference: SK2015ST02
+categories: Oficiálne sady, Slovensko
+price_eur: 21.9
+availability: Vypredané
+description_on_page: Súbor obehových mincí vydávaný pri príležitosti 200. výročia narodenia Ľudovíta Štúra - najvýznamnejšieho predstaviteľa slovenského národného života a vedúcej osobnosti slovenského národného obrodenia v polovici 19. storočia. Súčasťou sady mincí je aj pamätná 2€ minca s rovnakým motívom.
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovensko
+- Rok: 2015
+- Náklad: 3.500
+- Kvalita: BU
+- Balenie: Karta
+- Dátum emisie: 24.10.2015
+- Emisná cena: 21 Euro
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1516-1.jpg

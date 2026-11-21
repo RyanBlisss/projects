@@ -1,0 +1,20 @@
+product_id: 15598
+url: https://www.euromince.sk/sk/2013/15598-2-euro-grecko-2013-100-rokov-unie-s-kretou-bu.html
+status: ok
+name: 2 Euro Grécko 2013 - 100 rokov únie s Krétou (BU)
+reference: GR2013CK03
+categories: 2 Euro BU karty, 2013
+price_eur: 14.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Grécko
+- Rok: 2013
+- Náklad: 7500
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15598-1.jpg

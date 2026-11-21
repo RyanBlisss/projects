@@ -1,0 +1,21 @@
+product_id: 10400
+url: https://www.euromince.sk/sk/usa-stvrtaky/10400-25-cent-usa-2020-national-park-d-unc.html
+status: ok
+name: 25 cent USA 2020 National Park "D" (UNC)
+reference: US2020QD002
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 2.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 2020
+- Kvalita: UNC
+- Prevedenie: 91,67% Copper - 8,33% Nickel
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm
+- Mincovňa: Denver
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10400-1.jpg

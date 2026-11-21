@@ -1,0 +1,19 @@
+product_id: 6977
+url: https://www.euromince.sk/sk/5-cent-obehove/6977-5-cent-vatikan-2009-bu.html
+status: ok
+name: 5 cent Vatikán 2009 (BU)
+reference: VT2009OC06
+categories: 5 cent obehové
+price_eur: 8.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Vatikan
+- Rok: 2009
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6977-1.jpg

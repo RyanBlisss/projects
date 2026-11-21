@@ -1,0 +1,23 @@
+product_id: 16802
+url: https://www.euromince.sk/sk/10-euro-pamatne/16802-10-euro-francuzsko-2023-paris-2024-versailles-proof.html
+status: ok
+name: 10 Euro Francúzsko 2023 - Paris 2024: Versailles (Proof)
+reference: FR2023XC44
+categories: 10 Euro pamätné
+price_eur: 79
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Francúzsko
+- Rok: 2023
+- Náklad: 7.500
+- Kvalita: Proof
+- Prevedenie: Ag 999
+- Hmotnosť: 22,2 g
+- Balenie: Etui
+- Iné: Ø 37 mm
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16802-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16802-2.jpg

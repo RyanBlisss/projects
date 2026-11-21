@@ -1,0 +1,21 @@
+product_id: 635
+url: https://www.euromince.sk/sk/5-cent-obehove/635-5-cent-finsko-2009-unc.html
+status: ok
+name: 5 cent Fínsko 2009 (UNC)
+reference: FI2009OC06
+categories: 5 cent obehové
+price_eur: 0.8
+availability: Na sklade
+description_on_page: Výroba fínskych e uromincí začala na jeseň 1998 . Za design 2 centovej mince bola zodpovedná Heikki Haivaoja a v rokoch 1998- 2013 bola len jedna malá zmena , keď v roku 2006 sa značka mincovne zmenila z M ( podľa riaditeľa mincovne - Raimo Makkonen ) na Fi . Minca vyobrazuje heraldický lev Fínska .
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Fínsko
+- Rok: 2009
+- Náklad: 936.500
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Emisná cena: 2 cent
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/635-1.jpg

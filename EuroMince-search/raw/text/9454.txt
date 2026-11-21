@@ -1,0 +1,22 @@
+product_id: 9454
+url: https://www.euromince.sk/sk/usa-stvrtaky/9454-25-cent-usa-2015-homestead-d-unc.html
+status: ok
+name: 25 cent USA 2015 Homestead "D" (UNC)
+reference: US2015QD060
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 1.45
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 2015
+- Náklad: 248.600.000
+- Kvalita: UNC
+- Prevedenie: 91,67% Copper - 8,33% Nickel
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm
+- Mincovňa: Denver
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9454-1.jpg

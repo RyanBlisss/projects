@@ -1,0 +1,19 @@
+product_id: 9174
+url: https://www.euromince.sk/sk/katalog/9174-burundi-4-mince-1976-2013-unc.html
+status: ok
+name: Burundi 4 mince 1976-2013 (UNC)
+reference: WC01AF2093
+categories: none
+price_eur: 5.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Mena: Frank (BIF)
+- Krajina: Burundi
+- Rok: 1976-2013
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.19-22
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9174-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9174-2.jpg

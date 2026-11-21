@@ -1,0 +1,21 @@
+product_id: 15535
+url: https://www.euromince.sk/sk/1-euro-obehove/15535-1-euro-estonsko-2022-unc.html
+status: ok
+name: 1 Euro Estónsko 2022 (UNC)
+reference: ET2022OC02
+categories: 1 Euro obehové
+price_eur: 5
+availability: Vypredané
+description_on_page: Estónsko sa rozhodlo o prijatí eura už v roku 2004 s plánom prijatia novej meny od roku 2007. Kritéria ale neboli splnené, preto oficiálne až od 1.1.2011 mohli mať novú menu. Mince majú rovnaký dizájn, sú výsledkom verejnej súťaže. Autorom je Lembit Luhmus a vyobrazuje siluetu krajiny a názov EESTI (Estónsko). Mince sú razené vo Fínsku.
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Estónsko
+- Rok: 2022
+- Náklad: 7.500
+- Kvalita: BU
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+- Poznámka: dostupnosť len v sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15535-1.jpg

@@ -1,0 +1,21 @@
+product_id: 13525
+url: https://www.euromince.sk/sk/taliansko/13525-2-euro-taliansko-2018-60-vyrocie-talianskeho-ministerstva-zdravotnictva-proof.html
+status: ok
+name: 2 Euro Taliansko 2018 - 60. výročie talianskeho Ministerstva zdravotníctva (Proof)
+reference: IT2018CP02
+categories: 2 Euro proof, Taliansko
+price_eur: 199
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2018
+- Náklad: 5.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13525-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13525-2.jpg

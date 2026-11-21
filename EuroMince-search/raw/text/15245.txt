@@ -1,0 +1,20 @@
+product_id: 15245
+url: https://www.euromince.sk/sk/vatikan/15245-2-euro-vatikan-2022-papez-pavol-vi-unc.html
+status: ok
+name: 2 Euro Vatikán 2022 - Pápež Pavol VI. (UNC)
+reference: VT2022CC02
+categories: 2 Euro pamätné, Vatikán
+price_eur: 32.5
+availability: Vypredané
+description_on_page: Giovanni Battista Montini - od 1963 známy ako Pavol VI.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Vatikan
+- Rok: 2022
+- Náklad: 68.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Kapsula
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15245-1.jpg

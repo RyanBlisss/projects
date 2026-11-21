@@ -1,0 +1,21 @@
+product_id: 15585
+url: https://www.euromince.sk/sk/usa-stvrtaky/15585-25-cent-usa-2022-maya-angelou-s-unc.html
+status: ok
+name: 25 cent USA 2022 Maya Angelou "S" (UNC)
+reference: US2022QD202
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 7.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 2022
+- Kvalita: UNC
+- Prevedenie: 91,67% Copper - 8,33% Nickel
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm
+- Mincovňa: San Francisco
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15585-1.jpg

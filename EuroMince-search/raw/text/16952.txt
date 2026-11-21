@@ -1,0 +1,21 @@
+product_id: 16952
+url: https://www.euromince.sk/sk/malta/16952-10-euro-malta-2022-agostino-levanzin-proof.html
+status: ok
+name: 10 Euro Malta 2022 - Agostino Levanzin (Proof)
+reference: MT2022XC01
+categories: 10 Euro pamätné, Malta
+price_eur: 69
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Malta
+- Rok: 2022
+- Náklad: 1.000
+- Kvalita: Proof
+- Prevedenie: Ag
+- Hmotnosť: 28,28 g
+- Balenie: Etui
+- Poznámka: 38,61 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16952-1.jpg

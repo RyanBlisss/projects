@@ -1,0 +1,3 @@
+product_id: 14219
+url: https://www.euromince.sk/sk/2-euro-farebne/14219-2-euro-slovensko-2011-20-vyrocie-vzniku-visegradskej-skupiny-iii-farebna-unc.html
+status: 404, the sitemap lists this URL but the page is gone

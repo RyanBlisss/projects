@@ -1,0 +1,19 @@
+product_id: 8683
+url: https://www.euromince.sk/sk/2019/8683-2-euro-portugalsko-2019-ferdinand-magellan-bu-karta.html
+status: ok
+name: 2 Euro Portugalsko 2019 - Ferdinand Magellan (BU karta)
+reference: PT2019CK01
+categories: 2 Euro BU karty, 2019
+price_eur: 11.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Portugalsko
+- Rok: 2019
+- Kvalita: BU
+- Balenie: Karta
+- Dátum emisie: 05/2019
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8683-1.jpg

@@ -1,0 +1,20 @@
+product_id: 4093
+url: https://www.euromince.sk/sk/1-cent-obehove/4093-1-cent-belgicko-2001-unc.html
+status: ok
+name: 1 cent Belgicko 2001 (UNC)
+reference: BE2001OC08
+categories: 1 cent obehové
+price_eur: 0.5
+availability: Na sklade
+description_on_page: Národná strana mince vyobrazuje portrét jeho výsosti Alberta II., kráľa Belgicka
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Belgicko
+- Rok: 2001
+- Náklad: 99.800.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4093-1.jpg

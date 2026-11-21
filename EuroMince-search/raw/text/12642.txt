@@ -1,0 +1,18 @@
+product_id: 12642
+url: https://www.euromince.sk/sk/katalog/12642-saudska-arabia-1-riyal-100-halalah-fahd-1998-unc.html
+status: ok
+name: Saudská Arábia 1 Riyal / 100 Halalah - Fahd 1998 (UNC)
+reference: WC09AZ2031
+categories: none
+price_eur: 4.15
+availability: Vypredané
+description_on_page: Saudsky rial ( ريال ‎ riyāl ) = 100 halala ( هللة ‎ Halalah ) je platný 1960. Prvá minca bola bronzová 1 halala v 1963, následne boli uvedené CuNi 5, 10, 25, 50 halala v roku 1972. 1 rial, tiež označovaný ako 100 halala 1976, od roku 1999 aj v bimetalovej verzii. Od roku 2016 je nová séria 1, 5, 10, 25 a 50 halala, 1 a 2 rial.
+facts:
+- Mena: Rial (SAR) / halala
+- Krajina: Saudi Arabia
+- Rok: 1998/1999
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.66
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12642-1.jpg

@@ -1,0 +1,17 @@
+product_id: 8978
+url: https://www.euromince.sk/sk/katalog/8978-botswana-7-minci-2013-unc.html
+status: ok
+name: Botswana 7 mincí 2013 (UNC)
+reference: WC30UST017
+categories: none
+price_eur: 8.5
+availability: Posledné kusy na sklade
+description_on_page: Pula je platidlom v Botswane od roku 1976. 1 Pula = 100 thebe. Prvé mince boli 1, 5, 10, 25 a 50 thebe a 1 pula. V 1981 sa 2 thebe zmenila na bronzovú. V 1991 sa zmenili viaceré mince, bronzovaná oceľ nahradila bronz v 5 thebe, niklovaná oceľ nahradila CuNi v minciach 10, 25 a 50 thebe. 1 pula je menšia od 1991. Od 1994 je 2 thebe niklovo-mosadzná. Veľká zmena prišla v roku 2013/2014, menšie nominálne hodnoty boli zrušené. 1 thebe (1976-1991), hliník. 2 thebe (1981-1985), bronz 5 thebe (1976-2009), bronz/oceľ, niklovaná oceľ 10 thebe (1976- ), CuNi, niklovaná oceľ, 4 verzie 25 thebe (1976- ), CuNi, niklovaná oceľ, 4 verzie 50 thebe (1976- ), CuNi, niklovaná oceľ, 5 verzií 1 pula (1976 - ), CuNi, bronz-oceľ, 3 verzie 2 pula (1994 - ), Nikel-mosadz, mosadz, bimetal, 3 verzie 5 pula (2014 - ), bimetal, 2 verzie
+facts:
+- Krajina: Botswana
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.31-37
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8978-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8978-2.jpg

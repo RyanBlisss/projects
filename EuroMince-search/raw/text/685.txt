@@ -1,0 +1,21 @@
+product_id: 685
+url: https://www.euromince.sk/sk/vatikan/685-sada-8-eurominci-vatikan-2015-bu.html
+status: ok
+name: Vatikan 2015 sada 8 euromincí (BU)
+reference: VT2015ST01
+categories: Oficiálne sady, Vatikán
+price_eur: 64.9
+availability: Posledné kusy na sklade
+description_on_page: Oficiálna sada euromincí 2015 z Vatikánu ako druhá sada dedikovaná Františkovi. Obsahom je 8 národných mincí (1, 2, 5, 10, 20, 50 cent a 1, 2 euro) Vatikánu v BU kvalite. Mince sú v otvoriteľnom foldri, ako to býva štandardom. Na prednej strane je vyobrazený znak Vatikánu. 1, 2 a 5 centy zobrazujú novú hlavu kresťanstva z ľavého profilu. Na vrchu mince je text ‘CITTA DEL VATICANO’. Na pravej strane je rok ‘2014’ a značka mincovne ‘R’. Autormi mincí sú Gabriella Titotto (sochárka) a Ettore Lorenzo Frapiccini (rytec). 10, 20 a 50 centy vyobrazujú Františkov portrét. Na vrchu mince je text ‘CITTA DEL VATICANO’. Na pravej strane je rok ‘2014’ a značka mincovne ‘R’. Autormi mincí sú Orietta Rossi (sochárka) a Luciana De Simoni (rytec). 1 a 2 euro mince vyobrazujú Františka otočeného doľava. Na vrchu mince je text ‘CITTA DEL VATICANO’. Autormi sú Patrizio Daniele (sochár) a Maria Carmela Colaneri (rytec).
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Vatikan
+- Rok: 2015
+- Náklad: 88.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Folder
+- Emisná cena: 35 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/685-1.jpg

@@ -1,0 +1,19 @@
+product_id: 10900
+url: https://www.euromince.sk/sk/taliansko/10900-taliansko-2020-sada-9-minci-s-5-euro-ag-mincou-bu.html
+status: ok
+name: Taliansko 2020 sada 9 mincí s 5 Euro Ag mincou (BU)
+reference: IT2020ST02
+categories: Oficiálne sady, Taliansko
+price_eur: 55
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 8,88 Euro
+- Krajina: Taliansko
+- Rok: 2020
+- Náklad: 10.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10900-1.jpg

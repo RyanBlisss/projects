@@ -1,0 +1,21 @@
+product_id: 484
+url: https://www.euromince.sk/sk/2-euro-pamatne/484-2-euro-nemecko-2015-f-25-rokov-of-opatovneho-zjednotenia-nemecka-unc.html
+status: ok
+name: 2 Euro Nemecko 2015  "F" 25 rokov of opätovného zjednotenia Nemecka (UNC)
+reference: GE2015CC03
+categories: 2 Euro pamätné
+price_eur: 3.5
+availability: Vypredané
+description_on_page: Pred 25 rokmi, 3. októbra 2015 bolo Bundestagom ratifikované zjednotenie Nemecka. Nemecko bolo rozdelené na dve časti od druhej svetovej vojny. Prvá pamätná dvojka v roku 2015 je venovaná práve 25. výročiu tejto udalosti. Mince budú vydané podľa nemeckého štandardu - 30 miliónov mincí cez 5 mincovní označených ako A, D, F,G a J. Design mince navrhoval Bernd Wendhut. Vyobrazuje ľudí pred Brandenburgskou bránou, ktorá symbolizuje jednotu nemeckého ľudu. Text "Wir sind ein Volk" - sme jeden človek - doplňa design ako spomienka na heslá z protestov organizovaných pre zjednotenie krajín. Minca bude predstavená 30. januára 2015 v Berlíne.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Nemecko
+- Rok: 2015
+- Náklad: 6.000.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Iné: "F" - Stuttgart
+- Dátum emisie: 30.1.2015
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/484-1.jpg

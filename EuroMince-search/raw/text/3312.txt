@@ -1,0 +1,18 @@
+product_id: 3312
+url: https://www.euromince.sk/sk/sypane-sady/3312-sada-8-nemeckych-minci-2011-a-unc.html
+status: ok
+name: Sada 8 nemeckých mincí 2011 "A" (UNC)
+reference: GE2011SS01
+categories: Sypané sady
+price_eur: 16.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Nemecko
+- Rok: 2011
+- Kvalita: UNC
+- Balenie: Blister
+- Iné: "A" - Berlin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3312-1.jpg

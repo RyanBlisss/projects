@@ -1,0 +1,20 @@
+product_id: 9032
+url: https://www.euromince.sk/sk/2-euro-pamatne/9032-2-euro-malta-2019-ta-hagrat-znacka-f-unc.html
+status: ok
+name: 2 Euro Malta 2019 Ta' Hagrat - značka F (UNC)
+reference: MT2019CC01
+categories: 2 Euro pamätné
+price_eur: 8.5
+availability: Na sklade
+description_on_page: So značkou F, náklad len 15.000 ks.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Malta
+- Rok: 2019
+- Náklad: 15.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Kapsula
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9032-1.jpg

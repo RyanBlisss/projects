@@ -1,0 +1,20 @@
+product_id: 14141
+url: https://www.euromince.sk/sk/2009/14141-nemecko-2009-f-sada-9-eurominci-bu.html
+status: ok
+name: Nemecko 2009 "F" sada 9 euromincí (BU)
+reference: GE2009ST03
+categories: Oficiálne sady, 2009
+price_eur: 16.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Nemecko
+- Rok: 2009
+- Náklad: 60.000
+- Kvalita: BU
+- Balenie: Karta
+- Iné: "F" - Stuttgart
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14141-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14141-2.jpg

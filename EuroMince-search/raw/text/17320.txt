@@ -1,0 +1,21 @@
+product_id: 17320
+url: https://www.euromince.sk/sk/katalog/17320-pakistan-75-rupii-2023-75-vyrocie-americko-pakistanskych-vztahov-unc.html
+status: ok
+name: Pakistan 75 rupií 2023 - 75. výročie americko-pakistanských vzťahov (UNC)
+reference: WC34AZ109
+categories: none
+price_eur: 4.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Mena: Rupia
+- Krajina: Pakistan
+- Rok: 2023
+- Kvalita: UNC
+- Prevedenie: CuNi
+- Hmotnosť: 13.5 g / 30 mm
+- Balenie: Zap. sáčok
+- Iné: N#376043
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17320-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17320-2.jpg

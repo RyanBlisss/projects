@@ -1,0 +1,20 @@
+product_id: 3600
+url: https://www.euromince.sk/sk/2-cent-obehove/3600-2-cent-belgicko-2014-kral-filip-unc.html
+status: ok
+name: 2 cent Belgicko 2014 - Kráľ Filip (UNC)
+reference: BE2014OC07
+categories: 2 cent obehové
+price_eur: 3
+availability: Vypredané
+description_on_page: Národná strana mince vyobrazuje portrét jeho výsosti Filipa, 3. najmladšieho panovníka v Európe. Na trón nastúpil 21. júla 2013 vo veku 54 rokov. Druhá sada belgických euromincí má opäť spoločný dizajn. Kráľ Filip je zobrazený z profilu, otočený doprava.
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Belgicko
+- Rok: 2014
+- Náklad: 3.125.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3600-1.jpg

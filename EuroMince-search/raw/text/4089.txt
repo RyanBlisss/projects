@@ -1,0 +1,19 @@
+product_id: 4089
+url: https://www.euromince.sk/sk/10-cent-obehove/4089-10-cent-cyprus-2011-unc.html
+status: ok
+name: 10 cent Cyprus 2011 (UNC)
+reference: CY2011OC05
+categories: 10 cent obehové
+price_eur: 1
+availability: Vypredané
+description_on_page: Cyprus patrí do menovej únie od 1.1.2008. Cyperská libra bola nahradená pri fixnom kurze 1€ = 0,585274 CYP. Autormi sú americký umelec Erik Maell a grécka umelkyňa Tatiana Soteropoulos. Na minci sa nachádza kyrénska obchodná loď zo štvrtého storočia pred naším letopočtom, ktorá symbolizuje námornú históriu ostrova a jeho kľúčovú úlohu v obchodnej výmene. Názov Cyprus je na minci gréckymi aj latinskými písmenami, čo reprezentuje zastúpenie grékov aj turkov na Cypre.
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Cyprus
+- Rok: 2011
+- Náklad: 210.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4089-1.jpg

@@ -1,0 +1,19 @@
+product_id: 8801
+url: https://www.euromince.sk/sk/sypane-sady/8801-francuzsko-2013-sada-8-eurominci-bu.html
+status: ok
+name: Francúzsko 2013 sada 8 euromincí (BU)
+reference: FR2013SS01
+categories: Sypané sady
+price_eur: 49
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Francúzsko
+- Rok: 2013
+- Náklad: 25.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8801-1.jpg

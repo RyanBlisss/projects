@@ -1,0 +1,19 @@
+product_id: 6931
+url: https://www.euromince.sk/sk/oficialne-sady/6931-grecko-2018-sada-minci-rodos-bu.html
+status: ok
+name: Grécko 2018 sada mincí - Rodos (BU)
+reference: GR2018ST01
+categories: Oficiálne sady
+price_eur: 29
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Grécko
+- Rok: 2018
+- Náklad: 15.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6931-1.jpg

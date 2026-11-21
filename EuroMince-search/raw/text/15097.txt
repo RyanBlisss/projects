@@ -1,0 +1,3 @@
+product_id: 15097
+url: https://www.euromince.sk/sk/strieborne-a-zlate/15097-10-euro-slovensko-2010-drevene-chramy-bu-bez-letaku.html
+status: 404, the sitemap lists this URL but the page is gone

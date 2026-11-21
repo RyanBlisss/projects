@@ -1,0 +1,19 @@
+product_id: 9981
+url: https://www.euromince.sk/sk/2009/9981-grecko-2009-sada-minci-thira-bu.html
+status: ok
+name: Grécko 2009 sada mincí - Thira (BU)
+reference: GR2009ST03
+categories: Oficiálne sady, 2009
+price_eur: 49
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Grécko
+- Rok: 2009
+- Náklad: 7.500
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9981-1.jpg

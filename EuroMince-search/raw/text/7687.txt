@@ -1,0 +1,19 @@
+product_id: 7687
+url: https://www.euromince.sk/sk/proof-sady/7687-sada-5-pamatnych-2-euro-minci-luxembursko-2016-2018-proof.html
+status: ok
+name: Sada 5 pamätných 2 Euro mincí Luxembursko 2016-2018 (Proof)
+reference: LX2018SP01
+categories: none
+price_eur: 209
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 x 2 Euro
+- Krajina: Luxemb.
+- Rok: 2016 - 2018
+- Náklad: 2.500
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7687-1.jpg

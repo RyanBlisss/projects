@@ -1,0 +1,20 @@
+product_id: 3849
+url: https://www.euromince.sk/sk/1-euro-obehove/3849-1-euro-spanielsko-2007-unc.html
+status: ok
+name: 1 Euro Španielsko 2007 (UNC)
+reference: SP2007OC02
+categories: 1 Euro obehové
+price_eur: 3
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Španielsko
+- Rok: 2007
+- Náklad: 150.600.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3849-1.jpg

@@ -1,0 +1,19 @@
+product_id: 11066
+url: https://www.euromince.sk/sk/1-cent-obehove/11066-1-cent-nemecko-2020-a-unc.html
+status: ok
+name: 1 cent Nemecko 2020 "A" (UNC)
+reference: GE2020OC18
+categories: 1 cent obehové
+price_eur: 0.5
+availability: Na sklade
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Nemecko
+- Rok: 2020
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "A" - Berlin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11066-1.jpg

@@ -1,0 +1,20 @@
+product_id: 14148
+url: https://www.euromince.sk/sk/10-cent-obehove/14148-10-cent-slovinsko-2022-unc.html
+status: ok
+name: 10 cent Slovinsko 2022 (UNC)
+reference: SL2022OC05
+categories: 10 cent obehové
+price_eur: 0.7
+availability: Na sklade
+description_on_page: Slovinské euromince boli prvé s novou spoločnou stranou mince - vyobrazená modifikovaná, nová mapa Európy. Na 10 centovej minci je návrh slovinskej parlamentnej budovy s nápisom „Katedrala svobode“ („Katedrála slobody“). Autorom nerealizovaného návrhu je slávny slovinský architekt Jože Plečnik.
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Slovinsko
+- Rok: 2022
+- Náklad: 6.000
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14148-1.jpg

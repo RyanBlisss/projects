@@ -1,0 +1,19 @@
+product_id: 12638
+url: https://www.euromince.sk/sk/katalog/12638-cina-6-minci-1955-2016-unc.html
+status: ok
+name: Čína 6 mincí 1955-2016 (UNC)
+reference: WC01AZ2003
+categories: none
+price_eur: 4.5
+availability: Vypredané
+description_on_page: 1 taiwansky dolár = 10 dime = 100 cent, mena Taiwanu od 1949. Oficiálne ide o menu Činskej republiky používanej na území Taiwanu. Centy nikdy neboli používané v obehu. Mince sú: 1/2 dolár od 1981, medená 1 dolár od 1981, medená 5 dolárov od 1981, CuNi 10 dolárov CuNi, 2 verzie - 1981 a 2011 20 dolárov od 2001, bimetalová 50 dolárov od 2007, CuAl
+facts:
+- Nominálna hodnota: 1, 2, 5 Fen, 1, 5 Jiao, 1 Yuan
+- Krajina: China
+- Rok: 1955-2016
+- Kvalita: UNC
+- Balenie: Karta
+- Iné: KM: 1, 2, 3, 1210, 1411, 1212
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12638-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12638-2.jpg

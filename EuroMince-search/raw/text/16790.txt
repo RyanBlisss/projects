@@ -1,0 +1,19 @@
+product_id: 16790
+url: https://www.euromince.sk/sk/spanielsko/16790-spanielsko-2020-wmf-sada-s-pamatnou-2-euro-mincou-bu.html
+status: ok
+name: Španielsko 2020 WMF sada s pamätnou 2 Euro mincou (BU)
+reference: SP2020ST02
+categories: Oficiálne sady, Španielsko
+price_eur: 39
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Španielsko
+- Rok: 2020
+- Náklad: 2.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16790-1.jpg

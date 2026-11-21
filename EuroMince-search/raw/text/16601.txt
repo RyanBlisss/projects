@@ -1,0 +1,3 @@
+product_id: 16601
+url: https://www.euromince.sk/sk/2021/16601-2-euro-slovensko-2021-alexander-dubcek-100-vyrocie-narodenia-farebna-unc.html
+status: 404, the sitemap lists this URL but the page is gone

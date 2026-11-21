@@ -1,0 +1,19 @@
+product_id: 12576
+url: https://www.euromince.sk/sk/amerika/12576-ekvador-500-sucres-1997-unc.html
+status: ok
+name: Ekvádor 500 sucres 1997 (UNC)
+reference: WC09AM2017
+categories: Mince z Ameriky
+price_eur: 2.55
+availability: Vypredané
+description_on_page: Ekvádorské centavo mince boli zavedené v roku 2000, keď Ekvádor konvertoval svoju menu na americký dolár. Mince majú nominálnu hodnotu 1, 5, 10, 25 a 50 centavos a ich veľkosť a hodnota sú zhodné s americkými centmi. Zaviedli aj mincu $1 ale iba v 2000 sadách mincí. Zaujímavé je, že Ekvádor nevydáva žiadne bankovky, používajú americký dolár.
+facts:
+- Nominálna hodnota: 500
+- Mena: Sucres
+- Krajina: Ekvádor
+- Rok: 1997
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km 102
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12576-1.jpg

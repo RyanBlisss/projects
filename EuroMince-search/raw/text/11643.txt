@@ -1,0 +1,20 @@
+product_id: 11643
+url: https://www.euromince.sk/sk/2-cent-obehove/11643-2-cent-monaco-2020-bu.html
+status: ok
+name: 2 cent Monaco 2020 (BU)
+reference: MC2020OC07
+categories: 2 cent obehové
+price_eur: 35
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Monaco
+- Rok: 2020
+- Náklad: 7.000
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11643-1.jpg

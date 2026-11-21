@@ -1,0 +1,19 @@
+product_id: 8437
+url: https://www.euromince.sk/sk/oficialne-sady/8437-lotyssko-2019-sada-8-eurominci-bu.html
+status: ok
+name: Lotyšsko 2019 sada 8 euromincí (BU)
+reference: LT2019ST01
+categories: Oficiálne sady
+price_eur: 48
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Lotyšsko
+- Rok: 2019
+- Náklad: 7.000
+- Kvalita: BU
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8437-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8437-2.jpg

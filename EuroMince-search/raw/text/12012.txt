@@ -1,0 +1,22 @@
+product_id: 12012
+url: https://www.euromince.sk/sk/usa-stvrtaky/12012-25-cent-usa-2000-virginia-s-proof.html
+status: ok
+name: 25 cent USA 2000 Virginia "S" (Proof)
+reference: US2000QD515
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 2.95
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 2000
+- Náklad: 4.020.172
+- Kvalita: Proof
+- Prevedenie: 91,67% Copper - 8,33% Nickel
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm
+- Mincovňa: San Francisco
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12012-1.jpg

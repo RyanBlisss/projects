@@ -1,0 +1,23 @@
+product_id: 9504
+url: https://www.euromince.sk/sk/luxembursko/9504-5-euro-luxembursko-2019-podiceps-cristatus-proof.html
+status: ok
+name: 5 Euro Luxembursko 2019 - Podiceps cristatus (Proof)
+reference: LX2019VC38
+categories: 5 Euro pamätné, Luxembursko
+price_eur: 66
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Luxemb.
+- Rok: 2019
+- Náklad: 3000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Iné: 34 mm
+- Dátum emisie: October 2019
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9504-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9504-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9504-3.jpg

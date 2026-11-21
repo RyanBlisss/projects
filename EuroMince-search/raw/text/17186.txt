@@ -1,0 +1,19 @@
+product_id: 17186
+url: https://www.euromince.sk/sk/katalog/17186-finsko-2024-sada-8-eurominci-moje-prve-mince-bu.html
+status: ok
+name: Fínsko 2024 sada 8 euromincí - Moje prvé mince (BU)
+reference: FI2024ST02
+categories: none
+price_eur: 39.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Fínsko
+- Rok: 2024
+- Náklad: 1.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Suomen Moneta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17186-1.jpg

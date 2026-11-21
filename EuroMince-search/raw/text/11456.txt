@@ -1,0 +1,12 @@
+product_id: 11456
+url: https://www.euromince.sk/sk/na-viac-minci/11456-leuchtturm-volterra-na-12-minci-v-quadrum-xl.html
+status: ok
+name: Leuchtturm Volterra na 12 mincí v QUADRUM XL
+reference: LM363166AC
+categories: Zbieram iné, Na viac mincí
+price_eur: 39.9
+availability: Posledné kusy na sklade
+description_on_page: Luxusná drevená kazeta. Kapsule nie sú súčasťou balenia.
+facts:
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11456-1.jpg

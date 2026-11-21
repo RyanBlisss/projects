@@ -1,0 +1,23 @@
+product_id: 8128
+url: https://www.euromince.sk/sk/spanielsko/8128-10-euro-spanielsko-2019-joyas-ix-casa-austria-proof.html
+status: ok
+name: 10 Euro Španielsko 2019 - Joyas IX "CASA AUSTRIA" (Proof)
+reference: SP2019XC08
+categories: 10 Euro pamätné, Španielsko
+price_eur: 55
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Španielsko
+- Rok: 2019
+- Náklad: 5.000
+- Kvalita: Proof
+- Prevedenie: Ag
+- Hmotnosť: 27 g
+- Iné: 40 mm
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8128-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8128-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8128-3.jpg

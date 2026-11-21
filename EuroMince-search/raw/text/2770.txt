@@ -1,0 +1,20 @@
+product_id: 2770
+url: https://www.euromince.sk/sk/20-cent-obehove/2770-20-cent-finsko-2007-unc.html
+status: ok
+name: 20 cent Fínsko 2007 (UNC)
+reference: FI2007OC04
+categories: 20 cent obehové
+price_eur: 0.8
+availability: Vypredané
+description_on_page: Výroba fínskych e uromincí začala na jeseň 1998 . Za design 20 centovej mince bola zodpovedná Heikki Haivaoja. a v rokoch 1998- 2013 bola len jedna malá zmena , keď v roku 2006 sa značka mincovne zmenila z M ( podľa riaditeľa mincovne - Raimo Makkonen ) na Fi . Na minci je vyobrazaný heraldický lev Fínska, ktorý sa na fínskych minciach objavuje už od šestdesiatich rokov.
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Fínsko
+- Rok: 2007
+- Náklad: 1.000.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2770-1.jpg

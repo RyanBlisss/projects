@@ -1,0 +1,19 @@
+product_id: 269
+url: https://www.euromince.sk/sk/2-euro-proof-/269-2-euro-finsko-2007-90-vyrocie-nezavislosti-finska-proof.html
+status: ok
+name: 2 Euro Fínsko 2007 - 90. výročie nezávislosti Fínska (Proof)
+reference: FI2007CP10
+categories: 2 Euro proof
+price_eur: 31
+availability: Vypredané
+description_on_page: Proof minca v etui s certifikátom.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Fínsko
+- Rok: 2007
+- Náklad: max. 20.000
+- Kvalita: Proof
+- Balenie: Etui
+- Dátum emisie: 03.12.2007
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/269-1.jpg

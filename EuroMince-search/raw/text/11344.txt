@@ -1,0 +1,23 @@
+product_id: 11344
+url: https://www.euromince.sk/sk/rakusko/11344-3-euro-rakusko-2020-ankylosaurus-magniventris-unc.html
+status: ok
+name: 3 Euro Rakúsko 2020 - Ankylosaurus magniventris (UNC)
+reference: AT2020XC81
+categories: 3 Euro pamätné, Rakúsko
+price_eur: 19.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3 Euro
+- Krajina: Rakúsko
+- Rok: 2020
+- Náklad: 65.000
+- Kvalita: BU
+- Prevedenie: CuNi 25
+- Hmotnosť: 16 g
+- Iné: 34 mm
+- Dátum emisie: 11.9.2020
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11344-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11344-2.jpg

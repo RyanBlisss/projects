@@ -1,0 +1,22 @@
+product_id: 16480
+url: https://www.euromince.sk/sk/4-euro-pamaetne/16480-4-euro-chorvatsko-2023-faust-vrancic-proof.html
+status: ok
+name: 4 Euro Chorvátsko 2023 - Faust Vrancic (Proof)
+reference: HO2023VC01
+categories: 4 Euro pamätné
+price_eur: 62.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 4 Euro
+- Krajina: Chorvátsko
+- Rok: 2023
+- Náklad: 15.000
+- Kvalita: Proof
+- Prevedenie: Ag 9999
+- Hmotnosť: 31,103 g
+- Balenie: Etui
+- Mincovňa: Hrvatska kovnica novca d.o.o.
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16480-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16480-2.jpg

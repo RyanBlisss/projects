@@ -1,0 +1,22 @@
+product_id: 9824
+url: https://www.euromince.sk/sk/strieborne-a-zlate/9824-5-euro-rakusko-2004-rozsirenie-eu-bu.html
+status: ok
+name: 5 Euro Rakúsko 2004 Rozšírenie EU (BU)
+reference: AT2004VC91
+categories: none
+price_eur: 12.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Rakúsko
+- Rok: 2004
+- Náklad: 100.000
+- Kvalita: BU
+- Prevedenie: 800 Ag
+- Hmotnosť: 10 g 
+- Balenie: Karta
+- Iné: 28,5 mm
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9824-1.jpg

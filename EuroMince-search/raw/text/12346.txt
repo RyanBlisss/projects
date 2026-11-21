@@ -1,0 +1,23 @@
+product_id: 12346
+url: https://www.euromince.sk/sk/usa-ostatne/12346-half-dollar-usa-1994-world-cup-soccer-p-proof.html
+status: ok
+name: Half dollar USA 1994 World cup soccer "P" (Proof)
+reference: US1994HD103
+categories: Mince z Ameriky, USA ostatné
+price_eur: 6.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1/2 dollar
+- Krajina: USA
+- Rok: 1994
+- Náklad: 609.354
+- Kvalita: Proof
+- Prevedenie: 91.67% Cu - 8.33% Ni
+- Hmotnosť: 11,34 g
+- Balenie: Etui
+- Iné: 30,6 mm
+- Mincovňa: Philadelphia
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12346-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12346-2.jpg

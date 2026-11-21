@@ -1,0 +1,20 @@
+product_id: 10876
+url: https://www.euromince.sk/sk/1-cent-obehove/10876-1-cent-vatikan-2013-bu.html
+status: ok
+name: 1 cent Vatikán 2013 (BU)
+reference: VT2013OC08
+categories: 1 cent obehové
+price_eur: 8.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Vatikan
+- Rok: 2013
+- Náklad: 84.000
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10876-1.jpg

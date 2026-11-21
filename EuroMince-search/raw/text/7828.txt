@@ -1,0 +1,20 @@
+product_id: 7828
+url: https://www.euromince.sk/sk/vatikan/7828-2-euro-vatikan-2017-numisbrief-100-vyrocie-zjavenia-panny-marie-vo-fatime-bu.html
+status: ok
+name: 2 Euro Vatikán 2017 Numisbrief - 100. výročie zjavenia Panny Márie vo Fatime (BU)
+reference: VT2017CK08
+categories: 2 Euro BU karty, Vatikán
+price_eur: 56
+availability: Vypredané
+description_on_page: Na minci sú na pozadí svätostánku Fatima zobrazení traja mladí pastieri, ktorým sa zjavila Panna Mária. V hornej časti sa nachádza do polkruhu umiestnený nápis „CITTÀ DEL VATICANO“, pod ktorým je uvedený rok „1917“. Pod rokom zľava doprava je nápis „FATIMA 2017“. Na ľavej strane je značka mincovne „R“ a v spodnej časti je meno autora „O.ROSSI“. Vo vonkajšom prstenci mince je vyobrazených dvanásť hviezd vlajky Európskej únie.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Vatikan
+- Rok: 2017
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Folder
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7828-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7828-2.jpg

@@ -1,0 +1,21 @@
+product_id: 12818
+url: https://www.euromince.sk/sk/2021/12818-2-euro-francuzsko-2021-75-rokov-unicef-proof.html
+status: ok
+name: 2 Euro Francúzsko 2021 - 75 rokov UNICEF (Proof)
+reference: FR2021CP01
+categories: 2 Euro proof, 2021
+price_eur: 25.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Francúzsko
+- Rok: 2021
+- Náklad: 10.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12818-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12818-2.jpg

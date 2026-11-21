@@ -1,0 +1,19 @@
+product_id: 12520
+url: https://www.euromince.sk/sk/katalog/12520-izrael-10-new-sheqalim-1995-2014-unc.html
+status: ok
+name: Izrael 10 New Sheqalim 1995-2014 (UNC)
+reference: WC09AZ2004
+categories: none
+price_eur: 6.45
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10
+- Mena: New Sheqalim
+- Krajina: Izrael
+- Rok: 1995-2014
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km 270
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12520-1.jpg

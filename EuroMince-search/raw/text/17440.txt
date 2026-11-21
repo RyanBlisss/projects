@@ -1,0 +1,3 @@
+product_id: 17440
+url: https://www.euromince.sk/sk/2-euro-fantasy/17440-2-euro-fantasy-vermeer-a-jeho-diela-2-farebna-unc.html
+status: 404, the sitemap lists this URL but the page is gone

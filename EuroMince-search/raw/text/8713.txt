@@ -1,0 +1,23 @@
+product_id: 8713
+url: https://www.euromince.sk/sk/portugalsko/8713-5-euro-portugalsko-2019-45-vyrocie-revolucie-unc.html
+status: ok
+name: 5 Euro Portugalsko 2019 - 45. výročie revolúcie (UNC)
+reference: PT2019VC13
+categories: 5 Euro pamätné, Portugalsko
+price_eur: 7.25
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Portugalsko
+- Rok: 2019
+- Náklad: 40.000
+- Kvalita: UNC
+- Prevedenie: Cu/Ni 10g Ø 30mm
+- Hmotnosť: 14 g
+- Balenie: Zap. sáčok
+- Iné: Diameter 30 mm
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8713-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8713-2.jpg

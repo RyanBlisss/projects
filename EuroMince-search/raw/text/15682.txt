@@ -1,0 +1,24 @@
+product_id: 15682
+url: https://www.euromince.sk/sk/slovensko/15682-10-euro-slovensko-2023-krista-bendova-bu.html
+status: ok
+name: 10 Euro Slovensko 2023 - Krista Bendová (BU)
+reference: SK2023AG01
+categories: 10 Euro pamätné, Slovensko
+price_eur: 28.5
+availability: Vypredané
+description_on_page: Termín emisie: 27. január 2023 Náklad: 2 800 euromincí v bežnom vyhotovení 6 300 euromincí v proof vyhotovení Autori výtvarného návrhu: Karol Ličko (averz), Štefan Novotný (reverz) Zdroj: NBS
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Slovensko
+- Rok: 2023
+- Náklad: 2.800
+- Kvalita: BU
+- Prevedenie: Ag 900/1000
+- Hmotnosť: 18 g
+- Balenie: Kapsula
+- Iné: 34 mm
+- Dátum emisie: 27.1.2023
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15682-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15682-2.jpg

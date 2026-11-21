@@ -1,0 +1,27 @@
+product_id: 12099
+url: https://www.euromince.sk/sk/spanielsko/12099-5-x-15-euro-spanielsko-2020-historia-letectva-4-seria-bu.html
+status: ok
+name: 5 x 1,5 Euro Španielsko 2020 História letectva 4. séria (BU)
+reference: SP2020VC93
+categories: 1,50 Euro pamätné, Španielsko
+price_eur: 85
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 x 1,50 Euro
+- Krajina: Španielsko
+- Rok: 2020
+- Náklad: 7.500
+- Kvalita: BU
+- Prevedenie: CuNi
+- Hmotnosť: 15 g
+- Balenie: Zap. sáčok
+- Iné: 33 mm
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12099-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12099-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12099-3.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12099-4.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12099-5.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12099-6.jpg

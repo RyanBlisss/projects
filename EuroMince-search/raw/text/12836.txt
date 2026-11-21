@@ -1,0 +1,18 @@
+product_id: 12836
+url: https://www.euromince.sk/sk/2012/12836-2-euro-luxembursko-2012-10-vyrocia-vzniku-eura-proof.html
+status: ok
+name: 2 Euro Luxembursko 2012 - 10. výročia vzniku Eura (Proof)
+reference: LX2012CP01
+categories: 2 Euro proof, 2012
+price_eur: 49
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Luxemb.
+- Rok: 2012
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12836-1.jpg

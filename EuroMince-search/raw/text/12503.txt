@@ -1,0 +1,18 @@
+product_id: 12503
+url: https://www.euromince.sk/sk/amerika/12503-argentina-1-peso-2013-unc.html
+status: ok
+name: Argentína 1 peso 2013 (UNC)
+reference: WC09AM2001
+categories: Mince z Ameriky
+price_eur: 3.55
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 peso
+- Krajina: Argentina
+- Rok: 2013
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: KM: 112.4
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12503-1.jpg

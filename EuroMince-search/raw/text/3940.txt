@@ -1,0 +1,20 @@
+product_id: 3940
+url: https://www.euromince.sk/sk/holandsko/3940-5-euro-holandsko-2008-architektura-bu-karta.html
+status: ok
+name: 5 Euro Holandsko 2008 - Architektúra (BU karta)
+reference: NL2008VC01
+categories: 5 Euro pamätné, Holandsko
+price_eur: 9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Holandsko
+- Rok: 2008
+- Kvalita: UNC
+- Prevedenie: medená, postriebrená
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3940-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3940-2.jpg

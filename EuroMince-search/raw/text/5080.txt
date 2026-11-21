@@ -1,0 +1,23 @@
+product_id: 5080
+url: https://www.euromince.sk/sk/10-euro-pamatne/5080-10-euro-nemecko-d-2014-richard-strauss-unc.html
+status: ok
+name: 10 Euro Nemecko "D" 2014 Richard Strauss (UNC)
+reference: GE2014XC11
+categories: 10 Euro pamätné
+price_eur: 13.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Nemecko
+- Rok: 2014
+- Náklad: 1.202.000
+- Kvalita: UNC
+- Prevedenie: CuNi 
+- Hmotnosť: 14,2 g
+- Balenie: Zap. sáčok
+- Iné: "D" - Mníchov
+- Poznámka: 32,5 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5080-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5080-2.jpg

@@ -1,0 +1,3 @@
+product_id: 17268
+url: https://www.euromince.sk/sk/katalog/17268-150-euro-rakusko-2024-philharmonic-1oz-bu.html
+status: 404, the sitemap lists this URL but the page is gone

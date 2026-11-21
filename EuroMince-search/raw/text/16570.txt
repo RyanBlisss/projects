@@ -1,0 +1,18 @@
+product_id: 16570
+url: https://www.euromince.sk/sk/2014/16570-nemecko-2014-f-sada-9-eurominci-proof.html
+status: ok
+name: Nemecko 2014 "F" sada 9 euromincí (Proof)
+reference: GE2014ST53
+categories: Oficiálne sady, 2014
+price_eur: 18.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Nemecko
+- Rok: 2014
+- Kvalita: Proof
+- Balenie: Karta
+- Iné: "F" - Stuttgart
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16570-1.jpg

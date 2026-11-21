@@ -1,0 +1,20 @@
+product_id: 7644
+url: https://www.euromince.sk/sk/1-cent-obehove/7644-1-cent-belgicko-2013-unc.html
+status: ok
+name: 1 cent Belgicko 2013 (UNC)
+reference: BE2013OC08
+categories: 1 cent obehové
+price_eur: 0.5
+availability: Vypredané
+description_on_page: Národná strana mince vyobrazuje portrét jeho výsosti Alberta II., kráľa Belgicka
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Belgicko
+- Rok: 2013
+- Náklad: 70.000.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7644-1.jpg

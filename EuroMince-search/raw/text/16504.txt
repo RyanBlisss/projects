@@ -1,0 +1,19 @@
+product_id: 16504
+url: https://www.euromince.sk/sk/2-cent-obehove/16504-2-cent-holandsko-2023-kral-willem-alexander-unc.html
+status: ok
+name: 2 cent Holandsko 2023 - Kráľ Willem Alexander (UNC)
+reference: NL2023OC07
+categories: 2 cent obehové
+price_eur: 1.9
+availability: Vypredané
+description_on_page: Euromince s holandským národným motívom sú v obehu od 1. januára 2002 a až do roku 2014 sú bez zmeny. Na všetkých minciach je od roku 2014 portrét kráľa Willema Alexandra. Mincu dizajnoval Erwin Olaf, Ivan Gladkikh a Alexandr Kalachëv pod vedením Alexeya Maslova.
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Holandsko
+- Rok: 2023
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16504-1.jpg

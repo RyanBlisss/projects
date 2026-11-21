@@ -1,0 +1,19 @@
+product_id: 8177
+url: https://www.euromince.sk/sk/2-cent-obehove/8177-2-cent-irsko-2019-unc.html
+status: ok
+name: 2 cent Írsko 2019 (UNC)
+reference: IR2019OC07
+categories: 2 cent obehové
+price_eur: 3
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Írsko
+- Rok: 2019
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Írska mincovňa Dublin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8177-1.jpg

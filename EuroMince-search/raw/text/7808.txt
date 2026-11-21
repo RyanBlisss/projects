@@ -1,0 +1,21 @@
+product_id: 7808
+url: https://www.euromince.sk/sk/luxembursko/7808-5-euro-luxembursko-2016-clervaux-proof.html
+status: ok
+name: 5 Euro Luxembursko 2016 - Clervaux (Proof)
+reference: LX2016VC31
+categories: 5 Euro pamätné, Luxembursko
+price_eur: 99
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Luxemb.
+- Rok: 2016
+- Náklad: 3000
+- Kvalita: Proof
+- Prevedenie: Ag / Niob
+- Iné: 34 mm
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7808-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7808-2.jpg

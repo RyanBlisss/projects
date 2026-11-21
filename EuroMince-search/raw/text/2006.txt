@@ -1,0 +1,18 @@
+product_id: 2006
+url: https://www.euromince.sk/sk/sypane-sady/2006-sada-8-talianskych-minci-2004-unc.html
+status: ok
+name: Sada 8 talianskych mincí 2004 (UNC)
+reference: IT2004SS01
+categories: Sypané sady
+price_eur: 59
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Taliansko
+- Rok: 2004
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2006-1.jpg

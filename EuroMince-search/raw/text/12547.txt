@@ -1,0 +1,3 @@
+product_id: 12547
+url: https://www.euromince.sk/sk/amerika/12547-aruba-5-minci-1986-2013-unc.html
+status: 404, the sitemap lists this URL but the page is gone

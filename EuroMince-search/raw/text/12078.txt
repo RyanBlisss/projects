@@ -1,0 +1,21 @@
+product_id: 12078
+url: https://www.euromince.sk/sk/2-euro-proof-/12078-2-euro-slovinsko-2020-adam-bohoric-proof.html
+status: ok
+name: 2 Euro Slovinsko 2020 - Adam Bohorič  (Proof)
+reference: SL2020CP01
+categories: 2 Euro proof
+price_eur: 35
+availability: Vypredané
+description_on_page: Nová 2 Euro minca bola vydaná na počesť 500. výročia narodenia Adama Bohoriča. Bol slovinským protestantom a jazykovedcom, zakladateľom prvej slovinskej gramatiky používanej až do 19. storočia. V strede mince je uvedený viacjazyčný slogan z obalu Bohoričovej latinsko-slovinskej gramatiky s názvom „Proste zimske urice“. V popredí v spodnej polovici mince sa nachádza slogan v slovinčine napísaný v bohoričici, druhu písma pomenovanom po Adamovi Bohoričovi, ktorý je ľahko rozpoznateľný vďaka typickému písmenu f. V pozadí je uvedený slovinský slogan v latinčine. (zdroj: úradný vestník 2020/C 301/08)
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Slovinsko
+- Rok: 2020
+- Náklad: 2.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Kapsula
+- Dátum emisie: 23.12.2020
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12078-1.jpg

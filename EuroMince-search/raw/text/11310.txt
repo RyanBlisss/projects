@@ -1,0 +1,20 @@
+product_id: 11310
+url: https://www.euromince.sk/sk/2013/11310-spanielsko-2013-sada-9-minci-zeton-bu.html
+status: ok
+name: Španielsko 2013 sada 9 mincí + žetón (BU)
+reference: SP2013ST01
+categories: Oficiálne sady, 2013
+price_eur: 34.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Španielsko
+- Rok: 2013
+- Náklad: 20.000
+- Kvalita: UNC
+- Balenie: Karta
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11310-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11310-2.jpg

@@ -1,0 +1,22 @@
+product_id: 9487
+url: https://www.euromince.sk/sk/usa-stvrtaky/9487-25-cent-usa-2016-fort-moultrie-d-unc.html
+status: ok
+name: 25 cent USA 2016 Fort Moultrie "D" (UNC)
+reference: US2016QD092
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 1.45
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 2016
+- Náklad: 142.200.000
+- Kvalita: UNC
+- Prevedenie: 91,67% Copper - 8,33% Nickel
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm
+- Mincovňa: Denver
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9487-1.jpg

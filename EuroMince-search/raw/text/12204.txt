@@ -1,0 +1,19 @@
+product_id: 12204
+url: https://www.euromince.sk/sk/katalog/12204-indonezia-5-minci-1994-2003-unc.html
+status: ok
+name: Indonézia 5 mincí 1994-2003 (UNC)
+reference: WC30UST092
+categories: none
+price_eur: 2.95
+availability: Na sklade
+description_on_page: Indonézia od 1946 používa rúpie. Aktuálne sú v obehu dve série mincí. 1. séria - hliníkové, bronzové a niklové 50, 100, 200, 500 a 1000 rúpií 1991-2010 2. séria - 100, 200, 500 a 1000 rúpií od roku 2016
+facts:
+- Mena: Rúpia  (IDR)
+- Krajina: Indonézia
+- Rok: 1994-2003
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.55-67
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12204-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12204-2.jpg

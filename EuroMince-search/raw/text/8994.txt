@@ -1,0 +1,19 @@
+product_id: 8994
+url: https://www.euromince.sk/sk/katalog/8994-mozambik-9-minci-2006-unc.html
+status: ok
+name: Mozambik 9 mincí 2006 (UNC)
+reference: WC30UST033
+categories: none
+price_eur: 7.9
+availability: Posledné kusy na sklade
+description_on_page: Metical je oficiálna mena Mozambiku a delí sa na 100 centavos. Názov pochádza z arabštiny a znamená alternatívu k zlatému dináru. Prvé mince boli predstavené v roku 1980 v hodnote 50 centavos a 1, ​ 2 1 ⁄ 2 , 5, 10 a 20 meticais. 50 centavos, ​ 2 1 ⁄ 2 a 5 meticais boli z hliníka, 1 metical z mosadze a 10, 20 meticais CuNi. V roku 1986 boli vydané nové hliníkove 1, 10, 20 a 50 meticais. Ďalšia séria prišla v roku 1994 s hodnotami 1, 5, 10, 20, 50, 100, 500 a 1000 meticais. 5000-ka pribudla v roku 1998, 10000-ka v roku 2003. Druhá séria mincí je od roku 2006. 1. júla vyšli nové mince v hodnotách 1, 5, 10, 20, 50 centavos and 1, 2, 5, 10 meticais.
+facts:
+- Mena: Metical (MZN) / centavos
+- Krajina: Mozambik
+- Rok: 2006
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.132-140
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8994-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8994-2.jpg

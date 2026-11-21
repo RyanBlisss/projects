@@ -1,0 +1,18 @@
+product_id: 273
+url: https://www.euromince.sk/sk/2-euro-proof-/273-2-euro-finsko-2010-150-vyrocie-finskej-meny-proof.html
+status: ok
+name: 2 Euro Fínsko 2010 - 150. výročie Fínskej meny (Proof)
+reference: FI2010CP11
+categories: 2 Euro proof
+price_eur: 29
+availability: Vypredané
+description_on_page: Proof minca v etui s certifikátom.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Fínsko
+- Rok: 2010
+- Náklad: max. 25.000
+- Kvalita: Proof
+- Balenie: Etui
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/273-1.jpg

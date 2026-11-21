@@ -1,0 +1,20 @@
+product_id: 14151
+url: https://www.euromince.sk/sk/1-cent-obehove/14151-1-cent-slovinsko-2022-unc.html
+status: ok
+name: 1 cent Slovinsko 2022 (UNC)
+reference: SL2022OC08
+categories: 1 cent obehové
+price_eur: 7
+availability: Vypredané
+description_on_page: Slovinské euromince boli prvé s novou spoločnou stranou mince - vyobrazená modifikovaná, nová mapa Európy. Na 1 centovej minci je bocian (prevzatý z 20 SIT), ktorý symbolizuje narodenie a dlhý život.
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Slovinsko
+- Rok: 2022
+- Náklad: 6.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14151-1.jpg

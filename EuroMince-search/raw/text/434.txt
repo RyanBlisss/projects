@@ -1,0 +1,20 @@
+product_id: 434
+url: https://www.euromince.sk/sk/50-cent-karty/434-50-cent-vatikan-2010-oficialna-karta-no-1-bu.html
+status: ok
+name: 50 cent Vatikán 2010 oficiálna karta No. 1 (BU)
+reference: VT2010CFK71
+categories: 50 cent karty
+price_eur: 6.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Vatikan
+- Rok: 2010
+- Náklad: 120.000
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/434-1.jpg

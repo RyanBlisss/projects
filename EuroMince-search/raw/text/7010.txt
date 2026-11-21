@@ -1,0 +1,19 @@
+product_id: 7010
+url: https://www.euromince.sk/sk/sypane-sady/7010-sada-8-eurominci-estonsko-2018-unc.html
+status: ok
+name: Sada 8 euromincí Estónsko 2018 (UNC)
+reference: ET2018SS01
+categories: Sypané sady
+price_eur: 6.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Estónsko
+- Rok: 2018
+- Náklad: 5.000
+- Kvalita: UNC
+- Balenie: Blister
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7010-1.jpg

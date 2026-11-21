@@ -1,0 +1,17 @@
+product_id: 16181
+url: https://www.euromince.sk/sk/2023/16181-2-euro-taliansko-2023-talianske-vzdusne-sily-pozlatena-unc.html
+status: ok
+name: 2 Euro Taliansko 2023 - Talianske vzdušné sily (pozlátená UNC)
+reference: IT2023GCT01
+categories: 2 Euro farebné, 2023
+price_eur: 8.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2023
+- Kvalita: UNC
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16181-1.jpg

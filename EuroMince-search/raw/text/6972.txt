@@ -1,0 +1,19 @@
+product_id: 6972
+url: https://www.euromince.sk/sk/1-euro-obehove/6972-1-euro-vatikan-2010-bu.html
+status: ok
+name: 1 Euro Vatikán 2010 (BU)
+reference: VT2010OC02
+categories: 1 Euro obehové
+price_eur: 18
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Vatikan
+- Rok: 2010
+- Kvalita: BU
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Kapsula
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6972-1.jpg

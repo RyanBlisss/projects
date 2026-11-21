@@ -1,0 +1,18 @@
+product_id: 13011
+url: https://www.euromince.sk/sk/sypane-sady/13011-belgicko-2021-sada-8-minci-kral-filip-unc.html
+status: ok
+name: Belgicko 2021 sada 8 mincí Kráľ Filip (UNC)
+reference: BE2021SS01
+categories: Sypané sady
+price_eur: 29.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Belgicko
+- Rok: 2021
+- Kvalita: UNC
+- Balenie: Blister
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13011-1.jpg

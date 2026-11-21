@@ -1,0 +1,24 @@
+product_id: 10757
+url: https://www.euromince.sk/sk/rakusko/10757-10-euro-rakusko-2020-pribehy-rytierov-iii-unc.html
+status: ok
+name: 10 Euro Rakúsko 2020 - Príbehy rytierov III. (UNC)
+reference: AT2020XC16
+categories: 10 Euro pamätné, Rakúsko
+price_eur: 11.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Rakúsko
+- Rok: 2020
+- Náklad: 130.000
+- Kvalita: UNC
+- Prevedenie: CU
+- Hmotnosť: 15 g
+- Balenie: Zap. sáčok
+- Iné: 32 mm
+- Dátum emisie: 15.4.2020
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10757-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10757-2.jpg

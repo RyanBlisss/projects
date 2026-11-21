@@ -1,0 +1,21 @@
+product_id: 7584
+url: https://www.euromince.sk/sk/finsko/7584-5-euro-finsko-2018-mauno-koivisto-unc.html
+status: ok
+name: 5 Euro Fínsko 2018 - Mauno Koivisto (UNC)
+reference: FI2018VC09
+categories: 5 Euro pamätné, Fínsko
+price_eur: 7.4
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Fínsko
+- Rok: 2018
+- Náklad: 30.000
+- Kvalita: UNC
+- Hmotnosť: 9,8 g
+- Balenie: Zap. sáčok
+- Iné: Ø 27,25 mm
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7584-1.jpg

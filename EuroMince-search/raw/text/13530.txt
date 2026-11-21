@@ -1,0 +1,21 @@
+product_id: 13530
+url: https://www.euromince.sk/sk/usa-1-dolar/13530-1-dollar-usa-2011-wampanoag-treaty-1621-d-unc.html
+status: ok
+name: 1 dollar USA 2011 - Wampanoag Treaty 1621 "D" (UNC)
+reference: US2011OD114
+categories: Mince z Ameriky, USA 1 dolár
+price_eur: 5.25
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 dolár
+- Krajina: USA
+- Rok: 2011
+- Kvalita: UNC
+- Prevedenie: 88,5% Cu - 6% Zn - 3,5% Mn - 2% Ni
+- Hmotnosť: 8,100 g
+- Balenie: Zap. sáčok
+- Iné: 26,49 mm
+- Mincovňa: Denver
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13530-1.jpg

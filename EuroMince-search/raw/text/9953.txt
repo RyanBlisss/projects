@@ -1,0 +1,20 @@
+product_id: 9953
+url: https://www.euromince.sk/sk/5-cent-obehove/9953-5-cent-slovinsko-2019-unc.html
+status: ok
+name: 5 cent Slovinsko 2019 (UNC)
+reference: SL2019OC06
+categories: 5 cent obehové
+price_eur: 0.5
+availability: Vypredané
+description_on_page: Slovinské euromince boli prvé s novou spoločnou stranou mince - vyobrazená modifikovaná, nová mapa Európy. Na 5 centovej minci je obraz Ivana Grohara "R ozsievač", ktorý seje 30 hviezd (v skutočnosti motív obsahuje 13 hviezd vo vnútri a 12 hviezd na okraji, čiže dokopy 25 hviezd). Hviezdy symbolizujú členov EÚ v okamihu prijatia eura.
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Slovinsko
+- Rok: 2019
+- Náklad: 8000 BU + ? UNC
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9953-1.jpg

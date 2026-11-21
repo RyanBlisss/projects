@@ -1,0 +1,19 @@
+product_id: 11883
+url: https://www.euromince.sk/sk/2-cent-obehove/11883-2-cent-estonsko-2020-unc.html
+status: ok
+name: 2 cent Estónsko 2020 (UNC)
+reference: ET2020OC07
+categories: 2 cent obehové
+price_eur: 0.5
+availability: Posledné kusy na sklade
+description_on_page: Estónsko sa rozhodlo o prijatí eura už v roku 2004 s plánom prijatia novej meny od roku 2007. Kritéria ale neboli splnené, preto oficiálne až od 1.1.2011 mohli mať novú menu. Mince majú rovnaký dizájn, sú výsledkom verejnej súťaže. Autorom je Lembit Luhmus a vyobrazuje siluetu krajiny a názov EESTI (Estónsko). Mince sú razené vo Fínsku.
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Estónsko
+- Rok: 2020
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11883-1.jpg

@@ -1,0 +1,23 @@
+product_id: 4659
+url: https://www.euromince.sk/sk/san-marino/4659-10-euro-san-marino-2017-90-rokov-as-roma-bu.html
+status: ok
+name: 10 Euro San Marino 2017 - 90 rokov AS Roma (BU)
+reference: SM2017AG01
+categories: 10 Euro pamätné, San Marino
+price_eur: 44
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: San Marino
+- Rok: 2017
+- Náklad: 18.400
+- Kvalita: BU
+- Prevedenie: Ag 925/1000
+- Hmotnosť: 22 g
+- Balenie: Karta
+- Iné: Diameter 34 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4659-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4659-2.jpg

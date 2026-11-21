@@ -1,0 +1,25 @@
+product_id: 6387
+url: https://www.euromince.sk/sk/rakusko/6387-10-euro-rakusko-2018-rafael-anjel-uzdravenia-proof.html
+status: ok
+name: 10 Euro Rakúsko 2018 - Rafael anjel uzdravenia (Proof)
+reference: AT2018XC03
+categories: 10 Euro pamätné, Rakúsko
+price_eur: 45
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Rakúsko
+- Rok: 2018
+- Náklad: 30.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 0,5 OZ
+- Balenie: Etui
+- Iné: 32 mm
+- Dátum emisie: 14.2.2018
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6387-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6387-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6387-3.jpg

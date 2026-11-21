@@ -1,0 +1,23 @@
+product_id: 3340
+url: https://www.euromince.sk/sk/rakusko/3340-5-euro-rakusko-2014-dar-stastia-unc.html
+status: ok
+name: 5 Euro Rakúsko 2014 Dar šťastia (UNC)
+reference: AT2014VC06
+categories: 5 Euro pamätné, Rakúsko
+price_eur: 6.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Rakúsko
+- Rok: 2014
+- Náklad: 200.000
+- Kvalita: UNC
+- Prevedenie: 999/1000 Cu
+- Hmotnosť: 8,9 g
+- Balenie: Zap. sáčok
+- Iné: 28,5 mm
+- Dátum emisie: 4.12.2013
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3340-1.jpg

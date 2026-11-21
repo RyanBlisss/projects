@@ -1,0 +1,19 @@
+product_id: 5354
+url: https://www.euromince.sk/sk/slovensko/5354-subor-8-slovenskych-minci-2012-hotovostna-eurova-mena-10-vyrocie-zavedenia-bu.html
+status: ok
+name: Súbor 8 Slovenských mincí 2012 - Hotovostná eurová mena - 10. výročie zavedenia (BU)
+reference: SK2012ST25
+categories: Oficiálne sady, Slovensko
+price_eur: 21.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovensko
+- Rok: 2012
+- Náklad: 6.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5354-1.jpg

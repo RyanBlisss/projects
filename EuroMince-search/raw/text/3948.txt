@@ -1,0 +1,19 @@
+product_id: 3948
+url: https://www.euromince.sk/sk/finsko/3948-5-euro-finsko-2007-90-rokov-finska-unc.html
+status: ok
+name: 5 Euro Fínsko 2007 - 90 rokov Fínska (UNC)
+reference: FI2007VC22
+categories: 5 Euro pamätné, Fínsko
+price_eur: 12.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Fínsko
+- Rok: 2007
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3948-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3948-2.jpg

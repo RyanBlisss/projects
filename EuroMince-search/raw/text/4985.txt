@@ -1,0 +1,3 @@
+product_id: 4985
+url: https://www.euromince.sk/sk/nemecko/4985-poskodena-2-euro-nemecko-j-2015-30-rokov-europskej-vlajky-unc.html
+status: 404, the sitemap lists this URL but the page is gone

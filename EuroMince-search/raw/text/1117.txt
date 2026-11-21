@@ -1,0 +1,20 @@
+product_id: 1117
+url: https://www.euromince.sk/sk/oficialne-sady/1117-portugalsko-2003-sada-8-minci-bu.html
+status: ok
+name: Portugalsko 2003 sada 8 mincí (BU)
+reference: PT2003ST01
+categories: Oficiálne sady
+price_eur: 40
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Portugalsko
+- Rok: 2003
+- Náklad: 50.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1117-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1117-2.jpg

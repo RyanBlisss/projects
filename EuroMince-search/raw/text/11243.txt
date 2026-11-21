@@ -1,0 +1,20 @@
+product_id: 11243
+url: https://www.euromince.sk/sk/5-cent-obehove/11243-5-cent-grecko-2020-unc.html
+status: ok
+name: 5 cent Grécko 2020 (UNC)
+reference: GR2020OC06
+categories: 5 cent obehové
+price_eur: 2
+availability: Posledné kusy na sklade
+description_on_page: Tanker zo súčasnosti j e symbolom historického dedičstva Grécka a inovatívneho prístupu k ľodnej doprave.
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Grécko
+- Rok: 2020
+- Náklad: 10.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11243-1.jpg

@@ -1,0 +1,20 @@
+product_id: 5752
+url: https://www.euromince.sk/sk/20-cent-obehove/5752-20-cent-holandsko-2008-unc.html
+status: ok
+name: 20 cent Holandsko 2008 (UNC)
+reference: NL2008OC04
+categories: 20 cent obehové
+price_eur: 1
+availability: Na sklade
+description_on_page: Euromince s holandským národným motívom sú v obehu od 1. januára 2002. Na všetkých minciach až do roku 2013 je portrét kráľovnej Beatrix od autora Bruno Ninaber van Eyben. Portrét je uprostred mince a na obvode mince je nápis „Beatrix Konigin der Nederlanden“ (holandská kráľovna Beatrix). Na minciach je zobrazený aj rok emisie mince a 12 hviezd Európskej únie.
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Holandsko
+- Rok: 2008
+- Náklad: 100.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5752-1.jpg

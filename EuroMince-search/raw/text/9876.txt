@@ -1,0 +1,19 @@
+product_id: 9876
+url: https://www.euromince.sk/sk/oficialne-sady/9876-francuzsko-2020-sada-8-eurominci-bu.html
+status: ok
+name: Francúzsko 2020 sada 8 euromincí (BU)
+reference: FR2020ST01
+categories: Oficiálne sady
+price_eur: 37.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Francúzsko
+- Rok: 2020
+- Náklad: 15.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9876-1.jpg

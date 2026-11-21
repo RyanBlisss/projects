@@ -1,0 +1,19 @@
+product_id: 17187
+url: https://www.euromince.sk/sk/2-euro-obehove/17187-2-euro-finsko-2024-unc.html
+status: ok
+name: 2 Euro Fínsko 2024 (UNC)
+reference: FI2024OC01
+categories: 2 Euro obehové
+price_eur: 35.9
+availability: Vypredané
+description_on_page: Na minci je ostružina morušková alebo moruška. Ide o krík, ktorý dorastá do výšky 20 až 30 centimetrov. Na každej rastline vyrastie len jeden biely kvet a vytvorí sa jeden plod. Tento plod je v severských krajinách veľmi populárny. Design: Raimo Heino
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Fínsko
+- Rok: 2024
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17187-1.jpg

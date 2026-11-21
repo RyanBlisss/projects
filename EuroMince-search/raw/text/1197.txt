@@ -1,0 +1,20 @@
+product_id: 1197
+url: https://www.euromince.sk/sk/50-cent-obehove/1197-50-cent-monaco-2002-unc.html
+status: ok
+name: 50 cent Monaco 2002 (UNC)
+reference: MC2002OC03
+categories: 50 cent obehové
+price_eur: 19
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Monaco
+- Rok: 2002
+- Náklad: 364.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1197-1.jpg

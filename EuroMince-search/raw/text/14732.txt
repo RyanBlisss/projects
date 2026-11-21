@@ -1,0 +1,22 @@
+product_id: 14732
+url: https://www.euromince.sk/sk/rakusko/14732-20-euro-rakusko-2014-tercier-zivot-na-zemi-proof.html
+status: ok
+name: 20 Euro Rakúsko 2014 Terciér - Život na Zemi (Proof)
+reference: AT2014XC31
+categories: 20 Euro pamätné, Rakúsko
+price_eur: 52
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Rakúsko
+- Rok: 2014
+- Náklad: 50.000
+- Kvalita: Proof
+- Prevedenie: 900 /1000 Ag
+- Hmotnosť: 18 g
+- Balenie: Etui
+- Iné: 34 mm
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14732-1.jpg

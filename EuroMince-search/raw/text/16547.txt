@@ -1,0 +1,18 @@
+product_id: 16547
+url: https://www.euromince.sk/sk/oficialne-sady/16547-nemecko-2005-j-sada-8-eurominci-proof.html
+status: ok
+name: Nemecko 2005 "J" sada 8 euromincí (Proof)
+reference: GE2005ST55
+categories: Oficiálne sady
+price_eur: 9.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Nemecko
+- Rok: 2005
+- Kvalita: Proof
+- Balenie: Karta
+- Iné: "J" - Hamburg
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16547-1.jpg

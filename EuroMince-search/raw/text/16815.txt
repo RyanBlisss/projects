@@ -1,0 +1,20 @@
+product_id: 16815
+url: https://www.euromince.sk/sk/2023/16815-2-euro-belgicko-2023-volebne-pravo-zien-bu-s-holandskym-textom.html
+status: ok
+name: 2 Euro Belgicko 2023 - Volebné právo žien (BU s holandským textom)
+reference: BE2023CK06
+categories: 2 Euro BU karty, 2023
+price_eur: 9.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Belgicko
+- Rok: 2023
+- Náklad: 150.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16815-1.jpg

@@ -1,0 +1,3 @@
+product_id: 17285
+url: https://www.euromince.sk/sk/katalog/17285-sierra-leone-1-dolar-2023-byvol-1-oz-ag-bu.html
+status: 404, the sitemap lists this URL but the page is gone

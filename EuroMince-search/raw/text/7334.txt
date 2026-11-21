@@ -1,0 +1,18 @@
+product_id: 7334
+url: https://www.euromince.sk/sk/2-euro-bu-karty/7334-2-euro-holandsko-2011-500-vyrocie-erasmovej-slavnej-knihy-bu-karta.html
+status: ok
+name: 2 Euro Holandsko 2011 - 500. výročie Erasmovej slávnej knihy (BU karta)
+reference: NL2011CK35
+categories: 2 Euro BU karty
+price_eur: 129
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Holandsko
+- Rok: 2011
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7334-1.jpg

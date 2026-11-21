@@ -1,0 +1,19 @@
+product_id: 8133
+url: https://www.euromince.sk/sk/2019/8133-nemecko-2019-d-sada-9-minci-bu.html
+status: ok
+name: Nemecko 2019 "D" sada 9 mincí (BU)
+reference: GE2019ST02
+categories: Oficiálne sady, 2019
+price_eur: 15.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Nemecko
+- Rok: 2019
+- Kvalita: BU
+- Balenie: Karta
+- Iné: "D" - Mníchov
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8133-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8133-2.jpg

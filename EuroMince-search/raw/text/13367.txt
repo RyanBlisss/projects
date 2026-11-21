@@ -1,0 +1,20 @@
+product_id: 13367
+url: https://www.euromince.sk/sk/2004/13367-2-euro-taliansko-2004-50-rokov-svetoveho-potravinoveho-programu-bu.html
+status: ok
+name: 2 Euro Taliansko 2004 - 50 rokov Svetového potravinového programu (BU)
+reference: IT2004CK01
+categories: 2 Euro BU karty, 2004
+price_eur: 19
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2004
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13367-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13367-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13367-3.jpg

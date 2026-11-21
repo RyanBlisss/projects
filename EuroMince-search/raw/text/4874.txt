@@ -1,0 +1,20 @@
+product_id: 4874
+url: https://www.euromince.sk/sk/1-cent-obehove/4874-1-cent-vatikan-2012-bu.html
+status: ok
+name: 1 cent Vatikán 2012 (BU)
+reference: VT2012OC08
+categories: 1 cent obehové
+price_eur: 8.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Vatikan
+- Rok: 2012
+- Náklad: 88.000
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Kapsula
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4874-1.jpg

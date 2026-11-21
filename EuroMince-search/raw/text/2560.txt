@@ -1,0 +1,23 @@
+product_id: 2560
+url: https://www.euromince.sk/sk/vatikan/2560-2-euro-vatikan-2016-200-rokov-vatikanskej-policie-bu.html
+status: ok
+name: 2 Euro Vatikán 2016 - 200 rokov Vatikanskej policie  (BU)
+reference: VT2016CK01
+categories: 2 Euro BU karty, Vatikán
+price_eur: 49.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Vatikan
+- Rok: 2016
+- Náklad: 80.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Folder
+- Dátum emisie: 2.6.2016
+- Emisná cena: 18 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2560-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2560-2.jpg

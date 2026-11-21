@@ -1,0 +1,22 @@
+product_id: 13005
+url: https://www.euromince.sk/sk/50-cent-karty/13005-50-cent-vatikan-2021-oficialna-karta-no-12-bu.html
+status: ok
+name: 50 cent Vatikán 2021 oficiálna karta No. 12 (BU)
+reference: VT2021OCK71
+categories: 50 cent karty
+price_eur: 6.25
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Vatikan
+- Rok: 2021
+- Náklad: 25.000
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Karta
+- Iné: 85,5 x 54 mm
+- Emisná cena: 4 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13005-1.jpg

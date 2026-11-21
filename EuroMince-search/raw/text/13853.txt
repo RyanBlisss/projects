@@ -1,0 +1,19 @@
+product_id: 13853
+url: https://www.euromince.sk/sk/kanada/13853-kanada-3x-10-cent-2021-unc.html
+status: ok
+name: Kanada 3x 10 cent 2021 (UNC)
+reference: WC09AM0023
+categories: Mince z Ameriky, Kanada
+price_eur: 2.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3x 10
+- Mena: Cent
+- Krajina: Kanada
+- Rok: 2021
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13853-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13853-2.jpg

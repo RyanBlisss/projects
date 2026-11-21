@@ -1,0 +1,19 @@
+product_id: 11518
+url: https://www.euromince.sk/sk/oficialne-sady/11518-nemecko-2005-a-sada-8-eurominci-bu.html
+status: ok
+name: Nemecko 2005 "A" sada 8 euromincí (BU)
+reference: GE2005ST01
+categories: Oficiálne sady
+price_eur: 19
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Nemecko
+- Rok: 2005
+- Náklad: 100.000
+- Kvalita: BU
+- Balenie: Karta
+- Iné: "A" - Berlin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11518-1.jpg

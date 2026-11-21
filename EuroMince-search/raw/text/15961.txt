@@ -1,0 +1,19 @@
+product_id: 15961
+url: https://www.euromince.sk/sk/nemecko/15961-2-euro-nemecko-2023-a-karol-velky-unc.html
+status: ok
+name: 2 Euro Nemecko 2023 "A" - Karol Veľký (UNC)
+reference: GE2023CC31
+categories: 2 Euro pamätné, Nemecko
+price_eur: 3.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Nemecko
+- Rok: 2023
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Iné: "A" - Berlin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15961-1.jpg

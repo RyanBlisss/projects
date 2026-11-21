@@ -1,0 +1,24 @@
+product_id: 7160
+url: https://www.euromince.sk/sk/taliansko/7160-5-euro-taliansko-2006-fifa-world-cup-2006-proof.html
+status: ok
+name: 5 Euro Taliansko 2006 - FIFA World Cup 2006 (Proof)
+reference: IT2006VC01
+categories: 5 Euro pamätné, Taliansko
+price_eur: 29
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Taliansko
+- Rok: 2006
+- Náklad: 19.200
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 18 g
+- Balenie: Etui
+- Iné: 32 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7160-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7160-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7160-3.jpg

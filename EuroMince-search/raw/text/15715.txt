@@ -1,0 +1,19 @@
+product_id: 15715
+url: https://www.euromince.sk/sk/oficialne-sady/15715-litva-2023-sada-8-minci-bu.html
+status: ok
+name: Litva 2023 sada 8 mincí (BU)
+reference: LI2023ST01
+categories: Oficiálne sady
+price_eur: 39.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Krajina: Litva
+- Rok: 2023
+- Náklad: 7.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Lithuania mint
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15715-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15715-2.jpg

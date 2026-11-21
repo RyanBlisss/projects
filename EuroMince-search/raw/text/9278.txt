@@ -1,0 +1,19 @@
+product_id: 9278
+url: https://www.euromince.sk/sk/katalog/9278-malawi-4-mince-1995-1996-unc.html
+status: ok
+name: Malawi 4 mince 1995-1996 (UNC)
+reference: WC30UST141
+categories: none
+price_eur: 9.9
+availability: Na sklade
+description_on_page: Malawi Kwacha = 100 tambala je oficiálnou menou Malawi od 1971. Zo začiatku boli mince 1, 2, 5, 10 a 20 tambala mince, v roku 1986 pribudli 50 tambala a 1 kwacha. Od 2006 (2007) sú 2 a 5 kwacha. V roku 2012 nové 1, 5, 10 kwacha mince boli pustené do obehu.
+facts:
+- Mena: Kwacha (MWK)
+- Krajina: Malawi
+- Rok: 1995-1996
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.27-30
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9278-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9278-2.jpg

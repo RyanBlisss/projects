@@ -1,0 +1,17 @@
+product_id: 6249
+url: https://www.euromince.sk/sk/sypane-sady/6249-sada-8-minci-spanielsko-2018-unc.html
+status: ok
+name: Španielsko sada 8 mincí 2018 (UNC)
+reference: SP2018SS01
+categories: Sypané sady
+price_eur: 7.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Španielsko
+- Rok: 2018
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6249-1.jpg

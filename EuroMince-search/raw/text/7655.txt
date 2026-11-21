@@ -1,0 +1,14 @@
+product_id: 7655
+url: https://www.euromince.sk/sk/vatikan/7655-obal-na-2-euro-vatikan-2006-500-vyrocie-svajciarskej-gardy.html
+status: ok
+name: Obal na 2 Euro Vatikan 2006 - 500. výročie Švajčiarskej gardy
+reference: VT2006PB01
+categories: Zbieram iné, Originálne púzdra, Vatikán - 2 Euro
+price_eur: 6
+availability: Vypredané
+description_on_page: none
+facts:
+- Krajina: Vatikan
+- Rok: 2006
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7655-1.jpg

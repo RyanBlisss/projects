@@ -1,0 +1,23 @@
+product_id: 3397
+url: https://www.euromince.sk/sk/portugalsko/3397-5-euro-portugalsko-2016-catarina-de-braganca-unc.html
+status: ok
+name: 5 Euro Portugalsko 2016 - Catarina de Bragança (UNC)
+reference: PT2016VC01
+categories: 5 Euro pamätné, Portugalsko
+price_eur: 7.4
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Portugalsko
+- Rok: 2016
+- Náklad: 75.000
+- Kvalita: UNC
+- Prevedenie: Cu/Ni 10g Ø 30mm
+- Hmotnosť: 10 g
+- Balenie: Zap. sáčok
+- Iné: Diameter 30 mm
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3397-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3397-2.jpg

@@ -1,0 +1,19 @@
+product_id: 12551
+url: https://www.euromince.sk/sk/amerika/12551-kolumbia-1000-pesos-2012-2015-unc.html
+status: ok
+name: Kolumbia 1000 Pesos 2012-2015 (UNC)
+reference: WC09AM2010
+categories: Mince z Ameriky
+price_eur: 3.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1000 Pesos
+- Mena: Peso (COP)
+- Krajina: Kolumbia
+- Rok: 2012-2015
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: KM: 299
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12551-1.jpg

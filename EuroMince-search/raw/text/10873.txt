@@ -1,0 +1,20 @@
+product_id: 10873
+url: https://www.euromince.sk/sk/5-cent-obehove/10873-5-cent-vatikan-2013-bu.html
+status: ok
+name: 5 cent Vatikán 2013 (BU)
+reference: VT2013OC06
+categories: 5 cent obehové
+price_eur: 7.5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Vatikan
+- Rok: 2013
+- Náklad: 84.000
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Kapsula
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10873-1.jpg

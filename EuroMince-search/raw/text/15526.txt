@@ -1,0 +1,21 @@
+product_id: 15526
+url: https://www.euromince.sk/sk/rakusko/15526-150-euro-rakusko-2022-philharmonic-1oz-vianocna-edicia-bu.html
+status: ok
+name: Rakúsko 1,50 Euro 2022 Philharmonic 1oz Vianočná edícia (BU)
+reference: AT2022BU25
+categories: 1,50 Euro pamätné, Rakúsko
+price_eur: 59.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1,50 Euro
+- Krajina: Rakúsko
+- Rok: 2022
+- Kvalita: UNC
+- Prevedenie: 999/1000 Ag
+- Hmotnosť: 31,1g
+- Balenie: Karta
+- Iné: 37 mm
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15526-1.jpg

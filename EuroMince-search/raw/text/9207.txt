@@ -1,0 +1,19 @@
+product_id: 9207
+url: https://www.euromince.sk/sk/katalog/9207-bolivia-4x-2-bolivianos-2017-unc.html
+status: ok
+name: Bolívia 4x 2 bolivianos 2017 (UNC)
+reference: WC01AM2037
+categories: none
+price_eur: 7.25
+availability: Posledné kusy na sklade
+description_on_page: Boliviano ako mena existuje od roku 1864. V roku 1963 bola nahradená pesom, ale od 1987 sa vrátili k tejto mene. 1 boliviano = 100 centavo. Prvý nová sada 1987 sa skladala z oceľových 2, 5, 10, 20 a 50 centavo a 1 boliviano, od 1991 aj 2 bolivianos. V roku 1997 vymenili 10 centavos za medenú verziu. V roku 2001 predstavili bimetálovu 5 bolivianos. 2 a 5 centavos postupne zrušili. 2 boliviano je stále platná v oboch verziách. Aktuálna sada mincí je z roku 2010: 10 centavos (medená oceľ) 20 centavos (niklovaná oceľ) 50 centavos (oceľ) 1 Boliviano (oceľ) 2 Bolivianos (oceľ) 5 Bolivianos (oceľ)
+facts:
+- Mena: Boliviano (BOB)
+- Krajina: Bolívia
+- Rok: 2017
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km 220-223
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9207-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9207-2.jpg

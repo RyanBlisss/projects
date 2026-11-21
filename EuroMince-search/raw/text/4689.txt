@@ -1,0 +1,23 @@
+product_id: 4689
+url: https://www.euromince.sk/sk/2017/4689-2-euro-vatikan-2017-svaty-peter-a-pavol-bu.html
+status: ok
+name: 2 Euro Vatikán 2017 - Svätý Peter a Pavol (BU)
+reference: VT2017CK01
+categories: 2 Euro BU karty, 2017
+price_eur: 51.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Vatikan
+- Rok: 2017
+- Náklad: 80.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Folder
+- Dátum emisie: 1.6.2017
+- Emisná cena: 18 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4689-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4689-2.jpg

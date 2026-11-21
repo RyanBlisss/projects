@@ -1,0 +1,19 @@
+product_id: 14455
+url: https://www.euromince.sk/sk/nemecko/14455-nemecko-2022-d-sada-9-minci-bu.html
+status: ok
+name: Nemecko 2022 "D" sada 9 mincí (BU)
+reference: GE2022ST02
+categories: Oficiálne sady, Nemecko
+price_eur: 20.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Nemecko
+- Rok: 2022
+- Kvalita: BU
+- Balenie: Karta
+- Iné: "D" - Mníchov
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14455-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14455-2.jpg

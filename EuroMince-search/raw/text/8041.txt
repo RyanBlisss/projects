@@ -1,0 +1,19 @@
+product_id: 8041
+url: https://www.euromince.sk/sk/10-cent-obehove/8041-10-cent-taliansko-2004-proof.html
+status: ok
+name: 10 cent Taliansko 2004 (Proof)
+reference: IT2004OC55
+categories: 10 cent obehové
+price_eur: 18
+availability: Vypredané
+description_on_page: Minca vyobrazuje hlavu bohyne Venuša podľa maľby slávneho maliara Sandra Botticelliho, ako sa vynorila z mora ako dospelá žena.
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Taliansko
+- Rok: 2004
+- Kvalita: Proof
+- Prevedenie: Severské zlato
+- Balenie: Kapsula
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8041-1.jpg

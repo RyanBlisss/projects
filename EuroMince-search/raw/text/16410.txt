@@ -1,0 +1,20 @@
+product_id: 16410
+url: https://www.euromince.sk/sk/5-cent-obehove/16410-5-cent-irsko-2023-unc.html
+status: ok
+name: 5 cent Írsko 2023 (UNC)
+reference: IR2023OC06
+categories: 5 cent obehové
+price_eur: 2.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Írsko
+- Rok: 2023
+- Náklad: 6.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Írska mincovňa Dublin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16410-1.jpg

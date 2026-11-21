@@ -1,0 +1,20 @@
+product_id: 16408
+url: https://www.euromince.sk/sk/10-cent-obehove/16408-10-cent-irsko-2023-unc.html
+status: ok
+name: 10 cent Írsko 2023 (UNC)
+reference: IR2023OC05
+categories: 10 cent obehové
+price_eur: 2.5
+availability: Na sklade
+description_on_page: Všetky írske euromince majú povnaký design podľa Jarlatha Hayesa. Vyobrazujú keltskú harfu , tradičný symbol Írska od stredoveku. Ide o harfu kráľa Briana Boru, ktorý je aj v štátnom znaku Írska. Na minciach je írske označenie krajiny EIRE typickým písmom a z druhej strany rok vydania mince. Írske euromince existujú od roku 2002.
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Írsko
+- Rok: 2023
+- Náklad: 6.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Írska mincovňa Dublin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16408-1.jpg

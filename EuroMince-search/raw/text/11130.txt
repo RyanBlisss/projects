@@ -1,0 +1,20 @@
+product_id: 11130
+url: https://www.euromince.sk/sk/slovensko/11130-slovensko-2020-sada-minci-slovenske-insitne-maliarstvo-zo-srbska-bu.html
+status: ok
+name: Slovensko 2020 sada mincí - Slovenské insitné maliarstvo zo Srbska (BU)
+reference: SK2020ST03
+categories: Oficiálne sady, Slovensko
+price_eur: 25.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovensko
+- Rok: 2020
+- Náklad: 7.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11130-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11130-2.jpg

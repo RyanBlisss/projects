@@ -1,0 +1,19 @@
+product_id: 12686
+url: https://www.euromince.sk/sk/taliansko/12686-taliansko-2003-oficialna-sada-s-5-euro-ag-mincou-proof.html
+status: ok
+name: Taliansko 2003 oficiálna sada s 5 Euro Ag mincou (Proof)
+reference: IT2003SP01
+categories: Oficiálne sady, Taliansko
+price_eur: 95
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 8,88 Euro
+- Krajina: Taliansko
+- Rok: 2003
+- Náklad: 12.000
+- Kvalita: Proof
+- Balenie: Etui
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12686-1.jpg

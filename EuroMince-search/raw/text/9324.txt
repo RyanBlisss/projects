@@ -1,0 +1,21 @@
+product_id: 9324
+url: https://www.euromince.sk/sk/2019/9324-2-euro-litva-2019-zemaitija-bu.html
+status: ok
+name: 2 Euro Litva 2019 - ZEMAITIJA (BU)
+reference: LI2019CK02
+categories: 2 Euro BU karty, 2019
+price_eur: 19.9
+availability: Vypredané
+description_on_page: Minca je venovaná je tzv. sutartinės, čo sú litovske multipartove piesne. Tie sú zapísané aj do zoznamu nehmotného kultúrneho dedičstva UNESCO. Sutartinės možete počuť na medzinárodných folklórnych festivaloch a stali sa jedným z najdôležitejších kultúrnych symbolov litovskej identity. Mincu navrhol Liudas Parulskis. Lineárne motívy symbolizujú polyfónne melódie sutartinės. Linky sa opäť rozširujú a zužujú, otáčajú sa do víru. Mince boli razené v litovskej mincovni.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Litva
+- Rok: 2019
+- Náklad: 5.000
+- Kvalita: BU
+- Balenie: Karta
+- Dátum emisie: 10.9.2019
+- Mincovňa: Národná mincovňa Litva - Vilnius
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9324-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9324-2.jpg

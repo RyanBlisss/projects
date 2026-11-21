@@ -1,0 +1,19 @@
+product_id: 2052
+url: https://www.euromince.sk/sk/sypane-sady/2052-sada-8-rakuskych-minci-2003-unc.html
+status: ok
+name: Sada 8 rakúskych mincí 2003 (UNC)
+reference: AT2003SS01
+categories: Sypané sady
+price_eur: 29
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Rakúsko
+- Rok: 2003
+- Náklad: 4.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2052-1.jpg

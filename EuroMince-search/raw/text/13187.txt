@@ -1,0 +1,23 @@
+product_id: 13187
+url: https://www.euromince.sk/sk/belgicko/13187-5-euro-belgicko-2021-rok-zeleznice-bu-karta.html
+status: ok
+name: 5 Euro Belgicko 2021 - Rok železnice (BU karta)
+reference: BE2021VC59
+categories: 5 Euro pamätné, Belgicko
+price_eur: 12.5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Belgicko
+- Rok: 2021
+- Náklad: 12.500
+- Kvalita: BU
+- Prevedenie: CuNi
+- Hmotnosť: 12 g
+- Balenie: Karta
+- Iné: 30 mm
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13187-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13187-2.jpg

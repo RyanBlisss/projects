@@ -1,0 +1,18 @@
+product_id: 15558
+url: https://www.euromince.sk/sk/2023/15558-1-cent-chorvatsko-2023-unc.html
+status: ok
+name: 1 cent Chorvátsko 2023 (UNC)
+reference: HO2023OC08
+categories: 1 cent obehové, 2023
+price_eur: 0.5
+availability: Na sklade
+description_on_page: Chorvátsko má oficiálne euro od 1.1.2023. 1, 2 a 5 centové mince majú rovnaký motív - abecedu hlaholika. Hlaholika je najstaršia známa slovanská abeceda vytvorená svätým Cyrilom a Metodom v 9. storočí.
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Chorvátsko
+- Rok: 2023
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15558-1.jpg

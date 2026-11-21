@@ -1,0 +1,19 @@
+product_id: 17257
+url: https://www.euromince.sk/sk/katalog/17257-od-242024-2-euro-nemecko-2024-adfgj-ustava-cirkvi-svaeteho-pavla-5x-unc.html
+status: ok
+name: 2 Euro Nemecko 2024 "ADFGJ" Ústava cirkvi svätého Pavla (5x UNC)
+reference: GE2024CC55
+categories: none
+price_eur: 13.5
+availability: Posledné kusy na sklade
+description_on_page: Frankfurtská ústava alebo Ústava cirkvi svätého Pavla, oficiálne nazvaná Ústava Nemeckej ríše z 28. marca 1849, bola neúspešným pokusom o vytvorenie zjednotenej nemeckej národný štát.
+facts:
+- Nominálna hodnota: 5x 2 Euro
+- Krajina: Nemecko
+- Rok: 2024
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Hmotnosť: 8,5 g
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17257-1.jpg

@@ -1,0 +1,23 @@
+product_id: 16281
+url: https://www.euromince.sk/sk/usa-ostatne/16281-10-cent-usa-2022-p-roosevelt-dimes-unc.html
+status: ok
+name: 10 cent USA 2022 "P" Roosevelt Dimes (UNC)
+reference: US2022QD901
+categories: Mince z Ameriky, USA ostatné
+price_eur: 0.75
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: USA
+- Rok: 2022
+- Náklad: 1,551,000,000
+- Kvalita: UNC
+- Prevedenie: 91.67% Copper - 8.33% Nickel
+- Hmotnosť: 2,27 g
+- Balenie: Zap. sáčok
+- Iné: 17,9 mm 
+- Mincovňa: Philadelphia
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16281-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16281-2.jpg

@@ -1,0 +1,20 @@
+product_id: 12527
+url: https://www.euromince.sk/sk/katalog/12527-azerbajdzan-50-qapik-2006-unc.html
+status: ok
+name: Azerbajdžan 50 Qapik 2006 (UNC)
+reference: WC09AZ2006
+categories: none
+price_eur: 5.7
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 50
+- Mena: Manat (AZN) / Gopik
+- Krajina: Azerbajdžan
+- Rok: 2006
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km 44
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12527-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12527-2.jpg

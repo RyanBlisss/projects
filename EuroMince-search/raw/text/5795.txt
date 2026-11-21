@@ -1,0 +1,21 @@
+product_id: 5795
+url: https://www.euromince.sk/sk/2-euro-bu-karty/5795-2-euro-lotyssko-2017-region-kurzeme-bu-karta.html
+status: ok
+name: 2 Euro Lotyšsko 2017 - Región Kurzeme (BU karta)
+reference: LT2017CK01
+categories: 2 Euro BU karty
+price_eur: 15.9
+availability: Vypredané
+description_on_page: Kurónsko (zriedkavejšie Kuronsko) alebo Kurland (po lotyšsky Kurzeme) je historické územie v dnešnom Lotyšsku (jeho menšia časť leží aj v dnešnej Litve), západne od Rižského zálivu. V rokoch 1237 - 1561 ho ovládal Rád nemeckých rytierov. Po rozpade rádu tu v roku 1561 vzniklo Kurónske a zemgalské vojvodstvo (v rokoch 1596 - 1617 rozdelené na dve vojvodstvá - Kurónske a Zemgalské), ktoré bolo lénom Litovského veľkokniežatstva resp. od roku 1596 Poľsko-litovského štátu. V roku 1617 získalo novú ústavu, ktorou jeho zriadenie bolo zmenené na šľachtickú republiku. V 17. storočí zakladalo aj kolónie v zámorí. Od začiatku 18. storočia bolo pod silným vplyvom Ruska a v roku 1795 bolo k Rusku aj priamo pripojené ako Kurlandská gubernia (Kurónska gubernia). V roku 1918 sa stalo súčasťou Lotyšska (malý kúsok - územie okolo Palangy - pripadol Litve), ktoré sa v roku 1940 stalo súčasťou ZSSR a dnes je opäť samostatné. Ide o druhú mincu v sérii Regióny Lotyšska.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Lotyšsko
+- Rok: 2017
+- Náklad: 7.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Germany Baden
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5795-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5795-2.jpg

@@ -1,0 +1,12 @@
+product_id: 15180
+url: https://www.euromince.sk/sk/na-viac-minci/15180-dymovy-tmavocerveny-leuchtturm-plastovy-prezentacny-box-pre-42-kapsul-245-mm-usa-stvrtaky.html
+status: ok
+name: Dymový / tmavočervený Leuchtturm plastový prezentačný box pre 42 kapsúl 24,5 mm (USA štvrťáky) 
+reference: LM335987AC
+categories: Zbieram iné, Na viac mincí
+price_eur: 22.9
+availability: Vypredané
+description_on_page: Box z tvrdého plastu rozmerov 236 x 20 x 303 pre 35 kapsúl (24,5 mm, ideálne Leuchtturm), pre USA štvrťáky. Jednotlivé boxy sa dajú na seba položiť a vznikne tak priestor na prezentovanie zbierky. Vrch boxu je tmavý, ale priesvitný plast, spodná časť pripomínajúca zamat s mincami sa vysúva dopredu. Plát je tmavočervenej farby.
+facts:
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15180-1.jpg

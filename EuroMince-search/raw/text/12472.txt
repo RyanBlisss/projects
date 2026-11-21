@@ -1,0 +1,20 @@
+product_id: 12472
+url: https://www.euromince.sk/sk/2014/12472-2-euro-taliansko-2014-450-rokov-od-narodenia-galileo-galilei-bu.html
+status: ok
+name: 2 Euro Taliansko 2014 - 450 rokov od narodenia Galileo Galilei (BU)
+reference: IT2014CK02
+categories: 2 Euro BU karty, 2014
+price_eur: 23.5
+availability: Vypredané
+description_on_page: Taliani venovali túto mincu 450. výročiu narodenia Galileo Galilei, talianskeho astronóma, filozofa a fyzika. Na minci uvidíme bustu na základe slávneho portrétu Justus Sustermansa z roku 1636. V hornej časti je vyobrazené meno Galileo Galilei. Na ľavej strane je štandardne monogram Talianska "RI", na pravej monogram mincovne v Ríme - R), hvezdársky ďalekohľad a monogram autora (CM = Claudia Momoni). Na spodnej časti je rok narodenia Galilea a rok emisie, čiže 1564-2014. Mince budú razené v Istituto Poligrafico e Zecca dello Stato v Taliansku a nebude to žiadna rarita, náklad je 6.5 milióna mincí.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2014
+- Kvalita: BU
+- Balenie: Karta
+- Dátum emisie: 18. 11. 2014
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12472-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12472-2.jpg

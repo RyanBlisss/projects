@@ -1,0 +1,20 @@
+product_id: 5211
+url: https://www.euromince.sk/sk/5-cent-obehove/5211-5-cent-rakusko-2006-unc.html
+status: ok
+name: 5 cent Rakúsko 2006 (UNC)
+reference: AT2006OC06
+categories: 5 cent obehové
+price_eur: 0.5
+availability: Vypredané
+description_on_page: Na 5 centovej minci je vyobrazená Alpská prvosienka. Séria kvetov na medených minciach symbolizuje zodpovednosť Rakúska voči životnému prostrediu. Prvosienka j e malá rastlina, zvyčajne nie viac ako 10 cm vysoká. Kvety sú od svetlo krémovej až po sýto žltú. Designer: Josef Kaiser
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Rakúsko
+- Rok: 2006
+- Náklad: 5.600.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5211-1.jpg

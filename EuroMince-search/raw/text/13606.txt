@@ -1,0 +1,19 @@
+product_id: 13606
+url: https://www.euromince.sk/sk/2014/13606-2-euro-finsko-2014-tove-jansson-proof-v-kapsuli.html
+status: ok
+name: 2 Euro Fínsko 2014 - Tove Jansson (Proof v kapsuli)
+reference: FI2014CP03
+categories: 2 Euro proof, 2014
+price_eur: 29
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Fínsko
+- Rok: 2014
+- Náklad: 11.000
+- Kvalita: Proof
+- Balenie: Kapsula
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13606-1.jpg

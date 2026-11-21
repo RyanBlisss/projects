@@ -1,0 +1,19 @@
+product_id: 13554
+url: https://www.euromince.sk/sk/2021/13554-2-euro-francuzsko-2021-olympijske-hry-pariz-2024-tmavomodra-bu-karta.html
+status: ok
+name: 2 Euro Francúzsko 2021 - Olympijské hry Paríž 2024 (tmavomodrá BU karta)
+reference: FR2021CK15
+categories: 2 Euro BU karty, 2021
+price_eur: 13.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Francúzsko
+- Rok: 2021
+- Náklad: 100.000
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13554-1.jpg

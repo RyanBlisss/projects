@@ -1,0 +1,19 @@
+product_id: 283
+url: https://www.euromince.sk/sk/san-marino/283-san-marino-2008-oficialna-sada-9-minci-bu.html
+status: ok
+name: San Marino 2008 oficiálna sada 9 mincí (BU)
+reference: SM2008ST01
+categories: Oficiálne sady, San Marino
+price_eur: 55
+availability: Vypredané
+description_on_page: Oficiálna sada 9 mincí miništátu San Marino z roku 2008 v BU kvalite: od 1 centu po 2 Euro mincu a k tomu strieborná 5 Euro minca s motívom "Medzinárodný rok planéty Zem".
+facts:
+- Nominálna hodnota: 8,88 Euro
+- Krajina: San Marino
+- Rok: 2008
+- Náklad: 40.000
+- Kvalita: BU
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/283-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/283-2.jpg

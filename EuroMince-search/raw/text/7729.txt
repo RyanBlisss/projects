@@ -1,0 +1,17 @@
+product_id: 7729
+url: https://www.euromince.sk/sk/oficialne-sady/7729-10-dielna-sada-obehovych-minci-malta-2013-unc-bez-znacky.html
+status: ok
+name: 10 dielna sada obehových mincí Malta 2013 (UNC bez značky)
+reference: MT2013ST08
+categories: Oficiálne sady
+price_eur: 22.5
+availability: Vypredané
+description_on_page: Desiata minca je žeton - replika Byzantskej mince. Mince sú chránené kapsulami a sú uložené v krásnej krabici.
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Malta
+- Rok: 2013
+- Kvalita: UNC
+- Balenie: Etui
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7729-1.jpg

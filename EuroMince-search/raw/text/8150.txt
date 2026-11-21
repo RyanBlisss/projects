@@ -1,0 +1,18 @@
+product_id: 8150
+url: https://www.euromince.sk/sk/10-cent-obehove/8150-10-cent-lotyssko-2019-unc.html
+status: ok
+name: 10 cent Lotyšsko 2019 (UNC)
+reference: LT2019OC05
+categories: 10 cent obehové
+price_eur: 3.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Lotyšsko
+- Rok: 2019
+- Náklad: 7.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8150-1.jpg

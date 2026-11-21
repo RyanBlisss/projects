@@ -1,0 +1,23 @@
+product_id: 5553
+url: https://www.euromince.sk/sk/holandsko/5553-5-euro-holandsko-2017-johan-cruijff-unc.html
+status: ok
+name: 5 Euro Holandsko 2017 - Johan Cruijff (UNC)
+reference: NL2017VC58
+categories: 5 Euro pamätné, Holandsko
+price_eur: 25
+availability: Vypredané
+description_on_page: Hendrik Johannes Cruijff (1947, Amsterdam – 2016, Barcelona) bol holandský futbalový hráč a tréner. Trikrát získal ocenenie Zlatá lopta pre najlepšieho európskeho futbalistu (1971, 1973, 1974), čím je držitelom rekordu spolu s Michelom Platinim a Marcom van Bastenom. Po ukončení svojej aktívnej kariéry v roku 1984 sa Cruijff stal trénerom Ajaxu Amsterdam a neskôr Barcelony. V roku 1999 bol zvolený za Európskeho futbalistu storočia v hlasovaní organizácií IFFHS. V ankete Svetový futbalista storočia skončil na druhom mieste po Pelém. V ďalšej ankete, ktorú organizoval magazín France Football a v ktorom hlasovali víťazi Zlatej lopty Futbalista storočia skončil na treťom mieste za Pelém a Maradonom.
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Holandsko
+- Rok: 2017
+- Náklad: max. 50.000
+- Kvalita: UNC
+- Prevedenie: medená, postriebrená
+- Hmotnosť: 10,50 g
+- Balenie: Karta
+- Iné: 29 mm
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5553-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5553-2.jpg

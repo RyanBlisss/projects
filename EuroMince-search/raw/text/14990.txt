@@ -1,0 +1,23 @@
+product_id: 14990
+url: https://www.euromince.sk/sk/8-euro-pamatne/14990-8-euro-portugalsko-2006-150-rokov-zeleznic-unc.html
+status: ok
+name: 8 Euro Portugalsko 2006 - 150 rokov železníc (UNC)
+reference: PT2004VC18
+categories: 8 Euro pamätné
+price_eur: 12.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Portugalsko
+- Rok: 2006
+- Náklad: 100.000
+- Kvalita: UNC
+- Prevedenie: Ag 500
+- Hmotnosť: 21 g
+- Balenie: Zap. sáčok
+- Iné: Ø 36 mm
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14990-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14990-2.jpg

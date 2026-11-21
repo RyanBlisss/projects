@@ -1,0 +1,22 @@
+product_id: 10733
+url: https://www.euromince.sk/sk/usa-stvrtaky/10733-25-cent-usa-2016-harpers-ferry-p-unc.html
+status: ok
+name: 25 cent USA 2016 Harpers Ferry "P" (UNC)
+reference: US2016QD009
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 1.45
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 2016
+- Náklad: 434.630.000
+- Kvalita: UNC
+- Prevedenie: 91,67% Copper - 8,33% Nickel
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm
+- Mincovňa: Philadelphia
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10733-1.jpg

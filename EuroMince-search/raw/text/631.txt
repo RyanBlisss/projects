@@ -1,0 +1,17 @@
+product_id: 631
+url: https://www.euromince.sk/sk/sypane-sady/631-luxembursko-2005-sada-8-minci-unc.html
+status: ok
+name: Luxembursko 2005 sada 8 mincí (UNC)
+reference: LX2005SS01
+categories: Sypané sady
+price_eur: 9.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Luxemb.
+- Rok: 2005
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/631-1.jpg

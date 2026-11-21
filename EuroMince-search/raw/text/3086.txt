@@ -1,0 +1,20 @@
+product_id: 3086
+url: https://www.euromince.sk/sk/2-euro-obehove/3086-2-euro-vatikan-2016-bu.html
+status: ok
+name: 2 Euro Vatikán 2016 (BU)
+reference: VT2016OC01
+categories: 2 Euro obehové
+price_eur: 55
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Vatikan
+- Rok: 2016
+- Náklad: 88.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Kapsula
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3086-1.jpg

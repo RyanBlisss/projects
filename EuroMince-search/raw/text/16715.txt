@@ -1,0 +1,20 @@
+product_id: 16715
+url: https://www.euromince.sk/sk/50-cent-obehove/16715-50-cent-malta-2023-unc.html
+status: ok
+name: 50 cent Malta 2023 (UNC)
+reference: MT2023OC03
+categories: 50 cent obehové
+price_eur: 2
+availability: Posledné kusy na sklade
+description_on_page: Malta prijala Euro 1.1.2008. 50 centová minca je prácou dizájnera Noel Galea Bason. Vyobrazuje štít, národný symbol, ktorý sa nachádza aj na vlajke Malty. Nad štítom je zlatá koruna s ôsmimi vežami (vidíme len 5), ktoré predstavujú opevnenia ostrova. Okolo štítu je veniec - symbol odvahy, víťažstva. Na stuhe je nadpis Repubblika ta' Malta. Do roku 2011 boli mince razené v Paríži, o čom svedčí aj značka F v najspodnejšej hviezde. Od roku 2011 sú mince dodané z Holandska.
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Malta
+- Rok: 2023
+- Náklad: 10.000
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16715-1.jpg

@@ -1,0 +1,24 @@
+product_id: 15732
+url: https://www.euromince.sk/sk/taliansko/15732-5-euro-taliansko-2022-200-rokov-proti-falsovaniu-penazi-proof.html
+status: ok
+name: 5 Euro Taliansko 2022 - 200 rokov proti falšovaniu peňazí  (Proof)
+reference: IT2022VXC62
+categories: 5 Euro pamätné, Taliansko
+price_eur: 39.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Taliansko
+- Rok: 2022
+- Náklad: 4.000
+- Kvalita: Proof
+- Prevedenie: Severské zlato
+- Hmotnosť: 9,5 g
+- Balenie: Etui
+- Iné: 27.5 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15732-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15732-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15732-3.jpg

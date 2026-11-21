@@ -1,0 +1,20 @@
+product_id: 13179
+url: https://www.euromince.sk/sk/luxembursko/13179-5-euro-luxembursko-2021-lacerta-agilis-proof.html
+status: ok
+name: 5 Euro Luxembursko 2021 - Lacerta agilis (Proof)
+reference: LX2021VC38
+categories: 5 Euro pamätné, Luxembursko
+price_eur: 59
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Luxemb.
+- Rok: 2021
+- Náklad: 3000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Iné: 34 mm
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13179-1.jpg

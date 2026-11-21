@@ -1,0 +1,22 @@
+product_id: 3778
+url: https://www.euromince.sk/sk/san-marino/3778-10-euro-san-marino-2012-aligi-sassu-proof.html
+status: ok
+name: 10 Euro San Marino 2012 - Aligi Sassu (Proof)
+reference: SM2012AG02
+categories: 10 Euro pamätné, San Marino
+price_eur: 50
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: San Marino
+- Rok: 2012
+- Náklad: 12.000
+- Kvalita: Proof
+- Prevedenie: Ag 925/1000
+- Hmotnosť: 22 g
+- Balenie: Kapsula
+- Iné: Diameter 34 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3778-1.jpg

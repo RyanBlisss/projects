@@ -1,0 +1,20 @@
+product_id: 13403
+url: https://www.euromince.sk/sk/50-cent-obehove/13403-50-cent-irsko-2021-unc.html
+status: ok
+name: 50 cent Írsko 2021 (UNC)
+reference: IR2021OC03
+categories: 50 cent obehové
+price_eur: 3.5
+availability: Posledné kusy na sklade
+description_on_page: Všetky írske euromince majú povnaký design podľa Jarlatha Hayesa. Vyobrazujú keltskú harfu , tradičný symbol Írska od stredoveku. Ide o harfu kráľa Briana Boru, ktorý je aj v štátnom znaku Írska. Na minciach je írske označenie krajiny EIRE typickým písmom a z druhej strany rok vydania mince. Írske euromince existujú od roku 2002.
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Írsko
+- Rok: 2021
+- Náklad: 5.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Írska mincovňa Dublin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13403-1.jpg

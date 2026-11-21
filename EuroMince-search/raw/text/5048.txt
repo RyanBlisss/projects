@@ -1,0 +1,21 @@
+product_id: 5048
+url: https://www.euromince.sk/sk/2-euro-pamatne/5048-2-euro-grecko-2017-nikos-kazantzakis-unc.html
+status: ok
+name: 2 Euro Grécko 2017 - Nikos Kazantzakis (UNC)
+reference: GR2017CC01
+categories: 2 Euro pamätné
+price_eur: 4.9
+availability: Na sklade
+description_on_page: Nikos Kazantzakis (1883-1957) je najvýznamnejší grécky spisovateľ a filozof 20. storočia. Celosvetovo sa stal známym až po roku 1964, keď bol natočený film Grék Zorba podľa jeho hlavného románu.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Grécko
+- Rok: 2017
+- Náklad: 750.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 07/2017
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5048-1.jpg

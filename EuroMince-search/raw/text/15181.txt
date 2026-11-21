@@ -1,0 +1,12 @@
+product_id: 15181
+url: https://www.euromince.sk/sk/na-1-mincu/15181-leuchtturm-biele-samolepiace-papierove-puzdro-na-2-euro-mincu-matrix-100-ks.html
+status: ok
+name: Leuchtturm biele samolepiace papierové púzdro na 2 Euro mincu Matrix (100 ks)
+reference: LM334039AC
+categories: Zbieram 2 Euro, Na 1 mincu
+price_eur: 18.9
+availability: Posledné kusy na sklade
+description_on_page: Samolepiace papriervé púzdra na lepšiu ochranu Vašich mincí. Rozmer 50x50 mm, pre mince s priemerom do 27,5 mm.
+facts:
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15181-1.jpg

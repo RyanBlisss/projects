@@ -1,0 +1,20 @@
+product_id: 4394
+url: https://www.euromince.sk/sk/20-cent-obehove/4394-20-cent-spanielsko-2003-unc.html
+status: ok
+name: 20 cent Španielsko 2003 (UNC)
+reference: SP2003OC04
+categories: 20 cent obehové
+price_eur: 1.2
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Španielsko
+- Rok: 2003
+- Náklad: 4.100.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4394-1.jpg

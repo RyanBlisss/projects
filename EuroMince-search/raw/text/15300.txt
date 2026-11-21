@@ -1,0 +1,21 @@
+product_id: 15300
+url: https://www.euromince.sk/sk/holandsko/15300-5-euro-holandsko-2022-piet-mondriaan-unc.html
+status: ok
+name: 5 Euro Holandsko 2022 - Piet Mondriaan (UNC)
+reference: NL2022VC03
+categories: 5 Euro pamätné, Holandsko
+price_eur: 6.75
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Holandsko
+- Rok: 2022
+- Kvalita: UNC
+- Prevedenie: Ag
+- Hmotnosť: 10,50 g
+- Balenie: Karta
+- Iné: 29 mm
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15300-1.jpg

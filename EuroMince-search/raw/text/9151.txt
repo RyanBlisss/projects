@@ -1,0 +1,18 @@
+product_id: 9151
+url: https://www.euromince.sk/sk/5-euro-pamatne/9151-5-euro-malta-2014-prva-svetova-vojna-numizmaticka-obalka.html
+status: ok
+name: 5 Euro Malta 2014 - Prvá svetová vojna (numizmatická obálka)
+reference: MT2014VC02
+categories: 5 Euro pamätné
+price_eur: 12.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Malta
+- Rok: 2014
+- Kvalita: BU
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9151-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9151-2.jpg

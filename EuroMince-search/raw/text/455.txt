@@ -1,0 +1,21 @@
+product_id: 455
+url: https://www.euromince.sk/sk/1-euro-obehove/455-1-euro-lotyssko-2014-unc.html
+status: ok
+name: 1 Euro Lotyšsko 2014 (UNC)
+reference: LT2014OC02
+categories: 1 Euro obehové
+price_eur: 2.4
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Lotyšsko
+- Rok: 2014
+- Náklad: 30.000.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 10.12.2013
+- Emisná cena: 1 Euro
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/455-1.jpg

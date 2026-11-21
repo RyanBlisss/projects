@@ -1,0 +1,20 @@
+product_id: 16976
+url: https://www.euromince.sk/sk/katalog/16976-2-euro-slovinsko-2023-josip-plemelj-unc.html
+status: ok
+name: 2 Euro Slovinsko 2023 - Josip Plemelj (UNC)
+reference: SL2023CC01
+categories: none
+price_eur: 3
+availability: Na sklade
+description_on_page: Josip Plemelj sa narodil 11. decembra 1873 v Blede. Študoval matematiku, fyziku a astronómiu vo Viedni, doktorát z matematiky získal v roku 1898. Od roku 1908 bol riadnym profesorom matematiky na Černovskej univerzite na Ukrajine, kde v rokoch 1912 až 1912 pôsobil ako dekan Filozofickej fakulty.Neskôr pomohol založiť prvú slovinskú univerzitu. V roku 1919 bol zvolený za prvého rektora Univerzity v Ľubľane. V roku 1908 predstavil svoj slávny vzorec, ktorý aplikoval na skokové matice v integráloch Cauchyho typu na krivke, v literatúre tiež známy ako vzorec Plemeljovho skoku. Aj dnes je to najznámejší a najčastejšie citovaný úspech slovinského matematika. Slovinská republika vydáva pamätnú mincu pri príležitosti 150. výročia jeho narodenia. Dizajn na minci obsahuje časť rovnice s číslami a symbolmi, ktoré sa otáčajú v kruhoch a znázorňujú rotáciu planét, pohyb v priestore a zároveň spájanie jednotlivých nerozpustných prvkov do celku.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Slovinsko
+- Rok: 2023
+- Náklad: 991.000 UNC, 6.000 BU, 3.000 proof
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Hmotnosť: 8,5 g
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16976-1.jpg

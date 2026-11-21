@@ -1,0 +1,14 @@
+product_id: 7661
+url: https://www.euromince.sk/sk/vatikan/7661-obal-na-2-euro-vatikan-2008-rok-svateho-pavla.html
+status: ok
+name: Obal na 2 Euro Vatikán 2008 -Rok svätého Pavla
+reference: VT2008PB01
+categories: Zbieram iné, Originálne púzdra, Vatikán - 2 Euro
+price_eur: 4
+availability: Vypredané
+description_on_page: none
+facts:
+- Krajina: Vatikan
+- Rok: 2008
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7661-1.jpg

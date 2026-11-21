@@ -1,0 +1,22 @@
+product_id: 9403
+url: https://www.euromince.sk/sk/usa-stvrtaky/9403-25-cent-usa-2006-colorado-d-unc.html
+status: ok
+name: 25 cent USA 2006 Colorado "D" (UNC)
+reference: US2006QD009
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 1.45
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 2006
+- Náklad: 294.200.000
+- Kvalita: UNC
+- Prevedenie: 91,67% Copper - 8,33% Nickel
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm
+- Mincovňa: Denver
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9403-1.jpg

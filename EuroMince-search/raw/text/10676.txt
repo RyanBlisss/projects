@@ -1,0 +1,22 @@
+product_id: 10676
+url: https://www.euromince.sk/sk/usa-stvrtaky/10676-25-cent-usa-2011-chickasaw-p-unc.html
+status: ok
+name: 25 cent USA 2011 Chickasaw "P" (UNC)
+reference: US2011QD163
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 1.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 2011
+- Náklad: 73.800.000
+- Kvalita: UNC
+- Prevedenie: 91,67% Copper - 8,33% Nickel
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm
+- Mincovňa: Philadelphia
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10676-1.jpg

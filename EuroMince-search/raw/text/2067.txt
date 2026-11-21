@@ -1,0 +1,22 @@
+product_id: 2067
+url: https://www.euromince.sk/sk/2-euro-obehove/2067-2-euro-slovensko-2012-unc.html
+status: ok
+name: 2 Euro Slovensko 2012 (UNC)
+reference: SK2012OC01
+categories: 2 Euro obehové
+price_eur: 15
+availability: Vypredané
+description_on_page: Slovenská národná 2 Euro minca vyobrazuje symbol Slovenskej Republiky - dvojitý kríž, vztýčený na strednom vyvýšenom vŕšku trojvršia. Autorom je Ivan Rehák.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Slovensko
+- Rok: 2012
+- Náklad: 45.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 1.1.2009
+- Emisná cena: 2 Euro
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2067-1.jpg

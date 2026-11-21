@@ -1,0 +1,20 @@
+product_id: 10532
+url: https://www.euromince.sk/sk/2-euro-bu-karty/10532-2-euro-estonsko-2016-paul-keres-bu-karta.html
+status: ok
+name: 2 Euro Estónsko 2016 - Paul Keres (BU karta)
+reference: ET2016CK01
+categories: 2 Euro BU karty
+price_eur: 85
+availability: Vypredané
+description_on_page: Paul Keres bol Estónsky šachový majster, jeden z najlepších hráčov na svete od polovice tridsiatich do polovice šesťdesiatich rokov. Jeho prezývka bola "Pavol Druhý" alebo "Večný druhý", keďže sa mu nikdy nepodarilo z rôznych dôvodov vyhrať na majstrovstvách sveta.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Estónsko
+- Rok: 2016
+- Náklad: 5.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 7.1.2016
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10532-1.jpg

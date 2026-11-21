@@ -1,0 +1,24 @@
+product_id: 16090
+url: https://www.euromince.sk/sk/slovensko/16090-10-euro-slovensko-2023-ceskoslovensky-rozhlas-bu.html
+status: ok
+name: 10 Euro Slovensko 2023 - Československý rozhlas (BU)
+reference: SK2023AG18
+categories: 10 Euro pamätné, Slovensko
+price_eur: 55
+availability: Vypredané
+description_on_page: Termín emisie: 17. mája 2023 Náklad: 3 100 euromincí v bežnom vyhotovení 7 200 euromincí v proof vyhotovení Autor výtvarného návrhu: MgA. Miroslav Schovanec, DiS. Zdroj: NBS
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Slovensko
+- Rok: 2023
+- Náklad: 3.100
+- Kvalita: BU
+- Prevedenie: Ag 900/1000
+- Hmotnosť: 18 g
+- Balenie: Kapsula
+- Iné: 34 mm
+- Dátum emisie: 17.5.2023
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16090-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16090-2.jpg

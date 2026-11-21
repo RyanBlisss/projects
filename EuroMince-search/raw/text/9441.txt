@@ -1,0 +1,22 @@
+product_id: 9441
+url: https://www.euromince.sk/sk/usa-stvrtaky/9441-25-cent-usa-2003-illinois-d-unc.html
+status: ok
+name: 25 cent USA 2003 Illinois "D" (UNC)
+reference: US2003QD047
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 2.25
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 2003
+- Náklad: 237.400.000
+- Kvalita: UNC
+- Prevedenie: 91,67% Copper - 8,33% Nickel
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm
+- Mincovňa: Denver
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9441-1.jpg

@@ -1,0 +1,18 @@
+product_id: 6953
+url: https://www.euromince.sk/sk/oficialne-sady/6953-grecko-2006-sada-minci-bu.html
+status: ok
+name: Grécko 2006 sada mincí (BU)
+reference: GR2006ST01
+categories: Oficiálne sady
+price_eur: 31
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Grécko
+- Rok: 2006
+- Náklad: 25.000
+- Kvalita: BU
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6953-1.jpg

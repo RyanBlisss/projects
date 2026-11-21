@@ -1,0 +1,20 @@
+product_id: 5941
+url: https://www.euromince.sk/sk/2017/5941-2-euro-portugalsko-2017-raul-brandao-proof.html
+status: ok
+name: 2 Euro Portugalsko 2017 - Raul Brandao (Proof)
+reference: PT2017CP03
+categories: 2 Euro proof, 2017
+price_eur: 19.9
+availability: Vypredané
+description_on_page: Portugalsko oslavuje 150. výročie založenia "Polícia de Segurança Pública" (PSP). Polícia verejnej bezpečnosti (PSP) je portugalská bezpečnostná sila, ktorej úlohou je obhajovať demokratickú zákonnosť, zaručiť vnútornú bezpečnosť a brániť práva občanov.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Portugalsko
+- Rok: 2017
+- Náklad: 10.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5941-1.jpg

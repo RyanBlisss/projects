@@ -1,0 +1,20 @@
+product_id: 17512
+url: https://www.euromince.sk/sk/10-cent-obehove/17512-10-cent-vatikan-2024-bu.html
+status: ok
+name: 10 cent Vatikán 2024 (BU)
+reference: VT2024OC05
+categories: 10 cent obehové
+price_eur: 4
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Vatikan
+- Rok: 2024
+- Náklad: 37.000 BU + 4.000 Proof
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17512-1.jpg

@@ -1,0 +1,22 @@
+product_id: 17106
+url: https://www.euromince.sk/sk/katalog/17106-10-euro-portugalsko-2023-digitany-svet-proof.html
+status: ok
+name: 10 Euro Portugalsko 2023 - Digitány svet (Proof)
+reference: PT2023AG01
+categories: none
+price_eur: 99
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Portugalsko
+- Rok: 2023
+- Náklad: 4.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 27 g / 40 mm
+- Balenie: Etui
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17106-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17106-2.jpg

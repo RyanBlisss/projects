@@ -1,0 +1,19 @@
+product_id: 1773
+url: https://www.euromince.sk/sk/2-cent-obehove/1773-2-cent-nemecko-g-2015-unc.html
+status: ok
+name: 2 cent Nemecko "G" 2015 (UNC)
+reference: GE2015OC47
+categories: 2 cent obehové
+price_eur: 0.5
+availability: Vypredané
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Nemecko
+- Rok: 2015
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "G" - Karlsruhe
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1773-1.jpg

@@ -1,0 +1,17 @@
+product_id: 7695
+url: https://www.euromince.sk/sk/oficialne-sady/7695-benelux-2016-sada-24-eurominci-bu.html
+status: ok
+name: BeNeLux 2016 - sada 24 euromincí (BU)
+reference: BX2016ST01
+categories: Oficiálne sady
+price_eur: 65
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3 x 3,88 Euro
+- Rok: 2016
+- Náklad: 10.000
+- Kvalita: BU
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7695-1.jpg

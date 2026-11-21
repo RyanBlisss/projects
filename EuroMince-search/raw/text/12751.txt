@@ -1,0 +1,19 @@
+product_id: 12751
+url: https://www.euromince.sk/sk/oficialne-sady/12751-sada-8-minci-holandsko-mix-bu.html
+status: ok
+name: Holandsko 1999-2002 mix sada 8 mincí (BU)
+reference: NL2001ST31
+categories: Oficiálne sady
+price_eur: 6.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Holandsko
+- Rok: 1999-2002
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12751-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12751-2.jpg

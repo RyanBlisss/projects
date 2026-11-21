@@ -1,0 +1,19 @@
+product_id: 579
+url: https://www.euromince.sk/sk/taliansko/579-taliansko-2014-sada-s-2-euro-pamatnou-mincou-bu.html
+status: ok
+name: Taliansko 2014 sada s 2 Euro pamätnou mincou (BU)
+reference: IT2014ST01
+categories: Oficiálne sady, Taliansko
+price_eur: 33.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Taliansko
+- Rok: 2014
+- Náklad: 12.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/579-1.jpg

@@ -1,0 +1,3 @@
+product_id: 15358
+url: https://www.euromince.sk/sk/spanielsko/15358-2-euro-spanielsko-2022-500-vyrocie-prvej-plavby-okolo-zeme-pozlatena-unc.html
+status: 404, the sitemap lists this URL but the page is gone

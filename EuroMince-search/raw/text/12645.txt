@@ -1,0 +1,21 @@
+product_id: 12645
+url: https://www.euromince.sk/sk/usa-stvrtaky/12645-25-cent-usa-2021-tuskegee-airmen-s-unc.html
+status: ok
+name: 25 cent USA 2021 Tuskegee Airmen "S" (UNC)
+reference: US2021QD301
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 2.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 2021
+- Kvalita: UNC
+- Prevedenie: 91,67% Copper - 8,33% Nickel
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm
+- Mincovňa: San Francisco
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12645-1.jpg

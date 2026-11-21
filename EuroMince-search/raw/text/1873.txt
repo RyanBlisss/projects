@@ -1,0 +1,20 @@
+product_id: 1873
+url: https://www.euromince.sk/sk/2-euro-obehove/1873-2-euro-irsko-2003-unc.html
+status: ok
+name: 2 Euro Írsko 2003 (UNC)
+reference: IR2003OC01
+categories: 2 Euro obehové
+price_eur: 10
+availability: Vypredané
+description_on_page: Všetky írske euromince sú rovnaké, vyobrazujú harfu - národný symbol Írska. Na minci je text EIRE (Írsko) tradičným gaelským písmom. Designer: Jarlath Hayes
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Írsko
+- Rok: 2003
+- Náklad: 2.630.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Írska mincovňa Dublin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1873-1.jpg

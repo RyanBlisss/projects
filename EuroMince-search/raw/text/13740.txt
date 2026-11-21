@@ -1,0 +1,20 @@
+product_id: 13740
+url: https://www.euromince.sk/sk/1-cent-obehove/13740-1-cent-andorra-2021-unc.html
+status: ok
+name: 1 cent Andorra 2021 (UNC)
+reference: AN2021OC08
+categories: 1 cent obehové
+price_eur: 9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Andorra
+- Rok: 2021
+- Náklad: 12.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13740-1.jpg

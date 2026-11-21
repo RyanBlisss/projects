@@ -1,0 +1,20 @@
+product_id: 9134
+url: https://www.euromince.sk/sk/2011/9134-nemecko-2011-a-sada-9-eurominci-bu.html
+status: ok
+name: Nemecko 2011 "A" sada 9 euromincí (BU)
+reference: GE2011ST01
+categories: Oficiálne sady, 2011
+price_eur: 18.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Nemecko
+- Rok: 2011
+- Náklad: 48.000
+- Kvalita: BU
+- Balenie: Blister
+- Iné: "A" - Berlin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9134-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9134-2.jpg

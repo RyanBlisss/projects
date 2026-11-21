@@ -1,0 +1,19 @@
+product_id: 17218
+url: https://www.euromince.sk/sk/katalog/17218-holandsko-2020-sada-8-minci-den-mincovne-bu.html
+status: ok
+name: Holandsko 2020 sada 8 mincí Deň mincovne (BU)
+reference: NL2020ST53
+categories: none
+price_eur: 39.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Holandsko
+- Rok: 2020
+- Náklad: 2.020
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17218-1.jpg

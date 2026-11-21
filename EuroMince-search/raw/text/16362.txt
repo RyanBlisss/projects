@@ -1,0 +1,21 @@
+product_id: 16362
+url: https://www.euromince.sk/sk/usa-stvrtaky/16362-25-cent-usa-2023-eleanor-roosevelt-d-unc.html
+status: ok
+name: 25 cent USA 2023 Eleanor Roosevelt "D" (UNC)
+reference: US2023QD10
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 1.75
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 2023
+- Kvalita: UNC
+- Prevedenie: 91,67% Copper - 8,33% Nickel
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm
+- Mincovňa: Denver
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16362-1.jpg

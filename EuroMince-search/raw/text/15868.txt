@@ -1,0 +1,23 @@
+product_id: 15868
+url: https://www.euromince.sk/sk/vatikan/15868-5-euro-vatikan-2022-laudato-si-proof.html
+status: ok
+name: 5 Euro Vatikán 2022 - Laudato Si (Proof)
+reference: VT2022VC88
+categories: 5 Euro pamätné, Vatikán
+price_eur: 79
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Vatikan
+- Rok: 2022
+- Náklad: 4.300
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 18 g
+- Balenie: Etui
+- Iné: 32 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15868-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15868-2.jpg

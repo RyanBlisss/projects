@@ -1,0 +1,23 @@
+product_id: 11433
+url: https://www.euromince.sk/sk/belgicko/11433-10-euro-belgicko-2020-christoffel-plantijn-proof.html
+status: ok
+name: 10 Euro Belgicko 2020 - Christoffel Plantijn (Proof)
+reference: BE2020XC01
+categories: 10 Euro pamätné, Belgicko
+price_eur: 54.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Belgicko
+- Rok: 2020
+- Náklad: 3.000
+- Kvalita: Proof
+- Prevedenie: Ag
+- Hmotnosť: 18,75 g
+- Balenie: Etui
+- Iné: 33 mm
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11433-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11433-2.jpg

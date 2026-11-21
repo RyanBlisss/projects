@@ -1,0 +1,3 @@
+product_id: 16116
+url: https://www.euromince.sk/sk/sypane-sady/16116-sada-8-minci-andorra-mix-rocnikov-unc.html
+status: 404, the sitemap lists this URL but the page is gone

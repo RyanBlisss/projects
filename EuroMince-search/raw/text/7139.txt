@@ -1,0 +1,24 @@
+product_id: 7139
+url: https://www.euromince.sk/sk/rakusko/7139-3-euro-rakusko-2018-sova-unc.html
+status: ok
+name: 3 Euro Rakúsko 2018 - Sova (UNC)
+reference: AT2018XC48
+categories: 3 Euro pamätné, Rakúsko
+price_eur: 29
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3 Euro
+- Krajina: Rakúsko
+- Rok: 2018
+- Náklad: 50.000
+- Kvalita: BU
+- Prevedenie: CuNi 25
+- Hmotnosť: 16 g
+- Iné: 34 mm
+- Dátum emisie: 5.9.2018
+- Emisná cena: 9,90 Euro
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7139-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7139-2.jpg

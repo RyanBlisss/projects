@@ -1,0 +1,23 @@
+product_id: 15680
+url: https://www.euromince.sk/sk/san-marino/15680-10-euro-san-marino-2022-30-rokov-v-osn-proof.html
+status: ok
+name: 10 Euro San Marino 2022 - 30 rokov v OSN (Proof)
+reference: SM2022AG45
+categories: 10 Euro pamätné, San Marino
+price_eur: 59
+availability: Posledné kusy na sklade
+description_on_page: Strieborná minca v hodnote 10 eur je spomienkou na 30. výročie San Marína v OSN. Vďaka svojej stáročnej histórie slobody, neutrality a dodržiavania ľudských práv sa táto republika stala 2. marca 1992 riadnym členom Organizácie Spojených národov. Na rube mince je zobrazená kompozícia zameraná na rodovú rovnosť, nielen základné ľudské právo, ale nevyhnutná podmienka prosperujúceho, udržateľného a mierového sveta.
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: San Marino
+- Rok: 2022
+- Náklad: 2.500
+- Kvalita: Proof
+- Prevedenie: Ag 925/1000
+- Hmotnosť: 22 g
+- Balenie: Etui
+- Iné: Diameter 34 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15680-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15680-2.jpg

@@ -1,0 +1,21 @@
+product_id: 12127
+url: https://www.euromince.sk/sk/usa-1-dolar/12127-1-dollar-usa-2020-george-hw-bush-p-unc.html
+status: ok
+name: 1 dollar USA 2020 George H.W. Bush "P" (UNC)
+reference: US2020OD121
+categories: Mince z Ameriky, USA 1 dolár
+price_eur: 3.75
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 dolár
+- Krajina: USA
+- Rok: 2020
+- Kvalita: UNC
+- Prevedenie: 88,5% Cu - 6% Zn - 3,5% Mn - 2% Ni
+- Hmotnosť: 8,100 g
+- Balenie: Zap. sáčok
+- Iné: 26,49 mm
+- Mincovňa: Philadelphia
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12127-1.jpg

@@ -1,0 +1,19 @@
+product_id: 697
+url: https://www.euromince.sk/sk/2-euro-obehove/697-2-euro-monaco-2001-unc.html
+status: ok
+name: 2 Euro Monaco 2001 (UNC)
+reference: MC2001OC01
+categories: 2 Euro obehové
+price_eur: 14.5
+availability: Vypredané
+description_on_page: Euromince z Monaka majú najnižší náklad zo všetkých euromincí. Na 2 Euro minci je do roku 2006 portrét Rainiera III.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Monaco
+- Rok: 2001
+- Náklad: 923.300
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/697-1.jpg

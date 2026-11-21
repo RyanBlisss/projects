@@ -1,0 +1,19 @@
+product_id: 9071
+url: https://www.euromince.sk/sk/2018/9071-nemecko-2018-j-sada-9-eurominci-bu.html
+status: ok
+name: Nemecko 2018 "J" sada 9 euromincí (BU)
+reference: GE2018ST05
+categories: Oficiálne sady, 2018
+price_eur: 16.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Nemecko
+- Rok: 2018
+- Kvalita: BU
+- Balenie: Karta
+- Iné: "J" - Hamburg
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9071-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9071-2.jpg

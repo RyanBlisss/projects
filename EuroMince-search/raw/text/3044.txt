@@ -1,0 +1,24 @@
+product_id: 3044
+url: https://www.euromince.sk/sk/slovensko/3044-20-euro-slovensko-2016-pamiatkova-rezervacia-banska-bystrica-bu.html
+status: ok
+name: 20 Euro Slovensko 2016 Pamiatková rezervácia Banská Bystrica (BU)
+reference: SK2016AG09
+categories: 20 Euro pamätné, Slovensko
+price_eur: 40
+availability: Vypredané
+description_on_page: Banská Bystrica, metropola stredného Slovenska, leží v Zvolenskej kotline pod vrchom Urpín v údolí rieky Hron. V roku 1255 ju kráľ Belo IV. povýšil na slobodné kráľovské mesto. Postupne sa stala popredným banským mestom, v ktorom sa ťažilo hlavne striebro a meď. Tunajšia Turzovsko-fuggerovská spoločnosť patrila k najvýznamnejším producentom medi na svete. Prosperita baní v 15. a 16. storočí sa odrazila v stavebnom rozvoji mesta. Uskutočnila sa prestavba Kostola Nanebovzatia Panny Márie, výstavba domu kráľa Mateja a vytvoril sa opevnený areál Mestského hradu. Boli postavené verejné budovy správy mesta a bohaté mestské domy. Banské podnikanie prosperovalo aj v 17. storočí, čoho dôkazom je prestavba domov na námestí v renesančnom slohu. Vzhľad mesta po požiari v roku 1761 poznačil barok v rôznych prestavbách. Ťažba postupne upadala a v 19. storočí väčší význam získavala remeselná výroba. Mesto má vo svojom centre zachovaných množstvo jedinečných pamiatok a v roku 1955 bolo vyhlásené za mestskú pamiatkovú rezerváciu. Lícna strana: Na líci mince je zobrazené renesančné priečelie Benického domu, v pozadí s Kostolom sv. Kríža pristavaným k Pisárskej bašte, ktorá je súčasťou opevnenia hradného areálu Banskej Bystrice. V spodnej časti mincového poľa kompozíciu dotvára ornamentálny prvok. Štátny znak Slovenskej republiky je v ľavej časti mince. Pri jej spodnom okraji je v opise názov štátu SLOVENSKO a za ním letopočet 2016. V pravej hornej časti mincového poľa je označenie nominálnej hodnoty 20 EURO. Značka Mincovne Kremnica je umiestnená v pravej spodnej časti mincového poľa. Rubová strana: Na rube mince sú zobrazené architektonické dominanty Banskej Bystrice – farský Kostol Nanebovzatia Panny Márie, hodinová veža, veža barbakánu, Kostol sv. Františka Xaverského a v popredí barokový mariánsky stĺp. Kompozíciu dopĺňa historicky najstaršia zachovaná pečať Banskej Bystrice vyjadrujúca banícku tradíciu mesta a po obvode ornamentálny prvok. Pri okraji mince je v opise nápis PAMIATKOVÁ REZERVÁCIA BANSKÁ BYSTRICA. Štylizované iniciálky mena a priezviska autora výtvarného návrhu mince akad. soch. Michala Gavulu MG sú umiestnené v pravej spodnej časti mincového poľa.
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Slovensko
+- Rok: 2016
+- Náklad: 2900
+- Kvalita: BU
+- Prevedenie: Ag 925 / 75
+- Hmotnosť: 33,63 g
+- Balenie: Kapsula
+- Dátum emisie: 30.03.2016
+- Emisná cena: 32,50 Euro
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3044-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3044-2.jpg

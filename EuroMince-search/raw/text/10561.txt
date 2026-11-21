@@ -1,0 +1,20 @@
+product_id: 10561
+url: https://www.euromince.sk/sk/2010/10561-grecko-2010-sada-sofia-vempo-s-10-euro-ag-mincou-bu.html
+status: ok
+name: Grécko 2010 sada Sofia Vempo s 10 Euro Ag mincou (BU)
+reference: GR2010ST08
+categories: Oficiálne sady, 2010
+price_eur: 59
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 13,88 Euro
+- Krajina: Grécko
+- Rok: 2010
+- Náklad: 5.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10561-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10561-2.jpg

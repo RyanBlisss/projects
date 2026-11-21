@@ -1,0 +1,22 @@
+product_id: 11649
+url: https://www.euromince.sk/sk/strieborne-a-zlate/11649-10-euro-nemecko-d-2020-na-zemi-unc.html
+status: ok
+name: 10 Euro Nemecko "D" 2020 Na zemi (UNC)
+reference: GE2020XC05
+categories: none
+price_eur: 14.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Nemecko
+- Rok: 2020
+- Náklad: 1,75 mil.
+- Kvalita: UNC
+- Prevedenie: CuNi + polymer
+- Hmotnosť: 9.8g Ø 
+- Balenie: Zap. sáčok
+- Iné: "D" - Mníchov
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11649-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11649-2.jpg

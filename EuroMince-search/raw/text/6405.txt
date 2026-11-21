@@ -1,0 +1,23 @@
+product_id: 6405
+url: https://www.euromince.sk/sk/rakusko/6405-5-euro-rakusko-2018-zajac-bu.html
+status: ok
+name: 5 Euro Rakúsko 2018 Zajac (BU)
+reference: AT2018VC07
+categories: 5 Euro pamätné, Rakúsko
+price_eur: 19
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Rakúsko
+- Rok: 2018
+- Náklad: 50.000
+- Kvalita: BU
+- Prevedenie: 925 Ag 
+- Hmotnosť: 8,9 g / 0,25 oz
+- Balenie: Karta
+- Iné: 28,5 mm
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6405-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6405-2.jpg

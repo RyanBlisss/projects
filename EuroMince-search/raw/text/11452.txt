@@ -1,0 +1,19 @@
+product_id: 11452
+url: https://www.euromince.sk/sk/slovensko/11452-subor-minci-slovensko-cesko-2018-vznik-ceskoslovenskej-republiky-bu.html
+status: ok
+name: Súbor mincí Slovensko - Česko 2018 Vznik Československej republiky (BU)
+reference: SK2018ST29
+categories: Oficiálne sady, Slovensko
+price_eur: 99
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro + 88 CZK
+- Krajina: Slovensko
+- Rok: 2018
+- Náklad: 2.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11452-1.jpg

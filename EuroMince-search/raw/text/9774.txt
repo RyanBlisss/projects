@@ -1,0 +1,18 @@
+product_id: 9774
+url: https://www.euromince.sk/sk/2019/9774-2-euro-luxembursko-2019-100-vyrocie-korunovania-velkovojvodkyne-charlotte-ii-farebna-unc.html
+status: ok
+name: 2 Euro Luxembursko 2019 - 100. výročie korunovania veľkovojvodkyne Charlotte II. (farebná UNC)
+reference: LX2019FCH02
+categories: 2 Euro farebné, 2019
+price_eur: 16.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Luxemb.
+- Rok: 2019
+- Kvalita: UNC
+- Prevedenie: Farebné (vnútorná časť národnej strany farebne zvýraznená)
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9774-1.jpg

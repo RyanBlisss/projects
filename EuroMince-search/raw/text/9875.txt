@@ -1,0 +1,19 @@
+product_id: 9875
+url: https://www.euromince.sk/sk/afrika/9875-sudan-1-lbra-2011-unc.html
+status: ok
+name: Sudán 1 lbra 2011 (UNC)
+reference: WC09AF0003
+categories: Mince z Afriky
+price_eur: 4.5
+availability: Posledné kusy na sklade
+description_on_page: Po získaní nezávislosti bola v roku 1957 zavedená nová národná sudánska libra, ktorá nahradila britskú a egyptskú libru. 1 libra = 100 piastrov (qirush). Prvé mince v 1956 boli v nominálnych hodnotách 1, 2, 5 a 10 millim (bronz), 2, 5 a 10 qirush (CuNi). 2, 5 a 10 mali vlnitý okraj, od roku 1971 bola 5-ka už okruhlá. 1 a 2 millim boli naposledy razené v roku 1969, 5 millim v 1978. V roku 1983 prišli medené 1, 2 a 5 qirush, zmenšila sa minca 10 qirush a nová CuNi 20 qirush bola predstavená. V roku 1987 bola emitovaná nová sada hliník-bronzových mincí v hodnotách 1, 5, 10, 20, 25 a 50 qirush a 1 libra. Zaujímavosťou je, že 25 a 50 qirush boli štvorec a 8 uholník. V 1989 boli predstavené nové oceľové 25 a 50 qirush a 1 libra. Sudán vydáva veľmi veľa mincí aj pre zberateľov. Druhá generácia mincí sú 1, 5, 10, 20 a 50 qirush. 5 qirush je farbený na žlto, 10 qirush má farbu striebra. 20 a 50 qirush sú bimetalové.
+facts:
+- Mena: Libra (SDG) / qirush
+- Krajina: Sudan
+- Rok: 2011
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.127
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9875-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9875-2.jpg

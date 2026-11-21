@@ -1,0 +1,20 @@
+product_id: 3535
+url: https://www.euromince.sk/sk/vatikan/3535-sada-8-eurominci-vatikan-2002-bu.html
+status: ok
+name: Vatikan 2002 sada 8 euromincí (BU)
+reference: VT2002ST01
+categories: Oficiálne sady, Vatikán
+price_eur: 349
+availability: Posledné kusy na sklade
+description_on_page: Prva eurosada Vatikanu s Janom Pavlom II.
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Vatikan
+- Rok: 2002
+- Náklad: 65.000
+- Kvalita: BU
+- Balenie: Folder
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3535-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3535-2.jpg

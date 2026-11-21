@@ -1,0 +1,19 @@
+product_id: 14529
+url: https://www.euromince.sk/sk/katalog/14529-velka-britania-7-minci-2008-2016-unc.html
+status: ok
+name: Veľká Británia 7 mincí 2008-2016 (UNC)
+reference: WC01EU2033
+categories: none
+price_eur: 9.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Mena: Pound
+- Krajina: UK
+- Rok: 2008-2016
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: KM: 1107, 1108, 1109, 1110, 1111, 1112, New
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14529-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14529-2.jpg

@@ -1,0 +1,19 @@
+product_id: 10368
+url: https://www.euromince.sk/sk/2020/10368-2-euro-francuzsko-2020-charles-de-gaulle-bu.html
+status: ok
+name: 2 Euro Francúzsko 2020 - Charles de Gaulle (BU)
+reference: FR2020CK01
+categories: 2 Euro BU karty, 2020
+price_eur: 15.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Francúzsko
+- Rok: 2020
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10368-1.jpg

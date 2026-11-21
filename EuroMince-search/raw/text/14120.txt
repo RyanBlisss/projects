@@ -1,0 +1,23 @@
+product_id: 14120
+url: https://www.euromince.sk/sk/strieborne-a-zlate/14120-20-euro-rakusko-2002-barockzeit-proof.html
+status: ok
+name: 20 Euro Rakúsko 2002 Barockzeit (Proof)
+reference: AT2002XC47
+categories: none
+price_eur: 29
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Rakúsko
+- Rok: 2002
+- Náklad: 50.000
+- Kvalita: Proof
+- Prevedenie: 900 Ag
+- Hmotnosť: 18 g 
+- Balenie: Kapsula
+- Iné: 34 mm
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14120-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14120-2.jpg

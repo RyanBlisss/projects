@@ -1,0 +1,20 @@
+product_id: 7642
+url: https://www.euromince.sk/sk/2004/7642-portugalsko-2004-sada-8-minci-bu.html
+status: ok
+name: Portugalsko 2004 sada 8 mincí (BU)
+reference: PT2004ST01
+categories: Oficiálne sady, 2004
+price_eur: 29
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Portugalsko
+- Rok: 2004
+- Náklad: 50.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7642-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7642-2.jpg

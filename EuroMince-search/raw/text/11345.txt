@@ -1,0 +1,20 @@
+product_id: 11345
+url: https://www.euromince.sk/sk/2-euro-proof-/11345-2-euro-vatikan-2020-100-vyrocie-narodenia-jana-pavla-ii-proof.html
+status: ok
+name: 2 Euro Vatikán 2020 - 100. výročie narodenia Jána Pavla II. (Proof)
+reference: VT2020CP01
+categories: 2 Euro proof
+price_eur: 89
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Vatikan
+- Rok: 2020
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11345-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11345-2.jpg

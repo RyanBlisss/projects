@@ -1,0 +1,20 @@
+product_id: 15959
+url: https://www.euromince.sk/sk/2-euro-pamatne/15959-2-euro-spanielsko-2023-caceres-unc.html
+status: ok
+name: 2 Euro Španielsko 2023 - Caceres (UNC)
+reference: SP2023CC03
+categories: 2 Euro pamätné
+price_eur: 3.3
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Španielsko
+- Rok: 2023
+- Náklad: 1.500.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15959-1.jpg

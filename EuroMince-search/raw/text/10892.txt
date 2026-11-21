@@ -1,0 +1,19 @@
+product_id: 10892
+url: https://www.euromince.sk/sk/katalog/10892-2-euro-vatikan-2005-sede-vacante-bu.html
+status: ok
+name: 2 Euro Vatikán 2005 Sede Vacante (BU)
+reference: VT2005OC51
+categories: none
+price_eur: 349
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Vatikan
+- Rok: 2005
+- Náklad: 60.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10892-1.jpg

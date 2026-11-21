@@ -1,0 +1,3 @@
+product_id: 17572
+url: https://www.euromince.sk/sk/katalog/17572-2-euro-grecko-2016-dimitri-mitropoulos-v-farebna-unc.html
+status: 404, the sitemap lists this URL but the page is gone

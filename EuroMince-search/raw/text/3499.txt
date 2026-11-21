@@ -1,0 +1,20 @@
+product_id: 3499
+url: https://www.euromince.sk/sk/5-euro-pamatne/3499-5-euro-finsko-2016-kyosti-kallio-unc.html
+status: ok
+name: 5 Euro Fínsko 2016 - Kyösti Kallio (UNC)
+reference: FI2016VCP12
+categories: 5 Euro pamätné
+price_eur: 8.2
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Fínsko
+- Rok: 2016
+- Náklad: 50.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3499-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3499-2.jpg

@@ -1,0 +1,20 @@
+product_id: 13845
+url: https://www.euromince.sk/sk/oficialne-sady/13845-sada-8-minci-andorra-2021-bu.html
+status: ok
+name: Andorra 2021 sada 8 mincí (BU)
+reference: AN2021ST01
+categories: Oficiálne sady
+price_eur: 39.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Andorra
+- Rok: 2021
+- Náklad: 12.000
+- Kvalita: BU
+- Balenie: Folder
+- Dátum emisie: 13.12.2021
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13845-1.jpg

@@ -1,0 +1,21 @@
+product_id: 7150
+url: https://www.euromince.sk/sk/holandsko/7150-5-euro-holandsko-2018-schokland-unc.html
+status: ok
+name: 5 Euro Holandsko 2018 - Schokland (UNC)
+reference: NL2018VC21
+categories: 5 Euro pamätné, Holandsko
+price_eur: 6.9
+availability: Vypredané
+description_on_page: Schokland je bývalý ostrov, ktorý sa nachádzal v zálive Zuiderzee v Holandsku. Ostrov bol severo-južného tvaru o dĺžke 4 km a šírke 100 - 500 m. Zanikol v polovici 20. storočia pri rozvoji tzv. Zuiderzeewerken. Podobný osud stretol i mesto Urk, ktoré bolo spojené s pevninou podobným spôsobom. Po stáročia bol malý ostrov ohrozovaný početnými povodňami a búrkami. Jeho obyvateľstvo sa živilo rybolovom a kvôli neustálym zmenám výšky hladiny mora boli niekoľkokrát premiestňované pôvodné dediny. Nakoniec však boli životné podmienky natoľko ťažké, že väčšina pôvodných obyvateľov v polovici 19. storočia ostrov opustila; zostalo len niekoľko rodín. K definitívnemu opusteniu ostrova prišlo až počas vysušenia okolitého mora, ktoré viedlo k dramatickému pádu hladiny spodnej vody. Tesne pred koncom druhej svetovej vojny bol vybudovaný polder známy pod názvom Noordoostpolder (vysušený až v roku 1942). Ostrov tak bol zrazu obklopený zo všetkých strán suchou zemou. Dedina Middelbuurt na ostrove je dodnes zachovaná; pôvodný ostrov vystupuje nad okolitú krajinu a v súčasnosti patrí do chránenej oblasti. V roku 1995 bol zapísaný na zoznam svetového dedičstva UNESCO. Zdroj: wikipedia
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Holandsko
+- Rok: 2018
+- Kvalita: UNC
+- Prevedenie: Ag
+- Hmotnosť: 10,50 g
+- Balenie: Karta
+- Iné: 29 mm
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7150-1.jpg

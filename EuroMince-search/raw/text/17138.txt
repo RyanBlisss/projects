@@ -1,0 +1,19 @@
+product_id: 17138
+url: https://www.euromince.sk/sk/egypt/17138-egypt-2-x-50-qirsh-2005-2023-unc.html
+status: ok
+name: Egypt 2 x 50 Qirsh 2005-2023 (UNC)
+reference: WC34AF0008
+categories: Mince z Afriky, Egypt
+price_eur: 3.2
+availability: Na sklade
+description_on_page: none
+facts:
+- Krajina: Egypt
+- Rok: 2005,  2007-2023
+- Kvalita: UNC
+- Prevedenie: Aluminium bronze
+- Balenie: Zap. sáčok
+- Iné: KM# 942.2, KM# 942.1
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17138-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17138-2.jpg

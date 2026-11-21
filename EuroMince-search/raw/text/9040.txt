@@ -1,0 +1,24 @@
+product_id: 9040
+url: https://www.euromince.sk/sk/san-marino/9040-5-euro-san-marino-2019-prvy-clovek-na-mesiaci-proof.html
+status: ok
+name: 5 Euro San Marino 2019 - Prvý človek na Mesiaci (Proof)
+reference: SM2019AG45
+categories: San Marino
+price_eur: 49
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: San Marino
+- Rok: 2019
+- Náklad: 3.500
+- Kvalita: Proof
+- Prevedenie: Ag 925/1000
+- Hmotnosť: 18 g
+- Balenie: Etui
+- Iné: Diameter 32 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9040-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9040-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9040-3.jpg

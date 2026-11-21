@@ -1,0 +1,21 @@
+product_id: 11856
+url: https://www.euromince.sk/sk/slovensko/11856-subor-8-slovenskych-minci-2019-majstrovstva-sveta-v-hokeji-bu.html
+status: ok
+name: Súbor 8 Slovenských mincí 2019 Majstrovstvá sveta v hokeji  (BU)
+reference: SK2019ST01
+categories: Oficiálne sady, Slovensko
+price_eur: 25
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovensko
+- Rok: 2019
+- Náklad: 6.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11856-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11856-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11856-3.jpg

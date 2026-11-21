@@ -1,0 +1,23 @@
+product_id: 14750
+url: https://www.euromince.sk/sk/10-euro-pamatne/14750-10-euro-francuzsko-2014-la-redoutable-proof.html
+status: ok
+name: 10 Euro Francúzsko 2014 - La Redoutable (Proof)
+reference: FR2014XC90
+categories: 10 Euro pamätné
+price_eur: 22
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Francúzsko
+- Rok: 2014
+- Náklad: 5.000
+- Kvalita: Proof
+- Prevedenie: Ag 900
+- Hmotnosť: 22,2 g
+- Balenie: Etui
+- Iné: 37 mm
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14750-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14750-2.jpg

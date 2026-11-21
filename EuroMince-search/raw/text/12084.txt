@@ -1,0 +1,22 @@
+product_id: 12084
+url: https://www.euromince.sk/sk/spanielsko/12084-5-euro-spanielsko-2020-historicke-vlaky-proof.html
+status: ok
+name: 5 Euro Španielsko 2020 - Historické vlaky (Proof)
+reference: SP2020VC01
+categories: 5 Euro pamätné, Španielsko
+price_eur: 49
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Španielsko
+- Rok: 2020
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 13,5 g
+- Balenie: Etui
+- Iné: 33 mm
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12084-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12084-2.jpg

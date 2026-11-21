@@ -1,0 +1,19 @@
+product_id: 1263
+url: https://www.euromince.sk/sk/oficialne-sady/1263-nemecko-2002-g-sada-8-eurominci-bu.html
+status: ok
+name: Nemecko 2002 "G" sada 8 euromincí (BU)
+reference: GE2002ST04
+categories: Oficiálne sady
+price_eur: 10
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Nemecko
+- Rok: 2002
+- Náklad: 135.000
+- Kvalita: BU
+- Balenie: Karta
+- Iné: "G" - Karlsruhe
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1263-1.jpg

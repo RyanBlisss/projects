@@ -1,0 +1,20 @@
+product_id: 13546
+url: https://www.euromince.sk/sk/lotyssko/13546-2-euro-lotyssko-2020-latgalska-keramika-unc.html
+status: ok
+name: 2 Euro Lotyšsko 2020 - Latgalská keramika (UNC)
+reference: LT2020CC01
+categories: 2 Euro pamätné, Lotyšsko
+price_eur: 4.25
+availability: Na sklade
+description_on_page: Minca je venovaná latgalskej keramike. Táto tradičná keramika bola dlho rozšírená v regiónoch Latgale a Kurzeme, zachovala sa však len v Latgale. Odovzdáva sa z generácie na generáciu a je zaradená do lotyšského kultúrneho dedičstva.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Lotyšsko
+- Rok: 2020
+- Náklad: 400.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: UAB Lietuvos monetų kalykla
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13546-1.jpg

@@ -1,0 +1,18 @@
+product_id: 1788
+url: https://www.euromince.sk/sk/sypane-sady/1788-sada-8-minci-irsko-2005-unc.html
+status: ok
+name: Írsko 2005 sada 8 mincí (UNC)
+reference: IR2005SS01
+categories: Sypané sady
+price_eur: 12
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Írsko
+- Rok: 2005
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: Írska mincovňa Dublin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1788-1.jpg

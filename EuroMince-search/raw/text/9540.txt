@@ -1,0 +1,21 @@
+product_id: 9540
+url: https://www.euromince.sk/sk/1-cent-obehove/9540-1-cent-san-marino-2017-novy-design-unc.html
+status: ok
+name: 1 cent San Marino 2017 - Nový design (UNC)
+reference: SM2017OC08
+categories: 1 cent obehové
+price_eur: 16
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: San Marino
+- Rok: 2017
+- Náklad: 36.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+- Poznámka: dostupnosť len v sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9540-1.jpg

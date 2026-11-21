@@ -1,0 +1,20 @@
+product_id: 9300
+url: https://www.euromince.sk/sk/san-marino/9300-5-euro-san-marino-2019-zodiac-rak-unc.html
+status: ok
+name: 5 Euro San Marino 2019 Zodiac: Rak (UNC)
+reference: SM2019VC52
+categories: 5 Euro pamätné, San Marino
+price_eur: 9.9
+availability: Posledné kusy na sklade
+description_on_page: Monometalická bronzová minca 5 € z novej série "Zodiac" venovaná znaku "Rak".
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: San Marino
+- Rok: 2019
+- Náklad: 16.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Dátum emisie: 29.8.2019
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9300-1.jpg

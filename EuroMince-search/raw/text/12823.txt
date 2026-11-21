@@ -1,0 +1,20 @@
+product_id: 12823
+url: https://www.euromince.sk/sk/2021/12823-2-euro-spanielsko-2021-toledo-proof.html
+status: ok
+name: 2 Euro Španielsko 2021 -  Toledo (Proof)
+reference: SP2021CP01
+categories: 2 Euro proof, 2021
+price_eur: 25.5
+availability: Vypredané
+description_on_page: V 13. storočí boli mnohé významné stavby Španielska budované v tzv. mudejarskom štýle. Mudejari boli moslimovia, ktorí po kresťanskom dobytí ostali žiť na španielskom území a nevzdali sa svojho náboženstva. Zachovali si vlastný jazyk a kultúru a vytvorili svojrázny architektonický štýl, ktorý je kombináciou rôznych prvkov európskeho a islamského umenia. Motív: Pamiatky svetového kultúrneho a prírodného dedičstva UNESCO – Aragónsko a Mudejarská architektúra v Aragónsku Vecný opis vzoru: Na vzore je vyobrazená veža El Salvador de Teruel. Na ľavej strane sa nachádza veľkými písmenami napísané slovo „ESPAÑA“, na pravej strane je značka mincovne a pod ňou rok vydania 2020. V hornej časti v strede je veľkými písmenami v kruhu uvedená legenda „ARQUITECTURA MUDEJAR DE ARAGÓN“. Vo vonkajšom prstenci mince je vyobrazených dvanásť hviezd vlajky Európskej únie.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Španielsko
+- Rok: 2021
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 03/2021
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12823-1.jpg

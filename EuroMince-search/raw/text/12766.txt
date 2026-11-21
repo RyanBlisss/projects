@@ -1,0 +1,18 @@
+product_id: 12766
+url: https://www.euromince.sk/sk/2-euro-proof-/12766-2-euro-luxembursko-2005-50-vyrocie-narodenia-velkovojvodu-henriho-proof.html
+status: ok
+name: 2 Euro Luxembursko 2005 - 50. výročie narodenia veľkovojvodu Henriho... (Proof)
+reference: LX2005CP01
+categories: 2 Euro proof
+price_eur: 500
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Luxemb.
+- Rok: 2005
+- Náklad: 2.500
+- Kvalita: Proof
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12766-1.jpg

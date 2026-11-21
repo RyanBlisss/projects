@@ -1,0 +1,20 @@
+product_id: 1106
+url: https://www.euromince.sk/sk/10-cent-obehove/1106-10-cent-malta-2014-unc.html
+status: ok
+name: 10 cent Malta 2014 (UNC)
+reference: MT2014OC05
+categories: 10 cent obehové
+price_eur: 1.8
+availability: Posledné kusy na sklade
+description_on_page: Malta prijala Euro 1.1.2008. 10 centová minca je prácou dizájnera Noel Galea Bason. Vyobrazuje štít, národný symbol, ktorý sa nachádza aj na vlajke Malty. Nad štítom je zlatá koruna s ôsmimi vežami (vidíme len 5), ktoré predstavujú opevnenia ostrova. Okolo štítu je veniec - symbol odvahy, víťažstva. Na stuhe je nadpis Repubblika ta' Malta. Do roku 2011 boli mince razené v Paríži, o čom svedčí aj značka F v najspodnejšej hviezde. Od roku 2011 sú mince dodané z Holandska.
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Malta
+- Rok: 2014
+- Náklad: 25.000
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1106-1.jpg

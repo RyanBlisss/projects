@@ -1,0 +1,21 @@
+product_id: 7806
+url: https://www.euromince.sk/sk/luxembursko/7806-5-euro-luxembursko-2018-koerich-proof.html
+status: ok
+name: 5 Euro Luxembursko 2018 - Koerich (Proof)
+reference: LX2018VC31
+categories: 5 Euro pamätné, Luxembursko
+price_eur: 96
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Luxemb.
+- Rok: 2018
+- Náklad: 3000
+- Kvalita: Proof
+- Prevedenie: Ag / Niob
+- Iné: 34 mm
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7806-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7806-2.jpg

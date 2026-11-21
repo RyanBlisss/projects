@@ -1,0 +1,23 @@
+product_id: 14724
+url: https://www.euromince.sk/sk/finsko/14724-20-euro-finsko-2011-ochrana-baltickeho-mora-bu.html
+status: ok
+name: 20 Euro Fínsko 2011 - Ochrana Baltického mora (BU)
+reference: FI2011XC31
+categories: 20 Euro pamätné, Fínsko
+price_eur: 29.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Fínsko
+- Rok: 2011
+- Náklad: 8.000
+- Kvalita: BU
+- Prevedenie: Ag 925
+- Hmotnosť: 33,62 g
+- Balenie: Kapsula
+- Iné: 38.6 mm
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14724-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14724-2.jpg

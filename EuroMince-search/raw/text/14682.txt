@@ -1,0 +1,19 @@
+product_id: 14682
+url: https://www.euromince.sk/sk/5-cent-obehove/14682-5-cent-finsko-2022-unc.html
+status: ok
+name: 5 cent Fínsko 2022 (UNC)
+reference: FI2022OC06
+categories: 5 cent obehové
+price_eur: 2.5
+availability: Na sklade
+description_on_page: Výroba fínskych e uromincí začala na jeseň 1998 . Za design 5 centovej mince bola zodpovedná Heikki Haivaoja a v rokoch 1998- 2013 bola len jedna malá zmena , keď v roku 2006 sa značka mincovne zmenila z M ( podľa riaditeľa mincovne - Raimo Makkonen ) na Fi . Minca vyobrazuje heraldický lev Fínska .
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Fínsko
+- Rok: 2022
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14682-1.jpg

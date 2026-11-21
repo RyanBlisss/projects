@@ -1,0 +1,20 @@
+product_id: 5707
+url: https://www.euromince.sk/sk/2-euro-proof-/5707-2-euro-cyprus-2017-pafos-mesto-kultury-proof.html
+status: ok
+name: 2 Euro Cyprus 2017 - Pafos - mesto kultúry (Proof)
+reference: CY2017CP01
+categories: 2 Euro proof
+price_eur: 28.5
+availability: Vypredané
+description_on_page: Cyprus predstavuje svoju prvú vlastnú pamätnú mincu venovanú mestu Pafos. Pafos je mesto na Cypre pri pobreží Stredozemného mora. V mytológii je miestom zrodenia bohyne Afrodity. V minulosti bol aj hlavným mestom, ktoré navštívil na svojich cestách aj apoštol Pavol. Na ostrove sa zachoval rad pamiatok s ... tarovekého Grécka aj ďalších kultúr, preto bolo v roku 1980 zaradené medzi svetové dedičstvo UNESCO. Na minci je vyobrazené pozostatky 1800 rokov starého divadla Odeon.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Cyprus
+- Rok: 2017
+- Náklad: 5.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Dátum emisie: 3.11.2017
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5707-1.jpg

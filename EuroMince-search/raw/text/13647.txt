@@ -1,0 +1,20 @@
+product_id: 13647
+url: https://www.euromince.sk/sk/2-euro-pamatne/13647-2-euro-malta-2021-znacka-f-tarxien-unc.html
+status: ok
+name: 2 Euro Malta 2021 - značka "F" - Tarxien (UNC)
+reference: MT2021CC05
+categories: 2 Euro pamätné
+price_eur: 33.9
+availability: Vypredané
+description_on_page: Tarxien (vyslovuje sa taršín), je malá osada na Malte, juhovýchodne od hlavného mesta. Preslávila sa megalitickým chrámom pochádzajúcim z roku 2800 pred n.l. Vyznačuje sa zachovalými ornamentmi a reliéfmi, dokonca je možné vidieť aj rôzne zvieracie motívy. Objavili tu aj torzo trojmetrovej figury Magna Mater.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Malta
+- Rok: 2021
+- Náklad: 11.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13647-1.jpg

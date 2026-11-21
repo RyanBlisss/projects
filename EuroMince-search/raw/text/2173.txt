@@ -1,0 +1,20 @@
+product_id: 2173
+url: https://www.euromince.sk/sk/2-euro-proof-/2173-2-euro-belgicko-2008-60-vyrocie-vseobecnej-deklaracie-ludskych-prav-proof.html
+status: ok
+name: 2 Euro Belgicko 2008 - 60. výročie Všeobecnej deklarácie ľudských práv (Proof)
+reference: BE2008CP01
+categories: 2 Euro proof
+price_eur: 39
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Belgicko
+- Rok: 2008
+- Náklad: 6.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2173-1.jpg

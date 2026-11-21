@@ -1,0 +1,19 @@
+product_id: 14457
+url: https://www.euromince.sk/sk/nemecko/14457-nemecko-2022-g-sada-9-minci-bu.html
+status: ok
+name: Nemecko 2022 "G" sada 9 mincí (BU)
+reference: GE2022ST04
+categories: Oficiálne sady, Nemecko
+price_eur: 20.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Nemecko
+- Rok: 2022
+- Kvalita: BU
+- Balenie: Karta
+- Iné: "G" - Karlsruhe
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14457-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14457-2.jpg

@@ -1,0 +1,22 @@
+product_id: 15230
+url: https://www.euromince.sk/sk/nemecko/15230-20-euro-nemecko-2016-otto-dix-unc.html
+status: ok
+name: 20 Euro Nemecko 2016 - Otto Dix (UNC)
+reference: GE2016XC36
+categories: 20 Euro pamätné, Nemecko
+price_eur: 29.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Nemecko
+- Rok: 2016
+- Náklad: 938.000
+- Prevedenie: Ag 925
+- Hmotnosť: 18 g
+- Balenie: Zap. sáčok
+- Iné: "G" - Karlsruhe
+- Dátum emisie: 3.11.2016
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15230-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15230-2.jpg

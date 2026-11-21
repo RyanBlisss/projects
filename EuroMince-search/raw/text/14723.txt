@@ -1,0 +1,23 @@
+product_id: 14723
+url: https://www.euromince.sk/sk/rakusko/14723-20-euro-rakusko-2005-admiral-tegetthoff-proof.html
+status: ok
+name: 20 Euro Rakúsko 2005 Admiral Tegetthoff (Proof)
+reference: AT2005XC08
+categories: 20 Euro pamätné, Rakúsko
+price_eur: 29.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Rakúsko
+- Rok: 2005
+- Náklad: 50.000
+- Kvalita: Proof
+- Prevedenie: 900 Ag
+- Hmotnosť: 18 g 
+- Balenie: Kapsula
+- Iné: 34 mm
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14723-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14723-2.jpg

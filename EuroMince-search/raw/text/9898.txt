@@ -1,0 +1,19 @@
+product_id: 9898
+url: https://www.euromince.sk/sk/afrika/9898-dzibutsko-250-frankov-2012-unc.html
+status: ok
+name: Džibutsko 250 frankov 2012 (UNC)
+reference: WC09AF2008
+categories: Mince z Afriky
+price_eur: 5.5
+availability: Na sklade
+description_on_page: Franc djibouti = 100 centimes. Prvé mince razené vyslovene pre Džibutsko boli v roku 1948. Najprv to boli hliníkove 1, 2 a 5 franky, v roku 1952 pribudla hliníkovo bronzová 20 frankova minca, v roku 1965 10 franková. CuNi 50 a 100 frankové mince sú od roku 1970 a nakoniec v roku 1989 uzavrela sériu 500 franková minca hliník-bronz. V roku 2013 doplnili sadu o 250 frankovú mincu.
+facts:
+- Mena: Frank (DJF) / centime
+- Krajina: Džibutsko
+- Rok: 2012
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.42
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9898-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9898-2.jpg

@@ -1,0 +1,19 @@
+product_id: 12397
+url: https://www.euromince.sk/sk/50-cent-obehove/12397-50-cent-spanielsko-2021-unc.html
+status: ok
+name: 50 cent Španielsko 2021 (UNC)
+reference: SP2021OC03
+categories: 50 cent obehové
+price_eur: 1.4
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Španielsko
+- Rok: 2021
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12397-1.jpg

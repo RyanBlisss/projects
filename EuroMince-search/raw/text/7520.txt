@@ -1,0 +1,20 @@
+product_id: 7520
+url: https://www.euromince.sk/sk/2-cent-obehove/7520-2-cent-nemecko-g-2012-unc.html
+status: ok
+name: 2 cent Nemecko "G" 2012 (UNC)
+reference: GE2012OC47
+categories: 2 cent obehové
+price_eur: 0.5
+availability: Vypredané
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Nemecko
+- Rok: 2012
+- Náklad: 54.180.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "G" - Karlsruhe
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7520-1.jpg

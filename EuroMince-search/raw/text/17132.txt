@@ -1,0 +1,3 @@
+product_id: 17132
+url: https://www.euromince.sk/sk/katalog/17132-bhutan-3-mince-1979-unc.html
+status: 404, the sitemap lists this URL but the page is gone

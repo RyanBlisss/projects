@@ -1,0 +1,23 @@
+product_id: 3536
+url: https://www.euromince.sk/sk/belgicko/3536-10-euro-belgicko-2016-albert-einstein-proof.html
+status: ok
+name: 10 Euro Belgicko 2016 Albert Einstein (Proof)
+reference: BE2016AG01
+categories: 10 Euro pamätné, Belgicko
+price_eur: 44
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Belgicko
+- Rok: 2016
+- Náklad: 7.500
+- Kvalita: Proof
+- Prevedenie: Ag 900/1000
+- Hmotnosť: 18,75 g
+- Balenie: Kapsula
+- Iné: Diameter 33 mm
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3536-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3536-2.jpg

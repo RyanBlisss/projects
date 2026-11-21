@@ -1,0 +1,21 @@
+product_id: 13726
+url: https://www.euromince.sk/sk/2021/13726-2-euro-slovinsko-2021-regionane-muzeum-kranjsko-proof.html
+status: ok
+name: 2 Euro Slovinsko 2021 - Regionáne múzeum Kranjsko (Proof)
+reference: SL2021CP01
+categories: 2 Euro proof, 2021
+price_eur: 27.5
+availability: Posledné kusy na sklade
+description_on_page: Hlavným motívom novej slovinskej pamätnej mince je 200. výročie založenia Provinčného múzea pre Kraňsko. Ide o prvé múzeum v Slovinsku. Minca zobrazuje vrstvy histórie múzea v podobe rôznych mien, ktoré inštitúcia niesla vo svojej 200-ročnej histórii. Dizajn vytvorila Lana Semečnik, termín emisie je 25.10. Náklad je 991 000 UNC a 2500 Proof mincí.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Slovinsko
+- Rok: 2021
+- Náklad: 2.500
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Kapsula
+- Dátum emisie: 25.10.2021
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13726-1.jpg

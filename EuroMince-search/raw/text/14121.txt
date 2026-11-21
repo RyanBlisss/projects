@@ -1,0 +1,20 @@
+product_id: 14121
+url: https://www.euromince.sk/sk/2-euro-pamatne/14121-2-euro-finsko-2022-finsky-narodny-balet-unc.html
+status: ok
+name: 2 Euro Fínsko 2022 - Fínsky národný balet (UNC)
+reference: FI2022CC03
+categories: 2 Euro pamätné
+price_eur: 6.9
+availability: Na sklade
+description_on_page: Témou pamätnej mince 2022 z Fínska je 100. výročie Fínskeho národného baletu. Založený bol riaditeľom fínskej opery Edwardom Fazerom v roku 1922. Prvé predstavenie bolo svetoznáme Labutie jazero, následne sa stali predstavenia významnou súčasťou spoločenského života. Jemnou látkou zakryté telo tanečnice a jej dynamický pohyb symbolizuje storočie plné búrok a úspechov a predovšetkým lásku k tancu. Emisia bola 11. februára, počet mincí 400.000, z toho 5.500 v proof kvalite.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Fínsko
+- Rok: 2022
+- Náklad: 394.500
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14121-1.jpg

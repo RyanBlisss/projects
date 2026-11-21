@@ -1,0 +1,18 @@
+product_id: 7240
+url: https://www.euromince.sk/sk/2-euro-farebne/7240-2-euro-monaco-2018-francois-joseph-bosio-farebna-proof.html
+status: ok
+name: 2 Euro Monaco 2018 - François-Joseph Bosio (farebná Proof)
+reference: MC2018FCH41
+categories: 2 Euro farebné
+price_eur: 699
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Monaco
+- Rok: 2018
+- Kvalita: Proof
+- Prevedenie: Farebné (vnútorná časť národnej strany farebne zvýraznená)
+- Balenie: Etui
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7240-1.jpg

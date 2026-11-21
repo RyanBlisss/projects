@@ -1,0 +1,24 @@
+product_id: 16089
+url: https://www.euromince.sk/sk/vatikan/16089-20-euro-vatikan-2023-stvorenie-adama-unc-v-krabici.html
+status: ok
+name: 20 Euro Vatikán 2023 - Stvorenie Adama (UNC v krabici)
+reference: VT2023XC02
+categories: 20 Euro pamätné, Vatikán
+price_eur: 31.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Vatikan
+- Rok: 2023
+- Náklad: 15.000
+- Kvalita: UNC
+- Prevedenie: Cu
+- Hmotnosť: 15 g
+- Balenie: Etui
+- Iné: Diameter 32 mm
+- Emisná cena: 20 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16089-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16089-2.jpg

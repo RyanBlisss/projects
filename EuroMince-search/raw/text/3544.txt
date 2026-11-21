@@ -1,0 +1,23 @@
+product_id: 3544
+url: https://www.euromince.sk/sk/750-euro-pamatne/3544-75-euro-portugalsko-2011-kral-manuel-i-unc.html
+status: ok
+name: 7,5 Euro Portugalsko 2011 - Kráľ Manuel I. (UNC)
+reference: PT2011VC66
+categories: 7,50 Euro pamätné
+price_eur: 12.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 7,50 Euro
+- Krajina: Portugalsko
+- Rok: 2011
+- Náklad: 150.000
+- Kvalita: UNC
+- Prevedenie: Cu/Ni 
+- Hmotnosť: 18,5 g
+- Balenie: Zap. sáčok
+- Iné: Diameter Ø 33mm
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3544-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3544-2.jpg

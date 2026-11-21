@@ -1,0 +1,20 @@
+product_id: 11941
+url: https://www.euromince.sk/sk/50-cent-obehove/11941-50-cent-andorra-2020-unc.html
+status: ok
+name: 50 cent Andorra 2020 (UNC)
+reference: AN2020OC03
+categories: 50 cent obehové
+price_eur: 5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Andorra
+- Rok: 2020
+- Náklad: 12.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11941-1.jpg

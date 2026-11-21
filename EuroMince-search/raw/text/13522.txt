@@ -1,0 +1,23 @@
+product_id: 13522
+url: https://www.euromince.sk/sk/spanielsko/13522-10-euro-spanielsko-2021-bitka-pri-lepanto-proof.html
+status: ok
+name: 10 Euro Španielsko 2021 - Bitka pri Lepanto (Proof)
+reference: SP2021XC15
+categories: 10 Euro pamätné, Španielsko
+price_eur: 69
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Španielsko
+- Rok: 2021
+- Náklad: 6.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 27 g
+- Balenie: Etui
+- Iné: 40 mm
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13522-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13522-2.jpg

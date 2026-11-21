@@ -1,0 +1,23 @@
+product_id: 14279
+url: https://www.euromince.sk/sk/10-euro-pamatne/14279-10-euro-francuzsko-2012-jeanne-darc-proof.html
+status: ok
+name: 10 Euro Francúzsko 2012 - Jeanne d'Arc (Proof)
+reference: FR2012XC89
+categories: 10 Euro pamätné
+price_eur: 20
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Francúzsko
+- Rok: 2012
+- Náklad: 10.000
+- Kvalita: Proof
+- Prevedenie: Ag 900
+- Hmotnosť: 22,2 g
+- Balenie: Etui
+- Iné: 37 mm
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14279-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14279-2.jpg

@@ -1,0 +1,20 @@
+product_id: 2291
+url: https://www.euromince.sk/sk/50-cent-obehove/2291-50-cent-vatikan-2010-unc.html
+status: ok
+name: 50 cent Vatikán 2010 (UNC)
+reference: VT2010OC03
+categories: 50 cent obehové
+price_eur: 2.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Vatikan
+- Rok: 2010
+- Náklad: 2.400.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2291-1.jpg

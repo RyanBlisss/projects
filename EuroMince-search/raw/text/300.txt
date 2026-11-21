@@ -1,0 +1,19 @@
+product_id: 300
+url: https://www.euromince.sk/sk/san-marino/300-san-marino-2013-sada-s-5-euro-ag-mincou-bu.html
+status: ok
+name: San Marino 2013 sada s 5 Euro Ag mincou (BU)
+reference: SM2013ST01
+categories: Oficiálne sady, San Marino
+price_eur: 45
+availability: Vypredané
+description_on_page: Oficiálna sada 9 mincí miništátu San Marino z roku 2013 v BU kvalite: od 1 centu po 2 Euro mincu a k tomu strieborná 5 Euro minca s motívom "Federico Fellini". Federico Fellini (1920-1993) bol taliansky filmový režisér a scenarista. Získal štyroch Oscarov v kategórii „Najlepší zahraničný film“. V roku 1993 dostal Oscara „ako uznanie jeho filmových schopností, ktoré ohurovali a zabávali divákov po celom svete“. Je považovaný za jedného z najväčších umelcov v dejinách filmu.
+facts:
+- Nominálna hodnota: 8,88 Euro
+- Krajina: San Marino
+- Rok: 2013
+- Náklad: 30.000
+- Kvalita: BU
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/300-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/300-2.jpg

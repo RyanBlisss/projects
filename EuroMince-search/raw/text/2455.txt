@@ -1,0 +1,20 @@
+product_id: 2455
+url: https://www.euromince.sk/sk/20-cent-obehove/2455-20-cent-spanielsko-2012-unc.html
+status: ok
+name: 20 cent Španielsko 2012 (UNC)
+reference: SP2012OC04
+categories: 20 cent obehové
+price_eur: 0.75
+availability: Vypredané
+description_on_page: Minca vo všetkých ročníkoch vyobrazuje španielskeho novelistu, poeta Miguel de Cervantes, autora slávneho Don Quijote.
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Španielsko
+- Rok: 2012
+- Náklad: 26.300.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2455-1.jpg

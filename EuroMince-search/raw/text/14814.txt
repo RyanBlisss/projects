@@ -1,0 +1,21 @@
+product_id: 14814
+url: https://www.euromince.sk/sk/5-cent-obehove/14814-5-cent-san-marino-2022-unc.html
+status: ok
+name: 5 cent San Marino 2022 (UNC)
+reference: SM2022OC06
+categories: 5 cent obehové
+price_eur: 7.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: San Marino
+- Rok: 2022
+- Náklad: 21.000
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+- Poznámka: dostupnosť len v sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14814-1.jpg

@@ -1,0 +1,20 @@
+product_id: 1214
+url: https://www.euromince.sk/sk/1-euro-obehove/1214-1-euro-finsko-2000-unc.html
+status: ok
+name: 1 Euro Fínsko 2000 (UNC)
+reference: FI2000OC02
+categories: 1 Euro obehové
+price_eur: 2.9
+availability: Vypredané
+description_on_page: Výroba fínskych e uromincí začala na jeseň 1998 . Designerom 1 Eurove j mince bol Pertti Mäkinen, ktorý sa rozhodol pre vyobrazenie labute spevavej, národného vtáka Fínska.
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Fínsko
+- Rok: 2000
+- Náklad: 36.549.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1214-1.jpg

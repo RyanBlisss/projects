@@ -1,0 +1,3 @@
+product_id: 12953
+url: https://www.euromince.sk/sk/2021/12953-2-euro-nemecko-2021-adfgj-sachsen-anhalt-unc.html
+status: 404, the sitemap lists this URL but the page is gone

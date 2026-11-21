@@ -1,0 +1,18 @@
+product_id: 11128
+url: https://www.euromince.sk/sk/belgicko/11128-25-euro-belgicko-2020-100-vyrocie-olympijskych-hier-v-antwerpach-bu-karta.html
+status: ok
+name: 2,5 Euro Belgicko 2020 - 100. výročie Olympijských hier v Antwerpách (BU karta)
+reference: BE2020TC40
+categories: 2,50 Euro pamätné, Belgicko
+price_eur: 9.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2,50 Euro
+- Krajina: Belgicko
+- Rok: 2020
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11128-1.jpg

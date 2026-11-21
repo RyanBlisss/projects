@@ -1,0 +1,19 @@
+product_id: 5954
+url: https://www.euromince.sk/sk/oficialne-sady/5954-francuzsko-2018-sada-8-eurominci-bu.html
+status: ok
+name: Francúzsko 2018 sada 8 euromincí (BU)
+reference: FR2018ST01
+categories: Oficiálne sady
+price_eur: 37
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Francúzsko
+- Rok: 2018
+- Náklad: 25.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5954-1.jpg

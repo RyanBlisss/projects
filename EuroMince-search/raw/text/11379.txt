@@ -1,0 +1,19 @@
+product_id: 11379
+url: https://www.euromince.sk/sk/taliansko/11379-2-euro-taliansko-2020-narodny-hasicsky-zbor-unc.html
+status: ok
+name: 2 Euro Taliansko 2020 - Národný hasičský zbor (UNC)
+reference: IT2020CC01
+categories: 2 Euro pamätné, Taliansko
+price_eur: 3.6
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2020
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11379-1.jpg

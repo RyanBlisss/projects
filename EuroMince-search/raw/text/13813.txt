@@ -1,0 +1,20 @@
+product_id: 13813
+url: https://www.euromince.sk/sk/2021/13813-2-euro-luxembursko-2021-100-vyrocie-narodenia-velkovojvodu-jeana-verzia-foto-most-lev-proof.html
+status: ok
+name: 2 Euro Luxembursko 2021 - 100. výročie narodenia veľkovojvodu Jeana verzia foto/most+lev (Proof)
+reference: LX2021CP12
+categories: 2 Euro proof, 2021
+price_eur: 145
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Luxemb.
+- Rok: 2021
+- Náklad: 2.500
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Kapsula
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13813-1.jpg

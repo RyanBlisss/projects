@@ -1,0 +1,12 @@
+product_id: 13669
+url: https://www.euromince.sk/sk/malta/13669-oficialna-krabica-malta-2012-s-kapsulami-a-certifikatom.html
+status: ok
+name: Oficiálna krabica Malta 2012 s kapsulami a certifikátom
+reference: ZV2012KR01
+categories: Zbieram iné, Originálne púzdra, Malta
+price_eur: 4
+availability: Vypredané
+description_on_page: none
+facts:
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13669-1.jpg

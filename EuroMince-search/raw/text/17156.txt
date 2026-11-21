@@ -1,0 +1,19 @@
+product_id: 17156
+url: https://www.euromince.sk/sk/katalog/17156-2-euro-holandsko-2024-holland-coin-fair-frans-hals-bu.html
+status: ok
+name: 2 Euro Holandsko 2024 - Holland coin fair - Frans Hals (BU)
+reference: NL2024CK51
+categories: none
+price_eur: 28.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Holandsko
+- Rok: 2024
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17156-1.jpg

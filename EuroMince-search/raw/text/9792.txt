@@ -1,0 +1,19 @@
+product_id: 9792
+url: https://www.euromince.sk/sk/10-cent-obehove/9792-10-cent-andorra-2019-unc.html
+status: ok
+name: 10 cent Andorra 2019 (UNC)
+reference: AN2019OC05
+categories: 10 cent obehové
+price_eur: 1.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Andorra
+- Rok: 2019
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9792-1.jpg

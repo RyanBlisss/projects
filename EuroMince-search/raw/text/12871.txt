@@ -1,0 +1,3 @@
+product_id: 12871
+url: https://www.euromince.sk/sk/sady-zo-sveta/12871-grecko-7-minci-1982-2000-unc.html
+status: 404, the sitemap lists this URL but the page is gone

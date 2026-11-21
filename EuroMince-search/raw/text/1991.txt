@@ -1,0 +1,20 @@
+product_id: 1991
+url: https://www.euromince.sk/sk/oficialne-sady/1991-grecko-2004-sada-minci-bu.html
+status: ok
+name: Grécko 2004 sada mincí (BU)
+reference: GR2004ST01
+categories: Oficiálne sady
+price_eur: 90
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Grécko
+- Rok: 2004
+- Náklad: 30.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1991-1.jpg

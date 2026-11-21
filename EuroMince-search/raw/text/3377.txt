@@ -1,0 +1,23 @@
+product_id: 3377
+url: https://www.euromince.sk/sk/slovensko/3377-10-euro-slovensko-2014-jozef-murgas-bu.html
+status: ok
+name: 10 Euro Slovensko 2014 - Jozef Murgaš (BU)
+reference: SK2014AG01
+categories: 10 Euro pamätné, Slovensko
+price_eur: 22
+availability: Vypredané
+description_on_page: Jozef Murgaš (17. 2. 1864 – 11. 5. 1929) – priekopník rádiotelegrafie, patrí k vedcom a vynálezcom svetového formátu. Svojimi vynálezmi podstatnou mierou prispel k zdokonaleniu rádiotelegrafickej technológie. Počas pôsobenia vo Wilkes-Barre (USA, Pensylvánia) získal viacero patentových práv na vynálezy. Na ich praktické využitie bola v roku 1905 založená účastinná spoločnosť, ktorej bol akcionárom. Z jej prostriedkov vybudoval laboratórium a dal vo Wilkes-Barre postaviť skúšobnú vysielaciu a prijímaciu stanicu. Prvé verejné vysielanie sa uskutočnilo 25. 6. 1905. Vyslal a zachytil pri ňom bezdrôtové signály z diaľky 35 km. Jeho nový princíp prenosu vyvolal v tom čase veľký ohlas. Bol zakladajúcim členom Slovenskej ligy v Amerike a spoluautorom jej memoranda. Počas prvej svetovej vojny sa angažoval za vytvorenie spoločného štátu Čechov a Slovákov a presadzoval rovnoprávnosť Slovákov v ňom. Lícna strana: Na líci mince je zobrazený anténový stožiar signálu bezdrôtovej telegrafie vo Wilkes-Barre, ktorú Jozef Murgaš navrhol a pomocou nej uskutočnil prvé úspešné vysielanie. Anténový stožiar je kompozične doplnený rádiovými vlnami. Pri okraji mince je v opise názov štátu SLOVENSKO. V strede mincového poľa je letopočet 2014 a vľavo od neho je štátny znak Slovenskej republiky. Rubová strana: Na rube mince je zobrazený portrét Jozefa Murgaša, ktorý je doplnený líniami naznačujúcimi zemeguľu symbolizujúcu celosvetový dosah jeho vynálezov. V spodnej časti mincového poľa je v opise meno a priezvisko JOZEF MURGAŠ. Vľavo od portrétu je označenie nominálnej hodnoty mince 10 EURO a vpravo od neho sú letopočty narodenia a úmrtia Jozefa Murgaša 1864 a 1929. Štylizované iniciálky mena a priezviska autora výtvarného návrhu mince akad. soch. Ivana Řeháka „IŘ“ a značka Mincovne Kremnica sú umiestnené pri ľavom okraji mince.
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Slovensko
+- Rok: 2014
+- Náklad: 3.400
+- Kvalita: BU
+- Prevedenie: Ag 900/1000
+- Hmotnosť: 18 g
+- Balenie: Kapsula
+- Iné: 34 mm
+- Dátum emisie: 20. 1. 2014
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3377-1.jpg

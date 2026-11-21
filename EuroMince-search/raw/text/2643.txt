@@ -1,0 +1,19 @@
+product_id: 2643
+url: https://www.euromince.sk/sk/1-euro-obehove/2643-1-euro-spanielsko-2016-unc.html
+status: ok
+name: 1 Euro Španielsko 2016 (UNC)
+reference: SP2016OC02
+categories: 1 Euro obehové
+price_eur: 2.1
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Španielsko
+- Rok: 2016
+- Kvalita: UNC
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2643-1.jpg

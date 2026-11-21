@@ -1,0 +1,3 @@
+product_id: 12603
+url: https://www.euromince.sk/sk/europa/12603-portugalsko-100-escudo-1995-unc.html
+status: 404, the sitemap lists this URL but the page is gone

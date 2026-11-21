@@ -1,0 +1,19 @@
+product_id: 15652
+url: https://www.euromince.sk/sk/oficialne-sady/15652-sada-8-minci-andorra-2022-bu.html
+status: ok
+name: Andorra 2022 sada 8 mincí (BU)
+reference: AN2022ST01
+categories: Oficiálne sady
+price_eur: 39.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Andorra
+- Rok: 2022
+- Náklad: 10.500
+- Kvalita: BU
+- Balenie: Folder
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15652-1.jpg

@@ -1,0 +1,20 @@
+product_id: 3851
+url: https://www.euromince.sk/sk/20-cent-obehove/3851-20-cent-spanielsko-2007-unc.html
+status: ok
+name: 20 cent Španielsko 2007 (UNC)
+reference: SP2007OC04
+categories: 20 cent obehové
+price_eur: 0.7
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Španielsko
+- Rok: 2007
+- Náklad: 46.400.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3851-1.jpg

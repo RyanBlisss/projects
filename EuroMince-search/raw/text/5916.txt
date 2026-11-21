@@ -1,0 +1,20 @@
+product_id: 5916
+url: https://www.euromince.sk/sk/taliansko/5916-taliansko-2005-sada-s-5-euro-pamatnou-mincou-bu.html
+status: ok
+name: Taliansko 2005 sada s 5 Euro pamätnou mincou  (BU)
+reference: IT2005ST02
+categories: Oficiálne sady, Taliansko
+price_eur: 47
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 8,88 Euro
+- Krajina: Taliansko
+- Rok: 2005
+- Náklad: 24.500
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5916-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5916-2.jpg

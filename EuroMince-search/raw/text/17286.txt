@@ -1,0 +1,3 @@
+product_id: 17286
+url: https://www.euromince.sk/sk/katalog/17286-sierra-leone-1-dolar-2023-slon-1-oz-ag-bu.html
+status: 404, the sitemap lists this URL but the page is gone

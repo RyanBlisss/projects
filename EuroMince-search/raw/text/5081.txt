@@ -1,0 +1,23 @@
+product_id: 5081
+url: https://www.euromince.sk/sk/strieborne-a-zlate/5081-10-euro-nemecko-f-2011-vyrocie-automobilizmu-proof.html
+status: ok
+name: 10 Euro Nemecko "F" 2011 Výročie automobilizmu (Proof)
+reference: GE2011XC03
+categories: none
+price_eur: 21.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Nemecko
+- Rok: 2011
+- Náklad: 223.000
+- Kvalita: Proof
+- Prevedenie: 625 Ag
+- Hmotnosť: 16 g
+- Balenie: Kapsula
+- Iné: "F" - Stuttgart
+- Poznámka: 32,5 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5081-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5081-2.jpg

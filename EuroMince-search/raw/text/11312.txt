@@ -1,0 +1,19 @@
+product_id: 11312
+url: https://www.euromince.sk/sk/5-euro-pamatne/11312-5-euro-san-marino-2020-zodiac-vahy-unc.html
+status: ok
+name: 5 Euro San Marino 2020 Zodiac: Váhy (UNC)
+reference: SM2020VC71
+categories: 5 Euro pamätné
+price_eur: 9.9
+availability: Vypredané
+description_on_page: Monometalická bronzová minca 5 € z novej série "Zodiac" venovaná znaku "Váhy".
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: San Marino
+- Rok: 2020
+- Náklad: 16.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11312-1.jpg

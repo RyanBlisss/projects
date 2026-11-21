@@ -1,0 +1,20 @@
+product_id: 6079
+url: https://www.euromince.sk/sk/2-euro-obehove/6079-2-euro-spanielsko-2010-unc.html
+status: ok
+name: 2 Euro Španielsko 2010 (UNC)
+reference: SP2010OC01
+categories: 2 Euro obehové
+price_eur: 6
+availability: Vypredané
+description_on_page: Juan Carlos I - kráľ Španielska bol vyobrazený na mincianch 1999-2014, pričom design mince sa menil v roku 2010.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Španielsko
+- Rok: 2010
+- Náklad: 3.930.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6079-1.jpg

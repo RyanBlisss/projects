@@ -1,0 +1,18 @@
+product_id: 1783
+url: https://www.euromince.sk/sk/sypane-sady/1783-luxembursko-2013-sada-8-minci-unc.html
+status: ok
+name: Luxembursko 2013 sada 8 mincí (UNC)
+reference: LX2013SS01
+categories: Sypané sady
+price_eur: 11.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Luxemb.
+- Rok: 2011
+- Náklad: 4.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1783-1.jpg

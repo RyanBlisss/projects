@@ -1,0 +1,17 @@
+product_id: 7693
+url: https://www.euromince.sk/sk/oficialne-sady/7693-benelux-2012-sada-24-eurominci-bu.html
+status: ok
+name: BeNeLux 2012 - sada 24 euromincí (BU)
+reference: BX2012ST01
+categories: Oficiálne sady
+price_eur: 59
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3 x 3,88 Euro
+- Rok: 2012
+- Náklad: 10.000
+- Kvalita: BU
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7693-1.jpg

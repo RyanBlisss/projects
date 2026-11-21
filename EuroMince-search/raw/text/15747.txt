@@ -1,0 +1,21 @@
+product_id: 15747
+url: https://www.euromince.sk/sk/nemecko/15747-20-euro-nemecko-2023-bertolt-brecht-unc.html
+status: ok
+name: 20 Euro Nemecko 2023 - Bertolt Brecht (UNC)
+reference: GE2023XC01
+categories: 20 Euro pamätné, Nemecko
+price_eur: 25.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Nemecko
+- Rok: 2023
+- Kvalita: UNC
+- Prevedenie: Ag 925
+- Hmotnosť: 18 g
+- Balenie: Zap. sáčok
+- Iné: "J" - Hamburg
+- Dátum emisie: 9.2.2023
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15747-1.jpg

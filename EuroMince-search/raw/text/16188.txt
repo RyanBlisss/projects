@@ -1,0 +1,18 @@
+product_id: 16188
+url: https://www.euromince.sk/sk/2023/16188-2-euro-luxembursko-2023-medzinarodny-olympijsky-vybor-iii-farebna-unc.html
+status: ok
+name: 2 Euro Luxembursko 2023 - Medzinárodný olympijský výbor III. (farebná UNC)
+reference: LX2023FCT03
+categories: 2 Euro farebné, 2023
+price_eur: 16.9
+availability: Posledné kusy na sklade
+description_on_page: 25. výročie veľkovojvodu Henriho ako člena Medzinárodného olympijského výboru
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Luxemb.
+- Rok: 2023
+- Kvalita: UNC
+- Prevedenie: Farebné (vnútorná časť národnej strany farebne zvýraznená)
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16188-1.jpg

@@ -1,0 +1,20 @@
+product_id: 10467
+url: https://www.euromince.sk/sk/2020/10467-2-euro-luxembursko-2020-so-znackou-most-prince-henry-dorange-nassau-unc.html
+status: ok
+name: 2 Euro Luxembursko 2020 so značkou "most" - Prince Henry d'Orange-Nassau (UNC)
+reference: LX2020CC02
+categories: 2 Euro pamätné, 2020
+price_eur: 45
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Luxemb.
+- Rok: 2020
+- Náklad: 7.500
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10467-1.jpg

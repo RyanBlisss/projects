@@ -1,0 +1,18 @@
+product_id: 15167
+url: https://www.euromince.sk/sk/oficialne-sady/15167-holandsko-2022-sada-8-minci-proof.html
+status: ok
+name: Holandsko 2022 sada 8 mincí (Proof) 
+reference: NL2022SP01
+categories: Oficiálne sady
+price_eur: 69
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Holandsko
+- Rok: 2022
+- Kvalita: Proof
+- Balenie: Etui
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15167-1.jpg

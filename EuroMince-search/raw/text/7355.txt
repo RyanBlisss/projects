@@ -1,0 +1,22 @@
+product_id: 7355
+url: https://www.euromince.sk/sk/taliansko/7355-5-10-euro-taliansko-2004-giacomo-puccini-bu.html
+status: ok
+name: 5 + 10 Euro Taliansko 2004 - Giacomo Puccini (BU)
+reference: IT2004XC88
+categories: 10 Euro pamätné, Taliansko
+price_eur: 65
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Taliansko
+- Rok: 2004
+- Náklad: 13.500
+- Kvalita: BU
+- Prevedenie: Ag 925
+- Hmotnosť: 18 / 22 g
+- Balenie: Etui
+- Iné: 32 / 34 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7355-1.jpg

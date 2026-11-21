@@ -1,0 +1,20 @@
+product_id: 6899
+url: https://www.euromince.sk/sk/1-euro-obehove/6899-1-euro-holandsko-2017-so-znackou-most-unc.html
+status: ok
+name: 1 Euro Holandsko 2017 so značkou most (UNC)
+reference: NL2017OC52
+categories: 1 Euro obehové
+price_eur: 17
+availability: Vypredané
+description_on_page: Euromince s holandským národným motívom sú v obehu od 1. januára 2002 a až do roku 2014 sú bez zmeny. Na všetkých minciach je od roku 2014 portrét kráľa Willema Alexandra. Mincu dizajnoval Erwin Olaf, Ivan Gladkikh a Alexandr Kalachëv pod vedením Alexeya Maslova.
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Holandsko
+- Rok: 2017
+- Náklad: 5000
+- Kvalita: UNC
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6899-1.jpg

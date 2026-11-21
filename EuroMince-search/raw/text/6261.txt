@@ -1,0 +1,19 @@
+product_id: 6261
+url: https://www.euromince.sk/sk/oficialne-sady/6261-nemecko-2003-g-sada-8-eurominci-bu.html
+status: ok
+name: Nemecko 2003 "G" sada 8 euromincí (BU)
+reference: GE2003ST04
+categories: Oficiálne sady
+price_eur: 13.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Nemecko
+- Rok: 2003
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Iné: "G" - Karlsruhe
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6261-1.jpg

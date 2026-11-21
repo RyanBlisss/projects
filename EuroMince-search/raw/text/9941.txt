@@ -1,0 +1,19 @@
+product_id: 9941
+url: https://www.euromince.sk/sk/europa/9941-holandsko-5-minci-1986-s-medailou-bu.html
+status: ok
+name: Holandsko 5 mincí 1986 s medailou (BU)
+reference: WC30UST251
+categories: Mince z Európy, Holandsko
+price_eur: 4.9
+availability: Na sklade
+description_on_page: Holandský gulden = 100 centov bolo platidlom Holandska od 17. storočia až do roku 2002. Predposledné série sú od roku 1950, odvtedy je na všetkých minciach portrét Wilhelminy. Posledná séria je s abstraktým vyobrazením kráľovnej Beatrix od roku 1982, keď bol úplny redesign mincí: 5 centov alebo stuiver 10 centov alebo dubbeltje 25 centov alebo kwartje 1 gulden 2 1 ⁄ 2 guldenov alebo rijksdaalder 5 guldenov alebo vijfje
+facts:
+- Mena: Gulden (NLG) / cent
+- Krajina: Holandsko
+- Rok: 1986
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9941-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9941-2.jpg

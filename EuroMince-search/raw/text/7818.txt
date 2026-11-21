@@ -1,0 +1,19 @@
+product_id: 7818
+url: https://www.euromince.sk/sk/slovensko/7818-subor-9-slovenskych-minci-2016-prve-predsednictvo-sr-v-rade-eu-bu.html
+status: ok
+name: Súbor 9 Slovenských mincí 2016 Prvé predsedníctvo SR v Rade EÚ (BU)
+reference: SK2016ST06
+categories: Oficiálne sady, Slovensko
+price_eur: 39
+availability: Vypredané
+description_on_page: Súbor mincí vydávaný pri príležitosti prvého predsedníctvo Slovenskej republiky v Rade Európskej únie. Súčasťou súboru je aj pamätná dvojeurová minca s rovnakým motívom.
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Slovensko
+- Rok: 2016
+- Náklad: 3500
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7818-1.jpg

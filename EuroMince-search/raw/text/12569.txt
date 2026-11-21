@@ -1,0 +1,19 @@
+product_id: 12569
+url: https://www.euromince.sk/sk/rusko/12569-rusko-10-rublov-2013-north-ossetia-alania-unc.html
+status: ok
+name: Rusko 10 Rubľov 2013 North Ossetia-Alania (UNC)
+reference: WC09AZ2012
+categories: Mince z Európy, Rusko
+price_eur: 3.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10
+- Mena: Rubeľ (RUB) / kopejka
+- Krajina: Rusko
+- Rok: 2013
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: KM 1470
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12569-1.jpg

@@ -1,0 +1,18 @@
+product_id: 6197
+url: https://www.euromince.sk/sk/2-euro-bu-karty/6197-2-euro-holandsko-2018-holland-coin-fair-bu.html
+status: ok
+name: 2 Euro Holandsko 2018 - Holland coin fair (BU)
+reference: NL2018CK28
+categories: 2 Euro BU karty
+price_eur: 29
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Holandsko
+- Rok: 2018
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6197-1.jpg

@@ -1,0 +1,20 @@
+product_id: 9298
+url: https://www.euromince.sk/sk/san-marino/9298-5-euro-san-marino-2019-zodiac-panna-unc.html
+status: ok
+name: 5 Euro San Marino 2019 Zodiac: Panna (UNC)
+reference: SM2019VC51
+categories: 5 Euro pamätné, San Marino
+price_eur: 9.9
+availability: Posledné kusy na sklade
+description_on_page: Monometalická bronzová minca 5 € z novej série "Zodiac" venovaná znaku Panny.
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: San Marino
+- Rok: 2019
+- Náklad: 16.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Dátum emisie: 29.8.2019
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9298-1.jpg

@@ -1,0 +1,19 @@
+product_id: 9055
+url: https://www.euromince.sk/sk/5-cent-obehove/9055-5-cent-nemecko-d-2012-unc.html
+status: ok
+name: 5 cent Nemecko "D" 2012 (UNC)
+reference: GE2012OC26
+categories: 5 cent obehové
+price_eur: 0.5
+availability: Vypredané
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Nemecko
+- Rok: 2012
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "D" - Mníchov
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9055-1.jpg

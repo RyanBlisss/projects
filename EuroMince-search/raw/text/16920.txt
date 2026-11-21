@@ -1,0 +1,19 @@
+product_id: 16920
+url: https://www.euromince.sk/sk/2-euro-bu-karty/16920-2-euro-holandsko-2017-holland-coin-fair-bu.html
+status: ok
+name: 2 Euro Holandsko 2017 - Holland coin fair (BU)
+reference: NL2017CK28
+categories: 2 Euro BU karty
+price_eur: 29
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Holandsko
+- Rok: 2017
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16920-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16920-2.jpg

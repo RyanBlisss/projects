@@ -1,0 +1,23 @@
+product_id: 6373
+url: https://www.euromince.sk/sk/portugalsko/6373-5-euro-portugalsko-2005-papez-jan-xxi-unc.html
+status: ok
+name: 5 Euro Portugalsko 2005 - Pápež Ján XXI. (UNC)
+reference: PT2005VC68
+categories: 5 Euro pamätné, Portugalsko
+price_eur: 9.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Portugalsko
+- Rok: 2005
+- Náklad: 300.000
+- Kvalita: UNC
+- Prevedenie: Ag
+- Hmotnosť: 14g 
+- Balenie: Zap. sáčok
+- Iné: Ø 30mm
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6373-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6373-2.jpg

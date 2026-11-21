@@ -1,0 +1,19 @@
+product_id: 11446
+url: https://www.euromince.sk/sk/10-cent-obehove/11446-10-cent-luxembursko-2020-so-znackou-most-unc.html
+status: ok
+name: 10 cent Luxembursko 2020 so značkou "most" (UNC)
+reference: LX2020OC15
+categories: 10 cent obehové
+price_eur: 2.5
+availability: Vypredané
+description_on_page: Na všetkých luxemburských minciach je portrét Jeho kráľovskej výsosti veľkovojvodu Henriho. Henri Albert Gabriel Felix Marie Guillaume je hlava stavu Luxemburska od 7. októbra 2000 . Je najstarším synom veľkovojvodu Jeana Luxemburska a veľkokňažnej Josephine-Charlotte. Designer: Yvette Gastauer-Claire
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Luxemb.
+- Rok: 2020
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11446-1.jpg

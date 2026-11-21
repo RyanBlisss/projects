@@ -1,0 +1,20 @@
+product_id: 11296
+url: https://www.euromince.sk/sk/oficialne-sady/11296-luxembursko-2016-sada-9-minci-bu.html
+status: ok
+name: Luxembursko 2016 sada 9 mincí (BU)
+reference: LX2016ST02
+categories: Oficiálne sady
+price_eur: 35.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Luxemb.
+- Rok: 2016
+- Náklad: 6.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11296-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11296-2.jpg

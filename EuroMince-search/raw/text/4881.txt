@@ -1,0 +1,23 @@
+product_id: 4881
+url: https://www.euromince.sk/sk/belgicko/4881-10-euro-belgicko-2004-rozsirovanie-eu-proof-bez-krabice.html
+status: ok
+name: 10 Euro Belgicko 2004 Rozširovanie EU (Proof bez krabice)
+reference: BE2004AG01
+categories: 10 Euro pamätné, Belgicko
+price_eur: 18
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Belgicko
+- Rok: 2004
+- Náklad: 50.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 18,75 g
+- Balenie: Zap. sáčok
+- Iné: Diameter 33 mm
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4881-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4881-2.jpg

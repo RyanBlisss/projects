@@ -1,0 +1,21 @@
+product_id: 14974
+url: https://www.euromince.sk/sk/oficialne-sady/14974-rakusko-2022-sada-minci-erasmus-proof.html
+status: ok
+name: Rakúsko 2022 sada mincí Erasmus (Proof)
+reference: AT2022ST04
+categories: Oficiálne sady
+price_eur: 96
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Rakúsko
+- Rok: 2022
+- Náklad: 10.000
+- Kvalita: Proof
+- Balenie: Etui
+- Dátum emisie: 1.7.2022
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14974-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14974-2.jpg

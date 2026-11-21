@@ -1,0 +1,22 @@
+product_id: 11618
+url: https://www.euromince.sk/sk/holandsko/11618-5-euro-holandsko-2020-woudagemaal-unc.html
+status: ok
+name: 5 Euro Holandsko 2020 - Woudagemaal (UNC)
+reference: NL2020VC02
+categories: 5 Euro pamätné, Holandsko
+price_eur: 6.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Holandsko
+- Rok: 2020
+- Kvalita: UNC
+- Prevedenie: Ag
+- Hmotnosť: 10,50 g
+- Balenie: Karta
+- Iné: 29 mm
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11618-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11618-2.jpg

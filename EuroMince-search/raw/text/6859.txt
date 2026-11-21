@@ -1,0 +1,20 @@
+product_id: 6859
+url: https://www.euromince.sk/sk/5-euro-pamatne/6859-5-euro-lotyssko-2015-rainis-a-aspazija-proof.html
+status: ok
+name: 5 Euro Lotyšsko 2015 Rainis a Aspazija (Proof)
+reference: LT2015AG01
+categories: 5 Euro pamätné
+price_eur: 65
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Lotyšsko
+- Rok: 2015
+- Náklad: 7.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 31.47 g
+- Balenie: Etui
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6859-1.jpg

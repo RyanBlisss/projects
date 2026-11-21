@@ -1,0 +1,18 @@
+product_id: 984
+url: https://www.euromince.sk/sk/sypane-sady/984-portugalsko-2002-sada-8-minci-unc.html
+status: ok
+name: Portugalsko 2002 sada 8 mincí (UNC)
+reference: PT2002SS01
+categories: Sypané sady
+price_eur: 12
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Portugalsko
+- Rok: 2002
+- Kvalita: UNC
+- Balenie: Blister
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/984-1.jpg

@@ -1,0 +1,18 @@
+product_id: 17200
+url: https://www.euromince.sk/sk/2007/17200-holandsko-2007-vianocna-sada-8-minci-bu.html
+status: ok
+name: Holandsko 2007 Vianočná sada 8 mincí (BU)
+reference: NL2007ST11
+categories: Oficiálne sady, 2007
+price_eur: 12.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Holandsko
+- Rok: 2007
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17200-1.jpg

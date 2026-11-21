@@ -1,0 +1,20 @@
+product_id: 14124
+url: https://www.euromince.sk/sk/2006/14124-2-euro-nemecko-2006-adfgj-holstentor-v-lubecku-schleswig-holstein-proof.html
+status: ok
+name: 2 Euro Nemecko 2006 "ADFGJ" Holstentor v Lübecku / Schleswig-Holstein (Proof)
+reference: GE2006CP10
+categories: 2 Euro proof, 2006
+price_eur: 55
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 x 2 Euro
+- Krajina: Nemecko
+- Rok: 2006
+- Náklad: 75.000
+- Kvalita: Proof
+- Balenie: Kapsula
+- Iné: ADFGJ sada
+- Dátum emisie: 03.02.2006
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14124-1.jpg

@@ -1,0 +1,17 @@
+product_id: 17405
+url: https://www.euromince.sk/sk/rumunsko/17405-rumunsko-5-lei-1978-unc.html
+status: ok
+name: Rumunsko 5 Lei 1978 (UNC)
+reference: WC034EU0013
+categories: Mince z Európy, Rumunsko
+price_eur: 3.3
+availability: Na sklade
+description_on_page: 1 leu = 100 bani. Tretie leu bolo v platnosti od 1952 do 2005, dnes je v platnosti 4. generácia tejto meny. Tretia generácia sa skladla z mincí 1, 3, 5, 10, 25 a 50 bani. Prvé 3 mince boli z materiáliu hliník-bronz, 10-50 bani boli CuNi. Na mincach bol erb a text Republica Populara Romána. V roku 1960 bola vydaná nová séria s mincami 5, 15, 25 bani a 1, 3 lei z niklovanej ocele. Názov štátu sa zmenil na Republica Socialista Romania. V roku 1975 5 a 15 bani sa zmenili na hliníkové mince. V 1991 vyšla ďalšia séria s mincami 1, 5, 10, 20, 50 a 100 lei. Kvôli inflácii v roku 1998 pribudli 500 a 1000 leu mince a nakoniec aj 5000 leu minca v roku 2000. Štvrtá generácia je aktuálna platná. Ide o mincu 1 ban (medená oceľ), 5 bani (medená oceľ), 10 bani (niklovaná oceľ), 50 bani (hliník-bronz). Platia od roku 2005. V rokoch 2010, 2011, 2012, 2014, 2015 a 2016 boli vydané aj 50 bani pamätné mince.
+facts:
+- Krajina: Rumunsko
+- Rok: 1978
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17405-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17405-2.jpg

@@ -1,0 +1,19 @@
+product_id: 12822
+url: https://www.euromince.sk/sk/2021/12822-2-euro-francuzsko-2021-75-rokov-unicef-bu.html
+status: ok
+name: 2 Euro Francúzsko 2021 - 75 rokov UNICEF (BU)
+reference: FR2021CK01
+categories: 2 Euro BU karty, 2021
+price_eur: 15.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Francúzsko
+- Rok: 2021
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12822-1.jpg

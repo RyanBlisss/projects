@@ -1,0 +1,22 @@
+product_id: 10051
+url: https://www.euromince.sk/sk/usa-1-dolar/10051-1-dollar-usa-d-2012-grover-cleveland-ii-unc.html
+status: ok
+name: 1 dollar USA 2012 Grover Cleveland II. "D"  (UNC)
+reference: US2012OD107
+categories: Mince z Ameriky, USA 1 dolár
+price_eur: 3.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 dolár
+- Krajina: USA
+- Rok: 2012
+- Náklad: 3,920,000
+- Kvalita: UNC
+- Prevedenie: 88,5% Cu - 6% Zn - 3,5% Mn - 2% Ni
+- Hmotnosť: 8,100 g
+- Balenie: Zap. sáčok
+- Iné: 26,49 mm
+- Mincovňa: Denver
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10051-1.jpg

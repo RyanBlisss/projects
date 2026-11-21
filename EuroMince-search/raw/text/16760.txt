@@ -1,0 +1,3 @@
+product_id: 16760
+url: https://www.euromince.sk/sk/2-euro-fantasy/16760-2-euro-fantasy-slavne-lode-3-farebna-unc.html
+status: 404, the sitemap lists this URL but the page is gone

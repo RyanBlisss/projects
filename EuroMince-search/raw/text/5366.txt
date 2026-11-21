@@ -1,0 +1,23 @@
+product_id: 5366
+url: https://www.euromince.sk/sk/finsko/5366-5-euro-finsko-2014-voda-unc.html
+status: ok
+name: 5 Euro Fínsko 2014 - Voda (UNC)
+reference: FI2014VC35
+categories: 5 Euro pamätné, Fínsko
+price_eur: 8.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Fínsko
+- Rok: 2014
+- Náklad: 50.000
+- Kvalita: UNC
+- Prevedenie: CuAlNi / CuNi
+- Hmotnosť: 9,8 g
+- Balenie: Zap. sáčok
+- Iné: 27,25 mm
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5366-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5366-2.jpg

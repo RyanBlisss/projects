@@ -1,0 +1,24 @@
+product_id: 7811
+url: https://www.euromince.sk/sk/spanielsko/7811-10-euro-spanielsko-2018-50-narodeniny-filipa-vi-proof.html
+status: ok
+name: 10 Euro Španielsko 2018 - 50. narodeniny Filipa VI. (Proof)
+reference: SP2018XC33
+categories: 10 Euro pamätné, Španielsko
+price_eur: 59
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Španielsko
+- Rok: 2018
+- Náklad: 6.000
+- Kvalita: Proof
+- Prevedenie: Ag
+- Hmotnosť: 27 g
+- Iné: 40 mm
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7811-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7811-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7811-3.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7811-4.jpg

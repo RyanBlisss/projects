@@ -1,0 +1,23 @@
+product_id: 16632
+url: https://www.euromince.sk/sk/rakusko/16632-10-euro-rakusko-2023-rumancek-kamilkovy-unc.html
+status: ok
+name: 10 Euro Rakúsko 2023 - Rumanček kamilkový (UNC)
+reference: AT2023XC27
+categories: 10 Euro pamätné, Rakúsko
+price_eur: 11.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Rakúsko
+- Rok: 2023
+- Náklad: 130.000
+- Kvalita: UNC
+- Prevedenie: Cu 999
+- Hmotnosť: 15 g
+- Balenie: Zap. sáčok
+- Iné: 32 mm
+- Dátum emisie: 4.9.2023
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16632-1.jpg

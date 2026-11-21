@@ -1,0 +1,24 @@
+product_id: 5938
+url: https://www.euromince.sk/sk/finsko/5938-20-euro-finsko-2017-nezavislost-proof.html
+status: ok
+name: 20 Euro Fínsko 2017 - Nezávislosť (Proof)
+reference: FI2017XC15
+categories: 20 Euro pamätné, Fínsko
+price_eur: 65
+availability: Vypredané
+description_on_page: Pamätná minca bola vydaná na počesť 100. výročia nezávislosti Fínska - 6. decembra 2017. Na lícnej strane mince je výpis z vyhlásenia nezávislosti Fínska vo fínčine a švédčine. Na zadnej strane je znázornená secesná budova známa ako budova Heimola, ktorá stála na konci Kluuvikatu (Yliopistokatu 5) v Helsinkách. V budove Heimola sídlila fínska vláda v rokoch 1911-1931 a tu 6 . decembra 1917 parlament zvolal schválil vyhlásenie nezávislosti Fínska. Náklad je 2017 kusov. Strieborné mince vyrobené v továrni Vantaa vo fínskej mincovni Zberateľská minca je balená v ochrannom priehľadnom puzdre nastavenom v rámčeku z brezovej dyhy, ktorú vyrobil fínsky tesár. Rám je obklopený pásikom a balík obsahuje certifikát pravosti, ktorý hovorí o príbehu mince. Minca je navrhnutá architektom a dizajnérom Ilkkou Suppanenovou.
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Fínsko
+- Rok: 2017
+- Náklad: 2.017
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 25.5 g
+- Balenie: Etui
+- Iné: 38.6 mm
+- Dátum emisie: 27.11.2017
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5938-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5938-2.jpg

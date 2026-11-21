@@ -1,0 +1,21 @@
+product_id: 13532
+url: https://www.euromince.sk/sk/slovensko/13532-subor-slovenskych-minci-2011-narodenie-dietata.html
+status: ok
+name: Súbor Slovenských mincí 2011 "Narodenie dieťaťa"
+reference: SK2011ST30
+categories: Oficiálne sady, Slovensko
+price_eur: 22.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovensko
+- Rok: 2011
+- Náklad: 3.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13532-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13532-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13532-3.jpg

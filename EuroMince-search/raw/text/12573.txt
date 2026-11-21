@@ -1,0 +1,3 @@
+product_id: 12573
+url: https://www.euromince.sk/sk/europa/12573-portugalsko-200-escudo-1994-unc.html
+status: 404, the sitemap lists this URL but the page is gone

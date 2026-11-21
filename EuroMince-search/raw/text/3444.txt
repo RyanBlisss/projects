@@ -1,0 +1,21 @@
+product_id: 3444
+url: https://www.euromince.sk/sk/2-euro-pamatne/3444-2-euro-san-marino-2007-200-vyrocie-narodenia-giuseppeho-garibaldiho-bez-foldra.html
+status: ok
+name: 2 Euro San Marino 2007 - 200. výročie narodenia Giuseppeho Garibaldiho (bez foldra)
+reference: SM2007CC02
+categories: 2 Euro pamätné
+price_eur: 52
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: San Marino
+- Rok: 2007
+- Náklad: 130.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Kapsula
+- Dátum emisie: 09.10.2007
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3444-1.jpg

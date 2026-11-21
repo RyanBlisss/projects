@@ -1,0 +1,3 @@
+product_id: 9121
+url: https://www.euromince.sk/sk/2019/9121-2-euro-slovensko-2019-milan-rastislav-stefanik-farebna-unc.html
+status: 404, the sitemap lists this URL but the page is gone

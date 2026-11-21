@@ -1,0 +1,18 @@
+product_id: 11616
+url: https://www.euromince.sk/sk/sypane-sady/11616-sada-slovenskych-minci-2013-unc.html
+status: ok
+name: Sada Slovenských mincí 2013 (UNC)
+reference: SK2013SS01
+categories: Sypané sady
+price_eur: 29.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovensko
+- Rok: 2013
+- Kvalita: BU
+- Balenie: Blister
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11616-1.jpg

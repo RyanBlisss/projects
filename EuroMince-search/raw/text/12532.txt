@@ -1,0 +1,20 @@
+product_id: 12532
+url: https://www.euromince.sk/sk/katalog/12532-iran-500-rial-2004-2006-unc.html
+status: ok
+name: Irán 500 rial 2004-2006 (UNC)
+reference: WC09AZ0020
+categories: none
+price_eur: 4.2
+availability: Na sklade
+description_on_page: Rial sa používa už od roku 1798. V 18. a 19. storočí sa používal tzv. klasický 1 ⁄ 8 , ​ 1 ⁄ 4 , ​ 1 ⁄ 2 a 1 rial. Moderný rial rátame od roku 1932. Prvé mince mali hodnotu 1, 2, 5, 10 a 25 dinarov, ​ 1 ⁄ 2 , 1, 2 a 5 rial. Rialove mince boli zo striebra a existovali aj zlaté pahlavi v hodnote 100 rialov. V roku 1944 zmenšili strieborné mince, najmenšou striebornou hodnotou sa stala minca 1 rial. V tomto roku zrušili mince 1, 2, 5 a 10 dinarov. O rok neskôr pribudla 10 rialova minca. Od roku 1953 prestali raziť strieborné mince. Od 1972 existuje 20 rialova minca. Po revolúcii sa zmenil design mincí. V 1979 predstavili 50 dinar (razil sa iba v tomto roku) a o rok neskôr pribudla 50 rial minca. Nová séria menších mincí vyšla v roku 1992 a to 1, 5, 10 a 50 rial a pribudla 100 rial minca. O rok neskôr aj 250 rialova minca. V roku 2004 sa ešte viac zmenšili mince 50, 100, 250 rialove a pribudla 500 rialova. 2009 priniesol redukciu veľkosti 250 a 500 rialov a pridali novú tisícku. O rok neskôr predstavili 2000 a 5000 rialove mince.
+facts:
+- Nominálna hodnota: 500
+- Mena: Rial
+- Krajina: Iran
+- Rok: 2004-2006
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: KM 1269
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12532-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12532-2.jpg

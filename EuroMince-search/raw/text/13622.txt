@@ -1,0 +1,20 @@
+product_id: 13622
+url: https://www.euromince.sk/sk/2011/13622-nemecko-2011-j-sada-9-eurominci-bu.html
+status: ok
+name: Nemecko 2011 "J" sada 9 euromincí (BU)
+reference: GE2011ST05
+categories: Oficiálne sady, 2011
+price_eur: 18.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Nemecko
+- Rok: 2011
+- Náklad: 48.000
+- Kvalita: BU
+- Balenie: Blister
+- Iné: "J" - Hamburg
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13622-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13622-2.jpg

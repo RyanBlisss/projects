@@ -1,0 +1,20 @@
+product_id: 2240
+url: https://www.euromince.sk/sk/1-cent-obehove/2240-1-cent-nemecko-d-2006-unc.html
+status: ok
+name: 1 cent Nemecko 2006 "D" (UNC)
+reference: GE2006OC28
+categories: 1 cent obehové
+price_eur: 5
+availability: Vypredané
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Nemecko
+- Rok: 2006
+- Náklad: 100.000
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "D" - Mníchov
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2240-1.jpg

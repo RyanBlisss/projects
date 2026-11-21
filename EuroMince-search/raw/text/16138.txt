@@ -1,0 +1,17 @@
+product_id: 16138
+url: https://www.euromince.sk/sk/oficialne-sady/16138-sada-8-minci-holandsko-2001-proof.html
+status: ok
+name: Holandsko 2001 sada 8 mincí (Proof)
+reference: NL2001ST04
+categories: Oficiálne sady
+price_eur: 19.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Holandsko
+- Rok: 2001
+- Kvalita: Proof
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16138-1.jpg

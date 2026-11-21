@@ -1,0 +1,20 @@
+product_id: 13653
+url: https://www.euromince.sk/sk/10-cent-obehove/13653-10-cent-malta-2021-unc.html
+status: ok
+name: 10 cent Malta 2021 (UNC)
+reference: MT2021OC05
+categories: 10 cent obehové
+price_eur: 1.5
+availability: Na sklade
+description_on_page: Malta prijala Euro 1.1.2008. 10 centová minca je prácou dizájnera Noel Galea Bason. Vyobrazuje štít, národný symbol, ktorý sa nachádza aj na vlajke Malty. Nad štítom je zlatá koruna s ôsmimi vežami (vidíme len 5), ktoré predstavujú opevnenia ostrova. Okolo štítu je veniec - symbol odvahy, víťažstva. Na stuhe je nadpis Repubblika ta' Malta. Do roku 2011 boli mince razené v Paríži, o čom svedčí aj značka F v najspodnejšej hviezde. Od roku 2011 sú mince dodané z Holandska.
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Malta
+- Rok: 2021
+- Náklad: 10.000
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13653-1.jpg

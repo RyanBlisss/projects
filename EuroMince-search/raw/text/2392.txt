@@ -1,0 +1,18 @@
+product_id: 2392
+url: https://www.euromince.sk/sk/sypane-sady/2392-portugalsko-2016-sada-8-minci-unc.html
+status: ok
+name: Portugalsko 2016 sada 8 mincí (UNC)
+reference: PT2016SS01
+categories: Sypané sady
+price_eur: 29.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Portugalsko
+- Rok: 2016
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2392-1.jpg

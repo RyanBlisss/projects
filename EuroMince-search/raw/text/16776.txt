@@ -1,0 +1,20 @@
+product_id: 16776
+url: https://www.euromince.sk/sk/2023/16776-2-euro-grecko-2023-constantin-caratheodory-bu.html
+status: ok
+name: 2 Euro Grécko 2023 - Constantin Carathéodory (BU)
+reference: GR2023CK01
+categories: 2 Euro BU karty, 2023
+price_eur: 49.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Grécko
+- Rok: 2023
+- Náklad: 3.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16776-1.jpg

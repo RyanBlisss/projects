@@ -1,0 +1,19 @@
+product_id: 267
+url: https://www.euromince.sk/sk/2-euro-proof-/267-2-euro-francuzsko-2013-50-rokov-elizejskej-zmluvy-proof.html
+status: ok
+name: 2 Euro Francúzsko 2013 - 50 rokov Elizejskej zmluvy  (Proof)
+reference: FR2013CP21
+categories: 2 Euro proof
+price_eur: 23
+availability: Vypredané
+description_on_page: Proof minca v etui s číslovaným certifikátom.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Francúzsko
+- Rok: 2013
+- Náklad: 10.000
+- Kvalita: Proof
+- Balenie: Etui
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/267-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/267-2.jpg

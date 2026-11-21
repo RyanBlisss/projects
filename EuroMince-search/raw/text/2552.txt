@@ -1,0 +1,19 @@
+product_id: 2552
+url: https://www.euromince.sk/sk/50-cent-karty/2552-50-cent-vatikan-2016-oficialna-karta-so-znamkou-no-11-bu.html
+status: ok
+name: 50 cent Vatikán 2016 oficiálna karta so známkou No. 11 (BU)
+reference: VT2016OCZ44
+categories: 50 cent karty
+price_eur: 7.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Vatikan
+- Rok: 2016
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2552-1.jpg

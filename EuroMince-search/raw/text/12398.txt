@@ -1,0 +1,17 @@
+product_id: 12398
+url: https://www.euromince.sk/sk/sypane-sady/12398-sada-8-minci-spanielsko-2021-unc.html
+status: ok
+name: Španielsko 2021 sada 8 mincí (UNC)
+reference: SP2021SS01
+categories: Sypané sady
+price_eur: 6.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Španielsko
+- Rok: 2021
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12398-1.jpg

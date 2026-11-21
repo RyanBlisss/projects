@@ -1,0 +1,20 @@
+product_id: 686
+url: https://www.euromince.sk/sk/50-cent-karty/686-50-cent-vatikan-2015-oficialna-karta-no-6-bu.html
+status: ok
+name: 50 cent Vatikán 2015 oficiálna karta No. 6 (BU)
+reference: VT2015CFK4
+categories: 50 cent karty
+price_eur: 5.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Vatikan
+- Rok: 2015
+- Náklad: 70.000
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/686-1.jpg

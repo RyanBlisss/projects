@@ -1,0 +1,22 @@
+product_id: 2123
+url: https://www.euromince.sk/sk/2-euro-pamatne/2123-2-euro-finsko-2016-eino-leino-unc.html
+status: ok
+name: 2 Euro Fínsko 2016 - Eino Leino (UNC)
+reference: FI2016CC01
+categories: 2 Euro pamätné
+price_eur: 4.9
+availability: Na sklade
+description_on_page: Eino Leino (1878 - 1926) bol fínsky básnik a žurnalista, považovaný za jedného z najväčších básnikov fínskej histórie. Vo svojej tvorbe kombinoval moderné básnicke postupy so štýlom fínskych ľudových piesní a Kalevaly.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Fínsko
+- Rok: 2016
+- Náklad: 1.000.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 24.4.2016
+- Emisná cena: 2 Euro
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2123-1.jpg

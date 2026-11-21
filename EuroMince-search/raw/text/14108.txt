@@ -1,0 +1,23 @@
+product_id: 14108
+url: https://www.euromince.sk/sk/rakusko/14108-10-euro-rakusko-2004-hellbrunn-proof.html
+status: ok
+name: 10 Euro Rakúsko 2004 Hellbrunn (Proof)
+reference: AT2004XC38
+categories: 10 Euro pamätné, Rakúsko
+price_eur: 20
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Rakúsko
+- Rok: 2004
+- Náklad: 60.000
+- Kvalita: Proof
+- Prevedenie: 925 Ag
+- Hmotnosť: 16 g 
+- Balenie: Kapsula
+- Iné: 32 mm
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14108-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14108-2.jpg

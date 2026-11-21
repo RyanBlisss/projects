@@ -1,0 +1,20 @@
+product_id: 993
+url: https://www.euromince.sk/sk/oficialne-sady/993-belgicko-2006-sada-medaila-bu.html
+status: ok
+name: Belgicko 2006 sada + medaila (BU)
+reference: BE2006ST01
+categories: Oficiálne sady
+price_eur: 52
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Belgicko
+- Rok: 2006
+- Náklad: 38.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/993-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/993-2.jpg

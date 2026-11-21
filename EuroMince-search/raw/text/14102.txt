@@ -1,0 +1,24 @@
+product_id: 14102
+url: https://www.euromince.sk/sk/5-euro-pamatne/14102-5-euro-lotyssko-2021-zazrak-proof.html
+status: ok
+name: 5 Euro Lotyšsko 2021 Zázrak (Proof)
+reference: LT2021AG01
+categories: 5 Euro pamätné
+price_eur: 95
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Lotyšsko
+- Rok: 2021
+- Náklad: 4.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 22 g
+- Balenie: Etui
+- Iné: 35 mm
+- Dátum emisie: 22.12.2021
+- Emisná cena: 62 Euro
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14102-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14102-2.jpg

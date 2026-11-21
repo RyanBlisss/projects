@@ -1,0 +1,17 @@
+product_id: 9009
+url: https://www.euromince.sk/sk/katalog/9009-kongo-4x-1-franc-2004-unc.html
+status: ok
+name: Kongo 4x 1 Franc 2004 (UNC)
+reference: WC30UST048
+categories: none
+price_eur: 4.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Krajina: Kongo
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.156-159
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9009-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9009-2.jpg

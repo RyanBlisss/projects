@@ -1,0 +1,22 @@
+product_id: 654
+url: https://www.euromince.sk/sk/slovinsko/654-pamatne-minca-3-euro-slovinsko-2010-unc.html
+status: ok
+name: 3 Euro Slovinsko 2010 (UNC)
+reference: SL2010OC51
+categories: 3 Euro pamätné, Slovinsko
+price_eur: 5.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3 Euro
+- Krajina: Slovinsko
+- Rok: 2010
+- Náklad: 300.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Dátum emisie: 12 April 2010
+- Emisná cena: 3 Euro
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/654-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/654-2.jpg

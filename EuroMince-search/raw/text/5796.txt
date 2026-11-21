@@ -1,0 +1,21 @@
+product_id: 5796
+url: https://www.euromince.sk/sk/2-euro-bu-karty/5796-2-euro-lotyssko-2017-region-latgale-bu-karta.html
+status: ok
+name: 2 Euro Lotyšsko 2017 - Región Latgale (BU karta)
+reference: LT2017CK02
+categories: 2 Euro BU karty
+price_eur: 15.9
+availability: Vypredané
+description_on_page: Latgalci pôvodne žili na pravom brehu Daugavy, na sever od Selov. Prvýkrát sa ich meno spomína v Rižskej kronike v 11. – 12. storočí. Po celom ich území obyvatelia vytvorili malé štátiky typu kniežatstva, z ktorých najväčšie boli štáty Ersika, Konknese a Talava. Keďže sa územie Latgalov nachádzalo na strete obchodných ciest do Ruska, boli povinní platiť daň polackým a pskovským kniežatám. Motív zobrazuje erb oblasti Latgale. V hornej časti mince sa nachádza názov vydávajúcej krajiny „LATVIJA" a v jej dolnej časti je umiestnený nápis „LATGALE". Na pravej strane je uvedený rok vydania „2017". Vo vonkajšom prstenci mince je vyobrazených dvanásť hviezd vlajky Európskej únie.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Lotyšsko
+- Rok: 2017
+- Náklad: 7.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Germany
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5796-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5796-2.jpg

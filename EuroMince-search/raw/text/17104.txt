@@ -1,0 +1,22 @@
+product_id: 17104
+url: https://www.euromince.sk/sk/katalog/17104-250-euro-francuzsko-2024-olympiada-pariz-proof.html
+status: ok
+name: 250 Euro Francúzsko 2024 - Olympiáda Paríž (Proof)
+reference: FR2024AU01
+categories: none
+price_eur: 290
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 250 Euro
+- Krajina: Francúzsko
+- Rok: 2024
+- Náklad: 15.000
+- Kvalita: Proof
+- Prevedenie: Au 999, Hexagonal
+- Hmotnosť: 3 g
+- Balenie: Etui
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17104-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17104-2.jpg

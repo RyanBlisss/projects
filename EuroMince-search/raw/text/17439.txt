@@ -1,0 +1,3 @@
+product_id: 17439
+url: https://www.euromince.sk/sk/2-euro-farebne/17439-2-euro-fantasy-van-gogh-a-jeho-diela-9-farebna-unc.html
+status: 404, the sitemap lists this URL but the page is gone

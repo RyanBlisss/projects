@@ -1,0 +1,18 @@
+product_id: 13129
+url: https://www.euromince.sk/sk/2-euro-bu-karty/13129-2-euro-francuzsko-2013-150-vyrocie-narodenia-pierre-de-coubertin-bu-karta.html
+status: ok
+name: 2 Euro Francúzsko 2013 - 150. výročie narodenia Pierre de Coubertin (BU karta)
+reference: FR2013CK02
+categories: 2 Euro BU karty
+price_eur: 9.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Francúzsko
+- Rok: 2013
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13129-1.jpg

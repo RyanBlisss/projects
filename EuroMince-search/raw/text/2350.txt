@@ -1,0 +1,19 @@
+product_id: 2350
+url: https://www.euromince.sk/sk/2-euro-pamatne/2350-2-euro-vatikan-2013-28-svetove-dni-mladeze-rio-de-janeiro-unc-bez-foldra.html
+status: ok
+name: 2 Euro Vatikan 2013 - 28. Svetové dni mládeže, Rio de Janeiro (UNC bez foldra)
+reference: VT2013CC12
+categories: 2 Euro pamätné
+price_eur: 37
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Vatikan
+- Rok: 2013
+- Náklad: 89.000
+- Kvalita: BU
+- Balenie: Kapsula
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2350-1.jpg

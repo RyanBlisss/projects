@@ -1,0 +1,19 @@
+product_id: 2182
+url: https://www.euromince.sk/sk/50-cent-obehove/2182-50-cent-luxembursko-2015-unc.html
+status: ok
+name: 50 cent Luxembursko 2015 (UNC)
+reference: LX2015OC03
+categories: 50 cent obehové
+price_eur: 1.5
+availability: Posledné kusy na sklade
+description_on_page: Na všetkých luxemburských minciach je portrét Jeho kráľovskej výsosti veľkovojvodu Henriho. Henri Albert Gabriel Felix Marie Guillaume je hlava stavu Luxemburska od 7. októbra 2000 . Je najstarším synom veľkovojvodu Jeana Luxemburska a veľkokňažnej Josephine-Charlotte. Designer: Yvette Gastauer-Claire
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Luxemb.
+- Rok: 2015
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2182-1.jpg

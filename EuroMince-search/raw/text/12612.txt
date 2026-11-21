@@ -1,0 +1,19 @@
+product_id: 12612
+url: https://www.euromince.sk/sk/amerika/12612-venezuela-1-bolivar-2007-2009-unc.html
+status: ok
+name: Venezuela 1 Bolivar 2007-2009 (UNC)
+reference: WC09AM2022
+categories: Mince z Ameriky
+price_eur: 3.25
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1
+- Mena: Bolivar (VEF)
+- Krajina: Venezuela
+- Rok: 2007-2009
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km 93
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12612-1.jpg

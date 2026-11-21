@@ -1,0 +1,22 @@
+product_id: 2999
+url: https://www.euromince.sk/sk/san-marino/2999-5-euro-san-marino-2011-europski-objavitelia-proof.html
+status: ok
+name: 5 Euro San Marino 2011 - Európski objavitelia (Proof)
+reference: SM2011AG01
+categories: San Marino
+price_eur: 55
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: San Marino
+- Rok: 2011
+- Kvalita: Proof
+- Prevedenie: Ag 925/1000
+- Hmotnosť: 18 g
+- Balenie: Etui
+- Iné: Diameter 32 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2999-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2999-2.jpg

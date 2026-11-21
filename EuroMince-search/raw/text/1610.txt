@@ -1,0 +1,22 @@
+product_id: 1610
+url: https://www.euromince.sk/sk/50-cent-obehove/1610-50-cent-spanielsko-2002-unc.html
+status: ok
+name: 50 cent Španielsko 2002 (UNC)
+reference: SP2002OC03
+categories: 50 cent obehové
+price_eur: 7
+availability: Vypredané
+description_on_page: Minca vo všetkých ročníkoch vyobrazuje španielskeho novelistu, poeta Miguel de Cervantes, autora slávneho Don Quijote.
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Španielsko
+- Rok: 2002
+- Náklad: 9.800.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Dátum emisie: 02/2015
+- Emisná cena: 10 cent
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1610-1.jpg

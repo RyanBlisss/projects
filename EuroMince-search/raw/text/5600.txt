@@ -1,0 +1,3 @@
+product_id: 5600
+url: https://www.euromince.sk/sk/cyprus/5600-cyprus-2009-sada-9-eurominci-bu.html
+status: 404, the sitemap lists this URL but the page is gone

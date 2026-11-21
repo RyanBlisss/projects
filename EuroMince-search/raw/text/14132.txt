@@ -1,0 +1,24 @@
+product_id: 14132
+url: https://www.euromince.sk/sk/8-euro-pamatne/14132-8-euro-estonsko-2021-hanseatic-parnu-proof.html
+status: ok
+name: 8 Euro Estónsko 2021 - Hanseatic Pärnu (Proof)
+reference: ET2021VC82
+categories: 8 Euro pamätné
+price_eur: 64.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 8 Euro
+- Krajina: Estónsko
+- Rok: 2021
+- Náklad: 4.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 28,28 g
+- Balenie: Etui
+- Iné: Ø 38,61 mm
+- Mincovňa: Lietuvos monetu kalykla
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14132-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14132-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14132-3.jpg

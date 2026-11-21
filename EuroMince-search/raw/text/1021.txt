@@ -1,0 +1,21 @@
+product_id: 1021
+url: https://www.euromince.sk/sk/san-marino/1021-san-marino-2015-sada-s-5-euro-ag-mincou-bu.html
+status: ok
+name: San Marino 2015 sada s 5 Euro Ag mincou (BU)
+reference: SM2015ST01
+categories: Oficiálne sady, San Marino
+price_eur: 55
+availability: Vypredané
+description_on_page: Oficiálna sada 9 mincí miništátu San Marino z roku 2015 v BU kvalite: od 1 centu po 2 Euro mincu a k tomu strieborná 5 Euro minca s motívom "Medzinárodný rok svetla".
+facts:
+- Nominálna hodnota: 8,88 Euro
+- Krajina: San Marino
+- Rok: 2015
+- Náklad: 17.000
+- Kvalita: BU
+- Balenie: Karta
+- Dátum emisie: 23.6.2015
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1021-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1021-2.jpg

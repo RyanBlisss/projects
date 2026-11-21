@@ -1,0 +1,20 @@
+product_id: 8793
+url: https://www.euromince.sk/sk/2-euro-obehove/8793-2-euro-irsko-2008-unc.html
+status: ok
+name: 2 Euro Írsko 2008 (UNC)
+reference: IR2008OC01
+categories: 2 Euro obehové
+price_eur: 9
+availability: Vypredané
+description_on_page: Všetky írske euromince sú rovnaké, vyobrazujú harfu - národný symbol Írska. Na minci je text EIRE (Írsko) tradičným gaelským písmom. Designer: Jarlath Hayes
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Írsko
+- Rok: 2008
+- Náklad: 6.080.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Írska mincovňa Dublin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8793-1.jpg

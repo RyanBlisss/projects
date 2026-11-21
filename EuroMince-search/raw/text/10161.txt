@@ -1,0 +1,21 @@
+product_id: 10161
+url: https://www.euromince.sk/sk/spanielsko/10161-5-euro-spanielsko-2011-oviedo-proof.html
+status: ok
+name: 5 Euro Španielsko 2011 Oviedo (Proof)
+reference: SP2011VC55
+categories: 5 Euro pamätné, Španielsko
+price_eur: 19
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Španielsko
+- Rok: 2011
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 13,5 g
+- Balenie: Kapsula
+- Iné: 33 mm
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10161-1.jpg

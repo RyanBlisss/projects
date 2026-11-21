@@ -1,0 +1,21 @@
+product_id: 13168
+url: https://www.euromince.sk/sk/2-euro-pamatne/13168-2-euro-estonsko-2021-ugrofinski-ludia-unc.html
+status: ok
+name: 2 Euro Estónsko 2021 - Ugrofínski ľudia (UNC)
+reference: ET2021CC02
+categories: 2 Euro pamätné
+price_eur: 3.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Estónsko
+- Rok: 2021
+- Náklad: 1.000.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 16.6.2021
+- Mincovňa: Národná mincovňa Litva - Vilnius
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13168-1.jpg

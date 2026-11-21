@@ -1,0 +1,19 @@
+product_id: 10866
+url: https://www.euromince.sk/sk/50-cent-obehove/10866-50-cent-vatikan-2016-unc.html
+status: ok
+name: 50 cent Vatikán 2016 (UNC)
+reference: VT2016OC16
+categories: 50 cent obehové
+price_eur: 4
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Vatikan
+- Rok: 2016
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10866-1.jpg

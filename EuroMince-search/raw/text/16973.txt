@@ -1,0 +1,20 @@
+product_id: 16973
+url: https://www.euromince.sk/sk/nemecko/16973-25-euro-nemecko-2023-vianoce-erzgebirge-svieckovy-obluk-unc.html
+status: ok
+name: 25 Euro Nemecko 2023 - Vianoce: Erzgebirge sviečkový oblúk (UNC)
+reference: GE2023XC99
+categories: 25 Euro pamätné, Nemecko
+price_eur: 29.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 Euro
+- Krajina: Nemecko
+- Rok: 2023
+- Kvalita: UNC
+- Prevedenie: Ag 999
+- Hmotnosť: 22 g
+- Iné: Ø 30 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16973-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16973-2.jpg

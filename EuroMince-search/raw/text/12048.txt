@@ -1,0 +1,22 @@
+product_id: 12048
+url: https://www.euromince.sk/sk/usa-stvrtaky/12048-25-cent-usa-2006-nebraska-s-proof.html
+status: ok
+name: 25 cent USA 2006 Nebraska "S" (Proof)
+reference: US2006QD516
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 3.5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 2006
+- Náklad: 2.882.428
+- Kvalita: Proof
+- Prevedenie: 91,67% Copper - 8,33% Nickel
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm
+- Mincovňa: San Francisco
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12048-1.jpg

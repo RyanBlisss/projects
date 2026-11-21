@@ -1,0 +1,17 @@
+product_id: 7688
+url: https://www.euromince.sk/sk/oficialne-sady/7688-benelux-2004-sada-24-eurominci-bu.html
+status: ok
+name: BeNeLux 2004 - sada 24 euromincí (BU)
+reference: BX2004ST01
+categories: Oficiálne sady
+price_eur: 39
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3 x 3,88 Euro
+- Rok: 2004
+- Náklad: 20.000
+- Kvalita: BU
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7688-1.jpg

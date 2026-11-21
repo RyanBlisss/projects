@@ -1,0 +1,3 @@
+product_id: 12911
+url: https://www.euromince.sk/sk/sady-zo-sveta/12911-nemecko-6-minci-1950-2001-unc.html
+status: 404, the sitemap lists this URL but the page is gone

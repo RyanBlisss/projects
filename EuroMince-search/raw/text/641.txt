@@ -1,0 +1,20 @@
+product_id: 641
+url: https://www.euromince.sk/sk/2-cent-obehove/641-2-cent-irsko-2002-unc.html
+status: ok
+name: 2 cent Írsko 2002 (UNC)
+reference: IR2002OC07
+categories: 2 cent obehové
+price_eur: 0.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Írsko
+- Rok: 2002
+- Náklad: 354.640.000 
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Emisná cena: 2 cent
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/641-1.jpg

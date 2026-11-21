@@ -1,0 +1,20 @@
+product_id: 13842
+url: https://www.euromince.sk/sk/2021/13842-2-euro-andorra-2021-starostlivost-o-seniorov-bu.html
+status: ok
+name: 2 Euro Andorra 2021 - Starostlivosť o seniorov (BU)
+reference: AN2021CK02
+categories: 2 Euro BU karty, 2021
+price_eur: 22.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Andorra
+- Rok: 2021
+- Náklad: 70.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13842-1.jpg

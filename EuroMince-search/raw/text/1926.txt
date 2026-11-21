@@ -1,0 +1,20 @@
+product_id: 1926
+url: https://www.euromince.sk/sk/20-cent-obehove/1926-20-cent-spanielsko-2008-unc.html
+status: ok
+name: 20 cent Španielsko 2008 (UNC)
+reference: SP2008OC04
+categories: 20 cent obehové
+price_eur: 0.7
+availability: Posledné kusy na sklade
+description_on_page: Minca vo všetkých ročníkoch vyobrazuje španielskeho novelistu, poeta Miguel de Cervantes, autora slávneho Don Quijote.
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Španielsko
+- Rok: 2008
+- Náklad: 102.300.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1926-1.jpg

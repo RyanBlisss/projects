@@ -1,0 +1,21 @@
+product_id: 16648
+url: https://www.euromince.sk/sk/usa-1-dolar/16648-1-dollar-usa-2023-mississippi-d-unc.html
+status: ok
+name: 1 dollar USA 2023 Mississippi "D" (UNC)
+reference: US2023OD20
+categories: Mince z Ameriky, USA 1 dolár
+price_eur: 2.45
+availability: Vypredané
+description_on_page: Témou nativnej 1 $ mince z roku 2023 sú Indiáni v balete. Maria Tallchief je považovaná za prvú veľkú primabalerínu v Amerike. Je prvou domorodou Američankou (Osage Nation), ktorá má túto hodnosť. Okrem Tallchiefovej dosiahli v 20. storočí medzinárodné uznanie ďalšie štyri americké indiánske baleríny z Oklahomy, vrátane Marjorie Tallchief, jej mladšej sestry; Yvonne Chouteau; Rosella Hightower; a Moscelyne Larkin. Oslavované ako „Päť mesiacov“, ich dedičstvo úspechov a začlenenia naďalej ovplyvňuje balet aj dnes.
+facts:
+- Nominálna hodnota: 1 dolár
+- Krajina: USA
+- Rok: 2023
+- Kvalita: UNC
+- Prevedenie: 88,5% Cu - 6% Zn - 3,5% Mn - 2% Ni
+- Hmotnosť: 8,100 g
+- Balenie: Zap. sáčok
+- Iné: 26,49 mm
+- Mincovňa: Denver
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16648-1.jpg

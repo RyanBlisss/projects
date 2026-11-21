@@ -1,0 +1,24 @@
+product_id: 13627
+url: https://www.euromince.sk/sk/slovensko/13627-100-euro-slovensko-2021-fujara-proof.html
+status: ok
+name: 100 Euro Slovensko 2021 Fujara (Proof)
+reference: SK2021AU01
+categories: 100 Euro pamätné, Slovensko
+price_eur: 514
+availability: Vypredané
+description_on_page: Nehmotné kultúrne dedičstvo SR – FUJARA, hudobný nástroj a jeho hudba Termín emisie: 18. októbra 2021 Náklad: 3 900 euromincí v proof vyhotovení Autor výtvarného návrhu: Mgr. art. Peter Valach Zdroj: www.nbs.sk
+facts:
+- Nominálna hodnota: 100 Euro
+- Krajina: Slovensko
+- Rok: 2021
+- Náklad: 3.900
+- Kvalita: Proof
+- Prevedenie: Au 900, Ag 75, Cu 25
+- Hmotnosť: 9,5 g
+- Balenie: Etui
+- Dátum emisie: 18.10.2021
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+- Poznámka: Diameter 26 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13627-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13627-2.jpg

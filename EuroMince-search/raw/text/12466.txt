@@ -1,0 +1,20 @@
+product_id: 12466
+url: https://www.euromince.sk/sk/2012/12466-2-euro-taliansko-2012-10-vyrocia-vzniku-eura-bu.html
+status: ok
+name: 2 Euro Taliansko 2012 - 10. výročia vzniku Eura (BU)
+reference: IT2012CK01
+categories: 2 Euro BU karty, 2012
+price_eur: 49
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2012
+- Náklad: 12.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12466-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12466-2.jpg

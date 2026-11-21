@@ -1,0 +1,19 @@
+product_id: 9264
+url: https://www.euromince.sk/sk/katalog/9264-japonsko-5x-100-yen-2015-unc.html
+status: ok
+name: Japonsko 5x 100 yen 2015 (UNC)
+reference: WC30UST139
+categories: none
+price_eur: 12.9
+availability: Vypredané
+description_on_page: Japonsko používa yen od roku 1871. 1 yen = 100 sen = 1000 rin. Sen a rin boli do roku 1953 postupne stiahnuté z obehu. Prvé mince boli predstavené 1870-1873 a to strieborné 5, 10, 20 a 50 sen, 1 yen a zlaté 1, 2, 5, 10 a 20 yen, resp. medené 1 rin, ​ 1 ⁄ 2 , 1 a 2 sen. CuNi 5 sen mince sú od roku 1889. V roku 1897 demonetizovali Ag 1 yen mincu a veľkosť zlatých mincí zredukovali na polovicu (5, 10, 20 yen). Od roku 1920 mali CuNi 10 sen mincu. Po vojne prišli mince z mosadze, 50 sen, 1 a 5 (1946-1948). Od 1949 existuje deravá 5 yen minca a bronzová 10 yen o 2 roky neskôr. Súčasná hliníková 1 yen minca je od roku 1955. Nasledovala strieborná 100 yen a deravá 50-ka. 50-ku zmenili v 1967, zmenšili ju a zmenili materiál na CuNi. 1982 nám priniesol 500 yenovú mincu. Aktuálna japonska sada sa skladá zo 6 mincí: 1 yen (hliník) od roku 1955 2 yen (CuZn) od roku 1959 10 yen (Cu) od roku 1951 50 yen (CuNi) od roku 1967 100 yen (CuNi) od roku 1967 500 yen (CuZn) od roku 2000
+facts:
+- Mena: Yen (JPY)
+- Krajina: Japonsko
+- Rok: 2015
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.223-227
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9264-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9264-2.jpg

@@ -1,0 +1,19 @@
+product_id: 17091
+url: https://www.euromince.sk/sk/katalog/17091-2-euro-luxembursko-2024-100-vyrocie-frankovych-minci-holandska-znacka-bu.html
+status: ok
+name: 2 Euro Luxembursko 2024 - 100. výročie frankových mincí (holandská značka BU)
+reference: LX2024CK04
+categories: none
+price_eur: 38.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Luxemb.
+- Rok: 2024
+- Náklad: 7.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17091-1.jpg

@@ -1,0 +1,21 @@
+product_id: 10611
+url: https://www.euromince.sk/sk/rakusko/10611-25-euro-rakusko-2020-strieborna-niobium-minca-big-data-unc.html
+status: ok
+name: 25 Euro Rakúsko 2020 - strieborná niobium minca Big Data (UNC)
+reference: AT2020AG77
+categories: 25 Euro pamätné, Rakúsko
+price_eur: 79
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 Euro
+- Krajina: Rakúsko
+- Rok: 2020
+- Náklad: 65.000
+- Kvalita: UNC
+- Prevedenie: Niob + Ag 900
+- Balenie: Etui
+- Mincovňa: Münze Österreich
+- Poznámka: 9g Ø 34mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10611-1.jpg

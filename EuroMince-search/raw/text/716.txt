@@ -1,0 +1,21 @@
+product_id: 716
+url: https://www.euromince.sk/sk/1-cent-obehove/716-1-cent-belgicko-2009-bu.html
+status: ok
+name: 1 cent Belgicko 2009 (BU)
+reference: BE2009OC08
+categories: 1 cent obehové
+price_eur: 0.5
+availability: Vypredané
+description_on_page: Národná strana mince vyobrazuje portrét jeho výsosti Alberta II., kráľa Belgicka
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Belgicko
+- Rok: 2009
+- Náklad: 19.950.000
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Emisná cena: 1 cent
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/716-1.jpg

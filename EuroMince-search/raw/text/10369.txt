@@ -1,0 +1,20 @@
+product_id: 10369
+url: https://www.euromince.sk/sk/2020/10369-2-euro-francuzsko-2020-charles-de-gaulle-proof.html
+status: ok
+name: 2 Euro Francúzsko 2020 - Charles de Gaulle (Proof)
+reference: FR2020CP01
+categories: 2 Euro proof, 2020
+price_eur: 23.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Francúzsko
+- Rok: 2020
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10369-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10369-2.jpg

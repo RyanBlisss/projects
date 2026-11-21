@@ -1,0 +1,20 @@
+product_id: 8429
+url: https://www.euromince.sk/sk/vatikan/8429-vatikan-2019-sada-8-eurominci-bu.html
+status: ok
+name: Vatikán 2019 sada 8 euromincí (BU)
+reference: VT2019ST01
+categories: Oficiálne sady, Vatikán
+price_eur: 54.9
+availability: Posledné kusy na sklade
+description_on_page: Tretia sada s novým motívom - znakom štátu Vatikán.
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Vatikan
+- Rok: 2019
+- Náklad: 52.000
+- Kvalita: BU
+- Balenie: Folder
+- Emisná cena: 37 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8429-1.jpg

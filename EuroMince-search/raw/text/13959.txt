@@ -1,0 +1,21 @@
+product_id: 13959
+url: https://www.euromince.sk/sk/5-euro-pamatne/13959-5-euro-grecko-2021-campanula-saxatilis-bu.html
+status: ok
+name: 5 Euro Grécko 2021 - Campanula saxatilis (BU)
+reference: GR2019VC72
+categories: 5 Euro pamätné
+price_eur: 22.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Grécko
+- Rok: 2021
+- Náklad: 5.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13959-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13959-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13959-3.jpg

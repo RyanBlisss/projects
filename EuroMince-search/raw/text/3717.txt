@@ -1,0 +1,20 @@
+product_id: 3717
+url: https://www.euromince.sk/sk/2013/3717-portugalsko-2013-sada-8-minci-bu.html
+status: ok
+name: Portugalsko 2013 sada 8 mincí (BU)
+reference: PT2013ST01
+categories: Oficiálne sady, 2013
+price_eur: 36
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Portugalsko
+- Rok: 2013
+- Náklad: 20.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3717-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3717-2.jpg

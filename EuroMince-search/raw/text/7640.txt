@@ -1,0 +1,19 @@
+product_id: 7640
+url: https://www.euromince.sk/sk/2005/7640-francuzsko-2005-sada-8-eurominci-bu.html
+status: ok
+name: Francúzsko 2005 sada 8 euromincí (BU)
+reference: FR2005ST01
+categories: Oficiálne sady, 2005
+price_eur: 39
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Francúzsko
+- Rok: 2005
+- Náklad: 70.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7640-1.jpg

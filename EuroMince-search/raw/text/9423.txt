@@ -1,0 +1,22 @@
+product_id: 9423
+url: https://www.euromince.sk/sk/usa-stvrtaky/9423-25-cent-usa-1999-georgia-d-unc.html
+status: ok
+name: 25 cent USA 1999 Georgia "D" (UNC)
+reference: US1999QD029
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 2.75
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 1999
+- Náklad: 488.744.000
+- Kvalita: UNC
+- Prevedenie: 91,67% Copper - 8,33% Nickel
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm
+- Mincovňa: Denver
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9423-1.jpg

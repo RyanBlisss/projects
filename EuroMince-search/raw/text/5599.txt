@@ -1,0 +1,22 @@
+product_id: 5599
+url: https://www.euromince.sk/sk/portugalsko/5599-25-euro-portugalsko-2013-de-elvas-unc.html
+status: ok
+name: 2,5 Euro Portugalsko 2013 - de Elvas  (UNC)
+reference: PT2013VC07
+categories: 2,50 Euro pamätné, Portugalsko
+price_eur: 4.25
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2,50 Euro
+- Krajina: Portugalsko
+- Rok: 2013
+- Kvalita: UNC
+- Prevedenie: Cu/Ni 
+- Hmotnosť: 10 g
+- Balenie: Zap. sáčok
+- Iné: Diameter 28 mm
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5599-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5599-2.jpg

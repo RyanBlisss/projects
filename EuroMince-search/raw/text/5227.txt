@@ -1,0 +1,19 @@
+product_id: 5227
+url: https://www.euromince.sk/sk/oficialne-sady/5227-rakusko-2015-sada-8-minci-bu.html
+status: ok
+name: Rakúsko 2015 sada 8 mincí (BU)
+reference: AT2015ST01
+categories: Oficiálne sady
+price_eur: 35.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Rakúsko
+- Rok: 2015
+- Náklad: 50.000
+- Kvalita: BU
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5227-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5227-2.jpg

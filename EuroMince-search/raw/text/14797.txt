@@ -1,0 +1,21 @@
+product_id: 14797
+url: https://www.euromince.sk/sk/belgicko/14797-5-euro-belgicko-2016-georges-lemaitre-bu-karta.html
+status: ok
+name: 5 Euro Belgicko 2016 Georges Lemaitre (BU karta)
+reference: BE2016VC71
+categories: 5 Euro pamätné, Belgicko
+price_eur: 9.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Belgicko
+- Rok: 2016
+- Náklad: 6.000
+- Kvalita: BU
+- Prevedenie: CuNi
+- Balenie: Karta
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14797-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14797-2.jpg

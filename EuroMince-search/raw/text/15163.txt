@@ -1,0 +1,25 @@
+product_id: 15163
+url: https://www.euromince.sk/sk/slovensko/15163-5-euro-slovensko-2022-rys-ostrovid-unc.html
+status: ok
+name: 5 Euro Slovensko 2022 - Rys ostrovid UNC)
+reference: SK2022XC05
+categories: 5 Euro pamätné, Slovensko
+price_eur: 8.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Slovensko
+- Rok: 2022
+- Náklad: 40.000
+- Kvalita: UNC
+- Prevedenie: Cu63/Zn37
+- Hmotnosť: 19,10 g
+- Balenie: Kapsula
+- Iné: 34 mm
+- Dátum emisie: 22.8.2022
+- Emisná cena: 5 Euro
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15163-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15163-2.jpg

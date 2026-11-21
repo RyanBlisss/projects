@@ -1,0 +1,23 @@
+product_id: 3374
+url: https://www.euromince.sk/sk/slovensko/3374-20-euro-slovensko-2013-kosice-bu.html
+status: ok
+name: 20 Euro Slovensko 2013 - Košice (BU)
+reference: SK2013AG10
+categories: 20 Euro pamätné, Slovensko
+price_eur: 55
+availability: Vypredané
+description_on_page: Košice, druhé najväčšie mesto Slovenska, vyrástli na križovatke obchodných ciest v širokej kotline pri rieke Hornád. Stredoveké mesto, ktoré sa sformovalo v priebehu 13. storočia, ešte pred jeho koncom obkolesili kamenné hradby. Hlavnou dominantou pretiahnutého šošovkovitého námestia slobodného kráľovského mesta je od konca 14. storočia mohutný gotický Dóm sv. Alžbety. Jeho hlavný krídlový oltár z poslednej štvrtiny 15. storočia patrí k najväčším svojho druhu v Európe. Pri dóme postavili samostatnú zvonicu, Urbanovu vežu a karner sv. Michala. Rozsah a význam stredovekého mesta zdôrazňujú kláštory, pričom najstarší zachovaný kostol v meste patril ku kláštoru dominikánov. V zástavbe rozsiahleho mesta dominujú mnohé barokové a klasicistické šľachtické paláce a meštianske domy, neraz ešte so stredovekými pivnicami. Námestie na konci 19. storočia dotvorili výstavné objekty reduty a divadla. Mesto spolu s historickým jadrom, od roku 1983 vyhláseným za pamiatkovú rezerváciu, je ako prvé na Slovensku nositeľom titulu Európske hlavné mesto kultúry, ktoré mu na rok 2013 udelila Rada Európskej únie. Lícna strana: Na líci mince je zobrazená časť veduty z roku 1617 doplnená historickým erbom mesta Košice. Štátny znak Slovenskej republiky je v spodnej časti mincového poľa a napravo od neho je letopočet 2013. Názov štátu SLOVENSKO je v hornej časti mincového poľa. Štylizované iniciálky mena a priezviska autora výtvarného návrhu mince Karola Lička KL sú pri ľavom okraji mince a značka Mincovne Kremnica MK je napravo od historického erbu. Rubová strana: Na rube mince je zobrazená architektonická domi¬nanta pamiatkovej rezervácie Košice – Dóm sv. Alžbety s Kaplnkou sv. Michala. V ľavej časti mincového poľa je zobrazenie plastiky patrónky Košíc sv. Alžbety Uhorskej z hlavného oltára dómu, ktoré je doplne¬né gotickým oblúkom s ornamentálnymi prvkami. Pri okraji mince je v opise zľava doprava nápis PAMIATKOVÁ REZERVÁCIA KOŠICE. Označenie nomi¬nálnej hodnoty 20 EURO je v hornej časti mincového poľa.
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Slovensko
+- Rok: 2013
+- Náklad: 3.350
+- Kvalita: BU
+- Prevedenie: Ag 925
+- Hmotnosť: 33,63 g
+- Balenie: Kapsula
+- Iné: 40 mm
+- Dátum emisie:  25. 2. 2013 
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3374-1.jpg

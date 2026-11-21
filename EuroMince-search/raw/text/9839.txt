@@ -1,0 +1,21 @@
+product_id: 9839
+url: https://www.euromince.sk/sk/belgicko/9839-25-euro-belgicko-2019-tour-de-france-unc.html
+status: ok
+name: 2,5 Euro Belgicko 2019 Tour de France (UNC)
+reference: BE2019TC36
+categories: 2,50 Euro pamätné, Belgicko
+price_eur: 8.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2,50 Euro
+- Krajina: Belgicko
+- Rok: 2019
+- Náklad: 50.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Dátum emisie: 4 / 2019
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9839-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9839-2.jpg

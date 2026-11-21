@@ -1,0 +1,23 @@
+product_id: 3322
+url: https://www.euromince.sk/sk/rakusko/3322-10-euro-rakusko-2013-niederosterreich-unc.html
+status: ok
+name: 10 Euro Rakúsko 2013 Niederösterreich (UNC)
+reference: AT2013XC08
+categories: 10 Euro pamätné, Rakúsko
+price_eur: 13.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Rakúsko
+- Rok: 2013
+- Kvalita: UNC
+- Prevedenie: 999/1000 Cu
+- Hmotnosť: 15 g
+- Balenie: Zap. sáčok
+- Iné: 32 mm
+- Dátum emisie: 15.5.2013
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3322-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3322-2.jpg

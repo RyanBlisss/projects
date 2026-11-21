@@ -1,0 +1,19 @@
+product_id: 9337
+url: https://www.euromince.sk/sk/katalog/9337-mauricius-4-mince-1987-1994-unc.html
+status: ok
+name: Maurícius  4 mince 1987-1994 (UNC)
+reference: WC30UST185
+categories: none
+price_eur: 4.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Mena: Rupia (MUR)
+- Krajina: Maurícius
+- Rok: 1987-1994
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.51-55
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9337-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9337-2.jpg

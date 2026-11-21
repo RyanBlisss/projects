@@ -1,0 +1,20 @@
+product_id: 6445
+url: https://www.euromince.sk/sk/2-euro-obehove/6445-2-euro-belgicko-2012-albert-ii-unc.html
+status: ok
+name: 2 Euro Belgicko 2012 - Albert II.  (UNC)
+reference: BE2012OC01
+categories: 2 Euro obehové
+price_eur: 20
+availability: Vypredané
+description_on_page: V roku 2008 bola 2 Euro minca mierne modifikovaná, aby bola v súlade s odporúčaniami Európskej komisie. Nová národná strana vyobrazuje naďalej portrét jeho výsosti Alberta II., kráľa Belgicka. Oproti minciam 1999-2007 je kráľovský monogram a rok emisie vo vnútornej strane mince a objavili sa dva nové prvky - značka mincovne a skratka BE.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Belgicko
+- Rok: 2012
+- Náklad: 32.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6445-1.jpg

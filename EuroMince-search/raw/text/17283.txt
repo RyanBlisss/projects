@@ -1,0 +1,3 @@
+product_id: 17283
+url: https://www.euromince.sk/sk/katalog/17283-velka-britania-2024-2-libry-britannia-king-charles-1-oz-999-ag.html
+status: 404, the sitemap lists this URL but the page is gone

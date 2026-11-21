@@ -1,0 +1,17 @@
+product_id: 998
+url: https://www.euromince.sk/sk/sypane-sady/998-sada-grecko-2009-unc.html
+status: ok
+name: Grécko 2009 sada 8 euromincí (UNC)
+reference: GR2009SS01
+categories: Sypané sady
+price_eur: 9.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Grécko
+- Rok: 2009
+- Kvalita: UNC
+- Balenie: Blister
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/998-1.jpg

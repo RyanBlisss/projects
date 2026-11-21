@@ -1,0 +1,18 @@
+product_id: 480
+url: https://www.euromince.sk/sk/sypane-sady/480-sada-8-eurominci-monaco-2002-unc.html
+status: ok
+name: Sada 8 euromincí Monaco 2002 (UNC)
+reference: MC2002SS01
+categories: Sypané sady
+price_eur: 225
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Monaco
+- Rok: 2002
+- Náklad: 40.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/480-1.jpg

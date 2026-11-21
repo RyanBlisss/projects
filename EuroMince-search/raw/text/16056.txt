@@ -1,0 +1,20 @@
+product_id: 16056
+url: https://www.euromince.sk/sk/vatikan/16056-vatikan-2023-sada-8-minci-20-euro-ag-minca-proof.html
+status: ok
+name: Vatikán 2023 sada 8 mincí + 20 Euro Ag minca (Proof)
+reference: VT2023ST201
+categories: Oficiálne sady, Vatikán
+price_eur: 219
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 23,88 Euro
+- Krajina: Vatikan
+- Rok: 2023
+- Náklad: 4.000
+- Kvalita: Proof
+- Balenie: Etui
+- Emisná cena: 180 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16056-1.jpg

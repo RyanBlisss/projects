@@ -1,0 +1,19 @@
+product_id: 3244
+url: https://www.euromince.sk/sk/2004/3244-minikit-san-marino-2004-unc.html
+status: ok
+name: Minikit San Marino 2004 (UNC)
+reference: SM2004ST88
+categories: Oficiálne sady, 2004
+price_eur: 15
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1,11 Euro
+- Krajina: San Marino
+- Rok: 2004
+- Náklad: 180.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3244-1.jpg

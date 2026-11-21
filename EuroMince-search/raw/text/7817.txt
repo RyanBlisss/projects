@@ -1,0 +1,20 @@
+product_id: 7817
+url: https://www.euromince.sk/sk/slovensko/7817-subor-9-slovenskych-minci-2016-165-rokov-financnej-spravy-na-uzemi-slovenska-bu.html
+status: ok
+name: Súbor 9 Slovenských mincí 2016 165 rokov Finančnej správy na území Slovenska (BU)
+reference: SK2016ST25
+categories: Oficiálne sady, Slovensko
+price_eur: 39
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovensko
+- Rok: 2016
+- Náklad: 3000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7817-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7817-2.jpg

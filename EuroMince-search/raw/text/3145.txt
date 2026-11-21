@@ -1,0 +1,21 @@
+product_id: 3145
+url: https://www.euromince.sk/sk/2-euro-pamatne/3145-2-euro-belgicko-2016-olympijsky-team-belgicka-unc.html
+status: ok
+name: 2 Euro Belgicko 2016 - Olympijský team Belgicka  (UNC)
+reference: BE2016CC01
+categories: 2 Euro pamätné
+price_eur: 16.5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Belgicko
+- Rok: 2016
+- Náklad: 325.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 03 / 2016
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3145-1.jpg

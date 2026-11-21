@@ -1,0 +1,20 @@
+product_id: 8705
+url: https://www.euromince.sk/sk/oficialne-sady/8705-san-marino-2019-sada-s-novym-motivom-bu.html
+status: ok
+name: San Marino 2019 sada s novým motívom (BU)
+reference: SM2019ST01
+categories: Oficiálne sady
+price_eur: 39
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: San Marino
+- Rok: 2019
+- Náklad: 12.150
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8705-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8705-2.jpg

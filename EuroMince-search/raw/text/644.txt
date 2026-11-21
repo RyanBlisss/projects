@@ -1,0 +1,20 @@
+product_id: 644
+url: https://www.euromince.sk/sk/1-cent-obehove/644-1-cent-irsko-2006-unc.html
+status: ok
+name: 1 cent Írsko 2006 (UNC)
+reference: IR2006OC08
+categories: 1 cent obehové
+price_eur: 0.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Írsko
+- Rok: 2006
+- Náklad: 110.930.000 
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Emisná cena: 1 cent
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/644-1.jpg

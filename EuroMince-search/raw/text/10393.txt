@@ -1,0 +1,23 @@
+product_id: 10393
+url: https://www.euromince.sk/sk/rakusko/10393-5-euro-rakusko-2020-priatelia-na-cely-zivot-bu.html
+status: ok
+name: 5 Euro Rakúsko 2020 Priatelia na celý život (BU)
+reference: AT2020VC16
+categories: 5 Euro pamätné, Rakúsko
+price_eur: 19.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Rakúsko
+- Rok: 2020
+- Náklad: 50.000
+- Kvalita: BU
+- Prevedenie: Ag 925
+- Hmotnosť: 0,25 OZ
+- Balenie: Karta
+- Iné: 28,5 mm
+- Dátum emisie: 11.03.2019
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10393-1.jpg

@@ -1,0 +1,20 @@
+product_id: 16816
+url: https://www.euromince.sk/sk/2023/16816-2-euro-belgicko-2023-volebne-pravo-zien-unc.html
+status: ok
+name: 2 Euro Belgicko 2023 - Volebné právo žien (UNC)
+reference: BE2023CC06
+categories: 2 Euro pamätné, 2023
+price_eur: 9.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Belgicko
+- Rok: 2023
+- Náklad: 150.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16816-1.jpg

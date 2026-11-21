@@ -1,0 +1,20 @@
+product_id: 5090
+url: https://www.euromince.sk/sk/10-cent-obehove/5090-10-cent-belgicko-2002-unc.html
+status: ok
+name: 10 cent Belgicko 2002 (UNC)
+reference: BE2002OC05
+categories: 10 cent obehové
+price_eur: 5
+availability: Vypredané
+description_on_page: Národná strana mince vyobrazuje portrét jeho výsosti Alberta II., kráľa Belgicka
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Belgicko
+- Rok: 2002
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Belgická kráľovská mincovňa
+- Poznámka: dostupnosť len sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5090-1.jpg

@@ -1,0 +1,3 @@
+product_id: 1176
+url: https://www.euromince.sk/sk/2012-10r-eura/1176-2-euro-slovensko-2012-10-vyrocia-vzniku-eura-25xunc.html
+status: 404, the sitemap lists this URL but the page is gone

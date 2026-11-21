@@ -1,0 +1,20 @@
+product_id: 3343
+url: https://www.euromince.sk/sk/holandsko/3343-5-euro-holandsko-2015-nellefabriek-unc-karta.html
+status: ok
+name: 5 Euro Holandsko 2015 Nellefabriek (UNC karta)
+reference: NL2015VC16
+categories: 5 Euro pamätné, Holandsko
+price_eur: 6.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Holandsko
+- Rok: 2015
+- Kvalita: UNC
+- Prevedenie: medená, postriebrená
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3343-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3343-2.jpg

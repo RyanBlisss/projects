@@ -1,0 +1,16 @@
+product_id: 17139
+url: https://www.euromince.sk/sk/egypt/17139-egypt-5-minci-unc.html
+status: ok
+name: Egypt 5 mincí (UNC)
+reference: WC34AF0009
+categories: Mince z Afriky, Egypt
+price_eur: 3.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Krajina: Egypt
+- Kvalita: UNC
+- Prevedenie: Aluminium bronze
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17139-1.jpg

@@ -1,0 +1,20 @@
+product_id: 13961
+url: https://www.euromince.sk/sk/1-cent-obehove/13961-1-cent-slovensko-2022-unc.html
+status: ok
+name: 1 cent Slovensko 2022 (UNC)
+reference: SK2022OC08
+categories: 1 cent obehové
+price_eur: 3
+availability: Vypredané
+description_on_page: Kriváň Tatranský štít Kriváň je spätý s významnými udalosťami slovenského národa. Ako cieľ národných vychádzok štúrovcov zohral významnú úlohu v boji za národné uvedomenie. V jeho oblasti prebiehali boje za slobodu počas Slovenského národného povstania. Stal sa preto symbolom ochrany svojbytnosti slovenského národa a jeho historického územia. Autor výtvarného návrhu: Drahomír Zobek, medailér, Kremnica (autor všetkých súčasných obehových korunových mincí)
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Slovensko
+- Rok: 2022
+- Náklad: 15.000
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13961-1.jpg

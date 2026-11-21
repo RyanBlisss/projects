@@ -1,0 +1,19 @@
+product_id: 9197
+url: https://www.euromince.sk/sk/azia/9197-turecko-6-minci-2005-unc.html
+status: ok
+name: Turecko 6 mincí 2005 (UNC)
+reference: WC30UST098
+categories: Mince z Ázie, Turecko
+price_eur: 6.5
+availability: Na sklade
+description_on_page: Turecká líra = 100 Kurus bola predstavená v roku 1923 po páde otománskej líry. Platila až do roku 2005, keď po denominácii odstránili šesť núl z nominálnej hodnoty. Mince sú 1, 5, 10, 25, 50 kurus a ₺1.
+facts:
+- Mena: Lira (TRY) / kurus
+- Krajina: Turecko
+- Rok: 2005
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.1164-1169
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9197-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9197-2.jpg

@@ -1,0 +1,23 @@
+product_id: 14341
+url: https://www.euromince.sk/sk/holandsko/14341-10-euro-holandsko-2013-koning-tietje-proof.html
+status: ok
+name: 10 Euro Holandsko 2013 Koning tietje (Proof)
+reference: NL2013XC81
+categories: 10 Euro pamätné, Holandsko
+price_eur: 25
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Holandsko
+- Rok: 2013
+- Náklad: 12.500
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 25 g
+- Balenie: Karta
+- Iné: 38 mm
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14341-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14341-2.jpg

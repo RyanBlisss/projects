@@ -1,0 +1,25 @@
+product_id: 14619
+url: https://www.euromince.sk/sk/rakusko/14619-20-euro-rakusko-2022-cierna-diera-proof.html
+status: ok
+name: 20 Euro Rakúsko 2022 - Čierna diera (Proof)
+reference: AT2022XC25
+categories: 20 Euro pamätné, Rakúsko
+price_eur: 175
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Rakúsko
+- Rok: 2022
+- Náklad: 30.000
+- Kvalita: Proof
+- Prevedenie: Ag 925 / 0,66 OZ
+- Hmotnosť: 22,42 g
+- Balenie: Etui
+- Iné: 34 mm
+- Dátum emisie: 11.5.2022
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14619-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14619-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14619-3.jpg

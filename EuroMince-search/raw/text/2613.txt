@@ -1,0 +1,17 @@
+product_id: 2613
+url: https://www.euromince.sk/sk/sypane-sady/2613-sada-8-minci-slovinsko-2013-unc.html
+status: ok
+name: Slovinsko 2013 sada 8 mincí (UNC)
+reference: SL2013SS01
+categories: Sypané sady
+price_eur: 35
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovinsko
+- Rok: 2013
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2613-1.jpg

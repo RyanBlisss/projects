@@ -1,0 +1,18 @@
+product_id: 13613
+url: https://www.euromince.sk/sk/2-euro-proof-/13613-2-euro-francuzsko-2015-mier-proof-v-kapsuli.html
+status: ok
+name: 2 Euro Francúzsko 2015 - Mier (Proof v kapsuli)
+reference: FR2015CP31
+categories: 2 Euro proof
+price_eur: 25.9
+availability: Vypredané
+description_on_page: Proof minca bez etui a certifikatu
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Francúzsko
+- Rok: 2015
+- Náklad: 10.000
+- Kvalita: Proof
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13613-1.jpg

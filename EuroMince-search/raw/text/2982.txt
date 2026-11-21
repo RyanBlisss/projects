@@ -1,0 +1,23 @@
+product_id: 2982
+url: https://www.euromince.sk/sk/taliansko/2982-5-euro-taliansko-2016-cerveny-kriz-bu-karta.html
+status: ok
+name: 5 Euro Taliansko 2016 - Červený kríž (BU karta)
+reference: IT2016VC70
+categories: 5 Euro pamätné, Taliansko
+price_eur: 57
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Taliansko
+- Rok: 2016
+- Náklad: 7.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 18 g
+- Balenie: Karta
+- Iné: 32 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2982-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2982-2.jpg

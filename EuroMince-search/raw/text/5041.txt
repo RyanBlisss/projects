@@ -1,0 +1,18 @@
+product_id: 5041
+url: https://www.euromince.sk/sk/sypane-sady/5041-san-marino-2017-sada-s-novym-motivom-unc.html
+status: ok
+name: San Marino 2017 sada s novým motívom (UNC)
+reference: SM2017SS01
+categories: Sypané sady
+price_eur: 42
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: San Marino
+- Rok: 2017
+- Kvalita: UNC
+- Balenie: Blister
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5041-1.jpg

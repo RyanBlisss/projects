@@ -1,0 +1,19 @@
+product_id: 15319
+url: https://www.euromince.sk/sk/2-euro-bu-karty/15319-2-euro-holandsko-2021-holland-coin-fair-bu.html
+status: ok
+name: 2 Euro Holandsko 2021 - Holland coin fair (BU)
+reference: NL2021CK51
+categories: 2 Euro BU karty
+price_eur: 25
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Holandsko
+- Rok: 2021
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15319-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15319-2.jpg

@@ -1,0 +1,22 @@
+product_id: 6366
+url: https://www.euromince.sk/sk/portugalsko/6366-25-euro-portugalsko-2008-jogos-olympicos-unc.html
+status: ok
+name: 2,5 Euro Portugalsko 2008 - Jogos olympicos (UNC)
+reference: PT2008VC42
+categories: 2,50 Euro pamätné, Portugalsko
+price_eur: 4.5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2,50 Euro
+- Krajina: Portugalsko
+- Rok: 2008
+- Kvalita: UNC
+- Prevedenie: Cu/Ni 
+- Hmotnosť: 12 g
+- Balenie: Zap. sáčok
+- Iné: Diameter 28 mm
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6366-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6366-2.jpg

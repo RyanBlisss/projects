@@ -1,0 +1,20 @@
+product_id: 4119
+url: https://www.euromince.sk/sk/holandsko/4119-5-euro-holandsko-2011-holandsko-a-malba-bu-karta.html
+status: ok
+name: 5 Euro Holandsko 2011 - Holandsko a maľba (BU karta)
+reference: NL2011VC02
+categories: 5 Euro pamätné, Holandsko
+price_eur: 7.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Holandsko
+- Rok: 2011
+- Kvalita: UNC
+- Prevedenie: medená, postriebrená
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4119-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4119-2.jpg

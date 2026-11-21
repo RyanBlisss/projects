@@ -1,0 +1,21 @@
+product_id: 746
+url: https://www.euromince.sk/sk/1-euro-obehove/746-1-euro-grecko-2008-unc.html
+status: ok
+name: 1 Euro Grécko 2008 (UNC)
+reference: GR2008OC02
+categories: 1 Euro obehové
+price_eur: 2.5
+availability: Vypredané
+description_on_page: Sova je symbolom bohyne Athény. Bola vyobrazená už aj na starovekej gréckej tetradrachme v 5. storočí pred našim letopočtom. Athéna je v gréckej mytologii dcérou najvyššieho boha Dia. Je bohyňou múdrosti, víťaznej vojny, ochránkyňa statočnosti, práva, spravodlivosti a umenia.
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Grécko
+- Rok: 2008
+- Náklad: 4.001.726
+- Kvalita: UNC
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Emisná cena: 1 Euro
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/746-1.jpg

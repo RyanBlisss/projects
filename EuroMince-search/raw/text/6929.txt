@@ -1,0 +1,19 @@
+product_id: 6929
+url: https://www.euromince.sk/sk/50-cent-obehove/6929-50-cent-san-marino-2013-unc.html
+status: ok
+name: 50 cent San Marino 2013 (UNC)
+reference: SM2013OC03
+categories: 50 cent obehové
+price_eur: 2.5
+availability: Vypredané
+description_on_page: Tri sanmarinské pevnosti je označenie skupiny pevností, ktoré sa nachádzajú na troch vrcholoch hory Monte Titano v hlavnom meste San Marino. Pevnosti sú zobrazené nielen na 50 centovej minci, ale aj na zástave resp. sú súčasťou štátneho znaku. Pevnosti sú: na vrchole La Rocca je La Guaita, najstaršia pevnosť. La Cesta je na najvyššom vrchole Titano La Fratta (756 m). Il Montale sa nachádza na západnom, najmenšom La Montale. Designer: Frantisek Chochola Rytec: Ettore Lorenzo Frapiccini (ELF INC) Značka: R (Rím)
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: San Marino
+- Rok: 2013
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6929-1.jpg

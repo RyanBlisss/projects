@@ -1,0 +1,18 @@
+product_id: 4918
+url: https://www.euromince.sk/sk/sypane-sady/4918-belgicko-2017-sada-8-minci-kral-filip-unc.html
+status: ok
+name: Belgicko 2017 sada 8 mincí Kráľ Filip (UNC)
+reference: BE2017SS01
+categories: Sypané sady
+price_eur: 22.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Belgicko
+- Rok: 2017
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4918-1.jpg

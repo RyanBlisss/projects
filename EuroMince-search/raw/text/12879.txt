@@ -1,0 +1,3 @@
+product_id: 12879
+url: https://www.euromince.sk/sk/amerika/12879-paraguaj-4-mince-1953-unc.html
+status: 404, the sitemap lists this URL but the page is gone

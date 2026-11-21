@@ -1,0 +1,17 @@
+product_id: 2492
+url: https://www.euromince.sk/sk/sypane-sady/2492-sada-8-minci-spanielsko-2016-unc.html
+status: ok
+name: Sada 8 mincí Španielsko 2016 (UNC)
+reference: SP2016SS01
+categories: Sypané sady
+price_eur: 7.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Španielsko
+- Rok: 2016
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2492-1.jpg

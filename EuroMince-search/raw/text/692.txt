@@ -1,0 +1,20 @@
+product_id: 692
+url: https://www.euromince.sk/sk/katalog/692-2-euro-monaco-2002-unc.html
+status: ok
+name: 2 Euro Monaco 2002 (UNC)
+reference: MC2002OC01
+categories: none
+price_eur: 13.5
+availability: Vypredané
+description_on_page: Euromince z Monaka majú najnižší náklad zo všetkých euromincí. Na 2 Euro minci je do roku 2006 portrét Rainiera III.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Monaco
+- Rok: 2002
+- Náklad: 456.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/692-1.jpg

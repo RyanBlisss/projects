@@ -1,0 +1,24 @@
+product_id: 14695
+url: https://www.euromince.sk/sk/finsko/14695-5-euro-finsko-2022-ms-v-hokeji-bu.html
+status: ok
+name: 5 Euro Fínsko 2022 - MS v hokeji (BU)
+reference: FI2022VC14
+categories: 5 Euro pamätné, Fínsko
+price_eur: 21.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Fínsko
+- Rok: 2022
+- Náklad: 30.000
+- Kvalita: BU
+- Prevedenie: Cu90Sn10 - Ni25Fe75
+- Hmotnosť: 8 g
+- Balenie: Etui
+- Iné: Ø 26,5 mm
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14695-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14695-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14695-3.jpg

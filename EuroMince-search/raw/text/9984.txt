@@ -1,0 +1,20 @@
+product_id: 9984
+url: https://www.euromince.sk/sk/taliansko/9984-taliansko-2007-oficialna-sada-bu.html
+status: ok
+name: Taliansko 2007 oficiálna sada (BU)
+reference: IT2007ST01
+categories: Oficiálne sady, Taliansko
+price_eur: 39
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Taliansko
+- Rok: 2007
+- Náklad: 20.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9984-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9984-2.jpg

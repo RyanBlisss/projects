@@ -1,0 +1,22 @@
+product_id: 5780
+url: https://www.euromince.sk/sk/2-euro-bu-karty/5780-2-euro-holandsko-2017-novy-znak-most-bu-card.html
+status: ok
+name: 2 Euro Holandsko 2017 - Nový znak "most" (BU card)
+reference: NL2017OC12
+categories: 2 Euro BU karty
+price_eur: 19.9
+availability: Vypredané
+description_on_page: Euromince s holandským národným motívom sú v obehu od 1. januára 2002 a až do roku 2014 boli bez zmeny. Prvá veľká zmena prišla v roku 2014 - minca vyobrazuje kráľa Willema-Alexandra, resp. jeho pravý profil. Texty sú medzi 3 zvislými čiarami - najprv rok a značka, potom meno "Willem-Alexander" a nakoniec "Koning der Nederlanden" (Kráľ Holandska).
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Holandsko
+- Rok: 2017
+- Náklad: 20.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5780-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5780-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5780-3.jpg

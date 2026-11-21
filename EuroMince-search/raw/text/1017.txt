@@ -1,0 +1,18 @@
+product_id: 1017
+url: https://www.euromince.sk/sk/sypane-sady/1017-finsko-1999-sada-8-eurominci-unc.html
+status: ok
+name: Fínsko 1999 sada 8 euromincí (UNC)
+reference: FI1999SS01
+categories: Sypané sady
+price_eur: 19
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Fínsko
+- Rok: 1999
+- Kvalita: UNC
+- Balenie: Blister
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1017-1.jpg

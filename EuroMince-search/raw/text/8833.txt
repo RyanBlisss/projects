@@ -1,0 +1,21 @@
+product_id: 8833
+url: https://www.euromince.sk/sk/san-marino/8833-sada-10-minci-san-marino-2015-proof.html
+status: ok
+name: Sada 10 mincí San Marino 2015 (Proof)
+reference: SM2015PS01
+categories: Oficiálne sady, San Marino
+price_eur: 575
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 7,88 Euro
+- Krajina: San Marino
+- Rok: 2015
+- Náklad: 2.400
+- Kvalita: Proof
+- Balenie: Etui
+- Emisná cena: 125,- Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8833-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8833-2.jpg

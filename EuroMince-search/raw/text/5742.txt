@@ -1,0 +1,20 @@
+product_id: 5742
+url: https://www.euromince.sk/sk/20-cent-obehove/5742-20-cent-holandsko-1999-unc.html
+status: ok
+name: 20 cent Holandsko 1999 (UNC)
+reference: NL1999OC04
+categories: 20 cent obehové
+price_eur: 0.9
+availability: Vypredané
+description_on_page: Euromince s holandským národným motívom sú v obehu od 1. januára 2002. Na všetkých minciach až do roku 2013 je portrét kráľovnej Beatrix od autora Bruno Ninaber van Eyben. Portrét je uprostred mince a na obvode mince je nápis „Beatrix Konigin der Nederlanden“ (holandská kráľovna Beatrix). Na minciach je zobrazený aj rok emisie mince a 12 hviezd Európskej únie.
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Holandsko
+- Rok: 1999
+- Náklad: 86.500.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5742-1.jpg

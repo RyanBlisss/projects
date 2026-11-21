@@ -1,0 +1,19 @@
+product_id: 11382
+url: https://www.euromince.sk/sk/2-euro-pamatne/11382-2-euro-portugalsko-2020-universita-v-coimbre-unc.html
+status: ok
+name: 2 Euro Portugalsko 2020 - Universita v Coimbre (UNC)
+reference: PT2020CC01
+categories: 2 Euro pamätné
+price_eur: 4.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Portugalsko
+- Rok: 2020
+- Náklad: 350.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11382-1.jpg

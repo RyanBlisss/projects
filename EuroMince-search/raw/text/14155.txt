@@ -1,0 +1,20 @@
+product_id: 14155
+url: https://www.euromince.sk/sk/2002/14155-belgicko-2002-sada-cyklistika-bu.html
+status: ok
+name: Belgicko 2002 sada - Cyklistika (BU)
+reference: BE2002ST11
+categories: Oficiálne sady, 2002
+price_eur: 25
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Belgicko
+- Rok: 2002
+- Náklad: 20.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14155-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14155-2.jpg

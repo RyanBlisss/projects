@@ -1,0 +1,19 @@
+product_id: 8539
+url: https://www.euromince.sk/sk/5-cent-obehove/8539-5-cent-nemecko-a-2018-unc.html
+status: ok
+name: 5 cent Nemecko "A" 2018 (UNC)
+reference: GE2018OC16
+categories: 5 cent obehové
+price_eur: 0.5
+availability: Vypredané
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Nemecko
+- Rok: 2018
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "A" - Berlin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8539-1.jpg

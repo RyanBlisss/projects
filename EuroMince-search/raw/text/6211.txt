@@ -1,0 +1,22 @@
+product_id: 6211
+url: https://www.euromince.sk/sk/slovensko/6211-25-euro-slovensko-2018-25-vyrocie-vzniku-proof.html
+status: ok
+name: 25 Euro Slovensko 2018 - 25. výročie vzniku (Proof)
+reference: SK2018AG02
+categories: 25 Euro pamätné, Slovensko
+price_eur: 95
+availability: Vypredané
+description_on_page: Slovenská republika – 25. výročie vzniku Demokratická revolúcia v novembri 1989 ukončila v Česko-Slovensku vládu komunistického režimu a umožnila spoločensko-ekonomické reformy. Priniesla aj riešenie štátoprávneho usporiadania, ktoré pre odlišné stanoviská rozhodujúcich politických síl na Slovensku a v Čechách vyústilo do dohody o rozdelení štátu. Prvého januára 1993 vznikla samostatná Slovenská republika, čím sa dovŕšil proces konštituovania Slovákov ako moderného národa a definitívne sa ukončil proces ich národnej emancipácie. Nová republika sa prihlásila k nezávislým demokratickým štátom a prejavila vôľu rozvíjať s nimi spoluprácu. Už v roku svojho vzniku sa stala členom Organizácie Spojených národov, Rady Európy a podpísala dohodu o pridružení k Európskym spoločenstvám. Neskôr sa stala členom Organizácie pre hospodársku spoluprácu a rozvoj (2000), členom Európskej únie (2004) a členskou krajinou eurozóny (2009). V súčasnosti patrí Slovenská republika k najdynamickejšie sa rozvíjajúcim krajinám Európy. Lícna strana: Na líci mince je zobrazená československá zástava, ktorá sa v oblúkovitej kompozícii mení na slovenskú zástavu, čo symbolicky vyjadruje vznik Slovenskej republiky. Nad slovenskou zástavou je Bratislavský hrad. V spodnej časti oblúka je zobrazený Karlov most a vrch Kriváň ako symboly Československa. Vo vnútri oblúka je v dvoch riadkoch označenie nominálnej hodnoty mince 25 EURO. Pri spodnom okraji mince je v opise názov štátu SLOVENSKO a za ním letopočet 2018. Rubová strana: Na rube mince sú zobrazené mapa Slovenskej republiky, symbolická brána do Európskej únie a znak eura s časťou hviezd Európskej únie, čo vyjadruje začlenenie Slovenskej republiky do Európskej únie a eurozóny. V spodnej časti mincového poľa je v opise nápis 25 ROKOV SLOVENSKEJ REPUBLIKY. Letopočet vzniku Slovenskej republiky 1.1.1993 je pod mapou Slovenskej republiky. Nad ním sú umiestnené značka Mincovne Kremnica MK a štylizované iniciálky autora výtvarného návrhu mince Pavla Károlyho PK. Údaje o minci Autor: Pavel Károly Materiál: Ag 999/1000 Hmotnosť: 31,10 g (1 oz) Priemer: 40 mm Hrana: reliéfne prvky čičmianskeho ornamentu Výrobca: Mincovňa Kremnica Rytec: Dalibor Schmidt Náklad: v bežnom vyhotovení 3 200 ks v proof vyhotovení 6 900 ks Emisia: 3. 1. 2018
+facts:
+- Nominálna hodnota: 25 Euro
+- Krajina: Slovensko
+- Rok: 2018
+- Náklad: 6.900
+- Kvalita: Proof
+- Prevedenie: Ag 999/1000
+- Balenie: Etui
+- Dátum emisie: 03.01.2018
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6211-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6211-2.jpg

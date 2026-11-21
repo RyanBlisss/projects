@@ -1,0 +1,3 @@
+product_id: 13388
+url: https://www.euromince.sk/sk/5-euro-pamatne/13388-5-euro-monaco-2004-proof.html
+status: 404, the sitemap lists this URL but the page is gone

@@ -1,0 +1,21 @@
+product_id: 2385
+url: https://www.euromince.sk/sk/oficialne-sady/2385-grecko-2015-sada-minci-epirus-bu.html
+status: ok
+name: Grécko 2015 sada mincí - Epirus (BU)
+reference: GR2015ST01
+categories: Oficiálne sady
+price_eur: 39
+availability: Posledné kusy na sklade
+description_on_page: Epirus je historické grécke územie, dnes rozdelené medzi Gréckom a Albánskom.
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Grécko
+- Rok: 2015
+- Náklad: 15.000
+- Kvalita: BU
+- Balenie: Karta
+- Dátum emisie: 22.6.2015
+- Emisná cena: 16 Euro
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2385-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2385-2.jpg

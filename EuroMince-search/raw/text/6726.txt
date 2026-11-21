@@ -1,0 +1,20 @@
+product_id: 6726
+url: https://www.euromince.sk/sk/2-euro-bu-karty/6726-2-euro-litva-2015-aciu-litovsky-jazyk-bu-karta.html
+status: ok
+name: 2 Euro Litva 2015 - Aciu: litovský jazyk (BU karta)
+reference: LI2015CK02
+categories: 2 Euro BU karty
+price_eur: 19.9
+availability: Vypredané
+description_on_page: Na minci je vybrazené slovo „AČIŪ“ (ĎAKUJEM) – jedno z najkrajších slov v litovskom jazyku. Návrhu používa originálny litovský typ písma, ktorý bol špeciálne vytvorený na základe latinského typu písma pri príležitosti storočnice obrody litovskej tlače. Všetky písmená sú zobrazené na pozadí slova „AČIŪ“ a naaranžované do oblaku kľúčových slov. V spodnej časti sa nachádza názov vydávajúcej krajiny „LIETUVA“ a pod ním rok „2015“. Vpravo dole pod slovom „AČIŪ“ sa nachádza značka litovskej mincovne.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Litva
+- Rok: 2015
+- Náklad: 10.000
+- Kvalita: BU
+- Balenie: Karta
+- Dátum emisie: 17.11.2015
+- Mincovňa: Národná mincovňa Litva - Vilnius
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6726-1.jpg

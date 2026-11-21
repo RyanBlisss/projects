@@ -1,0 +1,22 @@
+product_id: 17250
+url: https://www.euromince.sk/sk/spanielsko/17250-10-euro-spanielsko-2024-uefa-2024-proof.html
+status: ok
+name: 10 Euro Španielsko 2024 UEFA 2024 (Proof)
+reference: SP2024XC02
+categories: 10 Euro pamätné, Španielsko
+price_eur: 74.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Španielsko
+- Rok: 2024
+- Náklad: 6.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 27 g / 40 mm
+- Balenie: Etui
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17250-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17250-2.jpg

@@ -1,0 +1,23 @@
+product_id: 5310
+url: https://www.euromince.sk/sk/rakusko/5310-3-euro-rakusko-2017-rybarik-unc.html
+status: ok
+name: 3 Euro Rakúsko 2017 - Rybárik (UNC)
+reference: AT2017XC84
+categories: 3 Euro pamätné, Rakúsko
+price_eur: 45
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3 Euro
+- Krajina: Rakúsko
+- Rok: 2017
+- Náklad: 50.000
+- Kvalita: BU
+- Prevedenie: CuNi 25
+- Hmotnosť: 16 g
+- Iné: 34 mm
+- Emisná cena: 9,90 Euro
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5310-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5310-2.jpg

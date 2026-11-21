@@ -1,0 +1,16 @@
+product_id: 12857
+url: https://www.euromince.sk/sk/svajciarsko/12857-svajciarsko-6-minci-1970-2010-unc.html
+status: ok
+name: Švajčiarsko 6 mincí 1970-2010 (UNC)
+reference: WC01EU2006
+categories: Mince z Európy, Švajčiarsko
+price_eur: 5.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Krajina: Švajčiarsko
+- Rok: 1970-2010
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12857-1.jpg

@@ -1,0 +1,19 @@
+product_id: 10555
+url: https://www.euromince.sk/sk/2010/10555-grecko-2010-sada-minci-bu.html
+status: ok
+name: Grécko 2010 sada mincí (BU)
+reference: GR2010ST03
+categories: Oficiálne sady, 2010
+price_eur: 47
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Grécko
+- Rok: 2010
+- Náklad: 7.500
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10555-1.jpg

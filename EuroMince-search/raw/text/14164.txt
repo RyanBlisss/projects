@@ -1,0 +1,22 @@
+product_id: 14164
+url: https://www.euromince.sk/sk/2-euro-pamatne/14164-2-euro-estonsko-2022-spolocnost-estonskych-literatov-unc.html
+status: ok
+name: 2 Euro Estónsko 2022 - Spoločnosť estónskych literátov (UNC)
+reference: ET2022CC01
+categories: 2 Euro pamätné
+price_eur: 3.5
+availability: Na sklade
+description_on_page: Spoločnosť estónskych literátov bol vplyvným združením estónskych intelektuálov v rokoch 1871 až 1893. Stanovy boli prijaté v meste Tartu, prvé stretnutie sa konalo vo Viljandi. Spoločnosť zahŕňala estónskych spisovateľov, básnikov, umelcov a novinárov ako Friedrich Reinhold Kreutzwald, Hans Wühner, Jakob Hurt, Carl Robert Jakobson, Hugo Treffner alebo Johann Köler. Ich cieľom bola propagácia estónskeho jazyka a literatúry, aby sa obohatil estónsky spoločenský život a aby Estónci lepšie porozumeli ich histórii a kultúre. Rusifikácie Estónska postupne zmenšovala význam spoločnosti, až kým 28. apríla 1893 spolok úplne zrušili cárske úrady. Nová estónska minca s nákladom 1 milión mincí vyobrazuje heslo literátov: Ak nemôžeme byť veľkým národom v počte, musíme byť veľkí v duchu!
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Estónsko
+- Rok: 2022
+- Náklad: 1.000.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 9.3.2022
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14164-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14164-2.jpg

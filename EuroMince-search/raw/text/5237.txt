@@ -1,0 +1,23 @@
+product_id: 5237
+url: https://www.euromince.sk/sk/10-euro-pamatne/5237-10-euro-nemecko-a-2013-cerveny-kriz-unc.html
+status: ok
+name: 10 Euro Nemecko "A" 2013 Červený kríž (UNC)
+reference: GE2013XC02
+categories: 10 Euro pamätné
+price_eur: 13.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Nemecko
+- Rok: 2013
+- Náklad: 1.297.000
+- Kvalita: UNC
+- Prevedenie: CuNi
+- Hmotnosť: 14 g
+- Balenie: Zap. sáčok
+- Iné: "A" - Berlin
+- Poznámka: 32,5 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5237-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5237-2.jpg

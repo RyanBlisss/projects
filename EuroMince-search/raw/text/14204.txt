@@ -1,0 +1,24 @@
+product_id: 14204
+url: https://www.euromince.sk/sk/750-euro-pamatne/14204-75-euro-portugalsko-2022-jose-saramago-unc.html
+status: ok
+name: 7,5 Euro Portugalsko 2022 -  José Saramago (UNC)
+reference: PT2022VC01
+categories: 7,50 Euro pamätné
+price_eur: 9.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 7,50 Euro
+- Krajina: Portugalsko
+- Rok: 2022
+- Náklad: 30.000
+- Kvalita: BU
+- Prevedenie: Ag 500
+- Hmotnosť: 13,5 g
+- Balenie: Zap. sáčok
+- Iné: Diameter Ø 33 mm
+- Dátum emisie: 14.4.2021
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14204-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14204-2.jpg

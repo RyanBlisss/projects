@@ -1,0 +1,21 @@
+product_id: 16074
+url: https://www.euromince.sk/sk/usa-ostatne/16074-1-cent-usa-2017-d-unc.html
+status: ok
+name: 1 cent USA 2017 "D" (UNC)
+reference: US2017QD503
+categories: Mince z Ameriky, USA ostatné
+price_eur: 0.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: USA
+- Rok: 2017
+- Kvalita: UNC
+- Prevedenie: Zn .975 + Cu .025
+- Hmotnosť: 2,5 g
+- Balenie: Zap. sáčok
+- Iné: 19 mm 
+- Mincovňa: Denver
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16074-1.jpg

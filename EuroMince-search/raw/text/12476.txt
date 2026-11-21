@@ -1,0 +1,22 @@
+product_id: 12476
+url: https://www.euromince.sk/sk/belgicko/12476-5-euro-belgicko-2020-suske-wiske-bu-karta.html
+status: ok
+name: 5 Euro Belgicko 2020 Suske & Wiske (BU karta)
+reference: BE2020VC50
+categories: 5 Euro pamätné, Belgicko
+price_eur: 16.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Belgicko
+- Rok: 2020
+- Kvalita: BU
+- Prevedenie: CuNi
+- Hmotnosť: 12 g
+- Balenie: Karta
+- Iné: 30 mm
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12476-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12476-2.jpg

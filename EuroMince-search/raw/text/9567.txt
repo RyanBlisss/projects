@@ -1,0 +1,3 @@
+product_id: 9567
+url: https://www.euromince.sk/sk/europa/9567-moldavsko-4-mince-2018-unc.html
+status: 404, the sitemap lists this URL but the page is gone

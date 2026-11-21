@@ -1,0 +1,23 @@
+product_id: 3124
+url: https://www.euromince.sk/sk/rakusko/3124-5-euro-rakusko-2013-wiener-walz-unc.html
+status: ok
+name: 5 Euro Rakúsko 2013 Wiener Walz (UNC)
+reference: AT2013VC02
+categories: 5 Euro pamätné, Rakúsko
+price_eur: 7.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Rakúsko
+- Rok: 2013
+- Náklad: 300.000
+- Kvalita: UNC
+- Prevedenie: 999/1000 Cu
+- Hmotnosť: 8,9 g
+- Balenie: Zap. sáčok
+- Iné: 28,5 mm
+- Dátum emisie: 12.12.2012
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3124-1.jpg

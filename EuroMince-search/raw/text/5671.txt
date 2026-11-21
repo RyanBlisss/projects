@@ -1,0 +1,20 @@
+product_id: 5671
+url: https://www.euromince.sk/sk/50-cent-obehove/5671-50-cent-nemecko-j-2002-unc.html
+status: ok
+name: 50 cent Nemecko "J" 2002 (UNC)
+reference: GE2002OC53
+categories: 50 cent obehové
+price_eur: 1.5
+availability: Vypredané
+description_on_page: Brandenburská brána je jedným z hlavných symbolov Berlína a Nemecka . N achádza sa na západ od centra mesta , na križovatke Unter den Linden a Ebertstrasse , bezprostredne na západ od Pariser Platz . Symbol rozdelenia Nemecka ako aj znovuzjednotenia . Perspektíva motívu zdôrazňuje otvorenie brány , s dôrazom na zjednotenie Nemecka a Európy.
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Nemecko
+- Rok: 2002
+- Náklad: 401.400.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Iné: "J" - Hamburg
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5671-1.jpg

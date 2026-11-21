@@ -1,0 +1,19 @@
+product_id: 8020
+url: https://www.euromince.sk/sk/20-cent-obehove/8020-20-cent-slovensko-2019-unc.html
+status: ok
+name: 20 cent Slovensko 2019 (UNC)
+reference: SK2019OC04
+categories: 20 cent obehové
+price_eur: 2
+availability: Vypredané
+description_on_page: Bratislavský hrad je charakteristickou dominantou hlavného mesta Slovenskej republiky Bratislavy. Je národnou kultúrnou pamiatkou, patrí k najznámejším symbolom Bratislavy a je jej najnavštevovanejšou pamätihodnosťou. Do motívu hradu je zakomponovaný štátny znak, jeden z oficiálnych štátnych symbolov Slovenskej republiky. Autori výtvarného návrhu: Ján Černaj, Mincovňa Kremnica, š. p. Pavel Károly, Škola úžitkového výtvarníctva, Kremnica
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Slovensko
+- Rok: 2019
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8020-1.jpg

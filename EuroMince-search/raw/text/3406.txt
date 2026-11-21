@@ -1,0 +1,23 @@
+product_id: 3406
+url: https://www.euromince.sk/sk/rakusko/3406-10-euro-rakusko-2002-ambras-unc.html
+status: ok
+name: 10 Euro Rakúsko 2002 Ambras (UNC)
+reference: AT2002XC09
+categories: 10 Euro pamätné, Rakúsko
+price_eur: 17
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Rakúsko
+- Rok: 2002
+- Náklad: 130.000
+- Kvalita: UNC
+- Prevedenie: 925 Ag
+- Hmotnosť: 17,3g
+- Balenie: Zap. sáčok
+- Iné: 32 mm
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3406-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3406-2.jpg

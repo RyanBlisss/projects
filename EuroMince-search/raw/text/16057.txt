@@ -1,0 +1,22 @@
+product_id: 16057
+url: https://www.euromince.sk/sk/50-cent-karty/16057-50-cent-vatikan-2023-oficialna-karta-no-14-bu.html
+status: ok
+name: 50 cent Vatikán 2023 oficiálna karta No. 14 (BU)
+reference: VT2023OCK71
+categories: 50 cent karty
+price_eur: 6.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Vatikan
+- Rok: 2023
+- Náklad: 25.000
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Karta
+- Iné: 85,5 x 54 mm
+- Emisná cena: 4 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16057-1.jpg

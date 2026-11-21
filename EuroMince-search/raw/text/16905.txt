@@ -1,0 +1,22 @@
+product_id: 16905
+url: https://www.euromince.sk/sk/katalog/16905-10-euro-francuzsko-2022-claude-monet-proof.html
+status: ok
+name: 10 Euro Francúzsko 2022 - Claude Monet (Proof)
+reference: FR2022XC02
+categories: none
+price_eur: 79
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Francúzsko
+- Rok: 2022
+- Náklad: 3000
+- Kvalita: Proof
+- Prevedenie: Ag 999
+- Hmotnosť: 22,2 g
+- Balenie: Etui
+- Iné: 38 x 29,1 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16905-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16905-2.jpg

@@ -1,0 +1,22 @@
+product_id: 15839
+url: https://www.euromince.sk/sk/rakusko/15839-5-euro-rakusko-2023-vceli-tanec-unc.html
+status: ok
+name: 5 Euro Rakúsko 2023 - Včelí tanec (UNC)
+reference: AT2023VC03
+categories: 5 Euro pamätné, Rakúsko
+price_eur: 6.25
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Rakúsko
+- Rok: 2023
+- Kvalita: UNC
+- Prevedenie: 999/1000 Cu
+- Hmotnosť: 8,9 g
+- Balenie: Zap. sáčok
+- Iné: 28,5 mm
+- Dátum emisie: 8.3.2023
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15839-1.jpg

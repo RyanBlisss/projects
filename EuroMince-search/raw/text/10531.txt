@@ -1,0 +1,20 @@
+product_id: 10531
+url: https://www.euromince.sk/sk/2-euro-bu-karty/10531-2-euro-estonsko-2017-cesta-k-nezavislosti-bu-karta.html
+status: ok
+name: 2 Euro Estónsko 2017 - Cesta k nezávislosti  (BU karta)
+reference: ET2017CK01
+categories: 2 Euro BU karty
+price_eur: 19.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Estónsko
+- Rok: 2017
+- Náklad: 10.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 6/2017
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10531-1.jpg

@@ -1,0 +1,24 @@
+product_id: 16576
+url: https://www.euromince.sk/sk/slovensko/16576-10-euro-slovensko-2020-stefan-banic-proof.html
+status: ok
+name: 10 Euro Slovensko 2020 - Štefan Banič (Proof)
+reference: SK2020AG12
+categories: 10 Euro pamätné, Slovensko
+price_eur: 37.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Slovensko
+- Rok: 2020
+- Náklad: 6.450
+- Kvalita: Proof
+- Prevedenie: Ag 900/1000
+- Hmotnosť: 18 g
+- Balenie: Etui
+- Iné: 34 mm
+- Dátum emisie: 13.10.2020
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16576-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16576-2.jpg

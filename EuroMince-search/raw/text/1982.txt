@@ -1,0 +1,20 @@
+product_id: 1982
+url: https://www.euromince.sk/sk/taliansko/1982-taliansko-2008-oficialna-sada-bu.html
+status: ok
+name: Taliansko 2008 oficiálna sada (BU)
+reference: IT2008ST01
+categories: Oficiálne sady, Taliansko
+price_eur: 31
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Taliansko
+- Rok: 2008
+- Náklad: 20.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1982-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1982-2.jpg

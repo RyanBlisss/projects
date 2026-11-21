@@ -1,0 +1,20 @@
+product_id: 17404
+url: https://www.euromince.sk/sk/katalog/17404-pakistan-100-rupii-2023-cpec-unc.html
+status: ok
+name: Pakistan 100 rupií 2023 - CPEC (UNC)
+reference: WC034AZ111
+categories: none
+price_eur: 5.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Mena: Rupia
+- Krajina: Pakistan
+- Rok: 2023
+- Kvalita: UNC
+- Prevedenie: CuNi
+- Hmotnosť: 13.5 g / 30 mm
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17404-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17404-2.jpg

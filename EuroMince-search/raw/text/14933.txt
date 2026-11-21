@@ -1,0 +1,19 @@
+product_id: 14933
+url: https://www.euromince.sk/sk/50-cent-obehove/14933-50-cent-andorra-2022-unc.html
+status: ok
+name: 50 cent Andorra 2022 (UNC)
+reference: AN2022OC03
+categories: 50 cent obehové
+price_eur: 2.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Andorra
+- Rok: 2022
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14933-1.jpg

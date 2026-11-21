@@ -1,0 +1,19 @@
+product_id: 12458
+url: https://www.euromince.sk/sk/2014/12458-nemecko-2014-f-sada-9-eurominci-bu.html
+status: ok
+name: Nemecko 2014 "F" sada 9 euromincí (BU)
+reference: GE2014ST03
+categories: Oficiálne sady, 2014
+price_eur: 16.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Nemecko
+- Rok: 2014
+- Kvalita: BU
+- Balenie: Karta
+- Iné: "F" - Stuttgart
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12458-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12458-2.jpg

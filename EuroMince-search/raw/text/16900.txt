@@ -1,0 +1,19 @@
+product_id: 16900
+url: https://www.euromince.sk/sk/katalog/16900-rakusko-2024-sada-8-minci-baby-bu.html
+status: ok
+name: Rakúsko 2024 sada 8 mincí - Baby (BU)
+reference: AT2024ST02
+categories: none
+price_eur: 39.5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Rakúsko
+- Rok: 2024
+- Náklad: 50.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16900-1.jpg

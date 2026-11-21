@@ -1,0 +1,19 @@
+product_id: 2597
+url: https://www.euromince.sk/sk/oficialne-sady/2597-slovinsko-2016-sada-10-eurominci-bu.html
+status: ok
+name: Slovinsko 2016 sada 10 euromincí (BU)
+reference: SL2016ST01
+categories: Oficiálne sady
+price_eur: 35
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 8,88 Euro
+- Krajina: Slovinsko
+- Rok: 2016
+- Náklad: 10.500
+- Kvalita: BU
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2597-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2597-2.jpg

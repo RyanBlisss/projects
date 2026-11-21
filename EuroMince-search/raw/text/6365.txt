@@ -1,0 +1,22 @@
+product_id: 6365
+url: https://www.euromince.sk/sk/portugalsko/6365-25-euro-portugalsko-2014-narodne-zdravie-unc.html
+status: ok
+name: 2,5 Euro Portugalsko 2014 - Národné zdravie (UNC)
+reference: PT2014VC62
+categories: 2,50 Euro pamätné, Portugalsko
+price_eur: 4.25
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2,50 Euro
+- Krajina: Portugalsko
+- Rok: 2014
+- Kvalita: UNC
+- Prevedenie: Ag
+- Hmotnosť: 12 g
+- Balenie: Zap. sáčok
+- Iné: Diameter 28 mm
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6365-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6365-2.jpg

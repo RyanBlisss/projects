@@ -1,0 +1,19 @@
+product_id: 255
+url: https://www.euromince.sk/sk/slovensko/255-subor-slovenskych-minci-2014-90-start-medzinarmaraton-mieru-v-kosiciach.html
+status: ok
+name: Súbor Slovenských mincí 2014 "90. štart Medzinár.maratón mieru v Košiciach"
+reference: SK2014ST01
+categories: Oficiálne sady, Slovensko
+price_eur: 26
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovensko
+- Rok: 2014
+- Náklad: 3.500
+- Kvalita: BU
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/255-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/255-2.jpg

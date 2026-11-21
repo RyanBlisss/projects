@@ -1,0 +1,23 @@
+product_id: 5236
+url: https://www.euromince.sk/sk/10-euro-pamatne/5236-10-euro-nemecko-d-2006-mozart-unc.html
+status: ok
+name: 10 Euro Nemecko "D" 2006 Mozart (UNC)
+reference: GE2006XC02
+categories: 10 Euro pamätné
+price_eur: 17
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Nemecko
+- Rok: 2006
+- Náklad: 1.800.000
+- Kvalita: UNC
+- Prevedenie: Ag 925/1000
+- Hmotnosť: 18 g
+- Balenie: Zap. sáčok
+- Iné: "D" - Mníchov
+- Poznámka: 32,5 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5236-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5236-2.jpg

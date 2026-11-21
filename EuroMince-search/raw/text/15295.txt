@@ -1,0 +1,19 @@
+product_id: 15295
+url: https://www.euromince.sk/sk/20-cent-obehove/15295-20-cent-cyprus-2022-unc.html
+status: ok
+name: 20 cent Cyprus 2022 (UNC)
+reference: CY2022OC04
+categories: 20 cent obehové
+price_eur: 1
+availability: Na sklade
+description_on_page: Cyprus patrí do menovej únie od 1.1.2008. Cyperská libra bola nahradená pri fixnom kurze 1€ = 0,585274 CYP. Autormi sú americký umelec Erik Maell a grécka umelkyňa Tatiana Soteropoulos. Na minci sa nachádza kyrénska obchodná loď zo štvrtého storočia pred naším letopočtom, ktorá symbolizuje námornú históriu ostrova a jeho kľúčovú úlohu v obchodnej výmene. Názov Cyprus je na minci gréckymi aj latinskými písmenami, čo reprezentuje zastúpenie grékov aj turkov na Cypre.
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Cyprus
+- Rok: 2022
+- Náklad: 100.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15295-1.jpg

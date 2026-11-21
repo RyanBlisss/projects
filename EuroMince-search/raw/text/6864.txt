@@ -1,0 +1,20 @@
+product_id: 6864
+url: https://www.euromince.sk/sk/2003/6864-belgicko-2003-sada-s-medailou-ford-bu.html
+status: ok
+name: Belgicko 2003 sada s medailou Ford (BU)
+reference: BE2003ST02
+categories: Oficiálne sady, 2003
+price_eur: 23
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Belgicko
+- Rok: 2003
+- Náklad: 15.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6864-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6864-2.jpg

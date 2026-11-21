@@ -1,0 +1,20 @@
+product_id: 4068
+url: https://www.euromince.sk/sk/20-cent-obehove/4068-20-cent-nemecko-f-2003-unc.html
+status: ok
+name: 20 cent Nemecko "F" 2003 (UNC)
+reference: GE2003OC34
+categories: 20 cent obehové
+price_eur: 1
+availability: Posledné kusy na sklade
+description_on_page: Brandenburská brána je jedným z hlavných symbolov Berlína a Nemecka . N achádza sa na západ od centra mesta , na križovatke Unter den Linden a Ebertstrasse , bezprostredne na západ od Pariser Platz . Symbol rozdelenia Nemecka ako aj znovuzjednotenia . Perspektíva motívu zdôrazňuje otvorenie brány , s dôrazom na zjednotenie Nemecka a Európy.
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Nemecko
+- Rok: 2003
+- Náklad: 82.400.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Iné: "F" - Stuttgart
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4068-1.jpg

@@ -1,0 +1,3 @@
+product_id: 14528
+url: https://www.euromince.sk/sk/afrika/14528-mauricius-7-minci-1987-2012-unc.html
+status: 404, the sitemap lists this URL but the page is gone

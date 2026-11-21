@@ -1,0 +1,19 @@
+product_id: 12791
+url: https://www.euromince.sk/sk/oficialne-sady/12791-finsko-2021-sada-8-eurominci-mladomanzelia-bu.html
+status: ok
+name: Fínsko 2021 sada 8 euromincí - Mladomanželia (BU)
+reference: FI2021ST02
+categories: Oficiálne sady
+price_eur: 47
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Fínsko
+- Rok: 2021
+- Náklad: 1.500
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Suomen Moneta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12791-1.jpg

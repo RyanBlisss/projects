@@ -1,0 +1,22 @@
+product_id: 737
+url: https://www.euromince.sk/sk/10-cent-obehove/737-10-cent-spanielsko-2006-unc.html
+status: ok
+name: 10 cent Španielsko 2006 (UNC)
+reference: SP2006OC05
+categories: 10 cent obehové
+price_eur: 0.6
+availability: Posledné kusy na sklade
+description_on_page: Minca vo všetkých ročníkoch vyobrazuje španielskeho novelistu, poeta Miguel de Cervantes, autora slávneho Don Quijote.
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Španielsko
+- Rok: 2006
+- Náklad: 91.750.004
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Dátum emisie: 02/2015
+- Emisná cena: 10 cent
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/737-1.jpg

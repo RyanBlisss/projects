@@ -1,0 +1,20 @@
+product_id: 4925
+url: https://www.euromince.sk/sk/oficialne-sady/4925-subor-8-slovenskych-minci-2017-maria-terezia-proof.html
+status: ok
+name: Súbor 8 Slovenských mincí 2017 Mária Terézia (Proof)
+reference: SK2017PS01
+categories: Oficiálne sady
+price_eur: 41
+availability: Vypredané
+description_on_page: Súbor minci je vydávaný pri príležitosti 300. výročia narodenia Márie Terézie.
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovensko
+- Rok: 2017
+- Náklad: 2.000
+- Kvalita: Proof
+- Balenie: Karta
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4925-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4925-2.jpg

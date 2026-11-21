@@ -1,0 +1,18 @@
+product_id: 15255
+url: https://www.euromince.sk/sk/oficialne-sady/15255-belgicko-2022-sada-10-minci-gent-bu.html
+status: ok
+name: Belgicko 2022 sada 10 mincí - Gent (BU)
+reference: BE2022ST02
+categories: Oficiálne sady
+price_eur: 32.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 8,88 Euro
+- Krajina: Belgicko
+- Rok: 2022
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15255-1.jpg

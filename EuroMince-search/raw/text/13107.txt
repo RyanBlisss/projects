@@ -1,0 +1,19 @@
+product_id: 13107
+url: https://www.euromince.sk/sk/1-euro-obehove/13107-1-euro-cyprus-2021-unc.html
+status: ok
+name: 1 Euro Cyprus 2021 (UNC)
+reference: CY2021OC02
+categories: 1 Euro obehové
+price_eur: 2.5
+availability: Na sklade
+description_on_page: Cyprus patrí do menovej únie od 1.1.2008. Cyperská libra bola nahradená pri fixnom kurze 1€ = 0,585274 CYP. Autormi sú americký umelec Erik Maell a grécka umelkyňa Tatiana Soteropoulos. Minca vyobrazuje balvan Pomos - modlu v tvare kríža, ktorá vznikla 3000 rokov pred našim letopočtom a našli ju pri dedine Pomos. Je to typický príklad prehistorického umenia na Cypre a symbol postavenia ostrova v centre civilizácie. Názov Cyprus je na minci gréckymi aj latinskými písmenami, čo reprezentuje zastúpenie grékov aj turkov na Cypre.
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Cyprus
+- Rok: 2021
+- Náklad: 100.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13107-1.jpg

@@ -1,0 +1,12 @@
+product_id: 2131
+url: https://www.euromince.sk/sk/na-1-sadu/2131-19-mm-leuchtturm-kapsula-na-2-centovu-mincu-10-ks.html
+status: ok
+name: 19 mm Leuchtturm kapsula na 2 centovú mincu (10 ks)
+reference: LM337551AC
+categories: Zbieram sady, Na 1 sadu
+price_eur: 4.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2131-1.jpg

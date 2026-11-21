@@ -1,0 +1,20 @@
+product_id: 13617
+url: https://www.euromince.sk/sk/2007/13617-2-euro-luxembursko-2007-50-rokov-rimskej-zmluvy-bu-karta.html
+status: ok
+name: 2 Euro Luxembursko 2007 - 50 rokov Rímskej zmluvy (BU karta)
+reference: LX2007CK02
+categories: 2 Euro BU karty, 2007
+price_eur: 16.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Luxemb.
+- Rok: 2007
+- Náklad: 15.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 26.03.2007
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13617-1.jpg

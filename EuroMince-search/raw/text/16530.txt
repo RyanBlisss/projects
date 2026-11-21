@@ -1,0 +1,19 @@
+product_id: 16530
+url: https://www.euromince.sk/sk/oficialne-sady/16530-nemecko-2007-a-sada-9-eurominci-proof.html
+status: ok
+name: Nemecko 2007 "A" sada 9 euromincí (Proof)
+reference: GE2007ST51
+categories: Oficiálne sady
+price_eur: 20
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Nemecko
+- Rok: 2007
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Iné: "A" - Berlin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16530-1.jpg

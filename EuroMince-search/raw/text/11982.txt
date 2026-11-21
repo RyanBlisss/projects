@@ -1,0 +1,19 @@
+product_id: 11982
+url: https://www.euromince.sk/sk/oficialne-sady/11982-grecko-2002-sada-minci-bu.html
+status: ok
+name: Grécko 2002 sada mincí (BU)
+reference: GR2002ST01
+categories: Oficiálne sady
+price_eur: 19
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Grécko
+- Rok: 2002
+- Náklad: 50.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11982-1.jpg

@@ -1,0 +1,21 @@
+product_id: 11496
+url: https://www.euromince.sk/sk/2007/11496-2-euro-portugalsko-2007-50-rokov-rimskej-zmluvy-bu-karta.html
+status: ok
+name: 2 Euro Portugalsko 2007 - 50 rokov Rímskej zmluvy (BU karta)
+reference: PT2007CK02
+categories: 2 Euro BU karty, 2007
+price_eur: 16.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Portugalsko
+- Rok: 2007
+- Náklad: 15.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 26.03.2007
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11496-1.jpg

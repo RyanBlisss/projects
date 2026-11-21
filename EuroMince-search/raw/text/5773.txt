@@ -1,0 +1,21 @@
+product_id: 5773
+url: https://www.euromince.sk/sk/2-euro-pamatne/5773-2-euro-grecko-2017-archeologicke-nalezisko-philippi-unc.html
+status: ok
+name: 2 Euro Grécko 2017 - Archeologické nálezisko Philippi (UNC)
+reference: GR2017CC04
+categories: 2 Euro pamätné
+price_eur: 4.9
+availability: Na sklade
+description_on_page: Vzor zobrazuje časť Baziliky B a lineárne motívy inšpirované pohraničným vzorom z antickej gréckej mozaiky, ktorá bola objavená na nálezisku. Pozdĺž vnútorného kruhu mince sú vyryté nápisy „ARCHEOLOGICKÉ NÁLEZISKO PHILIPPI" a „HELÉNSKA REPUBLIKA" (v gréčtine). V pozadí je takisto vyrytý rok vydania mince „2017" a napravo sa nachádza palmeta (značka gréckej mincovne). Vľavo dole je zobrazený monogram umelca (George Stamatopoulos).
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Grécko
+- Rok: 2017
+- Náklad: 750.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 10/2017
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5773-1.jpg

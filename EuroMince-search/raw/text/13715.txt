@@ -1,0 +1,20 @@
+product_id: 13715
+url: https://www.euromince.sk/sk/50-cent-obehove/13715-50-cent-slovinsko-2023-unc.html
+status: ok
+name: 50 cent Slovinsko 2023 (UNC)
+reference: SL2023OC03
+categories: 50 cent obehové
+price_eur: 3
+availability: Na sklade
+description_on_page: Slovinské euromince boli prvé s novou spoločnou stranou mince - vyobrazená modifikovaná, nová mapa Európy. Na 50 centovej minci je hora Triglav pod súhvezdím Raka (Slovinsko vyhlásilo nezávislosť v období Raka) a nápis „Oj Triglav moj dom“ (po slovensky „Ó Triglav, môj domov“).
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Slovinsko
+- Rok: 2023
+- Náklad: 7.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13715-1.jpg

@@ -1,0 +1,20 @@
+product_id: 16777
+url: https://www.euromince.sk/sk/2023/16777-2-euro-grecko-2023-constantin-caratheodory-proof.html
+status: ok
+name: 2 Euro Grécko 2023 - Constantin Carathéodory (Proof)
+reference: GR2023CP01
+categories: 2 Euro proof, 2023
+price_eur: 199
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Grécko
+- Rok: 2023
+- Náklad: 1.500
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16777-1.jpg

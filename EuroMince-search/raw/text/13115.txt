@@ -1,0 +1,20 @@
+product_id: 13115
+url: https://www.euromince.sk/sk/2-euro-obehove/13115-2-euro-grecko-2021-unc.html
+status: ok
+name: 2 Euro Grécko 2021 (UNC)
+reference: GR2021OC01
+categories: 2 Euro obehové
+price_eur: 22.5
+availability: Vypredané
+description_on_page: Design 2 Euro mince - diela G.Stamatopoulosa - vykresľuje scénu zo spartanskej mozaiky, keď boh Zeus v podobe býka unáša Europu, krásna fenická princeznú. Podľa mitológie keď Zeus u videl, ako zbiera kvety, okamžite sa do nej zamiloval a premenil sa na bieleho býka. Europu uniesol na ostrov Kréta, kde odhalil svoju pravú identitu a Europa sa stala prvou kráľovnou Kréty . Podľa nej bol pomenovaný náš kontinent.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Grécko
+- Rok: 2021
+- Náklad: 10.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13115-1.jpg

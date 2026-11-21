@@ -1,0 +1,21 @@
+product_id: 9859
+url: https://www.euromince.sk/sk/2-euro-pamatne/9859-2-euro-luxembursko-2019-100-vyrocie-volebneho-prava-unc.html
+status: ok
+name: 2 Euro Luxembursko 2019 - 100. výročie volebného práva (UNC)
+reference: LX2019CC08
+categories: 2 Euro pamätné
+price_eur: 3.5
+availability: Na sklade
+description_on_page: V Luxembursku bolo 26. októbra 1919 zavedené všeobecné právo voliť a byť volený. Pred týmto dátumom bolo volebné právo spojené s majetkovým pomerom dotyčnej osoby, čo znamenalo, že iba 25% mužov malo právo zúčastniť sa volieb. Napriek tomuto právu sa však aktívna účasť žien v politike vyvíjala veľmi pomaly. Iba jedna žena dokázala vstúpiť do parlamentu v prvých všeobecných voľbách v roku 1919 a až v roku 1967 vstúpila do luxemburskej vlády prvá žena.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Luxemb.
+- Rok: 2019
+- Náklad: 350.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9859-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9859-2.jpg

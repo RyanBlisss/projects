@@ -1,0 +1,19 @@
+product_id: 11258
+url: https://www.euromince.sk/sk/2-euro-pamatne/11258-2-euro-malta-2013-so-znackou-samostatnost-vlastna-vlada-od-1921-bu.html
+status: ok
+name: 2 Euro Malta 2013 so značkou - Samostatnosť: vlastná vláda od 1921 (BU)
+reference: MT2013CC02
+categories: 2 Euro pamätné
+price_eur: 23.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Malta
+- Rok: 2013
+- Náklad: 5.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Poznámka: Holandská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11258-1.jpg

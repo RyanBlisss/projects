@@ -1,0 +1,22 @@
+product_id: 17248
+url: https://www.euromince.sk/sk/katalog/17248-5-euro-taliansko-2024-vespucci-proof.html
+status: ok
+name: 5 Euro Taliansko 2024 Vespucci (Proof)
+reference: IT2024VC02
+categories: none
+price_eur: 99
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Taliansko
+- Rok: 2024
+- Náklad: 4.500
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 18 g / 32 mm
+- Balenie: Etui
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17248-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17248-2.jpg

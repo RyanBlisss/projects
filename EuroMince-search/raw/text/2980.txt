@@ -1,0 +1,21 @@
+product_id: 2980
+url: https://www.euromince.sk/sk/2-euro-bu-karty/2980-2-euro-portugalsko-2016-50-rokov-od-vybudovania-prveho-mostu-spajajuceho-oba-brehy-rieky-tejo-bu-karta.html
+status: ok
+name: 2 Euro Portugalsko 2016 - 50 rokov od vybudovania prvého mostu spájajúceho oba brehy rieky Tejo (BU karta)
+reference: PT2016CK06
+categories: 2 Euro BU karty
+price_eur: 12.5
+availability: Vypredané
+description_on_page: Vzor znázorňuje obrázok mosta. V pravej hornej časti je nápis „PORTUGAL". V pravej dolnej časti sú pod sebou uvedené nápisy „PONTE", „25 DE ABRIL", „1966" a „2016". Vľavo dole je uvedená značka mincovne „INCM" a dole v strede je meno autora „JOSÉ AURÉLIO". Vo vonkajšom prstenci mince je vyobrazených dvanásť hviezd vlajky Európskej únie.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Portugalsko
+- Rok: 2016
+- Náklad: 10.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 07 / 2016
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2980-1.jpg

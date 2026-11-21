@@ -1,0 +1,22 @@
+product_id: 9431
+url: https://www.euromince.sk/sk/usa-stvrtaky/9431-25-cent-usa-2004-iowa-d-unc.html
+status: ok
+name: 25 cent USA 2004 Iowa "D" (UNC)
+reference: US2004QD037
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 1.55
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 2004
+- Náklad: 251.400.000
+- Kvalita: UNC
+- Prevedenie: 91,67% Copper - 8,33% Nickel
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm
+- Mincovňa: Denver
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9431-1.jpg

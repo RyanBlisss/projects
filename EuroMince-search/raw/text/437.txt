@@ -1,0 +1,19 @@
+product_id: 437
+url: https://www.euromince.sk/sk/50-cent-karty/437-50-cent-vatikan-2013-oficialna-znamkova-a-mincova-karta-no-4-bu.html
+status: ok
+name: 50 cent Vatikán 2013 oficiálna známková a mincová karta No. 4 (BU)
+reference: VT2013CFK1
+categories: 50 cent karty
+price_eur: 7.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Vatikan
+- Rok: 2013
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/437-1.jpg

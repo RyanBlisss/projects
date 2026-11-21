@@ -1,0 +1,24 @@
+product_id: 16262
+url: https://www.euromince.sk/sk/spanielsko/16262-10-euro-spanielsko-2023-joaquin-sorolla-proof.html
+status: ok
+name: 10 Euro Španielsko 2023 - Joaquin Sorolla (Proof)
+reference: SP2023XC02
+categories: 10 Euro pamätné, Španielsko
+price_eur: 78
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Španielsko
+- Rok: 2023
+- Náklad: 7.000
+- Kvalita: Proof
+- Prevedenie: Ag 999
+- Hmotnosť: 31,41 g
+- Balenie: Etui
+- Iné: 36 x 36 mm
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16262-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16262-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16262-3.jpg

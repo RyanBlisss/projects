@@ -1,0 +1,21 @@
+product_id: 11481
+url: https://www.euromince.sk/sk/2-euro-pamatne/11481-2-euro-san-marino-2016-400-vyrocie-umrtia-williama-shakespeara-unc.html
+status: ok
+name: 2 Euro San Marino 2016 - 400. výročie úmrtia Williama Shakespeara (UNC)
+reference: SM2016CC03
+categories: 2 Euro pamätné
+price_eur: 24.5
+availability: Posledné kusy na sklade
+description_on_page: Vzor znázorňuje portrét básnika. Na pravej strane sú v polkruhu uvedené dátumy „1616 – 2016" a názov vydávajúcej krajiny „San Maríno"; vpravo dolu sa nachádzajú iniciály umelca „MB". Vľavo je v polkruhu uvedený nápis „William Shakespeare"; vľavo dolu je umiestnená značka mincovne „R". Vo vonkajšom prstenci mince je vyobrazených dvanásť hviezd vlajky Európskej únie.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: San Marino
+- Rok: 2016
+- Náklad: 85.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Kapsula
+- Dátum emisie: Sept. 2016
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11481-1.jpg

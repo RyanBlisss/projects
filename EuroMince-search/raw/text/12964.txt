@@ -1,0 +1,19 @@
+product_id: 12964
+url: https://www.euromince.sk/sk/2006/12964-2-euro-belgicko-2006-atomium-proof.html
+status: ok
+name: 2 Euro Belgicko 2006 - Atómium (Proof)
+reference: BE2006CP01
+categories: 2 Euro proof, 2006
+price_eur: 199
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Belgicko
+- Rok: 2006
+- Náklad: 3.000
+- Kvalita: Proof
+- Balenie: Etui
+- Dátum emisie: 10.04.2006
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12964-1.jpg

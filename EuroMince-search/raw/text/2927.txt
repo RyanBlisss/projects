@@ -1,0 +1,20 @@
+product_id: 2927
+url: https://www.euromince.sk/sk/20-cent-obehove/2927-20-cent-slovinsko-2009-unc.html
+status: ok
+name: 20 cent Slovinsko 2009 (UNC)
+reference: SL2009OC04
+categories: 20 cent obehové
+price_eur: 1
+availability: Na sklade
+description_on_page: Slovinské euromince boli prvé s novou spoločnou stranou mince - vyobrazená modifikovaná, nová mapa Európy. Na 20 centovej minci sú dvaja lipicáni a nápis „Lipicanec“. Lipicáni predstavujú svetoznáme plemeno koní spojené so španielskou jazdeckou školou v Rakúsku. Svoje meno dostali od slovinského mesta Lipica.
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Slovinsko
+- Rok: 2009
+- Náklad: 100.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2927-1.jpg

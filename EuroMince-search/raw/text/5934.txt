@@ -1,0 +1,19 @@
+product_id: 5934
+url: https://www.euromince.sk/sk/1-euro-obehove/5934-1-euro-rakusko-2018-unc.html
+status: ok
+name: 1 Euro Rakúsko 2018 (UNC)
+reference: AT2018OC02
+categories: 1 Euro obehové
+price_eur: 1.9
+availability: Vypredané
+description_on_page: Na 1 Euro minci Rakúska je Wolfgang Amadeus Mozart , slávny rakúsky skladateľ. Minca sa od roku 2002 nezmenila. Na pravej strane mince je vyobrazená hodnota mince - 1 Euro, pod tým je rakúska vlajka. Na ľavej strane je rok razenia mince a Mozartov podpis. Dizájnerom mince je Josef Kaiser.
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Rakúsko
+- Rok: 2018
+- Kvalita: UNC
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5934-1.jpg

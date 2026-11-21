@@ -1,0 +1,20 @@
+product_id: 17505
+url: https://www.euromince.sk/sk/1-euro-obehove/17505-1-euro-francuzsko-2024-unc.html
+status: ok
+name: 1 Euro Francúzsko 2024 (UNC)
+reference: FR2024OC02
+categories: 1 Euro obehové
+price_eur: 29
+availability: Vypredané
+description_on_page: Nový motív od roku 2022
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Francúzsko
+- Rok: 2024
+- Náklad: 37.000
+- Kvalita: BU
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17505-1.jpg

@@ -1,0 +1,3 @@
+product_id: 15031
+url: https://www.euromince.sk/sk/5-euro-pamatne/15031-5-euro-malta-2021-rytieri-minulosti-1-oz.html
+status: 404, the sitemap lists this URL but the page is gone

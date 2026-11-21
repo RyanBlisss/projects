@@ -1,0 +1,22 @@
+product_id: 3394
+url: https://www.euromince.sk/sk/rakusko/3394-25-euro-rakusko-2013-strieborna-niobium-minca-tunnelbau-unc.html
+status: ok
+name: 25 Euro Rakúsko 2013 - strieborná niobium minca Tunnelbau (UNC)
+reference: AT2013AG01
+categories: 25 Euro pamätné, Rakúsko
+price_eur: 89
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 Euro
+- Krajina: Rakúsko
+- Rok: 2013
+- Náklad: 65.000
+- Kvalita: UNC
+- Prevedenie: Niob + Ag 900
+- Balenie: Etui
+- Mincovňa: Münze Österreich
+- Poznámka: 9g Ø 34mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3394-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3394-2.jpg

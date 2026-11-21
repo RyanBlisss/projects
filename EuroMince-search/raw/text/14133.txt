@@ -1,0 +1,18 @@
+product_id: 14133
+url: https://www.euromince.sk/sk/oficialne-sady/14133-holandsko-2022-sada-8-minci-jan-steen-bu.html
+status: ok
+name: Holandsko 2022 sada 8 mincí - Jan Steen (BU) 
+reference: NL2022ST01
+categories: Oficiálne sady
+price_eur: 125
+availability: Vypredané
+description_on_page: 2. sada zo série 5 sád World Money Fair 2021: Vincent van Gogh 2022: Jan Steen 2023: Johannes Vermeer 2024: Rembrandt van Rijn 2025: Piet Mondriaan
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Holandsko
+- Rok: 2022
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14133-1.jpg

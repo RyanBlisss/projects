@@ -1,0 +1,19 @@
+product_id: 12219
+url: https://www.euromince.sk/sk/2002/12219-portugalsko-2002-sada-8-minci-bu.html
+status: ok
+name: Portugalsko 2002 sada 8 mincí (BU)
+reference: PT2002ST08
+categories: Oficiálne sady, 2002
+price_eur: 16.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Portugalsko
+- Rok: 2002
+- Náklad: 50.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12219-1.jpg

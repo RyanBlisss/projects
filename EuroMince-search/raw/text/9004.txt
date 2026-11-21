@@ -1,0 +1,17 @@
+product_id: 9004
+url: https://www.euromince.sk/sk/katalog/9004-argentina-5-minci-1985-1988-unc.html
+status: ok
+name: Argentína 5 mincí 1985-1988 (UNC)
+reference: WC30UST043
+categories: none
+price_eur: 3.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Krajina: Argentina
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km. 95-99
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9004-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9004-2.jpg

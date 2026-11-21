@@ -1,0 +1,23 @@
+product_id: 3396
+url: https://www.euromince.sk/sk/portugalsko/3396-5-euro-portugalsko-2012-kral-jan-v-unc.html
+status: ok
+name: 5 Euro Portugalsko 2012 - Kráľ Ján V. (UNC)
+reference: PT2012VC01
+categories: 5 Euro pamätné, Portugalsko
+price_eur: 7.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Portugalsko
+- Rok: 2012
+- Náklad: 150.000
+- Kvalita: UNC
+- Prevedenie: Cu/Ni
+- Hmotnosť: 14g 
+- Balenie: Zap. sáčok
+- Iné: Ø 30mm
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3396-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3396-2.jpg

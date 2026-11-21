@@ -1,0 +1,3 @@
+product_id: 7442
+url: https://www.euromince.sk/sk/nemecko/7442-poskodena-2-euro-nemecko-g-2013-50-vyrocie-elizejskej-zmluvy-unc.html
+status: 404, the sitemap lists this URL but the page is gone

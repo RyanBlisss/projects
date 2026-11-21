@@ -1,0 +1,22 @@
+product_id: 14795
+url: https://www.euromince.sk/sk/grecko/14795-5-euro-grecko-2013-constantine-p-cavafy-bu.html
+status: ok
+name: 5 Euro Grécko 2013 - Constantine P. Cavafy (BU)
+reference: GR2013VC01
+categories: 5 Euro pamätné, Grécko
+price_eur: 14.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Grécko
+- Rok: 2013
+- Náklad: 10.000
+- Kvalita: BU
+- Prevedenie: CuZn18Ni12
+- Balenie: Karta
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14795-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14795-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14795-3.jpg

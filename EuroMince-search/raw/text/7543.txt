@@ -1,0 +1,23 @@
+product_id: 7543
+url: https://www.euromince.sk/sk/portugalsko/7543-25-euro-portugalsko-2018-espigueiros-unc.html
+status: ok
+name: 2,5 Euro Portugalsko 2018 - Espigueiros (UNC)
+reference: PT2018VC15
+categories: 2,50 Euro pamätné, Portugalsko
+price_eur: 4.25
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2,50 Euro
+- Krajina: Portugalsko
+- Rok: 2018
+- Náklad: 60.000
+- Kvalita: UNC
+- Prevedenie: Cu/Ni 
+- Hmotnosť: 10 g
+- Balenie: Zap. sáčok
+- Iné: Diameter 28 mm
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7543-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7543-2.jpg

@@ -1,0 +1,23 @@
+product_id: 5082
+url: https://www.euromince.sk/sk/10-euro-pamatne/5082-10-euro-nemecko-j-2008-gorch-fock-ii-unc.html
+status: ok
+name: 10 Euro Nemecko "J" 2008 Gorch Fock II (UNC)
+reference: GE2008XC01
+categories: 10 Euro pamätné
+price_eur: 17.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Nemecko
+- Rok: 2008
+- Náklad: 1.500.000
+- Kvalita: UNC
+- Prevedenie: Ag 925/1000
+- Hmotnosť: 18 g
+- Balenie: Kapsula
+- Iné: "J" - Hamburg
+- Poznámka: 32,5 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5082-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5082-2.jpg

@@ -1,0 +1,22 @@
+product_id: 15867
+url: https://www.euromince.sk/sk/vatikan/15867-5-euro-vatikan-2022-svaty-peter-proof.html
+status: ok
+name: 5 Euro Vatikán 2022 - Svätý Peter (Proof)
+reference: VT2022VC87
+categories: 5 Euro pamätné, Vatikán
+price_eur: 79
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Vatikan
+- Rok: 2022
+- Náklad: 3.300
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 18 g
+- Balenie: Etui
+- Iné: 32 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15867-1.jpg

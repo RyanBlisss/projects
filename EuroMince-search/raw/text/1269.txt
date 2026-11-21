@@ -1,0 +1,20 @@
+product_id: 1269
+url: https://www.euromince.sk/sk/oficialne-sady/1269-nemecko-2007-j-sada-9-eurominci-bu.html
+status: ok
+name: Nemecko 2007 "J" sada 9 euromincí (BU)
+reference: GE2007ST05
+categories: Oficiálne sady
+price_eur: 20
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Nemecko
+- Rok: 2007
+- Náklad: 90.000
+- Kvalita: BU
+- Balenie: Karta
+- Iné: "J" - Hamburg
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1269-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1269-2.jpg

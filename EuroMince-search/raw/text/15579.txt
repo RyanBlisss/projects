@@ -1,0 +1,21 @@
+product_id: 15579
+url: https://www.euromince.sk/sk/2022/15579-2-euro-taliansko-2022-talianska-narodna-policia-proof.html
+status: ok
+name: 2 Euro Taliansko 2022 - Talianska národná polícia (Proof)
+reference: IT2022CP01
+categories: 2 Euro proof, 2022
+price_eur: 49
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2022
+- Náklad: 10.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15579-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15579-2.jpg

@@ -1,0 +1,20 @@
+product_id: 3648
+url: https://www.euromince.sk/sk/20-cent-obehove/3648-20-cent-spanielsko-2010-unc.html
+status: ok
+name: 20 cent Španielsko 2010 (UNC)
+reference: SP2010OC04
+categories: 20 cent obehové
+price_eur: 0.7
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Španielsko
+- Rok: 2010
+- Náklad: 3.900.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3648-1.jpg

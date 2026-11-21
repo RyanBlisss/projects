@@ -1,0 +1,18 @@
+product_id: 12250
+url: https://www.euromince.sk/sk/sypane-sady/12250-francuzsko-2021-sada-8-eurominci-unc.html
+status: ok
+name: Francúzsko 2021 sada 8 euromincí (UNC)
+reference: FR2021SS01
+categories: Sypané sady
+price_eur: 9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Francúzsko
+- Rok: 2021
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12250-1.jpg

@@ -1,0 +1,17 @@
+product_id: 3698
+url: https://www.euromince.sk/sk/2014/3698-sada-8-minci-andorra-2014-bu.html
+status: ok
+name: Andorra 2014 sada 8 mincí (BU)
+reference: AN2014ST01
+categories: Oficiálne sady, 2014
+price_eur: 69
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Andorra
+- Rok: 2014
+- Kvalita: BU
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3698-1.jpg

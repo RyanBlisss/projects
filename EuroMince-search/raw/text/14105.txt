@@ -1,0 +1,20 @@
+product_id: 14105
+url: https://www.euromince.sk/sk/nemecko/14105-20-euro-nemecko-2018-zabi-kral-unc.html
+status: ok
+name: 20 Euro Nemecko 2018 - Žabí kráľ (UNC)
+reference: GE2018XC33
+categories: 20 Euro pamätné, Nemecko
+price_eur: 26.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Nemecko
+- Rok: 2018
+- Prevedenie: Ag 925
+- Hmotnosť: 18 g
+- Balenie: Zap. sáčok
+- Iné: Ø 32,5 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14105-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14105-2.jpg

@@ -1,0 +1,19 @@
+product_id: 8039
+url: https://www.euromince.sk/sk/2-cent-obehove/8039-2-cent-taliansko-2004-proof.html
+status: ok
+name: 2 cent Taliansko 2004 (Proof)
+reference: IT2004OC57
+categories: 2 cent obehové
+price_eur: 3
+availability: Vypredané
+description_on_page: Mole Antonelliana je hlavnou dominantou mesta Torino . Hlavným architektom bol Alessandro Antonelli, s tavba začala v roku 1863 po zjednotení Talianska a dokončená bola v roku 1889 , už po smrti svojho architekta . Pôvodne bola koncipovaná ako synagóga , dnes tu sídli Museo Nazionale del Cinema (múzeum kinematografie) , najvyššie múzeum na svete .
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Taliansko
+- Rok: 2004
+- Kvalita: Proof
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Kapsula
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8039-1.jpg

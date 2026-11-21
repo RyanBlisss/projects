@@ -1,0 +1,22 @@
+product_id: 9364
+url: https://www.euromince.sk/sk/holandsko/9364-5-euro-holandsko-2019-market-garden-unc.html
+status: ok
+name: 5 Euro Holandsko 2019 - Market garden (UNC)
+reference: NL2019VC08
+categories: 5 Euro pamätné, Holandsko
+price_eur: 6.9
+availability: Vypredané
+description_on_page: Operácia Market Garden bola výsadková operácia spojencov v 2. svetovej vojne. Cieľom bolo zaistiť mosty v okupovanom Holandsku, aby spojenci mohli rieku Rýn napadnúť nacistické Nemecko. Išlo o najväčšiu výsadkovú operáciu v dejinách vôbec. Spočiatku sa všetko vyvíjalo úspešne, 20. septembra obsadili mosty cez rieku Waal pri Nijmegene. Hlavný cieľ - most cez Rýn v Arnheme – sa ale získať nepodarilo: v bojoch bola stratená celá britská 1. výsadková divízia. Rýn sa Spojencom podarilo prekročiť až v marci 1945.
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Holandsko
+- Rok: 2019
+- Kvalita: UNC
+- Prevedenie: Ag
+- Hmotnosť: 10,50 g
+- Balenie: Karta
+- Iné: 29 mm
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9364-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9364-2.jpg

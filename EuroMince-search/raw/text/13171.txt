@@ -1,0 +1,17 @@
+product_id: 13171
+url: https://www.euromince.sk/sk/oficialne-sady/13171-litva-2015-neoficialna-sada-8-eurominci-bu.html
+status: ok
+name: Litva 2015 neoficiálna sada 8 euromincí (BU)
+reference: LI2015ST02
+categories: Oficiálne sady
+price_eur: 12.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Litva
+- Rok: 2015
+- Kvalita: BU
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13171-1.jpg

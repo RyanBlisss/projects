@@ -1,0 +1,23 @@
+product_id: 3402
+url: https://www.euromince.sk/sk/10-euro-pamatne/3402-10-euro-portugalsko-2003-nautica-unc.html
+status: ok
+name: 10 Euro Portugalsko 2003 - Nautica (UNC)
+reference: PT2003XC01
+categories: 10 Euro pamätné
+price_eur: 15
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Portugalsko
+- Rok: 2003
+- Náklad: 350.000
+- Kvalita: UNC
+- Prevedenie: Ag 500
+- Hmotnosť: 27 g
+- Balenie: Zap. sáčok
+- Iné: 40 mm
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3402-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3402-2.jpg

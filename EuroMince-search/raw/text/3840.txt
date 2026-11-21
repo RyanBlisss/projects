@@ -1,0 +1,20 @@
+product_id: 3840
+url: https://www.euromince.sk/sk/50-cent-obehove/3840-50-cent-spanielsko-2001-unc.html
+status: ok
+name: 50 cent Španielsko 2001 (UNC)
+reference: SP2001OC03
+categories: 50 cent obehové
+price_eur: 2.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Španielsko
+- Rok: 2001
+- Náklad: 350.900.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3840-1.jpg

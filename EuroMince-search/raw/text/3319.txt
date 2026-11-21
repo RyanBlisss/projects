@@ -1,0 +1,25 @@
+product_id: 3319
+url: https://www.euromince.sk/sk/vatikan/3319-5-euro-vatikan-2016-49-svetovy-den-mieru-proof.html
+status: ok
+name: 5 Euro Vatikán 2016 - 49. svetový deň mieru (Proof)
+reference: VT2016AG01
+categories: 5 Euro pamätné, Vatikán
+price_eur: 79
+availability: Vypredané
+description_on_page: Popis: MISERANDO ATQUE ELIGENDO + MMXV Version: Proof Design: Daniela Fusco Rytec: Maria Angela Cassol
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Vatikan
+- Rok: 2016
+- Náklad: 5.500
+- Kvalita: Proof
+- Prevedenie: Ag 925/1000
+- Hmotnosť: 18 g
+- Balenie: Etui
+- Iné: Diameter 32 mm
+- Dátum emisie: 13.10.2016
+- Emisná cena: 58 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3319-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3319-2.jpg

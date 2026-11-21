@@ -1,0 +1,22 @@
+product_id: 15700
+url: https://www.euromince.sk/sk/vatikan/15700-25-euro-vatikan-2022-matka-tereza-proof.html
+status: ok
+name: 25 Euro Vatikán 2022 - Matka Tereza (Proof)
+reference: VT2022XC07
+categories: 25 Euro pamätné, Vatikán
+price_eur: 349
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 Euro
+- Krajina: Vatikan
+- Rok: 2022
+- Náklad: 1.500
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Balenie: Etui
+- Iné: 30 x 40 mm
+- Dátum emisie: 1.11.2022
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15700-1.jpg

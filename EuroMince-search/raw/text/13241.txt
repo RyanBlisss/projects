@@ -1,0 +1,23 @@
+product_id: 13241
+url: https://www.euromince.sk/sk/malta/13241-10-euro-malta-2015-velka-bitka-o-maltu-proof.html
+status: ok
+name: 10 Euro Malta 2015 - Veľká bitka o Maltu (Proof)
+reference: MT2015XC02
+categories: 10 Euro pamätné, Malta
+price_eur: 47.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Malta
+- Rok: 2015
+- Náklad: 5.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 28,28 g
+- Balenie: Etui
+- Iné: Diameter 38,61mm
+- Mincovňa: Holandská kráľovská mincovňa
+- Poznámka: KM# A173
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13241-1.jpg

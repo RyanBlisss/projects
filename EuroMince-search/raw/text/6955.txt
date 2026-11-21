@@ -1,0 +1,3 @@
+product_id: 6955
+url: https://www.euromince.sk/sk/oficialne-sady/6955-belgicko-1999-2001-trojsada-bu.html
+status: 404, the sitemap lists this URL but the page is gone

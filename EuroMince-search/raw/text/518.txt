@@ -1,0 +1,19 @@
+product_id: 518
+url: https://www.euromince.sk/sk/20-cent-obehove/518-20-cent-vatikan-2005-sede-vacante-bu.html
+status: ok
+name: 20 cent Vatikán 2005 Sede Vacante (BU)
+reference: VT2005OC54
+categories: 20 cent obehové
+price_eur: 35
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Vatikan
+- Rok: 2005
+- Náklad: 60.000
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/518-1.jpg

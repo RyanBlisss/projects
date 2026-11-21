@@ -1,0 +1,21 @@
+product_id: 9147
+url: https://www.euromince.sk/sk/5-cent-obehove/9147-5-cent-san-marino-2019-novy-design-unc.html
+status: ok
+name: 5 cent San Marino 2019 - Nový design (UNC)
+reference: SM2019OC06
+categories: 5 cent obehové
+price_eur: 7.5
+availability: Vypredané
+description_on_page: Kostol Sv. Quirinusa
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: San Marino
+- Rok: 2019
+- Náklad: 24.150
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+- Poznámka: dostupná len v sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9147-1.jpg

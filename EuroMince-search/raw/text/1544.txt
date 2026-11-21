@@ -1,0 +1,20 @@
+product_id: 1544
+url: https://www.euromince.sk/sk/50-cent-obehove/1544-50-cent-spanielsko-2015-unc.html
+status: ok
+name: 50 cent Španielsko 2015 (UNC)
+reference: SP2015OC03
+categories: 50 cent obehové
+price_eur: 1.4
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Španielsko
+- Rok: 2015
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Dátum emisie: 02/2015
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1544-1.jpg

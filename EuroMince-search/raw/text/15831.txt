@@ -1,0 +1,20 @@
+product_id: 15831
+url: https://www.euromince.sk/sk/1-cent-obehove/15831-1-cent-monaco-2009-bu.html
+status: ok
+name: 1 cent Monaco 2009 (BU)
+reference: MC2009OC19
+categories: 1 cent obehové
+price_eur: 69
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Monaco
+- Rok: 2009
+- Náklad: 8.000
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15831-1.jpg

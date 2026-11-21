@@ -1,0 +1,24 @@
+product_id: 3423
+url: https://www.euromince.sk/sk/rakusko/3423-5-euro-rakusko-2005-lyzovanie-bu.html
+status: ok
+name: 5 Euro Rakúsko 2005 - Lyžovanie (BU)
+reference: AT2005VC42
+categories: 5 Euro pamätné, Rakúsko
+price_eur: 9.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Rakúsko
+- Rok: 2005
+- Náklad: 500.000 UNC, 100.000 BU
+- Kvalita: UNC
+- Prevedenie: Striebro
+- Hmotnosť: 8 g
+- Balenie: Zap. sáčok
+- Iné: 28,5 mm
+- Dátum emisie: 26.1.2005
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3423-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3423-2.jpg

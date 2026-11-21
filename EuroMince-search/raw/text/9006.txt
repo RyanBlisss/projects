@@ -1,0 +1,17 @@
+product_id: 9006
+url: https://www.euromince.sk/sk/katalog/9006-ghana-6-minci-2007-unc.html
+status: ok
+name: Ghana 6 mincí 2007 (UNC)
+reference: WC30UST045
+categories: none
+price_eur: 8.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Krajina: Ghana
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.37-42
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9006-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9006-2.jpg

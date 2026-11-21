@@ -1,0 +1,23 @@
+product_id: 14715
+url: https://www.euromince.sk/sk/francuzsko/14715-150-euro-francuzsko-2009-olympique-lyonnais-bu.html
+status: ok
+name: 1,50 Euro Francúzsko 2009 - Olympique Lyonnais (BU)
+reference: FR2009XC80
+categories: 1,50 Euro pamätné, Francúzsko
+price_eur: 9.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1,50 Euro
+- Krajina: Francúzsko
+- Rok: 2009
+- Náklad: 25.000
+- Kvalita: BU
+- Prevedenie: Cu Al Ni
+- Hmotnosť: 11 g
+- Balenie: Karta
+- Iné: 30 mm
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14715-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14715-2.jpg

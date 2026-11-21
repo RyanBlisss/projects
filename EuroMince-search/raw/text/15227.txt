@@ -1,0 +1,22 @@
+product_id: 15227
+url: https://www.euromince.sk/sk/nemecko/15227-20-euro-nemecko-2016-nelly-sachs-unc.html
+status: ok
+name: 20 Euro Nemecko 2016 - Nelly Sachs (UNC)
+reference: GE2016XC32
+categories: 20 Euro pamätné, Nemecko
+price_eur: 26.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Nemecko
+- Rok: 2016
+- Náklad: 952.000
+- Prevedenie: Ag 925
+- Hmotnosť: 18 g
+- Balenie: Zap. sáčok
+- Iné: "F" - Stuttgart
+- Dátum emisie: 7.4.2016
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15227-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15227-2.jpg

@@ -1,0 +1,21 @@
+product_id: 11136
+url: https://www.euromince.sk/sk/10-cent-obehove/11136-10-cent-san-marino-2020-novy-design-unc.html
+status: ok
+name: 10 cent San Marino 2020 - Nový design  (UNC)
+reference: SM2020OC05
+categories: 10 cent obehové
+price_eur: 16
+availability: Vypredané
+description_on_page: Kostol Sv.Františka
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: San Marino
+- Rok: 2020
+- Náklad: 23.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+- Poznámka: dostupnosť len v sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11136-1.jpg

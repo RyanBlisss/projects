@@ -1,0 +1,20 @@
+product_id: 3942
+url: https://www.euromince.sk/sk/holandsko/3942-5-euro-holandsko-2006-200-rokov-dane-bu-karta.html
+status: ok
+name: 5 Euro Holandsko 2006 - 200 rokov dane (BU karta)
+reference: NL2006VC01
+categories: 5 Euro pamätné, Holandsko
+price_eur: 12.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Holandsko
+- Rok: 2006
+- Kvalita: UNC
+- Prevedenie: medená, postriebrená
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3942-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3942-2.jpg

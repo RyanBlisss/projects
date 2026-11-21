@@ -1,0 +1,19 @@
+product_id: 12672
+url: https://www.euromince.sk/sk/nemecko/12672-nemecko-2021-g-sada-9-minci-bu.html
+status: ok
+name: Nemecko 2021 "G" sada 9 mincí (BU)
+reference: GE2021ST04
+categories: Oficiálne sady, Nemecko
+price_eur: 19.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Nemecko
+- Rok: 2021
+- Kvalita: BU
+- Balenie: Karta
+- Iné: "G" - Karlsruhe
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12672-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12672-2.jpg

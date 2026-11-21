@@ -1,0 +1,20 @@
+product_id: 6983
+url: https://www.euromince.sk/sk/2-euro-pamatne/6983-2-euro-malta-2018-mnajdra-unc.html
+status: ok
+name: 2 Euro Malta 2018 - Mnajdra (UNC)
+reference: MT2018CC01
+categories: 2 Euro pamätné
+price_eur: 4.5
+availability: Vypredané
+description_on_page: Mnajdra je megalitický neolitický chrámový komplex na Malte. Pochádza z rokov 3800 – 2500 pred Kr. Je to tretia minca zo série „Prehistorické miesta Malty". Mnajdru dobre poznáme aj z obehových mincí 1, 2 a 5 centov.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Malta
+- Rok: 2018
+- Náklad: 300.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6983-1.jpg

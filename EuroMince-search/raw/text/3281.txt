@@ -1,0 +1,23 @@
+product_id: 3281
+url: https://www.euromince.sk/sk/rakusko/3281-10-euro-rakusko-2016-horne-rakusko-unc.html
+status: ok
+name: 10 Euro Rakúsko 2016 Horné Rakúsko (UNC)
+reference: AT2016XC06
+categories: 10 Euro pamätné, Rakúsko
+price_eur: 13.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Rakúsko
+- Rok: 2016
+- Kvalita: UNC
+- Prevedenie: 999/1000 Cu
+- Hmotnosť: 15 g
+- Balenie: Zap. sáčok
+- Iné: 32 mm
+- Dátum emisie: 1.6.2016
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3281-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3281-2.jpg

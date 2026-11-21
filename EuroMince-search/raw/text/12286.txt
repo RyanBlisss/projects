@@ -1,0 +1,22 @@
+product_id: 12286
+url: https://www.euromince.sk/sk/5-euro-pamatne/12286-5-euro-lotyssko-2015-macky-proof.html
+status: ok
+name: 5 Euro Lotyšsko 2015 - Mačky (Proof)
+reference: LT2015AG01
+categories: 5 Euro pamätné
+price_eur: 189
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Lotyšsko
+- Rok: 2015
+- Náklad: 10.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 31,47 g
+- Balenie: Etui
+- Iné: 38,61 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12286-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12286-2.jpg

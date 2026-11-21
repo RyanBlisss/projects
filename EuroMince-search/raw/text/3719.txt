@@ -1,0 +1,20 @@
+product_id: 3719
+url: https://www.euromince.sk/sk/2005/3719-belgicko-2005-sada-medaila-bu.html
+status: ok
+name: Belgicko 2005 sada + medaila  (BU)
+reference: BE2005ST01
+categories: Oficiálne sady, 2005
+price_eur: 40
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Belgicko
+- Rok: 2005
+- Náklad: 38.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3719-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3719-2.jpg

@@ -1,0 +1,21 @@
+product_id: 13728
+url: https://www.euromince.sk/sk/2-euro-pamatne/13728-2-euro-slovensko-2021-alexander-dubcek-100-vyrocie-narodenia-25-x-unc.html
+status: ok
+name: 2 Euro Slovensko 2021 - Alexander Dubček – 100. výročie narodenia (25 x UNC)
+reference: SK2021CC02
+categories: 2 Euro pamätné
+price_eur: 55
+availability: Predpredaj
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 Euro
+- Krajina: Slovensko
+- Rok: 2021
+- Náklad: 1.000.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Rolka
+- Dátum emisie: 26.11.2021
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13728-1.jpg

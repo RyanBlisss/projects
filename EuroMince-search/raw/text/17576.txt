@@ -1,0 +1,21 @@
+product_id: 17576
+url: https://www.euromince.sk/sk/katalog/17576-25-euro-luxembursko-2022-stadion-proof.html
+status: ok
+name: 2,5 Euro Luxembursko 2022 - Štadion (Proof)
+reference: LX2022VC67
+categories: none
+price_eur: 65
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2,5 Euro
+- Krajina: Luxemb.
+- Rok: 2022
+- Náklad: 2.000
+- Kvalita: Proof
+- Prevedenie: Severské zlato
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17576-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17576-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17576-3.jpg

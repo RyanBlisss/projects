@@ -1,0 +1,22 @@
+product_id: 3323
+url: https://www.euromince.sk/sk/rakusko/3323-10-euro-rakusko-2012-carinthia-karnten-unc.html
+status: ok
+name: 10 Euro Rakúsko 2012 Carinthia - Kärnten (UNC)
+reference: AT2012XC08
+categories: 10 Euro pamätné, Rakúsko
+price_eur: 13.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Rakúsko
+- Rok: 2012
+- Kvalita: UNC
+- Prevedenie: 999/1000 Cu
+- Hmotnosť: 15 g
+- Balenie: Zap. sáčok
+- Iné: 32 mm
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3323-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3323-2.jpg

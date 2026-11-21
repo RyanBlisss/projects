@@ -1,0 +1,18 @@
+product_id: 15563
+url: https://www.euromince.sk/sk/2023/15563-1-euro-chorvatsko-2023-unc.html
+status: ok
+name: 1 Euro Chorvátsko 2023 (UNC)
+reference: HO2023OC02
+categories: 1 Euro obehové, 2023
+price_eur: 2.5
+availability: Vypredané
+description_on_page: Chorvátsko má oficiálne euro od 1.1.2023. Na minci 1 Euro je kuna (názov pre lasicovité zviera). Mena kuna platila na území dnešného Chorvátska do 2022, počiatky ale siahajú až do stredoveku, keď koža kuny slúžila ako spôsob platby.
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Chorvátsko
+- Rok: 2023
+- Kvalita: UNC
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15563-1.jpg

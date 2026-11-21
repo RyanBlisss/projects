@@ -1,0 +1,21 @@
+product_id: 4033
+url: https://www.euromince.sk/sk/rakusko/4033-25-euro-rakusko-2008-svetlo-niob.html
+status: ok
+name: 25 Euro Rakúsko 2008 - Svetlo (Niob)
+reference: AT2008AG51
+categories: 25 Euro pamätné, Rakúsko
+price_eur: 299
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 Euro
+- Krajina: Rakúsko
+- Rok: 2008
+- Náklad: 65.000
+- Prevedenie: Niob + Ag 900
+- Balenie: Etui
+- Mincovňa: Münze Österreich
+- Poznámka: 9g Ø 34mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4033-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4033-2.jpg

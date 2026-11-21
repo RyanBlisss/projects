@@ -1,0 +1,19 @@
+product_id: 7410
+url: https://www.euromince.sk/sk/1-cent-obehove/7410-1-cent-cyprus-2018-unc.html
+status: ok
+name: 1 cent Cyprus 2018 (UNC)
+reference: CY2018OC08
+categories: 1 cent obehové
+price_eur: 1
+availability: Vypredané
+description_on_page: Cyprus patrí do menovej únie od 1.1.2008. Cyperská libra bola nahradená pri fixnom kurze 1€ = 0,585274 CYP. Autormi sú americký umelec Erik Maell a grécka umelkyňa Tatiana Soteropoulos. Na minci sa nachádza symbol muflóna, typického predstaviteľa cyperskej fauny, ktorá reprezentuje prírodu na ostrove. Názov Cyprus je na minci gréckymi aj latinskými písmenami, čo reprezentuje zastúpenie grékov aj turkov na Cypre.
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Cyprus
+- Rok: 2018
+- Náklad: 100.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7410-1.jpg

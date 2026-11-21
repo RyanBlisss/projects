@@ -1,0 +1,20 @@
+product_id: 5349
+url: https://www.euromince.sk/sk/slovensko/5349-subor-slovenskych-minci-2010-historicke-regiony-slovenska-turiec-tekov-podsitniansko-bu.html
+status: ok
+name: Súbor Slovenských mincí 2010 - Historické regióny Slovenska - Turiec, Tekov, Podsitniansko (BU)
+reference: SK2010ST03
+categories: Oficiálne sady, Slovensko
+price_eur: 17.9
+availability: Vypredané
+description_on_page: Súbor slovenských euromincí 2010 "XXI. ZOH Vancouver 2010" doplnený o žetón so športovým motívom a logom Slovenského olympijského výboru.
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovensko
+- Rok: 2010
+- Náklad: 12.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5349-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5349-2.jpg

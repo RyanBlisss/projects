@@ -1,0 +1,22 @@
+product_id: 10150
+url: https://www.euromince.sk/sk/spanielsko/10150-5-euro-spanielsko-2013-monastery-of-santa-maria-la-real-de-las-huelgas-proof.html
+status: ok
+name: 5 Euro Španielsko 2013 Monastery of Santa María la Real de Las Huelgas (Proof)
+reference: SP2013VC07
+categories: 5 Euro pamätné, Španielsko
+price_eur: 19
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Španielsko
+- Rok: 2013
+- Náklad: 7.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 13,5 g
+- Balenie: Kapsula
+- Iné: 33 mm
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10150-1.jpg

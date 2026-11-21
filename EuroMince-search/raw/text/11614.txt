@@ -1,0 +1,18 @@
+product_id: 11614
+url: https://www.euromince.sk/sk/sypane-sady/11614-sada-slovenskych-minci-2016-unc.html
+status: ok
+name: Sada Slovenských mincí 2016 (UNC)
+reference: SK2016SS01
+categories: Sypané sady
+price_eur: 19.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovensko
+- Rok: 2016
+- Kvalita: BU
+- Balenie: Blister
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11614-1.jpg

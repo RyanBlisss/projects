@@ -1,0 +1,21 @@
+product_id: 613
+url: https://www.euromince.sk/sk/50-cent-obehove/613-50-cent-andorra-2014-unc.html
+status: ok
+name: 50 cent Andorra 2014 (UNC)
+reference: AN2014OC03
+categories: 50 cent obehové
+price_eur: 2
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Andorra
+- Rok: 2014
+- Náklad: 500.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Dátum emisie: 15.01.2015
+- Emisná cena: 50 cent
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/613-1.jpg

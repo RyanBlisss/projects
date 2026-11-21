@@ -1,0 +1,22 @@
+product_id: 10168
+url: https://www.euromince.sk/sk/spanielsko/10168-5-euro-spanielsko-2012-valencia-proof.html
+status: ok
+name: 5 Euro Španielsko 2012 Valencia (Proof)
+reference: SP2012VC12
+categories: 5 Euro pamätné, Španielsko
+price_eur: 19
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Španielsko
+- Rok: 2012
+- Náklad: 20.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 13,5 g
+- Balenie: Kapsula
+- Iné: 33 mm
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10168-1.jpg

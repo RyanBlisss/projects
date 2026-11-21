@@ -1,0 +1,21 @@
+product_id: 5152
+url: https://www.euromince.sk/sk/1-euro-obehove/5152-1-euro-belgicko-2006-unc.html
+status: ok
+name: 1 Euro Belgicko 2006 (UNC)
+reference: BE2006OC02
+categories: 1 Euro obehové
+price_eur: 27
+availability: Posledné kusy na sklade
+description_on_page: Národná strana mince vyobrazuje portrét jeho výsosti Alberta II., kráľa Belgicka
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Belgicko
+- Rok: 2006
+- Náklad: 43.018
+- Kvalita: UNC
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Mincovňa: Belgická kráľovská mincovňa
+- Poznámka: Dostupná len v ofic.sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5152-1.jpg

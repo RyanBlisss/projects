@@ -1,0 +1,23 @@
+product_id: 12333
+url: https://www.euromince.sk/sk/rakusko/12333-25-euro-rakusko-2021-smart-mobility-strieborna-niobium-minca-unc.html
+status: ok
+name: 25 Euro Rakúsko 2021 - Smart Mobility strieborná niobium minca (UNC)
+reference: AT2021AG77
+categories: 25 Euro pamätné, Rakúsko
+price_eur: 77
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 Euro
+- Krajina: Rakúsko
+- Rok: 2021
+- Náklad: 65.000
+- Kvalita: UNC
+- Prevedenie: Niob + Ag 900
+- Balenie: Etui
+- Mincovňa: Münze Österreich
+- Poznámka: 9g Ø 34mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12333-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12333-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12333-3.jpg

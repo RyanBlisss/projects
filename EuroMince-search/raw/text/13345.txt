@@ -1,0 +1,19 @@
+product_id: 13345
+url: https://www.euromince.sk/sk/irsko/13345-irsko-2021-sada-8-minci-unc.html
+status: ok
+name: Írsko 2021 sada 8 mincí (UNC)
+reference: IR2021SS01
+categories: Sypané sady, Írsko
+price_eur: 38.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Írsko
+- Rok: 2021
+- Náklad: 5.000
+- Kvalita: UNC
+- Balenie: Blister
+- Mincovňa: Írska mincovňa Dublin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13345-1.jpg

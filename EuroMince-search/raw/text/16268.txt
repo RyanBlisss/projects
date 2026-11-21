@@ -1,0 +1,20 @@
+product_id: 16268
+url: https://www.euromince.sk/sk/2023/16268-2-euro-vatikan-2023-perugino-proof.html
+status: ok
+name: 2 Euro Vatikán 2023 - Perugino (Proof)
+reference: VT2023CP02
+categories: 2 Euro proof, 2023
+price_eur: 59
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Vatikan
+- Rok: 2023
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16268-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16268-2.jpg

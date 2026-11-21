@@ -1,0 +1,20 @@
+product_id: 11341
+url: https://www.euromince.sk/sk/2-euro-bu-karty/11341-2-euro-grecko-2020-100-vyrocie-zjednotenia-tracie-s-greckom-bu.html
+status: ok
+name: 2 Euro Grécko 2020 - 100. výročie zjednotenia Trácie s Gréckom (BU)
+reference: GR2020CK02
+categories: 2 Euro BU karty
+price_eur: 19
+availability: Vypredané
+description_on_page: Trácia bola historickým územím na juhovýchodnom Balkáne medzi Egejským, Marmarským a Čiernym morom. V období 1. – 6. storočia bolo toto územie rímskou a byzantskou provinciou. V súčasnosti pod Tráciou myslíme severovýchodný región Grécka, ktoré bolo v roku 1920 obsadené gréckymi vojskami a stalo sa súčasťou Grécka. Hlavným mestom je Komotini.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Grécko
+- Rok: 2020
+- Náklad: 5.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11341-1.jpg

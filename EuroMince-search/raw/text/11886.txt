@@ -1,0 +1,24 @@
+product_id: 11886
+url: https://www.euromince.sk/sk/vatikan/11886-5-euro-vatikan-2020-svetovy-den-migrantov-proof.html
+status: ok
+name: 5 Euro Vatikán 2020 Svetový deň migrantov (Proof)
+reference: VT2020VC11
+categories: 5 Euro pamätné, Vatikán
+price_eur: 79
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Vatikan
+- Rok: 2020
+- Náklad: 3.300
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 18 g
+- Balenie: Etui
+- Iné: 32 mm
+- Emisná cena: 58 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11886-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11886-2.jpg

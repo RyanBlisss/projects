@@ -1,0 +1,20 @@
+product_id: 7822
+url: https://www.euromince.sk/sk/slovensko/7822-subor-9-slovenskych-minci-bu.html
+status: ok
+name: Súbor 9 Slovenských mincí (BU)
+reference: SK2018ST09
+categories: Oficiálne sady, Slovensko
+price_eur: 39
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Slovensko
+- Rok: 2018
+- Náklad: 5.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7822-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7822-2.jpg

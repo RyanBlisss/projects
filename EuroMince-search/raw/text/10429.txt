@@ -1,0 +1,20 @@
+product_id: 10429
+url: https://www.euromince.sk/sk/2020/10429-2-euro-taliansko-2020-narodny-hasicsky-zbor-bu.html
+status: ok
+name: 2 Euro Taliansko 2020 - Národný hasičský zbor (BU)
+reference: IT2020CK01
+categories: 2 Euro BU karty, 2020
+price_eur: 15.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2020
+- Náklad: 20.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10429-1.jpg

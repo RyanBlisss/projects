@@ -1,0 +1,22 @@
+product_id: 13473
+url: https://www.euromince.sk/sk/2021/13473-2-euro-malta-2021-hrdinovia-pandemie-bu.html
+status: ok
+name: 2 Euro Malta 2021 - Hrdinovia pandémie (BU)
+reference: MT2021CK01
+categories: 2 Euro BU karty, 2021
+price_eur: 75
+availability: Vypredané
+description_on_page: Epidémia COVID značne zmenila naše životy. Tak, ako na celom svete, aj na Malte bol tlak na zdravotnú starostlivosť obrovský, zdravotníci boli neustále v službe pripravení pomáhať pacientom vo dne v noci. Maltská mincovňa dáva práve zdravotnícky personál do centra pozornosti a ako znak vďaky vydáva 2 eurovú mincu "Hrdinovia pandémie". Minca je prvý krát vydávaná v blistri (rozmer rovnaký, ako staršie talianske karty, resp. karty zo San Marina). Výnimočnosť mince je podčiarknutá asi veľmi nízkym nákladom 60.000 mincí.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Malta
+- Rok: 2021
+- Náklad: 60.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13473-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13473-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13473-3.jpg

@@ -1,0 +1,20 @@
+product_id: 5843
+url: https://www.euromince.sk/sk/oficialne-sady/5843-sada-8-minci-holandsko-2006-bu.html
+status: ok
+name: Holandsko 2006 sada 8 mincí (BU)
+reference: NL2006ST01
+categories: Oficiálne sady
+price_eur: 14.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Holandsko
+- Rok: 2006
+- Náklad: 45.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5843-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5843-2.jpg

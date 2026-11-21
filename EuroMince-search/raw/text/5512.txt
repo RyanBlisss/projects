@@ -1,0 +1,21 @@
+product_id: 5512
+url: https://www.euromince.sk/sk/katalog/5512-2-euro-francuzsko-2010-unc.html
+status: ok
+name: 2 Euro Francúzsko 2010 (UNC)
+reference: FR2010OC01
+categories: none
+price_eur: 25
+availability: Vypredané
+description_on_page: Francúzske euromince vstúpili do platnosti 1. januára 2002. Mince 1 a 2 eurá navrhol Joaguim Jimanez. Minca vyobrazuje strom symbolizujúci život, kontinuitu a rast, ktorý je obsiahnutý v šesťuholníku a obklopené mottom Francúzskej revolúcie - "Voľnosť, rovnosť, bratstvo". Hlavný motív doplňa 12 hviezd symbolizujúcich Európsku úniu, písmená RF - République Francaise a rok vyrazenia mince.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Francúzsko
+- Rok: 2010
+- Náklad: 44.814
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+- Poznámka: dostupnosť len v oficiálnych sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5512-1.jpg

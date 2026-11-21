@@ -1,0 +1,23 @@
+product_id: 12731
+url: https://www.euromince.sk/sk/5-euro-pamatne/12731-5-euro-san-marino-2016-milosrdenstvo-bu.html
+status: ok
+name: 5 Euro San Marino 2016 - Milosrdenstvo (BU)
+reference: SM2016VC01
+categories: 5 Euro pamätné
+price_eur: 8.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: San Marino
+- Rok: 2016
+- Náklad: 82.600
+- Kvalita: BU
+- Prevedenie: Bimetallic 
+- Hmotnosť: 9.2 g
+- Balenie: Karta
+- Iné: Diameter 27.5 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12731-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12731-2.jpg

@@ -1,0 +1,20 @@
+product_id: 5044
+url: https://www.euromince.sk/sk/oficialne-sady/5044-san-marino-2017-sada-s-novym-motivom-s-5-euro-ag-mincou-bu.html
+status: ok
+name: San Marino 2017 sada s novým motívom s 5 Euro Ag mincou (BU)
+reference: SM2017ST02
+categories: Oficiálne sady
+price_eur: 69
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 8,88 Euro
+- Krajina: San Marino
+- Rok: 2017
+- Náklad: 13.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5044-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5044-2.jpg

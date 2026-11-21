@@ -1,0 +1,19 @@
+product_id: 16923
+url: https://www.euromince.sk/sk/katalog/16923-2-euro-holandsko-2014-holland-coin-fair-bu.html
+status: ok
+name: 2 Euro Holandsko 2014 - Holland coin fair (BU)
+reference: NL2014CK28
+categories: none
+price_eur: 42
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Holandsko
+- Rok: 2014
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16923-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16923-2.jpg

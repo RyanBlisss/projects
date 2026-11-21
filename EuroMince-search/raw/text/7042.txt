@@ -1,0 +1,22 @@
+product_id: 7042
+url: https://www.euromince.sk/sk/2-euro-pamatne/7042-2-euro-vatikan-2017-svaty-peter-a-pavol-unc-bez-foldra.html
+status: ok
+name: 2 Euro Vatikán 2017 - Svätý Peter a Pavol (UNC bez foldra)
+reference: VT2017CC01
+categories: 2 Euro pamätné
+price_eur: 51.5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Vatikan
+- Rok: 2017
+- Náklad: 80.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Kapsula
+- Dátum emisie: 1.6.2017
+- Emisná cena: 18 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7042-1.jpg

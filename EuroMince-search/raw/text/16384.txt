@@ -1,0 +1,19 @@
+product_id: 16384
+url: https://www.euromince.sk/sk/2023/16384-2-euro-portugalsko-2023-svetove-dni-mladeze-proof.html
+status: ok
+name: 2 Euro Portugalsko 2023 - Svetové dni mládeže (Proof)
+reference: PT2023CP01
+categories: 2 Euro proof, 2023
+price_eur: 29.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Portugalsko
+- Rok: 2023
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16384-1.jpg

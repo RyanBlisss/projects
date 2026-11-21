@@ -1,0 +1,19 @@
+product_id: 14773
+url: https://www.euromince.sk/sk/1-euro-obehove/14773-1-euro-lotyssko-2022-unc.html
+status: ok
+name: 1 Euro Lotyšsko 2022 (UNC)
+reference: LT2022OC02
+categories: 1 Euro obehové
+price_eur: 8
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Lotyšsko
+- Rok: 2022
+- Náklad: 7.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14773-1.jpg

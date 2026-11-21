@@ -1,0 +1,21 @@
+product_id: 405
+url: https://www.euromince.sk/sk/san-marino/405-san-marino-2007-oficialna-sada-9-minci-bu.html
+status: ok
+name: San Marino 2007 oficiálna sada 9 mincí (BU)
+reference: SM2007ST01
+categories: Oficiálne sady, San Marino
+price_eur: 52.9
+availability: Posledné kusy na sklade
+description_on_page: Oficiálna sada 9 mincí miništátu San Marino z roku 2007 v BU kvalite: od 1 centu po 2 Euro mincu a k tomu strieborná 5 Euro minca.
+facts:
+- Nominálna hodnota: 8,88 Euro
+- Krajina: San Marino
+- Rok: 2007
+- Náklad: 70.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/405-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/405-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/405-3.jpg

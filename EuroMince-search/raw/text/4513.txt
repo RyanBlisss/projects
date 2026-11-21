@@ -1,0 +1,20 @@
+product_id: 4513
+url: https://www.euromince.sk/sk/10-cent-obehove/4513-10-cent-belgicko-2010-unc.html
+status: ok
+name: 10 cent Belgicko 2010 (UNC)
+reference: BE2010OC05
+categories: 10 cent obehové
+price_eur: 0.6
+availability: Vypredané
+description_on_page: Národná strana mince vyobrazuje portrét jeho výsosti Alberta II., kráľa Belgicka
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Belgicko
+- Rok: 2010
+- Náklad: 20.000.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4513-1.jpg

@@ -1,0 +1,22 @@
+product_id: 15642
+url: https://www.euromince.sk/sk/san-marino/15642-san-marino-2022-sada-10-minci-proof.html
+status: ok
+name: San Marino 2022 sada 10 mincí (Proof)
+reference: SM2022PS01
+categories: Oficiálne sady, San Marino
+price_eur: 259
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 7,88 Euro
+- Krajina: San Marino
+- Rok: 2022
+- Náklad: 2.300
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15642-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15642-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15642-3.jpg

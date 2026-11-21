@@ -1,0 +1,20 @@
+product_id: 8682
+url: https://www.euromince.sk/sk/2019/8682-2-euro-estonsko-2019-150-vyrocie-estonskeho-festivalu-piesni-bu.html
+status: ok
+name: 2 Euro Estónsko 2019 - 150. výročie Estónskeho festivalu piesní (BU)
+reference: ET2019CK01
+categories: 2 Euro BU karty, 2019
+price_eur: 18.9
+availability: Vypredané
+description_on_page: Tradícia estónskeho festivalu piesní sa zrodila v roku 1869. Je dôležitou súčasťou estónskeho národného vedomia. Festival sa v súčasnosti koná v Tallinne každých päť rokov. Na festivale v roku 2014 vystúpilo pred divákmi viac ako 33 000 spevákov. Spoločný spevácky zbor pozostával z 22 000 spevákov. Na minci sa nachádzajú tri spievajúce deti uprostred, obklopené notami, ktoré sa odrážajú zo steny laululavského javiska v Tallinne.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Estónsko
+- Rok: 2019
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 28.5.2019
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8682-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8682-2.jpg

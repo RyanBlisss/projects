@@ -1,0 +1,19 @@
+product_id: 14786
+url: https://www.euromince.sk/sk/50-cent-obehove/14786-50-cent-vatikan-2022-unc.html
+status: ok
+name: 50 cent Vatikán 2022 (UNC)
+reference: VT2022OC03
+categories: 50 cent obehové
+price_eur: 4.75
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Vatikan
+- Rok: 2022
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14786-1.jpg

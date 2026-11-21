@@ -1,0 +1,19 @@
+product_id: 16766
+url: https://www.euromince.sk/sk/2007/16766-2-euro-nemecko-2007-a-meklenbursko-predpomoransko-zamok-mecklenburg-vorpommern-pozlatena-unc.html
+status: ok
+name: 2 Euro Nemecko 2007 "A" Meklenbursko-Predpomoransko: zámok Mecklenburg-Vorpommern (pozlátená UNC)
+reference: GE2007GC02
+categories: 2 Euro farebné, 2007
+price_eur: 8.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Nemecko
+- Rok: 2007
+- Kvalita: UNC
+- Prevedenie: Farebné (vnútorná časť národnej strany farebne zvýraznená)
+- Balenie: Kapsula
+- Iné: "A" - Berlin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16766-1.jpg

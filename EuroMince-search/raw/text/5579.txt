@@ -1,0 +1,21 @@
+product_id: 5579
+url: https://www.euromince.sk/sk/2-euro-proof-/5579-2-euro-belgicko-2017-univerzita-v-liege-proof.html
+status: ok
+name: 2 Euro Belgicko 2017 - Univerzita v Liege (Proof)
+reference: BE2017CP01
+categories: 2 Euro proof
+price_eur: 24.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Belgicko
+- Rok: 2017
+- Náklad: 5.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Dátum emisie: 21.4.2017
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5579-1.jpg

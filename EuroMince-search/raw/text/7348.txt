@@ -1,0 +1,24 @@
+product_id: 7348
+url: https://www.euromince.sk/sk/taliansko/7348-10-euro-taliansko-2003-predsednictvo-bu.html
+status: ok
+name: 10 Euro Taliansko 2003 - Predsedníctvo (BU)
+reference: IT2003XC14
+categories: 10 Euro pamätné, Taliansko
+price_eur: 35
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Taliansko
+- Rok: 2003
+- Náklad: 40.000
+- Kvalita: BU
+- Prevedenie: Ag 925
+- Hmotnosť: 22 g
+- Balenie: Etui
+- Iné: 34 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7348-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7348-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7348-3.jpg

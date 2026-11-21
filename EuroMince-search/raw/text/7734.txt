@@ -1,0 +1,3 @@
+product_id: 7734
+url: https://www.euromince.sk/sk/slovensko/7734-obal-na-subor-8-slovenskych-minci-2012-malokarpatsko.html
+status: 404, the sitemap lists this URL but the page is gone

@@ -1,0 +1,23 @@
+product_id: 11265
+url: https://www.euromince.sk/sk/estonsko/11265-10-euro-estonsko-2015-eduard-vilde-150-proof.html
+status: ok
+name: 10 Euro Estónsko 2015 - Eduard Vilde 150 (Proof)
+reference: ET2015VC81
+categories: 10 Euro pamätné, Estónsko
+price_eur: 40
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Estónsko
+- Rok: 2015
+- Náklad: 5.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 28,28 g
+- Balenie: Etui
+- Iné: Ø 38,61 mm
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11265-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11265-2.jpg

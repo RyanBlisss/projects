@@ -1,0 +1,20 @@
+product_id: 5297
+url: https://www.euromince.sk/sk/oficialne-sady/5297-san-marino-2003-sada-s-5-euro-ag-mincou-bu.html
+status: ok
+name: San Marino 2003 sada s 5 Euro Ag mincou (BU)
+reference: SM2003ST01
+categories: Oficiálne sady
+price_eur: 69
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 8,88 Euro
+- Krajina: San Marino
+- Rok: 2003
+- Náklad: 70.000
+- Kvalita: BU
+- Balenie: Blister
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5297-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5297-2.jpg

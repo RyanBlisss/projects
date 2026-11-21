@@ -1,0 +1,21 @@
+product_id: 3524
+url: https://www.euromince.sk/sk/10-cent-obehove/3524-10-cent-belgicko-2009-bu.html
+status: ok
+name: 10 cent Belgicko 2009 (BU)
+reference: BE2009OC05
+categories: 10 cent obehové
+price_eur: 12
+availability: Vypredané
+description_on_page: Národná strana mince vyobrazuje portrét jeho výsosti Alberta II., kráľa Belgicka
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Belgicko
+- Rok: 2009
+- Náklad: 25.000
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Belgická kráľovská mincovňa
+- Poznámka: Dostupná len v ofic.sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3524-1.jpg

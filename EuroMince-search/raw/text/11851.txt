@@ -1,0 +1,20 @@
+product_id: 11851
+url: https://www.euromince.sk/sk/2-euro-pamatne/11851-2-euro-litva-2020-krizova-hora-unc.html
+status: ok
+name: 2 Euro Litva 2020 - Krížová hora (UNC)
+reference: LI2020CC02
+categories: 2 Euro pamätné
+price_eur: 3.5
+availability: Na sklade
+description_on_page: Kryžių kalnas alebo Krížová hora je pútnické miesto, jedno z najznámejších pamiatok v severnej Litve. Nachádza sa 12 km severne od mesta Šiauliai. Od roku 1831 sem katolícki pútnici priniesli kríže, krucifixy, sochy Panny Márie, rezbárske práce litovských vlastencov, tisíce ružencov. Počet krížov neevidujú, podľa odhadov je to asi 100 000 v roku 2006. Presný pôvod zvyku ponechávania krížov na kopci je neistý. Predpokladá sa, že súvisí s faktom, že v roku 1795 sa Litva stala súčasťou Ruskej ríše, proti čomu sa Poliaci a Litovčania neúspešne vzbúrili v rokoch 1831 a 1863. Keďže rodiny nedokázali nájsť telá zahynutých povstalcov, začali namiesto bývalého hradiska stavať symbolické kríže.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Litva
+- Rok: 2020
+- Náklad: 500.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Dátum emisie: 4.11.2020
+- Mincovňa: Národná mincovňa Litva - Vilnius
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11851-1.jpg

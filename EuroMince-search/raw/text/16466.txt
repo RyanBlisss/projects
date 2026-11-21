@@ -1,0 +1,22 @@
+product_id: 16466
+url: https://www.euromince.sk/sk/10-euro-pamatne/16466-10-euro-francuzsko-2022-lopera-garnier-proof.html
+status: ok
+name: 10 Euro Francúzsko 2022 - L'Opéra Garnier (Proof)
+reference: FR2022XC74
+categories: 10 Euro pamätné
+price_eur: 85
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Francúzsko
+- Rok: 2022
+- Náklad: 7.500
+- Kvalita: Proof
+- Prevedenie: Ag 999
+- Hmotnosť: 22,2 g
+- Balenie: Etui
+- Iné: 37 mm
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16466-1.jpg

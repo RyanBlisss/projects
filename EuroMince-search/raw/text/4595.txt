@@ -1,0 +1,20 @@
+product_id: 4595
+url: https://www.euromince.sk/sk/holandsko/4595-5-euro-holandsko-2010-vodny-svet-bu-karta.html
+status: ok
+name: 5 Euro Holandsko 2010 - Vodný svet (BU karta)
+reference: NL2010VC02
+categories: 5 Euro pamätné, Holandsko
+price_eur: 8.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Holandsko
+- Rok: 2010
+- Kvalita: UNC
+- Prevedenie: medená, postriebrená
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4595-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4595-2.jpg

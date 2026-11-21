@@ -1,0 +1,3 @@
+product_id: 11512
+url: https://www.euromince.sk/sk/2-euro-pamatne/11512-2-euro-nemecko-2020-adfgj-varsavske-poklaknutie-unc.html
+status: 404, the sitemap lists this URL but the page is gone

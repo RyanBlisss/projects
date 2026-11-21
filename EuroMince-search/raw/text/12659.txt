@@ -1,0 +1,20 @@
+product_id: 12659
+url: https://www.euromince.sk/sk/taliansko/12659-taliansko-2021-sada-8-minci-bu.html
+status: ok
+name: Taliansko 2021 sada 8 mincí (BU)
+reference: IT2021ST01
+categories: Oficiálne sady, Taliansko
+price_eur: 29.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Taliansko
+- Rok: 2021
+- Náklad: 10.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12659-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12659-2.jpg

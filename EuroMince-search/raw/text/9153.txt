@@ -1,0 +1,22 @@
+product_id: 9153
+url: https://www.euromince.sk/sk/slovinsko/9153-3-euro-slovinsko-2019-unc.html
+status: ok
+name: 3 Euro Slovinsko 2019 (UNC)
+reference: SL2019OC51
+categories: 3 Euro pamätné, Slovinsko
+price_eur: 9.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3 Euro
+- Krajina: Slovinsko
+- Rok: 2019
+- Náklad: 70.000
+- Kvalita: UNC
+- Hmotnosť: 15 g
+- Balenie: Zap. sáčok
+- Emisná cena: 3 Euro
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9153-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9153-2.jpg

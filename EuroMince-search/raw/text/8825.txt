@@ -1,0 +1,21 @@
+product_id: 8825
+url: https://www.euromince.sk/sk/2015/8825-2-euro-lotyssko-2015-30-rokov-europskej-vlajky-bu-karta.html
+status: ok
+name: 2 Euro Lotyšsko 2015 - 30 rokov Europskej vlajky  (BU karta)
+reference: LT2015CK07
+categories: 2 Euro BU karty, 2015
+price_eur: 19.9
+availability: Vypredané
+description_on_page: Na národnej strane mince je zobrazená vlajka Európskej únie ako symbol, ktorý spája ľudí rovnakými víziami a ideálmi lepšej spoločnej budúcnosti. Dvanásť hviezd, ktoré sa zmenili na ľudské postavy, predstavuje zrodenie novej Európy. Vpravo hore sa v opise nachádza názov vydávajúcej krajiny a letopočty „1985 – 2015“. Štylizované iniciálky autora výtvarného návrhu národnej strany mince Georgea Stamatopoulosa „ΓΣ“ sú umiestnené v pravej spodnej časti mincového poľa. Pri okraji pamätnej euromince je dvanásť do kruhu umiestnených hviezd Európskej únie.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Lotyšsko
+- Rok: 2015
+- Náklad: 5.000 BU
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 2.11.2015
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8825-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8825-2.jpg

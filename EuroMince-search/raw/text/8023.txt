@@ -1,0 +1,19 @@
+product_id: 8023
+url: https://www.euromince.sk/sk/euromince/8023-2-euro-slovensko-2019-unc.html
+status: ok
+name: 2 Euro Slovensko 2019 (UNC)
+reference: SK2019OC01
+categories: Euromince
+price_eur: 19
+availability: Vypredané
+description_on_page: Slovenská národná 2 Euro minca vyobrazuje symbol Slovenskej Republiky - dvojitý kríž, vztýčený na strednom vyvýšenom vŕšku trojvršia. Autorom je Ivan Rehák.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Slovensko
+- Rok: 2019
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8023-1.jpg

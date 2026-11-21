@@ -1,0 +1,17 @@
+product_id: 14347
+url: https://www.euromince.sk/sk/sypane-sady/14347-spanielsko-2022-sada-8-eurominci-unc.html
+status: ok
+name: Španielsko 2022 sada 8 euromincí (UNC)
+reference: SP2022SS01
+categories: Sypané sady
+price_eur: 6.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Španielsko
+- Rok: 2022
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14347-1.jpg

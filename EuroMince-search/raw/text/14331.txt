@@ -1,0 +1,23 @@
+product_id: 14331
+url: https://www.euromince.sk/sk/holandsko/14331-5-euro-holandsko-2010-vodny-svet-proof-karta.html
+status: ok
+name: 5 Euro Holandsko 2010 - Vodný svet (Proof karta)
+reference: NL2010VC62
+categories: 5 Euro pamätné, Holandsko
+price_eur: 29
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Holandsko
+- Rok: 2010
+- Náklad: 17.500
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 15,5 g
+- Balenie: Karta
+- Iné: 33 mm
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14331-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14331-2.jpg

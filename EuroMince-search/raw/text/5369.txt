@@ -1,0 +1,19 @@
+product_id: 5369
+url: https://www.euromince.sk/sk/holandsko/5369-5-euro-holandsko-2016-wadden-unc-karta.html
+status: ok
+name: 5 Euro Holandsko 2016 Wadden (UNC karta)
+reference: NL2016VC74
+categories: 5 Euro pamätné, Holandsko
+price_eur: 7.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Holandsko
+- Rok: 2016
+- Kvalita: UNC
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5369-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5369-2.jpg

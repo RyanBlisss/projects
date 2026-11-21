@@ -1,0 +1,20 @@
+product_id: 6888
+url: https://www.euromince.sk/sk/20-cent-obehove/6888-20-cent-san-marino-2010-unc.html
+status: ok
+name: 20 cent San Marino 2010  (UNC)
+reference: SM2010OC04
+categories: 20 cent obehové
+price_eur: 4.5
+availability: Vypredané
+description_on_page: San Marino bolo založené 3. septembra 301 Svätým Marinom ako najstaršia zachovaná r epublika. Podľa legendy bol kamenárom z ostrova Rab (dnešné Chorvátsko), ktorý musel utiecť pred prenasledovaním pre jeho kresťanskú vieru. Na jeho počesť je 3. september štátnym sviatkom. Designer: Frantisek Chochola Rytec: Ettore Lorenzo Frapiccini (ELF INC) Značka: R (Rím)
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: San Marino
+- Rok: 2010
+- Náklad: 56.600
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6888-1.jpg

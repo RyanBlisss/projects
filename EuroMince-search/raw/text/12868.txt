@@ -1,0 +1,16 @@
+product_id: 12868
+url: https://www.euromince.sk/sk/katalog/12868-svedsko-4-mince-1992-2009-unc.html
+status: ok
+name: Švédsko 4 mince 1992-2009 (UNC)
+reference: WC01EU2009
+categories: none
+price_eur: 7.25
+availability: Vypredané
+description_on_page: none
+facts:
+- Krajina: Švédsko
+- Rok: 1992-2009
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12868-1.jpg

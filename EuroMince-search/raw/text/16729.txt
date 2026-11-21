@@ -1,0 +1,18 @@
+product_id: 16729
+url: https://www.euromince.sk/sk/2023/16729-2-euro-malta-2023-nicolaus-copernicus-farebna-unc.html
+status: ok
+name: 2 Euro Malta 2023 - Nicolaus Copernicus (farebná UNC)
+reference: MT2023FCT05
+categories: 2 Euro farebné, 2023
+price_eur: 55
+availability: Posledné kusy na sklade
+description_on_page: Mikuláš Kopernik (1473–1543) bol astronóm, matematik, filozof, humanista, kanonik v katolíckej cirkvi a ekonóm, ktorý pôsobil na území Poľska. Bol to významný predstaviteľ renesančnej filozofie. Najznámejší je ako vedec, ktorý nahradil geocentrický obraz sveta heliocentrickým: deklaroval, že centrom slnečnej sústavy nie je Zem, ako si v tej dobe mysleli všetci učenci, ale Slnko, okolo ktorého sa pohybujú planéty po kruhových dráhach.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Malta
+- Rok: 2023
+- Kvalita: BU
+- Prevedenie: Farebné (vnútorná časť národnej strany farebne zvýraznená)
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16729-1.jpg

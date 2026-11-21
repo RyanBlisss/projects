@@ -1,0 +1,20 @@
+product_id: 16327
+url: https://www.euromince.sk/sk/2023/16327-2-euro-belgicko-2023-art-nouveau-bu-s-francuzskym-textom.html
+status: ok
+name: 2 Euro Belgicko 2023 - Art Nouveau (BU s francúzskym textom)
+reference: BE2023CK01
+categories: 2 Euro BU karty, 2023
+price_eur: 9.9
+availability: Posledné kusy na sklade
+description_on_page: Nová minca je venovaná secesii - móde a životného štýlu na konci 19. a začiatkom 20. storočia. Secesia (francúzsky Art Nouveau) je štýl charakteristický dekoráciami a úžitkovým umením. Dizajn mince je výnimočný - vyobrazuje dekoratívny detail z fasády „Hotela Van Eetvelde“, ikonického mestského domu v Bruseli. Dom navrhol belgický secesný architekt Victor Horta a bol zaradený do svetového dedičstva UNESCO. Vpravo sú umiestnené iniciály dizajnérky Iris Bruijns. Vľavo je Merkúrov prútik - značka mincovne Utrecht, spolu so značkou riaditeľa belgickej mincovne.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Belgicko
+- Rok: 2023
+- Náklad: 150.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16327-1.jpg

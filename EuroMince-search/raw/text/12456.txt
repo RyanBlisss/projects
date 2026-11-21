@@ -1,0 +1,19 @@
+product_id: 12456
+url: https://www.euromince.sk/sk/2014/12456-nemecko-2014-a-sada-9-eurominci-unc.html
+status: ok
+name: Nemecko 2014 "A" sada 9 euromincí (UNC)
+reference: GE2014ST01
+categories: Oficiálne sady, 2014
+price_eur: 16.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Nemecko
+- Rok: 2014
+- Kvalita: BU
+- Balenie: Karta
+- Iné: "A" - Berlin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12456-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12456-2.jpg

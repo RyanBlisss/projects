@@ -1,0 +1,21 @@
+product_id: 720
+url: https://www.euromince.sk/sk/20-cent-obehove/720-20-cent-belgicko-2009-bu.html
+status: ok
+name: 20 cent Belgicko 2009 (BU)
+reference: BE2009OC04
+categories: 20 cent obehové
+price_eur: 0.6
+availability: Vypredané
+description_on_page: Národná strana mince vyobrazuje portrét jeho výsosti Alberta II., kráľa Belgicka
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Belgicko
+- Rok: 2009
+- Náklad: 30.100.000
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Belgická kráľovská mincovňa
+- Poznámka: Dostupná len v ofic.sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/720-1.jpg

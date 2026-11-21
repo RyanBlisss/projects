@@ -1,0 +1,20 @@
+product_id: 2933
+url: https://www.euromince.sk/sk/50-cent-obehove/2933-50-cent-slovinsko-2010-unc.html
+status: ok
+name: 50 cent Slovinsko 2010 (UNC)
+reference: SL2010OC03
+categories: 50 cent obehové
+price_eur: 1.7
+availability: Na sklade
+description_on_page: Slovinské euromince boli prvé s novou spoločnou stranou mince - vyobrazená modifikovaná, nová mapa Európy. Na 50 centovej minci je hora Triglav pod súhvezdím Raka (Slovinsko vyhlásilo nezávislosť v období Raka) a nápis „Oj Triglav moj dom“ (po slovensky „Ó Triglav, môj domov“).
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Slovinsko
+- Rok: 2010
+- Náklad: 70.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2933-1.jpg

@@ -1,0 +1,22 @@
+product_id: 16478
+url: https://www.euromince.sk/sk/5-euro-pamatne/16478-5-euro-lotyssko-2023-vzrusujuce-piesne-proof.html
+status: ok
+name: 5 Euro Lotyšsko 2023 - Vzrušujúce piesne (Proof)
+reference: LT2023AG06
+categories: 5 Euro pamätné
+price_eur: 97
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Lotyšsko
+- Rok: 2023
+- Náklad: 4.000
+- Kvalita: Proof
+- Prevedenie: Ag 999
+- Hmotnosť: 22 g
+- Balenie: Etui
+- Iné: 52 x 25 mm
+- Mincovňa: UAB Lietuvos monetu
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16478-1.jpg

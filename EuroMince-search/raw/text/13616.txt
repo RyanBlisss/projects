@@ -1,0 +1,20 @@
+product_id: 13616
+url: https://www.euromince.sk/sk/oficialne-sady/13616-monaco-2001-sada-8-minci-bu.html
+status: ok
+name: Monaco 2001 sada 8 mincí (BU)
+reference: MC2001ST01
+categories: Oficiálne sady
+price_eur: 249
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Monaco
+- Rok: 2001
+- Náklad: 20.000
+- Kvalita: BU
+- Balenie: Folder
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13616-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13616-2.jpg

@@ -1,0 +1,20 @@
+product_id: 17259
+url: https://www.euromince.sk/sk/katalog/17259-2-euro-spanielsko-2024-unc.html
+status: ok
+name: 2 Euro Španielsko 2024 (UNC)
+reference: SP2024OC01
+categories: none
+price_eur: 3.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Španielsko
+- Rok: 2024
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Hmotnosť: 8,5 g
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17259-1.jpg

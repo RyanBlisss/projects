@@ -1,0 +1,24 @@
+product_id: 14284
+url: https://www.euromince.sk/sk/taliansko/14284-10-euro-taliansko-2009-guglielmo-marconi-proof.html
+status: ok
+name: 10 Euro Taliansko 2009 - Guglielmo Marconi (Proof)
+reference: IT2009XC13
+categories: 10 Euro pamätné, Taliansko
+price_eur: 32
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Taliansko
+- Rok: 2009
+- Náklad: 12.260
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 22 g
+- Balenie: Etui
+- Iné: 34 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14284-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14284-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14284-3.jpg

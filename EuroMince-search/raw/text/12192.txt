@@ -1,0 +1,23 @@
+product_id: 12192
+url: https://www.euromince.sk/sk/taliansko/12192-5-euro-taliansko-2019-berlinsky-mur-proof.html
+status: ok
+name: 5 Euro Taliansko 2019 - Berlínsky múr (Proof)
+reference: IT2019VXC18
+categories: 5 Euro pamätné, Taliansko
+price_eur: 57.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Taliansko
+- Rok: 2019
+- Náklad: 6.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 18 g
+- Balenie: Etui
+- Iné: 32 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12192-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12192-2.jpg

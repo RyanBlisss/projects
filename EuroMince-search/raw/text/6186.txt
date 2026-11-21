@@ -1,0 +1,24 @@
+product_id: 6186
+url: https://www.euromince.sk/sk/finsko/6186-20-euro-finsko-2018-topelius-proof.html
+status: ok
+name: 20 Euro Fínsko 2018 - Topelius (Proof)
+reference: FI2018XC01
+categories: 20 Euro pamätné, Fínsko
+price_eur: 59
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Fínsko
+- Rok: 2018
+- Náklad: 4.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 25.5 g
+- Balenie: Etui
+- Iné: 38.6 mm
+- Dátum emisie: 12.1.2018
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6186-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6186-2.jpg

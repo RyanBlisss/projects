@@ -1,0 +1,22 @@
+product_id: 3777
+url: https://www.euromince.sk/sk/san-marino/3777-10-euro-san-marino-2006-antonio-canova-proof.html
+status: ok
+name: 10 Euro San Marino 2006 - Antonio Canova (Proof)
+reference: SM2006AG02
+categories: 10 Euro pamätné, San Marino
+price_eur: 35
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: San Marino
+- Rok: 2006
+- Náklad: 17.859
+- Kvalita: Proof
+- Prevedenie: Ag 925/1000
+- Hmotnosť: 22 g
+- Balenie: Kapsula
+- Iné: Diameter 34 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3777-1.jpg

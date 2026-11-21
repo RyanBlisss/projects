@@ -1,0 +1,23 @@
+product_id: 15187
+url: https://www.euromince.sk/sk/14-euro-pamatne-/15187-1-4-euro-francuzsko-2021-korunovanie-napoleona-i-louvre-unc.html
+status: ok
+name: 1/4 Euro Francúzsko 2021 - Korunovanie Napoleona I. - Louvre (UNC)
+reference: FR2021XC01
+categories: 1/4 Euro pamätné
+price_eur: 6.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1/4 Euro
+- Krajina: Francúzsko
+- Rok: 2021
+- Náklad: 500.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Hmotnosť: 15,8 g
+- Balenie: Zap. sáčok
+- Iné: 25.75 mm
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15187-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15187-2.jpg

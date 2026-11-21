@@ -1,0 +1,17 @@
+product_id: 9931
+url: https://www.euromince.sk/sk/katalog/9931-kuba-3-mince-1999-2001-unc.html
+status: ok
+name: Kuba 3 mince 1999-2001 (UNC)
+reference: WC30UST007
+categories: none
+price_eur: 3.3
+availability: Vypredané
+description_on_page: none
+facts:
+- Krajina: Kuba
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: 733.3, 576.1-2
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9931-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9931-2.jpg

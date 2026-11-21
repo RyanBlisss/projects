@@ -1,0 +1,19 @@
+product_id: 15768
+url: https://www.euromince.sk/sk/2023/15768-2-euro-nemecko-2023-adfgj-hamburg-proof.html
+status: ok
+name: 2 Euro Nemecko 2023 "ADFGJ"  - Hamburg (Proof)
+reference: GE2023CP06
+categories: 2 Euro proof, 2023
+price_eur: 41.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 x 2 Euro
+- Krajina: Nemecko
+- Rok: 2023
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Iné: ADFGJ sada
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15768-1.jpg

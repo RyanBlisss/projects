@@ -1,0 +1,19 @@
+product_id: 15659
+url: https://www.euromince.sk/sk/francuzsko/15659-2-euro-francuzsko-2023-olympijske-hry-pariz-2024-zelena-bu-karta.html
+status: ok
+name: 2 Euro Francúzsko 2023 - Olympijské hry Paríž 2024 (zelená BU karta)
+reference: FR2023CK11
+categories: 2 Euro BU karty, Francúzsko
+price_eur: 12.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Francúzsko
+- Rok: 2023
+- Náklad: 100.000
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15659-1.jpg

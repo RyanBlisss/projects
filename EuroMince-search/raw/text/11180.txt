@@ -1,0 +1,19 @@
+product_id: 11180
+url: https://www.euromince.sk/sk/2020/11180-san-marino-2020-sada-s-novym-motivom-unc.html
+status: ok
+name: San Marino 2020 sada s novým motívom (UNC)
+reference: SM2020SS01
+categories: Sypané sady, 2020
+price_eur: 39.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: San Marino
+- Rok: 2020
+- Náklad: 24.000
+- Kvalita: UNC
+- Balenie: Blister
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11180-1.jpg

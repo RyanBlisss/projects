@@ -1,0 +1,21 @@
+product_id: 6693
+url: https://www.euromince.sk/sk/2-euro-pamatne/6693-2-euro-portugalsko-2018-250-rokov-mincovne-incm-unc.html
+status: ok
+name: 2 Euro Portugalsko 2018 - 250 rokov mincovne INCM (UNC)
+reference: PT2018CC01
+categories: 2 Euro pamätné
+price_eur: 4.2
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Portugalsko
+- Rok: 2018
+- Náklad: 520.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Dátum emisie: 05/2018
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6693-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6693-2.jpg

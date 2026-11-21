@@ -1,0 +1,20 @@
+product_id: 2827
+url: https://www.euromince.sk/sk/2-cent-obehove/2827-2-cent-malta-2012-unc.html
+status: ok
+name: 2 cent Malta 2012 (UNC)
+reference: MT2012OC07
+categories: 2 cent obehové
+price_eur: 3
+availability: Posledné kusy na sklade
+description_on_page: Malta prijala Euro 1.1.2008. 2 centová minca je prácou dizájnera Noel Galea Bason. Vyobrazuje oltár z chrámu Mnajdra, ktorý sa nachádza na južnej strane ostrova. Je súčasťou trojice neolityckých chrámov, z ktorých najstarší má 5500 rokov. Historici si myslia, že ide o najstaršiu samostatne stojacu budovu na svete. Do roku 2011 boli mince razené v Paríži, o čom svedčí aj značka F v najspodnejšej hviezde. Tieto majú aj značku dizajnera NGB na pravej strane. Od roku 2011 zmizli obe značky.
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Malta
+- Rok: 2012
+- Náklad: 50.000
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2827-1.jpg

@@ -1,0 +1,19 @@
+product_id: 15882
+url: https://www.euromince.sk/sk/2023/15882-nemecko-2023-j-sada-8-minci-unc.html
+status: ok
+name: Nemecko 2023 "J" sada 8 mincí (UNC)
+reference: GE2023SS05
+categories: Sypané sady, 2023
+price_eur: 19.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Nemecko
+- Rok: 2023
+- Náklad: 63.000
+- Kvalita: BU
+- Balenie: Blister
+- Iné: "J" - Hamburg
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15882-1.jpg

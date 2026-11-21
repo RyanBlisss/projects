@@ -1,0 +1,20 @@
+product_id: 16392
+url: https://www.euromince.sk/sk/20-cent-obehove/16392-20-cent-portugalsko-2024-unc.html
+status: ok
+name: 20 cent Portugalsko 2024 (UNC)
+reference: PT2024OC04
+categories: 20 cent obehové
+price_eur: 2.5
+availability: Posledné kusy na sklade
+description_on_page: Portugalské euromince majú tri rôzne návrhy, aj keď na prvý pohľad sa môžu zdať rovnaké; vyobrazujú staré portugalské kráľovské pečate. Ide o kruh so siedmymi hradmi a piatimi štátnymi znakmi (rovnako ako na vlajke Portugalska) a nápis PORTUGAL. Všetky dizajny navrhol Vítor Manuel Fernandes dos Santos. Na obvode je 12 hviezd Európskej únie a rok vyrazenia. Na 50 centovej minci je kráľovská pečať z roku 1142.
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Portugalsko
+- Rok: 2024
+- Náklad: 3.500
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16392-1.jpg

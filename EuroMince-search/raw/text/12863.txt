@@ -1,0 +1,17 @@
+product_id: 12863
+url: https://www.euromince.sk/sk/katalog/12863-svedsko-4-mince-2001-2016-unc.html
+status: ok
+name: Švédsko 4 mince 2001-2016 (UNC)
+reference: WC01EU2008
+categories: none
+price_eur: 7.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Krajina: Švédsko
+- Rok: 2001-2016
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12863-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12863-2.jpg

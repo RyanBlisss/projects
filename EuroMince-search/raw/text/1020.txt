@@ -1,0 +1,18 @@
+product_id: 1020
+url: https://www.euromince.sk/sk/oficialne-sady/1020-luxembursko-2015-sada-9-minci-bu.html
+status: ok
+name: Luxembursko 2015 sada 9 mincí (BU)
+reference: LX2015ST01
+categories: Oficiálne sady
+price_eur: 34.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Luxemb.
+- Rok: 2015
+- Kvalita: BU
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1020-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1020-2.jpg

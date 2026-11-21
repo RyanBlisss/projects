@@ -1,0 +1,23 @@
+product_id: 14287
+url: https://www.euromince.sk/sk/spanielsko/14287-10-euro-spanielsko-2006-la-nina-proof.html
+status: ok
+name: 10 Euro Španielsko 2006 - La niňa (Proof)
+reference: SP2006XC01
+categories: 10 Euro pamätné, Španielsko
+price_eur: 28
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Španielsko
+- Rok: 2006
+- Náklad: 12.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 27 g
+- Balenie: Etui
+- Iné: 40 mm
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14287-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14287-2.jpg

@@ -1,0 +1,21 @@
+product_id: 3961
+url: https://www.euromince.sk/sk/1-cent-obehove/3961-minisada-monaco-2005-proof.html
+status: ok
+name: Minisada Monaco 2005 (Proof)
+reference: MC2005OC32
+categories: 1 cent obehové
+price_eur: 95
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 0,08 Euro
+- Krajina: Monaco
+- Rok: 2005
+- Náklad: 35.000
+- Kvalita: Proof
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Etui
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3961-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3961-2.jpg

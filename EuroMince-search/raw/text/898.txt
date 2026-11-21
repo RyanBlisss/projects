@@ -1,0 +1,20 @@
+product_id: 898
+url: https://www.euromince.sk/sk/2-cent-obehove/898-2-cent-san-marino-2004-unc.html
+status: ok
+name: 2 cent San Marino 2004 (UNC)
+reference: SM2004OC07
+categories: 2 cent obehové
+price_eur: 1.25
+availability: Vypredané
+description_on_page: Na 2 centovej minci je Socha slobody, ktorá sa nachádza v San Marine pred Palazzo Pubblico. Autorom sochy je Stefano Galletti a ide o dar grófky Otilie Heyroth Wagener z Berlína z roku 1876. Vyrezaná je z bieleho mramoru Carrara a predstavuje bojovníka hrdo pochodujúceho jednou rukou dopredu. Hlava je korunovaná tromi vežami , ktoré symbolizujú opevnené mesto San Marino . Designer: František Chochola Rytec: Ettore Lorenzo Frapiccini (ELF INC) Značka: R (Rím)
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: San Marino
+- Rok: 2004
+- Náklad: 1.395.000 
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/898-1.jpg

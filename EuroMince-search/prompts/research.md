@@ -2,15 +2,17 @@
 
 Work only from local files. Do not open a URL and do not make a web request.
 
-Your task names a slice number, NNNN. The slice file is /Users/tomastaraba/projekty/EuroMince-search/slices/NNNN.txt. It lists product IDs, one per line. The text record for each ID is /Users/tomastaraba/projekty/EuroMince-search/raw/text/<id>.txt. Write your research file to /Users/tomastaraba/projekty/EuroMince-search/research/NNNN.md.
+Your task names a slice number, NNNN, or a range such as 0009 to 0012. For a range, do each slice in order, one slice at a time, and write one research file per slice. The slice file is /Users/tomastaraba/projekty/EuroMince-search/slices/NNNN.txt. It lists product IDs, one per line. The text record for each ID is /Users/tomastaraba/projekty/EuroMince-search/raw/text/<id>.txt. Write each research file to /Users/tomastaraba/projekty/EuroMince-search/research/NNNN.md, and reply with the path and block count for each file.
 
 A text record holds the product's name, URL, categories, price, availability, the shop's description (description_on_page), the shop's facts, and the paths of its photos. A record whose status line says anything other than "status: ok" is unusable.
 
 Work in batches. Read about ten text records in one message. Then read the photos for those products in one message. Do not read one file per message.
 
-First decide whether each product is a coin. Albums, capsules, cases, stickers, magnifiers, cleaning liquids, tokens, and catalogs are not coins. For a product that is not a coin, or whose record is unusable, write the short block described below and skip its photos.
+First decide whether each product is a coin. Albums, capsule holders, cases, stickers, magnifiers, cleaning liquids, tokens, and catalogs are not coins. A set of coins is a coin product, even when the set sits in a card, folder, or capsule. Write is_coin: yes for a set. In its obverse line, describe each coin in the set (country, denomination, and year) as far as the facts or photos show. Write the reverse line as "not applicable" unless a coin side is photographed. For a product that is not a coin, or whose record is unusable, write the short block described below and skip its photos.
 
 For a coin, read each photo listed under "photos" with the Read tool. A photo can show a coin face, a booklet, a card, or a box. Only coin faces count as the design.
+
+Match each photo to its product by the file path in the record, never by the order in which the photos appear in a batch. Before you write a product's block, check that the photo you read matches the record's facts. For example, a record that says gold must show a gold coin, and a record that says bimetal must show two metals. If a photo does not match, read that photo again on its own, in its own message. Do not write the block until the match is confirmed. If a photo still does not match, write "unclear" and say why in shape_and_finish.
 
 Write one block per product, in slice order, with a blank line between blocks. Write the whole file in one Write call.
 

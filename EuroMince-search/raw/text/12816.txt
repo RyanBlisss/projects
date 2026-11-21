@@ -1,0 +1,19 @@
+product_id: 12816
+url: https://www.euromince.sk/sk/sypane-sady/12816-luxembursko-2021-sada-so-znackou-lev-unc.html
+status: ok
+name: Luxembursko 2021 sada so značkou "lev" (UNC)
+reference: LX2021SS01
+categories: Sypané sady
+price_eur: 6.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Luxemb.
+- Rok: 2021
+- Náklad: 50.000
+- Kvalita: UNC
+- Balenie: Blister
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12816-1.jpg

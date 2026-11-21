@@ -1,0 +1,20 @@
+product_id: 4329
+url: https://www.euromince.sk/sk/10-cent-obehove/4329-10-cent-nemecko-g-2003-unc.html
+status: ok
+name: 10 cent Nemecko "G" 2003 (UNC)
+reference: GE2003OC45
+categories: 10 cent obehové
+price_eur: 0.6
+availability: Vypredané
+description_on_page: Brandenburská brána je jedným z hlavných symbolov Berlína a Nemecka . N achádza sa na západ od centra mesta , na križovatke Unter den Linden a Ebertstrasse , bezprostredne na západ od Pariser Platz . Symbol rozdelenia Nemecka ako aj znovuzjednotenia . Perspektíva motívu zdôrazňuje otvorenie brány , s dôrazom na zjednotenie Nemecka a Európy.
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Nemecko
+- Rok: 2003
+- Náklad: 13.000.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Iné: "G" - Karlsruhe
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4329-1.jpg

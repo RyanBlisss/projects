@@ -1,0 +1,19 @@
+product_id: 17319
+url: https://www.euromince.sk/sk/katalog/17319-katar-4-mince-2012-unc.html
+status: ok
+name: Katar 4 mince 2012 (UNC)
+reference: WC034AZ107
+categories: none
+price_eur: 5.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Mena: Rial (QAR)
+- Krajina: Katar
+- Rok: 2012
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km 69-15
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17319-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17319-2.jpg

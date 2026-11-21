@@ -1,0 +1,22 @@
+product_id: 1012
+url: https://www.euromince.sk/sk/2-euro-pamatne/1012-2-euro-taliansko-2015-dante-alighieri-unc.html
+status: ok
+name: 2 Euro Taliansko 2015 - Dante Alighieri (UNC)
+reference: IT2015CC02
+categories: 2 Euro pamätné
+price_eur: 5
+availability: Vypredané
+description_on_page: Minca venovaná 750. výročiu narodenia Dante Alighieri.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2015
+- Náklad: 3.500.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 22 July 2015
+- Emisná cena: 2 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1012-1.jpg

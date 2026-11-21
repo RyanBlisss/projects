@@ -1,0 +1,20 @@
+product_id: 1906
+url: https://www.euromince.sk/sk/50-cent-obehove/1906-50-cent-luxembursko-2004-unc.html
+status: ok
+name: 50 cent Luxembursko 2004 (UNC)
+reference: LX2004OC03
+categories: 50 cent obehové
+price_eur: 1.4
+availability: Posledné kusy na sklade
+description_on_page: Na všetkých luxemburských minciach je portrét Jeho kráľovskej výsosti veľkovojvodu Henriho. Henri Albert Gabriel Felix Marie Guillaume je hlava stavu Luxemburska od 7. októbra 2000 . Je najstarším synom veľkovojvodu Jeana Luxemburska a veľkokňažnej Josephine-Charlotte. Designer: Yvette Gastauer-Claire
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Luxemb.
+- Rok: 2004
+- Náklad: 10.001.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1906-1.jpg

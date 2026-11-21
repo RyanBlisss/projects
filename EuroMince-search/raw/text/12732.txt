@@ -1,0 +1,18 @@
+product_id: 12732
+url: https://www.euromince.sk/sk/2-euro-obehove/12732-2-euro-san-marino-2019-svaty-marinus-bu-karta-so-znamkou.html
+status: ok
+name: 2 Euro San Marino 2019 - Svätý Marinus (BU karta so známkou)
+reference: SM2019OC51
+categories: 2 Euro obehové
+price_eur: 10
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: San Marino
+- Rok: 2019
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12732-1.jpg

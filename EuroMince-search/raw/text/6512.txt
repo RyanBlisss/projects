@@ -1,0 +1,24 @@
+product_id: 6512
+url: https://www.euromince.sk/sk/rakusko/6512-20-euro-rakusko-2017-maria-terezia-odvaha-a-rozhodnost-proof.html
+status: ok
+name: 20 Euro Rakúsko 2017 Maria Terézia: odvaha a rozhodnosť (Proof)
+reference: AT2017XC09
+categories: 20 Euro pamätné, Rakúsko
+price_eur: 61
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Rakúsko
+- Rok: 2017
+- Náklad: 30.000
+- Kvalita: Proof
+- Prevedenie: 900 /1000 Ag
+- Hmotnosť: 22,42 g
+- Balenie: Etui
+- Iné: 34 mm
+- Dátum emisie: 19.4.2017
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6512-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6512-2.jpg

@@ -1,0 +1,20 @@
+product_id: 4845
+url: https://www.euromince.sk/sk/2-cent-obehove/4845-2-cent-irsko-2004-unc.html
+status: ok
+name: 2 cent Írsko 2004 (UNC)
+reference: IR2004OC07
+categories: 2 cent obehové
+price_eur: 0.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Írsko
+- Rok: 2004
+- Náklad: 143.000.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Írska mincovňa Dublin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4845-1.jpg

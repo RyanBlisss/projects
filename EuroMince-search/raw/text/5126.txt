@@ -1,0 +1,20 @@
+product_id: 5126
+url: https://www.euromince.sk/sk/slovinsko/5126-slovinsko-2008-sada-9-eurominci-bu.html
+status: ok
+name: Slovinsko 2008 sada 9 euromincí (BU)
+reference: SL2008ST01
+categories: Oficiálne sady, Slovinsko
+price_eur: 32
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 6,88 Euro
+- Krajina: Slovinsko
+- Rok: 2008
+- Náklad: 148.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5126-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5126-2.jpg

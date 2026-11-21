@@ -1,0 +1,18 @@
+product_id: 16360
+url: https://www.euromince.sk/sk/belgicko/16360-25-euro-belgicko-2023-festival-kultury-bu-s-francuzskym-textom.html
+status: ok
+name: 2,5 Euro Belgicko 2023 - Festival kultúry (BU s francúzskym textom)
+reference: BE2023TC62
+categories: 2,50 Euro pamätné, Belgicko
+price_eur: 9.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2,50 Euro
+- Krajina: Belgicko
+- Rok: 2023
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16360-1.jpg

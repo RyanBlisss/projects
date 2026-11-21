@@ -1,0 +1,21 @@
+product_id: 8695
+url: https://www.euromince.sk/sk/2-euro-bu-karty/8695-2-euro-francuzsko-2019-asterix-asterix-a-idefix-bu.html
+status: ok
+name: 2 Euro Francúzsko 2019 - Asterix: Asterix a Idefix (BU)
+reference: FR2019CK03
+categories: 2 Euro BU karty
+price_eur: 49
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Francúzsko
+- Rok: 2019
+- Náklad: 100.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 6.6.2019
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8695-1.jpg

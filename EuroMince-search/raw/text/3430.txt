@@ -1,0 +1,18 @@
+product_id: 3430
+url: https://www.euromince.sk/sk/sypane-sady/3430-sada-8-talianskych-minci-2008-unc.html
+status: ok
+name: Sada 8 talianskych mincí 2008 (UNC)
+reference: IT2008SS01
+categories: Sypané sady
+price_eur: 15
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Taliansko
+- Rok: 2008
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3430-1.jpg

@@ -1,0 +1,22 @@
+product_id: 10769
+url: https://www.euromince.sk/sk/usa-1-dolar/10769-1-dollar-usa-2020-elisabeth-peratrovich-d-unc.html
+status: ok
+name: 1 dollar USA 2020 Elisabeth Peratrovich "D" (UNC)
+reference: US2020OD013
+categories: Mince z Ameriky, USA 1 dolár
+price_eur: 3.25
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 dolár
+- Krajina: USA
+- Rok: 2020
+- Kvalita: UNC
+- Prevedenie: 88,5% Cu - 6% Zn - 3,5% Mn - 2% Ni
+- Hmotnosť: 8,100 g
+- Balenie: Zap. sáčok
+- Iné: 26,49 mm
+- Mincovňa: Denver
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10769-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10769-2.jpg

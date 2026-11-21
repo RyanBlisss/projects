@@ -1,0 +1,20 @@
+product_id: 7081
+url: https://www.euromince.sk/sk/oficialne-sady/7081-belgicko-2018-sada-s-medailou-philippe-bu.html
+status: ok
+name: Belgicko 2018 sada s medailou Philippe (BU)
+reference: BE2018ST01
+categories: Oficiálne sady
+price_eur: 29.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Belgicko
+- Rok: 2018
+- Náklad: 40.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7081-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7081-2.jpg

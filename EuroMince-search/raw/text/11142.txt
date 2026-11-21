@@ -1,0 +1,20 @@
+product_id: 11142
+url: https://www.euromince.sk/sk/malta/11142-2-euro-malta-2020-ta-skorba-znacka-francuzskej-mincovne-bu.html
+status: ok
+name: 2 Euro Malta 2020 Ta’ Skorba - značka francúzskej mincovne (BU)
+reference: MT2020CK04
+categories: 2 Euro BU karty, Malta
+price_eur: 29.9
+availability: Vypredané
+description_on_page: So značkou francúzskej mincovne, náklad len 20.000 ks.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Malta
+- Rok: 2020
+- Náklad: 20.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11142-1.jpg

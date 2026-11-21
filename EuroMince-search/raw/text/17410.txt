@@ -1,0 +1,20 @@
+product_id: 17410
+url: https://www.euromince.sk/sk/san-marino/17410-2-euro-san-marino-2024-obcianske-prava-bu.html
+status: ok
+name: 2 Euro San Marino 2024 - Občianske práva (BU)
+reference: SM2024CK01
+categories: 2 Euro BU karty, San Marino
+price_eur: 29.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: San Marino
+- Rok: 2024
+- Náklad: 56.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17410-1.jpg

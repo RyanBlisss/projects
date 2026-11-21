@@ -1,0 +1,22 @@
+product_id: 3131
+url: https://www.euromince.sk/sk/finsko/3131-5-euro-finsko-2013-karelia-unc.html
+status: ok
+name: 5 Euro Fínsko 2013 - Karelia (UNC)
+reference: FI2013VC19
+categories: 5 Euro pamätné, Fínsko
+price_eur: 8.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Fínsko
+- Rok: 2013
+- Náklad: 55.000
+- Kvalita: UNC
+- Hmotnosť: 9,8 g
+- Balenie: Zap. sáčok
+- Iné: 27,25 mm
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3131-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3131-2.jpg

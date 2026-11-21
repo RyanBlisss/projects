@@ -1,0 +1,22 @@
+product_id: 10578
+url: https://www.euromince.sk/sk/usa-stvrtaky/10578-25-cent-usa-2017-effigy-mounds-d-unc.html
+status: ok
+name: 25 cent USA 2017 Effigy Mounds "D" (UNC)
+reference: US2017QD058
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 1.45
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 2017
+- Náklad: 210.800.000
+- Kvalita: UNC
+- Prevedenie: 91,67% Copper - 8,33% Nickel
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm
+- Mincovňa: Denver
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10578-1.jpg

@@ -1,0 +1,20 @@
+product_id: 17408
+url: https://www.euromince.sk/sk/katalog/17408-2-euro-portugalsko-2024-50-vyrocie-karafiatovej-revolucie-unc.html
+status: ok
+name: 2 Euro Portugalsko 2024 - 50. výročie karafiátovej revolúcie (UNC)
+reference: PT2024CC01
+categories: none
+price_eur: 3.5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Portugalsko
+- Rok: 2024
+- Náklad: 500.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17408-1.jpg

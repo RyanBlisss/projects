@@ -1,0 +1,21 @@
+product_id: 6829
+url: https://www.euromince.sk/sk/2015/6829-2-euro-grecko-2015-75-vyrocie-smrti-louisa-spyridona-bu.html
+status: ok
+name: 2 Euro Grécko 2015 - 75. výročie smrti Louisa Spyridona (BU)
+reference: GR2015CK01
+categories: 2 Euro BU karty, 2015
+price_eur: 11.9
+availability: Vypredané
+description_on_page: Spyridon Louis bol grécky atlét. Narodil sa 12. januára 1873, zomrel 26. marca 1940, pred 75 rokmi. Národným hrdinom Grécka sa stal v roku 1896, keď vyhral maratón na prvých novodobých olympijských hrách v Aténach.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Grécko
+- Rok: 2015
+- Náklad: 7500
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6829-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6829-2.jpg

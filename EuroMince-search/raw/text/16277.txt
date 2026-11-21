@@ -1,0 +1,23 @@
+product_id: 16277
+url: https://www.euromince.sk/sk/usa-ostatne/16277-5-cent-usa-2022-p-jefferson-nickels-unc.html
+status: ok
+name: 5 cent USA 2022 "P" Jefferson Nickels (UNC)
+reference: US2022QD701
+categories: Mince z Ameriky, USA ostatné
+price_eur: 0.6
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: USA
+- Rok: 2022
+- Náklad: 769,920,000
+- Kvalita: UNC
+- Prevedenie: 75% Copper - 25% Nickel
+- Hmotnosť: 5 g
+- Balenie: Zap. sáčok
+- Iné: 21,2 mm 
+- Mincovňa: Philadelphia
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16277-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16277-2.jpg

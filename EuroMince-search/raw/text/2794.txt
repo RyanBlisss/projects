@@ -1,0 +1,20 @@
+product_id: 2794
+url: https://www.euromince.sk/sk/1-cent-obehove/2794-1-cent-irsko-2011-unc.html
+status: ok
+name: 1 cent Írsko 2011 (UNC)
+reference: IR2011OC08
+categories: 1 cent obehové
+price_eur: 0.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Írsko
+- Rok: 2011
+- Náklad: 40.950.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Írska mincovňa Dublin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2794-1.jpg

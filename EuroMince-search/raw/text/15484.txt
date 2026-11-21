@@ -1,0 +1,21 @@
+product_id: 15484
+url: https://www.euromince.sk/sk/5-euro-pamatne/15484-5-euro-grecko-2022-paeonia-parnassica-bu.html
+status: ok
+name: 5 Euro Grécko 2022 - Paeonia Parnassica (BU)
+reference: GR2022VC72
+categories: 5 Euro pamätné
+price_eur: 23.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Grécko
+- Rok: 2022
+- Náklad: 5.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15484-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15484-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15484-3.jpg

@@ -1,0 +1,18 @@
+product_id: 12965
+url: https://www.euromince.sk/sk/2005/12965-2-euro-rakusko-2005-50-vyrocie-rakuskej-statnej-zmluvy-proof.html
+status: ok
+name: 2 Euro Rakúsko 2005 - 50. výročie rakúskej štátnej zmluvy (Proof)
+reference: AT2005CP02
+categories: 2 Euro proof, 2005
+price_eur: 37.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Rakúsko
+- Rok: 2005
+- Náklad: 20.000
+- Kvalita: Proof
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12965-1.jpg

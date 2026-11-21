@@ -1,0 +1,25 @@
+product_id: 16250
+url: https://www.euromince.sk/sk/slovensko/16250-5-euro-slovensko-2023-medved-hnedy-unc.html
+status: ok
+name: 5 Euro Slovensko 2023 - Medveď hnedý (UNC)
+reference: SK2023XC05
+categories: 5 Euro pamätné, Slovensko
+price_eur: 7.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Slovensko
+- Rok: 2023
+- Náklad: 40.000
+- Kvalita: UNC
+- Prevedenie: Cu63/Zn37
+- Hmotnosť: 19,10 g
+- Balenie: Kapsula
+- Iné: 34 mm
+- Dátum emisie: 26.6.2023
+- Emisná cena: 5 Euro
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16250-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16250-2.jpg

@@ -1,0 +1,3 @@
+product_id: 7034
+url: https://www.euromince.sk/sk/slovensko/7034-2-euro-slovensko-2014-10-rokov-v-eu-imitacia-ruzoveho-zlata.html
+status: 404, the sitemap lists this URL but the page is gone

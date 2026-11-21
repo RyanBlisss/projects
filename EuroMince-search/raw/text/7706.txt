@@ -1,0 +1,24 @@
+product_id: 7706
+url: https://www.euromince.sk/sk/slovensko/7706-10-euro-slovensko-2015-ludovit-stur-bu.html
+status: ok
+name: 10 Euro Slovensko 2015 Ľudovít Štúr  (BU)
+reference: SK2015AG03
+categories: 10 Euro pamätné, Slovensko
+price_eur: 31
+availability: Vypredané
+description_on_page: Ľudovít Štúr (28. 10. 1815 – 12. 1. 1856) – jazykovedec, novinár, básnik, literárny kritik, historik, pedagóg a politik – bol najvýznamnejším predstaviteľom slovenského národného života, kultúry a politiky v 19. storočí. Svojím dielom a pôsobením patrí medzi významné stredoeurópske osobnosti a reformátorov v moderných dejinách. Bol hlavným kodifikátorom slovenského spisovného jazyka. Vydal dve základné jazykovedné práce – Nárečja slovenskuo alebo potreba písaňja v tomto nárečí a Nauka reči slovenskej. Vytvoril koncepciu svojbytného slovenského národa a stal sa vedúcou osobnosťou formovania slovenskej národnej politiky. V revolučných rokoch 1848 – 1849 spolu s Jozefom Miloslavom Hurbanom stál na čele politického a vojenského zápasu za uznanie práv Slovákov a za autonómne postavenie Slovenska v Uhorsku. Usiloval sa o prispôsobenie západoeurópskych konceptov spoločnosti slovenským pomerom a podmienkam. Lícna strana: Na líci mince je zobrazený vrch Kriváň, v ktorého spodnej časti je citát Ľudovíta Štúra charakterizujúci jeho osobnosť KTO ŽIJE DUCHOM, V TOM ŽIJE CELÝ SVET A ON V CELOM SVETE. Štátny znak Slovenskej republiky je v hornej časti mincového poľa. Názov štátu SLOVENSKO je v opise pri hornom okraji mince. V spodnej časti mincového poľa je označenie nominálnej hodnoty 10 EURO. Pod ním je letopočet 2015. Značka Mincovne Kremnica je pod citátom v pravej časti mince. Rubová strana: Na rube mince je zobrazený portrét Ľudovíta Štúra kompozične doplnený trikolórou, v ktorej je uvedená časť názvu jeho diela POTREBA PÍSANIA V TOMTO NÁREČÍ. Trikolóra je ukončená lipovými kvetmi s listom. Pri okraji mince je v opise nápis s menom, priezviskom a letopočtami narodenia a úmrtia Ľudovíta Štúra: 1815 - ĽUDOVÍT ŠTÚR - 1856. Iniciálka priezviska autora výtvarného návrhu mince Štefana Novotného N je umiestnená medzi trikolórou pri ľavom okraji mince. Viac informácií
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Slovensko
+- Rok: 2015
+- Náklad: 3100
+- Kvalita: BU
+- Prevedenie: Ag 900/1000
+- Hmotnosť: 18 g
+- Balenie: Kapsula
+- Dátum emisie: 23.10.2015
+- Emisná cena: 18,30 Euro
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7706-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7706-2.jpg

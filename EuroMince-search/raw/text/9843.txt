@@ -1,0 +1,21 @@
+product_id: 9843
+url: https://www.euromince.sk/sk/50-cent-karty/9843-50-cent-vatikan-2019-oficialna-karta-so-znamkou-no-31-bu.html
+status: ok
+name: 50 cent Vatikán 2019 oficiálna karta so známkou No. 31 (BU)
+reference: VT2019OCZ69
+categories: 50 cent karty
+price_eur: 7.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Vatikan
+- Rok: 2019
+- Náklad: 12.000
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9843-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9843-2.jpg

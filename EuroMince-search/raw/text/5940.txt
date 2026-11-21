@@ -1,0 +1,20 @@
+product_id: 5940
+url: https://www.euromince.sk/sk/2-euro-bu-karty/5940-2-euro-portugalsko-2017-raul-brandao-bu.html
+status: ok
+name: 2 Euro Portugalsko 2017 - Raul Brandao (BU)
+reference: PT2017CK07
+categories: 2 Euro BU karty
+price_eur: 11.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Portugalsko
+- Rok: 2017
+- Náklad: 10.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5940-1.jpg

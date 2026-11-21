@@ -1,0 +1,18 @@
+product_id: 9566
+url: https://www.euromince.sk/sk/katalog/9566-kolumbia-5-minci-2016-2018-unc.html
+status: ok
+name: Kolumbia 5 mincí 2016-2018 (UNC)
+reference: WC30UST204
+categories: none
+price_eur: 6.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Mena: Peso (COP)
+- Krajina: Kolumbia
+- Rok: 2016-2018
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9566-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9566-2.jpg

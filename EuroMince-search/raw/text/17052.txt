@@ -1,0 +1,3 @@
+product_id: 17052
+url: https://www.euromince.sk/sk/europa/17052-taliansko-100-lira-1979-au.html
+status: 404, the sitemap lists this URL but the page is gone

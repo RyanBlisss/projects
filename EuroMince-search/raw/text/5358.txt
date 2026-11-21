@@ -1,0 +1,23 @@
+product_id: 5358
+url: https://www.euromince.sk/sk/finsko/5358-5-euro-finsko-2006-aland-unc.html
+status: ok
+name: 5 Euro Fínsko 2006 - Aland (UNC)
+reference: FI2006VC01
+categories: 5 Euro pamätné, Fínsko
+price_eur: 9.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Fínsko
+- Rok: 2006
+- Náklad: 55.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Hmotnosť: 18,7 g
+- Balenie: Zap. sáčok
+- Iné: 35 mm
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5358-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5358-2.jpg

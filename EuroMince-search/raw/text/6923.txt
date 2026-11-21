@@ -1,0 +1,20 @@
+product_id: 6923
+url: https://www.euromince.sk/sk/1-euro-obehove/6923-1-euro-grecko-2018-unc.html
+status: ok
+name: 1 Euro Grécko 2018 (UNC)
+reference: GR2018OC02
+categories: 1 Euro obehové
+price_eur: 7
+availability: Na sklade
+description_on_page: Sova je symbolom bohyne Athény. Bola vyobrazená už aj na starovekej gréckej tetradrachme v 5. storočí pred našim letopočtom. Athéna je v gréckej mytologii dcérou najvyššieho boha Dia. Je bohyňou múdrosti, víťaznej vojny, ochránkyňa statočnosti, práva, spravodlivosti a umenia.
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Grécko
+- Rok: 2018
+- Náklad: 15.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6923-1.jpg

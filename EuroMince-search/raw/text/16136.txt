@@ -1,0 +1,18 @@
+product_id: 16136
+url: https://www.euromince.sk/sk/2000/16136-holandsko-2000-sada-8-minci-bu.html
+status: ok
+name: Holandsko 2000 - sada 8 mincí (BU)
+reference: NL2000ST22
+categories: Oficiálne sady, 2000
+price_eur: 15
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Holandsko
+- Rok: 2000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16136-1.jpg

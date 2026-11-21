@@ -1,0 +1,20 @@
+product_id: 3716
+url: https://www.euromince.sk/sk/2014/3716-portugalsko-2014-sada-8-minci-bu.html
+status: ok
+name: Portugalsko 2014 sada 8 mincí (BU)
+reference: PT2014ST01
+categories: Oficiálne sady, 2014
+price_eur: 38
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Portugalsko
+- Rok: 2014
+- Náklad: 8.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3716-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3716-2.jpg

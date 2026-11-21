@@ -1,0 +1,3 @@
+product_id: 12530
+url: https://www.euromince.sk/sk/oceania/12530-papua-nova-guinea-2-kina-2008-unc.html
+status: 404, the sitemap lists this URL but the page is gone

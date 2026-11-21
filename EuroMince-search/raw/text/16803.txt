@@ -1,0 +1,20 @@
+product_id: 16803
+url: https://www.euromince.sk/sk/oficialne-sady/16803-finsko-2023-sada-10-eurominci-proof.html
+status: ok
+name: Fínsko 2023 - sada 10 euromincí (Proof)
+reference: FI2023ST40
+categories: Oficiálne sady
+price_eur: 99
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 7,88 Euro
+- Krajina: Fínsko
+- Rok: 2023
+- Náklad: 1.500
+- Kvalita: Proof
+- Balenie: Etui
+- Mincovňa: Suomen Moneta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16803-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16803-2.jpg

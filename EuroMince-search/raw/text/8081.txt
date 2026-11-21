@@ -1,0 +1,19 @@
+product_id: 8081
+url: https://www.euromince.sk/sk/finsko/8081-finsko-2013-sada-9-eurominci-hokej-bu.html
+status: ok
+name: Fínsko 2013 - sada 9 euromincí Hokej (BU)
+reference: FI2013ST04
+categories: Oficiálne sady, Fínsko
+price_eur: 29
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 8,88 Euro
+- Krajina: Fínsko
+- Rok: 2013
+- Náklad: 17.000
+- Kvalita: UNC
+- Balenie: Blister
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8081-1.jpg

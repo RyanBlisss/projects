@@ -1,0 +1,20 @@
+product_id: 16160
+url: https://www.euromince.sk/sk/50-cent-obehove/16160-50-cent-grecko-2023-unc.html
+status: ok
+name: 50 cent Grécko 2023 (UNC)
+reference: GR2023OC03
+categories: 50 cent obehové
+price_eur: 1.5
+availability: Na sklade
+description_on_page: Eleftherios Venizelos (1864-1936) bol významný grécky revolucionár, prominentný štátnik pôsobiaci v prevej polovici 20. storočia. Venizelos zastával niekoľkokrát za sebou post predsedy vlády gréckeho štátu. Vďaka jeho významnému vplyvu na vnútorné ale aj vonkajšie záležitosti gréckeho štátu si zaslúžil titul "tvorca moderného Grécka". Tiež ho nazývajú Velký Kréťan.
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Grécko
+- Rok: 2023
+- Náklad: 7.500
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16160-1.jpg

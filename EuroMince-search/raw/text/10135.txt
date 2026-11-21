@@ -1,0 +1,20 @@
+product_id: 10135
+url: https://www.euromince.sk/sk/san-marino/10135-san-marino-2014-oficialna-sada-bu.html
+status: ok
+name: San Marino 2014 oficiálna sada (BU)
+reference: SM2014ST02
+categories: Oficiálne sady, San Marino
+price_eur: 39.9
+availability: Vypredané
+description_on_page: Oficiálna sada 8 mincí miništátu San Marino z roku 2014 v BU kvalite: od 1 centu po 2 Euro mincu.
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: San Marino
+- Rok: 2014
+- Náklad: 15.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10135-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10135-2.jpg

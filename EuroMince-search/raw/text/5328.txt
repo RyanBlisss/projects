@@ -1,0 +1,24 @@
+product_id: 5328
+url: https://www.euromince.sk/sk/slovensko/5328-10-euro-slovensko-2017-bozena-slancikova-timrava-150-vyrocie-narodenia-bu.html
+status: ok
+name: 10 Euro Slovensko 2017 - Božena Slančíková Timrava – 150. výročie narodenia (BU bez letáka)
+reference: SK2017AG20
+categories: 10 Euro pamätné, Slovensko
+price_eur: 36.9
+availability: Vypredané
+description_on_page: Božena Slančíková Timrava – 150. výročie narodenia Božena Slančíková Timrava (2. 10. 1867 – 27. 11. 1951) je poprednou predstaviteľkou neskorého literárneho realizmu. Vo svojich dielach zachytáva život sedliakov, dedinskej inteligencie i národne orientovanej spoločnosti. Objavuje sa v nich tiež psychologicky prepracovaný typ hrdinky s dovtedy neobvyklými pocitmi smútku a rozčarovania, ktoré súviseli s dobovou spoločenskou atmosférou na prelome storočí. Jej tvorba je poznačená autobiografickými prvkami, kritickým pohľadom, iróniou a dôrazom na psychológiu postáv. V poslednom období tvorby sa zamerala aj na závažné spoločenské otázky. Je autorkou mnohých poviedok a noviel: Za koho ísť?, Pomocník, Ťažké položenie, Tak je darmo, Pozde, Nemilí, Bál, Skúsenosť, Bez hrdosti, Veľké šťastie, Tá zem vábna, Márnosť všetko, Ťapákovci, Hrdinovia, Skon Paľa Ročku, Dve doby, Záplava. Príležitostne písala aj divadelné hry, ktoré však nedosiahli úroveň jej próz. Lícna strana: Na líci mince je zobrazená otvorená kniha s motívom známeho diela Boženy Slančíkovej Timravy Ťapákovci. Na knihe je položené brko na písanie. Štátny znak Slovenskej republiky je v spodnej časti mincového poľa. Vedľa neho je názov štátu SLOVENSKO, pod ktorým je letopočet 2017. V hornej časti mincového poľa je označenie nominálnej hodnoty mince 10 EURO. Rubová strana: Na rube mince je v kompozícii s otvorenou knihou zobrazený portrét Boženy Slančíkovej Timravy. Pod kompozíciou je meno a priezvisko BOŽENA SLANČÍKOVÁ a pod nimi pseudonym TIMRAVA. Pod pseudonymom je značka Mincovne Kremnica MK a značka autora mince Asamata Baltaeva, DiS. V hornej časti mincového poľa sú v dvoch riadkoch letopočty narodenia a úmrtia Boženy Slančíkovej Timravy 1867 a 1951. Autor: Asamat Baltaev, DiS. Materiál: Ag 900, Cu 100 Hmotnosť: 18 g Priemer: 34 mm Hrana: nápis: "PREDSTAVITEĽKA NESKORÉHO LITERÁRNEHO REALIZMU" Výrobca: Mincovňa Kremnica Rytec: Filip Čerťaský Náklad: v bežnom vyhotovení 3 100 ks v proof vyhotovení 5 400 ks Emisia: 20. 9. 2017
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Slovensko
+- Rok: 2017
+- Náklad: 3.100
+- Kvalita: BU
+- Prevedenie: Ag 900/1000
+- Hmotnosť: 18 g
+- Balenie: Kapsula
+- Iné: 34 mm
+- Dátum emisie: 20.09.2017
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5328-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5328-2.jpg

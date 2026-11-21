@@ -1,0 +1,20 @@
+product_id: 14630
+url: https://www.euromince.sk/sk/slovensko/14630-slovensko-2022-sada-minci-spissky-hrad-bu.html
+status: ok
+name: Slovensko 2022 sada mincí - Spišský hrad (BU)
+reference: SK2022ST02
+categories: Oficiálne sady, Slovensko
+price_eur: 22
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovensko
+- Rok: 2022
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14630-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14630-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14630-3.jpg

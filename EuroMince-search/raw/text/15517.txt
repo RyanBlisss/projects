@@ -1,0 +1,21 @@
+product_id: 15517
+url: https://www.euromince.sk/sk/2022/15517-2-euro-malta-2022-ochrana-zien-bu-kazeta.html
+status: ok
+name: 2 Euro Malta 2022 - Ochrana žien (BU kazeta)
+reference: MT2022CK09
+categories: 2 Euro BU karty, 2022
+price_eur: 110
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Malta
+- Rok: 2022
+- Náklad: 3.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15517-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15517-2.jpg

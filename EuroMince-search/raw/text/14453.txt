@@ -1,0 +1,21 @@
+product_id: 14453
+url: https://www.euromince.sk/sk/nemecko/14453-20-euro-nemecko-2022-annette-von-droste-hulshoff-unc.html
+status: ok
+name: 20 Euro Nemecko 2022 - Annette von Droste-Hülshoff (UNC)
+reference: GE2022XC37
+categories: 20 Euro pamätné, Nemecko
+price_eur: 24.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Nemecko
+- Rok: 2022
+- Kvalita: UNC
+- Prevedenie: Ag 925
+- Hmotnosť: 18 g
+- Balenie: Zap. sáčok
+- Iné: Ø 32,5 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14453-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14453-2.jpg

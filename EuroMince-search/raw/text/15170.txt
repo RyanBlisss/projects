@@ -1,0 +1,19 @@
+product_id: 15170
+url: https://www.euromince.sk/sk/sady-eurominci/15170-portugalsko-2022-sada-8-minci-unc.html
+status: ok
+name: Portugalsko 2022 sada 8 mincí (UNC)
+reference: PT2022ST01
+categories: Sady euromincí
+price_eur: 27.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Portugalsko
+- Rok: 2022
+- Náklad: 5.000
+- Kvalita: UNC
+- Balenie: Karta
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15170-1.jpg

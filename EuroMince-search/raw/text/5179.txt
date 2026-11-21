@@ -1,0 +1,19 @@
+product_id: 5179
+url: https://www.euromince.sk/sk/nemecko/5179-5-euro-nemecko-j-2017-tropicke-pasmo-proof.html
+status: ok
+name: 5 Euro Nemecko 2017 "J" Tropické pásmo (Proof)
+reference: GE2017VC95
+categories: 5 Euro pamätné, Nemecko
+price_eur: 69
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Nemecko
+- Rok: 2017
+- Náklad: 60.000
+- Kvalita: Proof
+- Balenie: Etui
+- Iné: "J" - Hamburg
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5179-1.jpg

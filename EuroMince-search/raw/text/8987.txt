@@ -1,0 +1,17 @@
+product_id: 8987
+url: https://www.euromince.sk/sk/katalog/8987-guyana-3-mince-2007-2008-unc.html
+status: ok
+name: Guyana 3 mince 1996-2008 (UNC)
+reference: WC30UST026
+categories: none
+price_eur: 2.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Krajina: Guyana
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.50-52
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8987-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8987-2.jpg

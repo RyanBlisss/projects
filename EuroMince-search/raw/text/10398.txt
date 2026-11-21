@@ -1,0 +1,20 @@
+product_id: 10398
+url: https://www.euromince.sk/sk/taliansko/10398-taliansko-2020-sada-8-minci-bu.html
+status: ok
+name: Taliansko 2020 sada 8 mincí (BU)
+reference: IT2020ST01
+categories: Oficiálne sady, Taliansko
+price_eur: 27.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Taliansko
+- Rok: 2020
+- Náklad: 12.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10398-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10398-2.jpg

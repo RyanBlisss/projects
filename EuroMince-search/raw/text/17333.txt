@@ -1,0 +1,19 @@
+product_id: 17333
+url: https://www.euromince.sk/sk/katalog/17333-2-euro-taliansko-2024-financna-policia-bu.html
+status: ok
+name: 2 Euro Taliansko 2024 - Finančná polícia (BU)
+reference: IT2024CK01
+categories: none
+price_eur: 18.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2024
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17333-1.jpg

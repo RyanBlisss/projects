@@ -1,0 +1,20 @@
+product_id: 4261
+url: https://www.euromince.sk/sk/20-cent-obehove/4261-20-cent-belgicko-2007-unc.html
+status: ok
+name: 20 cent Belgicko 2007 (UNC)
+reference: BE2007OC04
+categories: 20 cent obehové
+price_eur: 0.6
+availability: Vypredané
+description_on_page: Národná strana mince vyobrazuje portrét jeho výsosti Alberta II., kráľa Belgicka
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Belgicko
+- Rok: 2007
+- Náklad: 25.060.281
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4261-1.jpg

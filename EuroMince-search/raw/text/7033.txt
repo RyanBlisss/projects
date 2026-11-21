@@ -1,0 +1,19 @@
+product_id: 7033
+url: https://www.euromince.sk/sk/1-euro-obehove/7033-1-euro-slovensko-2018-unc.html
+status: ok
+name: 1 Euro Slovensko 2018 (UNC)
+reference: SK2018OC02
+categories: 1 Euro obehové
+price_eur: 4
+availability: Vypredané
+description_on_page: Slovenská národná 1 Euro minca vyobrazuje symbol Slovenskej Republiky - dvojitý kríž, vztýčený na strednom vyvýšenom vŕšku trojvršia. Autorom je Ivan Rehák.
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Slovensko
+- Rok: 2018
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7033-1.jpg

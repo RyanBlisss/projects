@@ -1,0 +1,19 @@
+product_id: 12338
+url: https://www.euromince.sk/sk/2-euro-bu-karty/12338-2-euro-nemecko-adfgj-2021-sachsen-anhalt-bu.html
+status: ok
+name: 2 Euro Nemecko "ADFGJ" 2021 - Sachsen-Anhalt (BU)
+reference: GE2021CK01
+categories: 2 Euro BU karty
+price_eur: 33
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 x 2 Euro
+- Krajina: Nemecko
+- Rok: 2021
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Iné: ADFGJ sada
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12338-1.jpg

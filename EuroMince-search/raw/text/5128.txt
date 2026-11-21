@@ -1,0 +1,20 @@
+product_id: 5128
+url: https://www.euromince.sk/sk/1-euro-obehove/5128-1-euro-nemecko-d-2006-unc.html
+status: ok
+name: 1 Euro Nemecko "D" 2006 (UNC)
+reference: GE2006OC22
+categories: 1 Euro obehové
+price_eur: 5.9
+availability: Posledné kusy na sklade
+description_on_page: V štátnom znaku Nemecka je orol . S poločne s rakúskym erbom je najstarším štátnym symbolom v Európe a patrí k najstarším odznakom na svete . Na minci je t radičný symbol nemeckej zvrchovanosti obklopený hviezdami, ktoré symbolizujú Európu .
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Nemecko
+- Rok: 2006
+- Náklad: 75.000
+- Kvalita: BU
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Iné: "D" - Mníchov
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5128-1.jpg

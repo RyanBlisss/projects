@@ -1,0 +1,20 @@
+product_id: 3944
+url: https://www.euromince.sk/sk/holandsko/3944-5-euro-holandsko-2003-van-gogh-unc.html
+status: ok
+name: 5 Euro Holandsko 2003 - Van Gogh (UNC)
+reference: NL2003VC01
+categories: 5 Euro pamätné, Holandsko
+price_eur: 11.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Holandsko
+- Rok: 2003
+- Kvalita: UNC
+- Prevedenie: medená, postriebrená
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3944-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3944-2.jpg

@@ -1,0 +1,20 @@
+product_id: 3149
+url: https://www.euromince.sk/sk/10-cent-obehove/3149-10-cent-grecko-2016-unc.html
+status: ok
+name: 10 cent Grécko 2016 (UNC)
+reference: GR2016OC05
+categories: 10 cent obehové
+price_eur: 0.7
+availability: Vypredané
+description_on_page: Rigas Velestinlis Fereos bol grécky autor, diplomat, novinár, filozof (1757–1798). Bol vedúcou osobnosťou gréckej konfederácie a riešil otázku oslobodenia Balkánu od Ottomanskej ríše.
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Grécko
+- Rok: 2016
+- Náklad: 15.000 
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3149-1.jpg

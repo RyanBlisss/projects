@@ -1,0 +1,21 @@
+product_id: 1164
+url: https://www.euromince.sk/sk/oficialne-sady/1164-grecko-2007-sada-minci-bu.html
+status: ok
+name: Grécko 2007 sada mincí (BU)
+reference: GR2007ST01
+categories: Oficiálne sady
+price_eur: 85
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Grécko
+- Rok: 2007
+- Náklad: 15.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1164-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1164-2.jpg

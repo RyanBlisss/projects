@@ -1,0 +1,22 @@
+product_id: 16978
+url: https://www.euromince.sk/sk/katalog/16978-14-euro-francuzsko-2023-oh-2024-maskot-unc.html
+status: ok
+name: 1/4 Euro Francúzsko 2023 - OH 2024 - Maskot (UNC)
+reference: FR2023XC61
+categories: none
+price_eur: 6.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: Francúzsko
+- Rok: 2023
+- Náklad: 1.000.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Hmotnosť: 17 g
+- Balenie: Zap. sáčok
+- Iné: 34 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16978-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16978-2.jpg

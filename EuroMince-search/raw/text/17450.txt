@@ -1,0 +1,19 @@
+product_id: 17450
+url: https://www.euromince.sk/sk/vatikan/17450-vatikan-2024-sada-s-5-euro-mincou-bu.html
+status: ok
+name: Vatikán 2024 sada s 5 Euro mincou (BU)
+reference: VT2024ST02
+categories: Oficiálne sady, Vatikán
+price_eur: 77.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 8,88 Euro
+- Krajina: Vatikan
+- Rok: 2024
+- Náklad: 8.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17450-1.jpg

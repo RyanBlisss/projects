@@ -1,0 +1,20 @@
+product_id: 1563
+url: https://www.euromince.sk/sk/1-euro-obehove/1563-1-euro-estonsko-2011-unc.html
+status: ok
+name: 1 Euro Estónsko 2011 (UNC)
+reference: ET2011OC02
+categories: 1 Euro obehové
+price_eur: 2.25
+availability: Na sklade
+description_on_page: Estónsko sa rozhodlo o prijatí eura už v roku 2004 s plánom prijatia novej meny od roku 2007. Kritéria ale neboli splnené, preto oficiálne až od 1.1.2011 mohli mať novú menu. Mince majú rovnaký dizájn, sú výsledkom verejnej súťaže. Autorom je Lembit Luhmus a vyobrazuje siluetu krajiny a názov EESTI (Estónsko). Mince sú razené vo Fínsku.
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Estónsko
+- Rok: 2011
+- Náklad: 16.000.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1563-1.jpg

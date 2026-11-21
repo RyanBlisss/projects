@@ -1,0 +1,20 @@
+product_id: 2930
+url: https://www.euromince.sk/sk/2-euro-obehove/2930-2-euro-slovinsko-2009-unc.html
+status: ok
+name: 2 Euro Slovinsko 2009 (UNC)
+reference: SL2009OC01
+categories: 2 Euro obehové
+price_eur: 9.9
+availability: Posledné kusy na sklade
+description_on_page: Slovinské euromince boli prvé s novou spoločnou stranou mince - vyobrazená modifikovaná, nová mapa Európy. Na 2 Eurovej minci dominuje básnik France Preseren a nadpis 'Shivé naj vsi naródi' (Boh žehnaj celému národu), čo je citát z národnej hymny Slovinska.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Slovinsko
+- Rok: 2009
+- Náklad: 100.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2930-1.jpg

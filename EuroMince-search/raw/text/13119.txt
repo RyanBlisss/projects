@@ -1,0 +1,20 @@
+product_id: 13119
+url: https://www.euromince.sk/sk/10-cent-obehove/13119-10-cent-grecko-2021-unc.html
+status: ok
+name: 10 cent Grécko 2021 (UNC)
+reference: GR2021OC05
+categories: 10 cent obehové
+price_eur: 2
+availability: Posledné kusy na sklade
+description_on_page: Rigas Velestinlis Fereos bol grécky autor, diplomat, novinár, filozof (1757–1798). Bol vedúcou osobnosťou gréckej konfederácie a riešil otázku oslobodenia Balkánu od Ottomanskej ríše.
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Grécko
+- Rok: 2021
+- Náklad: 10.000 
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13119-1.jpg

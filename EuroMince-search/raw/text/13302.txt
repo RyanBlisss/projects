@@ -1,0 +1,20 @@
+product_id: 13302
+url: https://www.euromince.sk/sk/vatikan/13302-2-euro-vatikan-2021-450-vyrocie-narodenia-caravaggia-bu.html
+status: ok
+name: 2 Euro Vatikán 2021 - 450. výročie narodenia Caravaggia (BU)
+reference: VT2021CK01
+categories: 2 Euro BU karty, Vatikán
+price_eur: 33.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Vatikan
+- Rok: 2021
+- Náklad: 60.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13302-1.jpg

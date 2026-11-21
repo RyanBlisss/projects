@@ -1,0 +1,22 @@
+product_id: 13868
+url: https://www.euromince.sk/sk/2021/13868-2-euro-slovensko-2021-alexander-dubcek-100-vyrocie-narodenia-bu.html
+status: ok
+name: 2 Euro Slovensko 2021 - Alexander Dubček – 100. výročie narodenia (BU)
+reference: SK2021CK01
+categories: 2 Euro BU karty, 2021
+price_eur: 13.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Slovensko
+- Rok: 2021
+- Náklad: 5.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 26.11.2021
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13868-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13868-2.jpg

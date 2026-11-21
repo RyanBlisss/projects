@@ -1,0 +1,20 @@
+product_id: 2115
+url: https://www.euromince.sk/sk/2-cent-obehove/2115-2-cent-vatikan-2012-bu.html
+status: ok
+name: 2 cent Vatikán 2012 (BU)
+reference: VT2012OC07
+categories: 2 cent obehové
+price_eur: 7.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Vatikan
+- Rok: 2012
+- Náklad: 88.000
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Kapsula
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2115-1.jpg

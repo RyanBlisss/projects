@@ -1,0 +1,17 @@
+product_id: 13625
+url: https://www.euromince.sk/sk/sypane-sady/13625-sada-8-minci-slovinsko-2009-unc.html
+status: ok
+name: Slovinsko 2009 sada 8 mincí (UNC)
+reference: SL2009SS01
+categories: Sypané sady
+price_eur: 11.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovinsko
+- Rok: 2009
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13625-1.jpg

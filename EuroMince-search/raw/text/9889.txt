@@ -1,0 +1,24 @@
+product_id: 9889
+url: https://www.euromince.sk/sk/10-euro-pamatne/9889-10-euro-monaco-2019-grace-kelly-proof.html
+status: ok
+name: 10 Euro Monaco 2019 Grace Kelly (Proof)
+reference: MC2019AG01
+categories: 10 Euro pamätné
+price_eur: 549
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Monaco
+- Rok: 2019
+- Náklad: 5000
+- Kvalita: Proof
+- Prevedenie: Ag 900/1000
+- Hmotnosť: 25 g
+- Balenie: Kapsula
+- Iné: 37 mm
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9889-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9889-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9889-3.jpg

@@ -1,0 +1,24 @@
+product_id: 9304
+url: https://www.euromince.sk/sk/san-marino/9304-5-euro-san-marino-2007-pari-opportunita-bu.html
+status: ok
+name: 5 Euro San Marino 2007 - Pari opportunita  (BU)
+reference: SM2007AG02
+categories: San Marino
+price_eur: 22.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: San Marino
+- Rok: 2007
+- Náklad: 70.000
+- Kvalita: BU
+- Prevedenie: Ag 925/1000
+- Hmotnosť: 18 g
+- Balenie: Zap. sáčok
+- Iné: Diameter 32 mm
+- Dátum emisie: 20.4.2007
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9304-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9304-2.jpg

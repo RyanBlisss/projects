@@ -1,0 +1,23 @@
+product_id: 5943
+url: https://www.euromince.sk/sk/holandsko/5943-5-euro-holandsko-2004-50-rokov-statutu-kralovstva-unc.html
+status: ok
+name: 5 Euro Holandsko 2004 - 50 rokov štatútu kráľovstva (UNC)
+reference: NL2004VC02
+categories: 5 Euro pamätné, Holandsko
+price_eur: 12.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Holandsko
+- Rok: 2004
+- Náklad: 650.000
+- Kvalita: UNC
+- Prevedenie: medená, postriebrená
+- Hmotnosť: 10,50 g
+- Balenie: Zap. sáčok
+- Iné: 33 mm
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5943-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5943-2.jpg

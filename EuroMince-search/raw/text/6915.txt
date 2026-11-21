@@ -1,0 +1,22 @@
+product_id: 6915
+url: https://www.euromince.sk/sk/5-euro-pamatne/6915-5-euro-lotyssko-2014-minca-obdobi-proof.html
+status: ok
+name: 5 Euro Lotyšsko 2014 - Minca období (Proof)
+reference: LT2014AG08
+categories: 5 Euro pamätné
+price_eur: 49
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Lotyšsko
+- Rok: 2014
+- Náklad: 10.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 22 g
+- Balenie: Etui
+- Iné: 35 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6915-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6915-2.jpg

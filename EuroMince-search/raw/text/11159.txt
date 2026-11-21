@@ -1,0 +1,20 @@
+product_id: 11159
+url: https://www.euromince.sk/sk/sypane-sady/11159-sada-8-eurominci-malta-2020-unc.html
+status: ok
+name: Sada 8 euromincí Malta 2020 (UNC)
+reference: MT2020SS01
+categories: Sypané sady
+price_eur: 17.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Malta
+- Rok: 2020
+- Náklad: 10.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Blister
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11159-1.jpg

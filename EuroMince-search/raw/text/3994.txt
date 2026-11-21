@@ -1,0 +1,19 @@
+product_id: 3994
+url: https://www.euromince.sk/sk/oficialne-sady/3994-subor-8-slovenskych-minci-2013-kosice-proof.html
+status: ok
+name: Súbor 8 Slovenských mincí 2013 - Košice  (Proof)
+reference: SK2013PS05
+categories: Oficiálne sady
+price_eur: 37
+availability: Vypredané
+description_on_page: Ročníkový súbor slovenských euromincí "Košice - Európske hlavné mesto kultúry 2013" Súčasťou súboru je aj strieborný žeton.
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovensko
+- Rok: 2013
+- Náklad: 3.500
+- Kvalita: Proof
+- Balenie: Plexibox
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3994-1.jpg

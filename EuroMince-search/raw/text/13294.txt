@@ -1,0 +1,22 @@
+product_id: 13294
+url: https://www.euromince.sk/sk/10-euro-pamatne/13294-10-euro-irsko-2007-keltska-kultura-proof.html
+status: ok
+name: 10 Euro Írsko 2007 - Keltská kultúra (Proof)
+reference: IR2007XC01
+categories: 10 Euro pamätné
+price_eur: 47.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Írsko
+- Rok: 2007
+- Náklad: 35.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 28,28 g
+- Balenie: Etui
+- Iné: Diameter 38,61mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13294-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13294-2.jpg

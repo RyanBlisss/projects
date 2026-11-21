@@ -1,0 +1,25 @@
+product_id: 13935
+url: https://www.euromince.sk/sk/rakusko/13935-20-euro-rakusko-2022-azia-sila-tigra-proof.html
+status: ok
+name: 20 Euro Rakúsko 2022 - Azia: Sila tigra (Proof)
+reference: AT2022XC41
+categories: 20 Euro pamätné, Rakúsko
+price_eur: 69.9
+availability: Vypredané
+description_on_page: Oči sveta je nová séria piatich strieborných mincí s nominálnou hodnotou 20 Euro. Každá z nich obsahuje zviera so zvláštnou mytickou charakteristikou z rôznych kultúr. Oči piatich zvierat sú z krištáľu Swarovski®. Tretou mincou je tiger.
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Rakúsko
+- Rok: 2022
+- Náklad: 30.000
+- Kvalita: Proof
+- Prevedenie: Ag 925 / 0,66 OZ
+- Hmotnosť: 22,42 g
+- Balenie: Etui
+- Iné: 34 mm
+- Dátum emisie: 19.1.2022
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13935-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13935-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13935-3.jpg

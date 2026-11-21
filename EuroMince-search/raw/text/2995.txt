@@ -1,0 +1,22 @@
+product_id: 2995
+url: https://www.euromince.sk/sk/san-marino/2995-5-euro-san-marino-2014-gino-bartali-bu.html
+status: ok
+name: 5 Euro San Marino 2014 - Gino Bartali (BU)
+reference: SM2014AG01
+categories: San Marino
+price_eur: 14.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: San Marino
+- Rok: 2014
+- Náklad: 20.000
+- Kvalita: BU
+- Prevedenie: Ag 925/1000
+- Hmotnosť: 18 g
+- Balenie: Zap. sáčok
+- Iné: Diameter 32 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2995-1.jpg

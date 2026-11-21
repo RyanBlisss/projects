@@ -1,0 +1,19 @@
+product_id: 5229
+url: https://www.euromince.sk/sk/oficialne-sady/5229-rakusko-2017-sada-8-minci-bu.html
+status: ok
+name: Rakúsko 2017 sada 8 mincí (BU)
+reference: AT2017ST01
+categories: Oficiálne sady
+price_eur: 26.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Rakúsko
+- Rok: 2017
+- Náklad: 50.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5229-1.jpg

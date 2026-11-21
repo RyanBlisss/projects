@@ -1,0 +1,19 @@
+product_id: 9850
+url: https://www.euromince.sk/sk/vatikan/9850-2-euro-vatikan-2010-rok-knazov-numisbrief.html
+status: ok
+name: 2 Euro Vatikán 2010 - Rok kňazov (Numisbrief)
+reference: VT2010CK21
+categories: 2 Euro BU karty, Vatikán
+price_eur: 59
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Vatikan
+- Rok: 2010
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9850-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9850-2.jpg

@@ -1,0 +1,20 @@
+product_id: 5056
+url: https://www.euromince.sk/sk/2017/5056-2-euro-taliansko-2017-tito-livio-bu-karta.html
+status: ok
+name: 2 Euro Taliansko 2017 - Tito Livio (BU karta)
+reference: IT2017CK04
+categories: 2 Euro BU karty, 2017
+price_eur: 19.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2017
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5056-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5056-2.jpg

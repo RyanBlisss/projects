@@ -1,0 +1,19 @@
+product_id: 11551
+url: https://www.euromince.sk/sk/5-cent-obehove/11551-5-cent-nemecko-2009-a-unc.html
+status: ok
+name: 5 cent Nemecko 2009 "A" (UNC)
+reference: GE2009OC16
+categories: 5 cent obehové
+price_eur: 0.5
+availability: Vypredané
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Nemecko
+- Rok: 2009
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "A" - Berlin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11551-1.jpg

@@ -1,0 +1,22 @@
+product_id: 17470
+url: https://www.euromince.sk/sk/katalog/17470-5-euro-lotyssko-2024-napriec-casom-proof.html
+status: ok
+name: 5 Euro Lotyšsko 2024 - Naprieč časom (Proof)
+reference: LT2024VC01
+categories: none
+price_eur: 79.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Lotyšsko
+- Rok: 2024
+- Náklad: 4.000
+- Kvalita: Proof
+- Prevedenie: Ag (Striebro)
+- Hmotnosť: 35.00 mm / 22.00 g
+- Balenie: Etui
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17470-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17470-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17470-3.jpg

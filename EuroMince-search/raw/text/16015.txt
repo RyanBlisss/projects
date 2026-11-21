@@ -1,0 +1,23 @@
+product_id: 16015
+url: https://www.euromince.sk/sk/portugalsko/16015-25-euro-portugalsko-2022-200-rokov-ustavy-unc.html
+status: ok
+name: 2,5 Euro Portugalsko 2022 - 200 rokov ústavy (UNC)
+reference: PT2022VC08
+categories: 2,50 Euro pamätné, Portugalsko
+price_eur: 4.25
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2,50 Euro
+- Krajina: Portugalsko
+- Rok: 2022
+- Náklad: 100.000
+- Kvalita: UNC
+- Prevedenie: Cu/Ni 
+- Hmotnosť: 10 g
+- Balenie: Zap. sáčok
+- Iné: Diameter 28 mm
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16015-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16015-2.jpg

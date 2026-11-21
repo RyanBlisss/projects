@@ -1,0 +1,22 @@
+product_id: 6199
+url: https://www.euromince.sk/sk/andorra/6199-2-euro-andorra-2017-pyrenejska-krajina-unc.html
+status: ok
+name: 2 Euro Andorra 2017 - Pyrenejská krajina (UNC)
+reference: AN2017CC01
+categories: 2 Euro pamätné, Andorra
+price_eur: 23.5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Andorra
+- Rok: 2017
+- Náklad: 85.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 7.2.2018
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6199-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6199-2.jpg

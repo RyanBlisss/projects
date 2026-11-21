@@ -1,0 +1,20 @@
+product_id: 3844
+url: https://www.euromince.sk/sk/50-cent-obehove/3844-50-cent-spanielsko-2004-unc.html
+status: ok
+name: 50 cent Španielsko 2004 (UNC)
+reference: SP2004OC03
+categories: 50 cent obehové
+price_eur: 3
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Španielsko
+- Rok: 2004
+- Náklad: 4.400.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3844-1.jpg

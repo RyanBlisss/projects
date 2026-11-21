@@ -1,0 +1,20 @@
+product_id: 17475
+url: https://www.euromince.sk/sk/katalog/17475-14-euro-francuzsko-2024-sword-beach-unc.html
+status: ok
+name: 1/4 Euro Francúzsko 2024 - Sword beach (UNC)
+reference: FR2024XC72
+categories: none
+price_eur: 7.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: Francúzsko
+- Rok: 2024
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Hmotnosť: 17 g
+- Balenie: Karta
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17475-1.jpg

@@ -1,0 +1,3 @@
+product_id: 12581
+url: https://www.euromince.sk/sk/afrika/12581-mozambik-10000-meticais-2003-unc.html
+status: 404, the sitemap lists this URL but the page is gone

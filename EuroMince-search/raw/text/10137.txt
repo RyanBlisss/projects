@@ -1,0 +1,23 @@
+product_id: 10137
+url: https://www.euromince.sk/sk/belgicko/10137-10-euro-belgicko-2018-peter-paul-rubens-proof.html
+status: ok
+name: 10 Euro Belgicko 2018 - Peter Paul Rubens (Proof)
+reference: BE2018AG02
+categories: 10 Euro pamätné, Belgicko
+price_eur: 56
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Belgicko
+- Rok: 2018
+- Náklad: 1.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 18,75 g
+- Balenie: Etui
+- Iné: Diameter 33 mm
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10137-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10137-2.jpg

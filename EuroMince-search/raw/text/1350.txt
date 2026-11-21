@@ -1,0 +1,12 @@
+product_id: 1350
+url: https://www.euromince.sk/sk/na-1-mincu/1350-karta-na-5-nemeckych-2-euro-minci-spolocneho-vydania-z-roku-2015-30-rokov-vlajky-eu.html
+status: ok
+name: Karta na 5 nemeckých 2 Euro mincí spoločného vydania z roku 2015 - 30 rokov vlajky EU
+reference: LM1000AC66
+categories: Zbieram 2 Euro, Na 1 mincu
+price_eur: 1.5
+availability: Na sklade
+description_on_page: Karta pre 5 nemeckých 2 Euro ADFGJ v nemeckom jazyku. Rozmer 106 x 144 mm.
+facts:
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1350-1.jpg

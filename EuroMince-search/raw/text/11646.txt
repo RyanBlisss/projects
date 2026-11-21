@@ -1,0 +1,20 @@
+product_id: 11646
+url: https://www.euromince.sk/sk/20-cent-obehove/11646-20-cent-monaco-2020-bu.html
+status: ok
+name: 20 cent Monaco 2020 (BU)
+reference: MC2020OC04
+categories: 20 cent obehové
+price_eur: 25
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Monaco
+- Rok: 2020
+- Náklad: 7.000
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11646-1.jpg

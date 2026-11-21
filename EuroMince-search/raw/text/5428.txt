@@ -1,0 +1,21 @@
+product_id: 5428
+url: https://www.euromince.sk/sk/50-cent-obehove/5428-50-cent-nemecko-d-2007-unc.html
+status: ok
+name: 50 cent Nemecko "D" 2007 (UNC)
+reference: GE2007OC23
+categories: 50 cent obehové
+price_eur: 4.9
+availability: Vypredané
+description_on_page: Brandenburská brána je jedným z hlavných symbolov Berlína a Nemecka . N achádza sa na západ od centra mesta , na križovatke Unter den Linden a Ebertstrasse , bezprostredne na západ od Pariser Platz . Symbol rozdelenia Nemecka ako aj znovuzjednotenia . Perspektíva motívu zdôrazňuje otvorenie brány , s dôrazom na zjednotenie Nemecka a Európy.
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Nemecko
+- Rok: 2007
+- Náklad: 70.000
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Iné: "D" - Mníchov
+- Poznámka: dostupná len v sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5428-1.jpg

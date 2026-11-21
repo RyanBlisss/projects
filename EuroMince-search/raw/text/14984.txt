@@ -1,0 +1,22 @@
+product_id: 14984
+url: https://www.euromince.sk/sk/8-euro-pamatne/14984-8-euro-portugalsko-2004-futbal-brankar-zachranuje-unc.html
+status: ok
+name: 8 Euro Portugalsko 2004 - Futbal: brankár zachraňuje (UNC)
+reference: PT2004VC13
+categories: 8 Euro pamätné
+price_eur: 11.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Portugalsko
+- Rok: 2004
+- Kvalita: UNC
+- Prevedenie: Ag 500
+- Hmotnosť: 21 g
+- Balenie: Zap. sáčok
+- Iné: Ø 36 mm
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14984-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14984-2.jpg

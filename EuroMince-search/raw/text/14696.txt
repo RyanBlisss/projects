@@ -1,0 +1,20 @@
+product_id: 14696
+url: https://www.euromince.sk/sk/oficialne-sady/14696-finsko-2022-sada-8-eurominci-moje-prve-mince-bu.html
+status: ok
+name: Fínsko 2022 - sada 8 euromincí - Moje prvé mince (BU)
+reference: FI2022ST08
+categories: Oficiálne sady
+price_eur: 39
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Fínsko
+- Rok: 2022
+- Náklad: 1.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Suomen Moneta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14696-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14696-2.jpg

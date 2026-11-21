@@ -1,0 +1,21 @@
+product_id: 9145
+url: https://www.euromince.sk/sk/1-cent-obehove/9145-1-cent-san-marino-2019-novy-design-unc.html
+status: ok
+name: 1 cent San Marino 2019 - Nový design (UNC)
+reference: SM2019OC08
+categories: 1 cent obehové
+price_eur: 8
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: San Marino
+- Rok: 2019
+- Náklad: 24.150
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+- Poznámka: dostupnosť len v sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9145-1.jpg

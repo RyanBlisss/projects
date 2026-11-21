@@ -1,0 +1,3 @@
+product_id: 9716
+url: https://www.euromince.sk/sk/francuzsko/9716-poskodena-2-euro-francuzsko-2014-svetovy-den-boja-proti-aids-unc.html
+status: 404, the sitemap lists this URL but the page is gone

@@ -1,0 +1,3 @@
+product_id: 12962
+url: https://www.euromince.sk/sk/2018/12962-2-euro-spanielsko-2018-santiago-de-compostela-proof-v-kapsuli.html
+status: 404, the sitemap lists this URL but the page is gone

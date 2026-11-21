@@ -1,0 +1,22 @@
+product_id: 3779
+url: https://www.euromince.sk/sk/san-marino/3779-10-euro-san-marino-2008-andrea-palladio-proof.html
+status: ok
+name: 10 Euro San Marino 2008 - Andrea Palladio (Proof)
+reference: SM2008AG02
+categories: 10 Euro pamätné, San Marino
+price_eur: 45
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: San Marino
+- Rok: 2008
+- Náklad: 21.000
+- Kvalita: Proof
+- Prevedenie: Ag 925/1000
+- Hmotnosť: 22 g
+- Balenie: Kapsula
+- Iné: Diameter 34 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3779-1.jpg

@@ -1,0 +1,18 @@
+product_id: 4001
+url: https://www.euromince.sk/sk/oficialne-sady/4001-subor-slovenskych-minci-2014-soci-proof.html
+status: ok
+name: Súbor Slovenských mincí 2014 "Soči" (Proof)
+reference: SK2014PS01
+categories: Oficiálne sady
+price_eur: 45
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovensko
+- Rok: 2014
+- Kvalita: Proof
+- Balenie: Plexibox
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4001-1.jpg

@@ -1,0 +1,23 @@
+product_id: 3284
+url: https://www.euromince.sk/sk/rakusko/3284-10-euro-rakusko-2014-tirolsko-unc.html
+status: ok
+name: 10 Euro Rakúsko 2014 Tirolsko (UNC)
+reference: AT2014XC02
+categories: 10 Euro pamätné, Rakúsko
+price_eur: 13.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Rakúsko
+- Rok: 2014
+- Kvalita: UNC
+- Prevedenie: 999/1000 Cu
+- Hmotnosť: 15 g
+- Balenie: Zap. sáčok
+- Iné: 32 mm
+- Dátum emisie: 8.10.2014
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3284-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3284-2.jpg

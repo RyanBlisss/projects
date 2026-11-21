@@ -1,0 +1,21 @@
+product_id: 1425
+url: https://www.euromince.sk/sk/2-euro-pamatne/1425-2-euro-slovinsko-2015-2000-rokov-zalozenia-mesta-emona-unc.html
+status: ok
+name: 2 Euro Slovinsko 2015 - 2000 rokov založenia mesta Emona  (UNC)
+reference: SL2015CC01
+categories: 2 Euro pamätné
+price_eur: 3.3
+availability: Vypredané
+description_on_page: 2000. výročie založenia mesta Emona (dnešná Ljubljana). Ústredným motívom mince je kompozícia písmen, ktoré tvoria slovo „EMONA“ alebo „AEMONA“, a štylizovaný dizajn slova Emona. V dolnej časti sa nachádza do oblúka vyobrazený nápis „EMONA LJUBLJANA SLOVENIJA 2015“. Vo vonkajšom prstenci mince je vyobrazených dvanásť hviezd vlajky Európskej únie. Autorom mince je Matej Ramšak.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Slovinsko
+- Rok: 2015
+- Náklad: 1.000.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 09.11.2015
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1425-1.jpg

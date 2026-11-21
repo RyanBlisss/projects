@@ -1,0 +1,20 @@
+product_id: 5637
+url: https://www.euromince.sk/sk/2-cent-obehove/5637-2-cent-nemecko-g-2008-unc.html
+status: ok
+name: 2 cent Nemecko "G" 2008 (UNC)
+reference: GE2008OC47
+categories: 2 cent obehové
+price_eur: 0.5
+availability: Vypredané
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Nemecko
+- Rok: 2008
+- Náklad: 56.000.000
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "G" - Karlsruhe
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5637-1.jpg

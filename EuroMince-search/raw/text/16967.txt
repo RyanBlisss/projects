@@ -1,0 +1,18 @@
+product_id: 16967
+url: https://www.euromince.sk/sk/katalog/16967-2-euro-andorra-2023-clenstvo-v-osn-iii-farebna-unc.html
+status: ok
+name: 2 Euro Andorra 2023 - Členstvo v OSN III. (farebná UNC)
+reference: AN2023FCT52
+categories: none
+price_eur: 54.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Andorra
+- Rok: 2023
+- Kvalita: BU
+- Prevedenie: Farebné (vnútorná časť národnej strany farebne zvýraznená)
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16967-1.jpg

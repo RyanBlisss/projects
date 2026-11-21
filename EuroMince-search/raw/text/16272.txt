@@ -1,0 +1,23 @@
+product_id: 16272
+url: https://www.euromince.sk/sk/usa-ostatne/16272-1-cent-usa-2022-p-lincoln-shield-unc.html
+status: ok
+name: 1 cent USA 2022 "P" Lincoln Shield (UNC)
+reference: US2022QD800
+categories: Mince z Ameriky, USA ostatné
+price_eur: 0.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: USA
+- Rok: 2022
+- Náklad: 3,129,200,000
+- Kvalita: UNC
+- Prevedenie: Zn .975 + Cu .025
+- Hmotnosť: 2,5 g
+- Balenie: Zap. sáčok
+- Iné: 19 mm 
+- Mincovňa: Philadelphia
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16272-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16272-2.jpg

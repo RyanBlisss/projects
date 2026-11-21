@@ -1,0 +1,20 @@
+product_id: 6807
+url: https://www.euromince.sk/sk/2-euro-proof-/6807-2-euro-finsko-2018-narodny-park-koli-proof.html
+status: ok
+name: 2 Euro Fínsko 2018 - Národný park Koli (Proof)
+reference: FI2018CP02
+categories: 2 Euro proof
+price_eur: 23.9
+availability: Vypredané
+description_on_page: Národný park Koli je národný park vo Fínsku, v regióne Severná Karelia. Okrem lesov sem patrí aj jazero Pielinen. Na rozdiel od väčšiny parkov cieľom parku nie je zachovanie divokej prírody, ale tradičné poľnohospodárstvo, chov kráv a oviec.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Fínsko
+- Rok: 2018
+- Náklad: 11.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Folder
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6807-1.jpg

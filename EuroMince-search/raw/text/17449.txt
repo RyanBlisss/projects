@@ -1,0 +1,20 @@
+product_id: 17449
+url: https://www.euromince.sk/sk/vatikan/17449-vatikan-2024-sada-8-eurominci-bu.html
+status: ok
+name: Vatikán 2024 sada 8 euromincí (BU)
+reference: VT2024ST01
+categories: Oficiálne sady, Vatikán
+price_eur: 74.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Vatikan
+- Rok: 2024
+- Náklad: 37.000
+- Kvalita: BU
+- Balenie: Karta
+- Emisná cena: 39 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17449-1.jpg

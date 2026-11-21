@@ -1,0 +1,20 @@
+product_id: 7895
+url: https://www.euromince.sk/sk/san-marino/7895-sada-8-minci-san-marino-2009-proof.html
+status: ok
+name: Sada 8 mincí San Marino 2009 (Proof)
+reference: SM2009PS01
+categories: Oficiálne sady, San Marino
+price_eur: 89
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: San Marino
+- Rok: 2009
+- Náklad: 13.000
+- Kvalita: Proof
+- Balenie: Etui
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7895-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7895-2.jpg

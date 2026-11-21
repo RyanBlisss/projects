@@ -1,0 +1,21 @@
+product_id: 508
+url: https://www.euromince.sk/sk/2-euro-pamatne/508-2-euro-spanielsko-2015-unesco-jaskyne-altamiry-unc.html
+status: ok
+name: 2 Euro Španielsko 2015 - UNESCO: Jaskyne Altamiry (UNC)
+reference: SP2015CC01
+categories: 2 Euro pamätné
+price_eur: 3.75
+availability: Posledné kusy na sklade
+description_on_page: Altamira je jaskyňa v severnom Španielsku známa svojimi jaskynnými maľbami. Leží asi 30 km západne od mesta Santander.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Španielsko
+- Rok: 2015
+- Náklad: 8.000.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: Febr. 2015
+- Emisná cena: 2 Euro
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/508-1.jpg

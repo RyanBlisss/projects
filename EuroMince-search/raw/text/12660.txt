@@ -1,0 +1,19 @@
+product_id: 12660
+url: https://www.euromince.sk/sk/taliansko/12660-taliansko-2019-sada-8-minci-unc.html
+status: ok
+name: Taliansko 2019 sada 8 mincí (UNC)
+reference: IT2019SS01
+categories: Sypané sady, Taliansko
+price_eur: 30
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Taliansko
+- Rok: 2019
+- Náklad: 20.000
+- Kvalita: BU
+- Balenie: Blister
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12660-1.jpg

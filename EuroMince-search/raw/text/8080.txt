@@ -1,0 +1,20 @@
+product_id: 8080
+url: https://www.euromince.sk/sk/2012/8080-finsko-2012-sada-8-eurominci-hokej-bu.html
+status: ok
+name: Fínsko 2012 - sada 8 euromincí Hokej (BU)
+reference: FI2012ST01
+categories: Oficiálne sady, 2012
+price_eur: 28
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Fínsko
+- Rok: 2012
+- Náklad: 30.000
+- Kvalita: UNC
+- Balenie: Blister
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8080-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8080-2.jpg

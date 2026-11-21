@@ -1,0 +1,20 @@
+product_id: 17466
+url: https://www.euromince.sk/sk/katalog/17466-10-euro-nemecko-2024-d-policia-unc.html
+status: ok
+name: 10 Euro Nemecko 2024 "D" - Polícia (UNC)
+reference: GE2024XC11
+categories: none
+price_eur: 13.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Nemecko
+- Rok: 2024
+- Náklad: 5 x 300.000
+- Kvalita: UNC
+- Prevedenie: CuNi + polymer
+- Balenie: Zap. sáčok
+- Mincovňa: München "D"
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17466-1.jpg

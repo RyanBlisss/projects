@@ -1,0 +1,23 @@
+product_id: 13166
+url: https://www.euromince.sk/sk/usa-1-dolar/13166-1-dollar-usa-1974-s-eisenhower-bu.html
+status: ok
+name: 1 dollar USA 1974 "S" Eisenhower (BU)
+reference: US1974OD032
+categories: Mince z Ameriky, USA 1 dolár
+price_eur: 13.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 dolár
+- Krajina: USA
+- Rok: 1974
+- Náklad: 1,900,156
+- Kvalita: UNC
+- Prevedenie: 40% Silver - 60% Copper 
+- Hmotnosť: 24,58 g
+- Balenie: Zap. sáčok
+- Iné: 38,1 mm
+- Mincovňa: San Francisco
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13166-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13166-2.jpg

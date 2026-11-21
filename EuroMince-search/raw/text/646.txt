@@ -1,0 +1,20 @@
+product_id: 646
+url: https://www.euromince.sk/sk/5-cent-obehove/646-5-cent-irsko-2006-unc.html
+status: ok
+name: 5 cent Írsko 2006 (UNC)
+reference: IR2006OC06
+categories: 5 cent obehové
+price_eur: 0.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Írsko
+- Rok: 2002
+- Náklad: 89.770.000 
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Emisná cena: 2 cent
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/646-1.jpg

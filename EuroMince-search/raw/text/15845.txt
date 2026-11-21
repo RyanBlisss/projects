@@ -1,0 +1,22 @@
+product_id: 15845
+url: https://www.euromince.sk/sk/14-euro-pamatne-/15845-1-4-euro-francuzsko-2023-oh-2024-golf-unc.html
+status: ok
+name: 1/4 Euro Francúzsko 2023 - OH 2024 - Golf (UNC)
+reference: FR2023XC24
+categories: 1/4 Euro pamätné
+price_eur: 6.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 1/4 Euro
+- Krajina: Francúzsko
+- Rok: 2023
+- Náklad: 1.000.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Hmotnosť: 17  g
+- Balenie: Zap. sáčok
+- Iné: 34 mm
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15845-1.jpg

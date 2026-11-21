@@ -1,0 +1,25 @@
+product_id: 9041
+url: https://www.euromince.sk/sk/san-marino/9041-10-euro-san-marino-2019-rembrandt-proof.html
+status: ok
+name: 10 Euro San Marino 2019 - Rembrandt (Proof)
+reference: SM2019AG46
+categories: 10 Euro pamätné, San Marino
+price_eur: 45
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: San Marino
+- Rok: 2019
+- Náklad: 3.500
+- Kvalita: Proof
+- Prevedenie: Ag 925/1000
+- Hmotnosť: 22,4 g
+- Balenie: Etui
+- Iné: Diameter 34 mm
+- Dátum emisie: 20.5.2019
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9041-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9041-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9041-3.jpg

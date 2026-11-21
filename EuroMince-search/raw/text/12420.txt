@@ -1,0 +1,19 @@
+product_id: 12420
+url: https://www.euromince.sk/sk/5-cent-obehove/12420-5-cent-nemecko-2021-a-unc.html
+status: ok
+name: 5 cent Nemecko 2021 "A" (UNC)
+reference: GE2021OC16
+categories: 5 cent obehové
+price_eur: 2
+availability: Na sklade
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Nemecko
+- Rok: 2021
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "A" - Berlin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12420-1.jpg

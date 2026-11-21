@@ -1,0 +1,19 @@
+product_id: 13257
+url: https://www.euromince.sk/sk/2017/13257-nemecko-2017-g-sada-9-eurominci-bu.html
+status: ok
+name: Nemecko 2017 "G" sada 9 euromincí (BU)
+reference: GE2017ST14
+categories: Oficiálne sady, 2017
+price_eur: 16.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Nemecko
+- Rok: 2017
+- Kvalita: BU
+- Balenie: Karta
+- Iné: "G" - Karlsruhe
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13257-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13257-2.jpg

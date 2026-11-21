@@ -1,0 +1,23 @@
+product_id: 12969
+url: https://www.euromince.sk/sk/2-euro-proof-/12969-2-euro-monaco-2015-800-vyrocie-postavenia-prveho-hradu-na-brale-proof.html
+status: ok
+name: 2 Euro Monaco 2015 - 800. výročie postavenia prvého hradu na brale (Proof)
+reference: MC2015CP01
+categories: 2 Euro proof
+price_eur: 3999
+availability: Posledné kusy na sklade
+description_on_page: Vecný opis vzoru : Na vzore je vyobrazená veža na vrchole brala. V hornej časti sa nachádza názov vydávajúcej krajiny „MONACO“ spolu so značkou parížskej mincovne a značkou rytca. V dolnej časti sa nachádza nápis „FONDATION DE LA FORTERESSE“ (založenie pevnosti) a roky „1215“ a „2015“. Vo vonkajšom prstenci mince je vyobrazených dvanásť hviezd vlajky Európskej únie. Náklad : 10 000 mincí
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Monaco
+- Rok: 2015
+- Náklad: 10.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Dátum emisie: 14.11.2015
+- Emisná cena: 95 Euro
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12969-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12969-2.jpg

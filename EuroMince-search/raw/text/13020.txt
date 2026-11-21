@@ -1,0 +1,3 @@
+product_id: 13020
+url: https://www.euromince.sk/sk/oceania/13020-50-cent-niue-2008-hod-kladivom-proof.html
+status: 404, the sitemap lists this URL but the page is gone

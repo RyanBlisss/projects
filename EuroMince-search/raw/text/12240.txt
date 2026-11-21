@@ -1,0 +1,23 @@
+product_id: 12240
+url: https://www.euromince.sk/sk/2021/12240-2-euro-taliansko-2021-hlavne-mesto-rim-bu.html
+status: ok
+name: 2 Euro Taliansko 2021 - Hlavné mesto Rím (BU)
+reference: IT2021CK01
+categories: 2 Euro BU karty, 2021
+price_eur: 15.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2021
+- Náklad: 12.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 26.1.2021
+- Emisná cena: 10 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12240-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12240-2.jpg

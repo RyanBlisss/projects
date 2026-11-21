@@ -1,0 +1,18 @@
+product_id: 16016
+url: https://www.euromince.sk/sk/2014/16016-2-euro-spanielsko-2014-farebna-unc.html
+status: ok
+name: 2 Euro Španielsko 2014 (farebná UNC)
+reference: SP2014FCT91
+categories: 2 Euro farebné, 2014
+price_eur: 11.9
+availability: Na sklade
+description_on_page: Juan Carlos I - kráľ Španielska bol vyobrazený na mincianch 1999-2014, pričom design mince sa menil v roku 2010.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Španielsko
+- Rok: 2014
+- Kvalita: UNC
+- Prevedenie: Farebné (vnútorná časť národnej strany farebne zvýraznená)
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16016-1.jpg

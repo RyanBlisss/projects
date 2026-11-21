@@ -1,0 +1,20 @@
+product_id: 3610
+url: https://www.euromince.sk/sk/50-cent-obehove/3610-50-cent-belgicko-2002-unc.html
+status: ok
+name: 50 cent Belgicko 2002 (UNC)
+reference: BE2002OC03
+categories: 50 cent obehové
+price_eur: 1.9
+availability: Vypredané
+description_on_page: Národná strana mince vyobrazuje portrét jeho výsosti Alberta II., kráľa Belgicka
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Belgicko
+- Rok: 2002
+- Náklad: 50.000.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3610-1.jpg

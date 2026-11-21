@@ -1,0 +1,20 @@
+product_id: 11854
+url: https://www.euromince.sk/sk/grecko/11854-5-euro-grecko-2020-theophilos-bu-karta.html
+status: ok
+name: 5 Euro Grécko 2020 - Theophilos (BU karta)
+reference: GR2014VC52
+categories: 5 Euro pamätné, Grécko
+price_eur: 24.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Grécko
+- Rok: 2020
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11854-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11854-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11854-3.jpg

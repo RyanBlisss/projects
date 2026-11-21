@@ -1,0 +1,23 @@
+product_id: 11266
+url: https://www.euromince.sk/sk/grecko/11266-10-euro-grecko-2020-bitka-pri-termopylach-proof.html
+status: ok
+name: 10 Euro Grécko 2020 - Bitka pri Termopylách (Proof)
+reference: GR2020XC72
+categories: 10 Euro pamätné, Grécko
+price_eur: 149
+availability: Vypredané
+description_on_page: Bitka pri Termopylách bola bitka tretej výpravy Peržanov proti Grékom počas grécko-perzských vojen vedeným spartským kráľom Leónidom I. a Achajmenovskou ríšou Xerxa I., v roku 480 pred Kr.. Názov pochádza z mena úzkeho pobrežneho priesmyku Termopyly, kde sa bitka odohrala.
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Grécko
+- Rok: 2020
+- Náklad: 3.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 34,1 g
+- Balenie: Etui
+- Iné: 40 mm
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11266-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11266-2.jpg

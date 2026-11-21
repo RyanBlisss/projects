@@ -1,0 +1,19 @@
+product_id: 13210
+url: https://www.euromince.sk/sk/2020/13210-2-euro-grecko-2020-bitka-pri-termopylach-bu.html
+status: ok
+name: 2 Euro Grécko 2020 - Bitka pri Termopylách (BU)
+reference: GR2020CK01
+categories: 2 Euro BU karty, 2020
+price_eur: 19
+availability: Vypredané
+description_on_page: Bitka pri Termopylách bola bitka tretej výpravy Peržanov proti Grékom počas grécko-perzských vojen vedeným spartským kráľom Leónidom I. a Achajmenovskou ríšou Xerxa I., v roku 480 pred Kr.. Názov pochádza z mena úzkeho pobrežneho priesmyku Termopyly, kde sa bitka odohrala.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Grécko
+- Rok: 2020
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13210-1.jpg

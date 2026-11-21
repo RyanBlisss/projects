@@ -1,0 +1,23 @@
+product_id: 12190
+url: https://www.euromince.sk/sk/taliansko/12190-5-euro-taliansko-2020-predsednictvo-g20-proof.html
+status: ok
+name: 5 Euro Taliansko 2020 - Predsedníctvo G20 (Proof)
+reference: IT2020VXC53
+categories: 5 Euro pamätné, Taliansko
+price_eur: 39
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Taliansko
+- Rok: 2020
+- Náklad: 4.000
+- Kvalita: Proof
+- Prevedenie: Bronz
+- Hmotnosť: 9,5 g
+- Balenie: Etui
+- Iné: 27,5 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12190-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12190-2.jpg

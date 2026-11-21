@@ -1,0 +1,18 @@
+product_id: 2003
+url: https://www.euromince.sk/sk/sypane-sady/2003-sada-8-belgickych-minci-2013-unc.html
+status: ok
+name: Belgicko 2013 sada 8 mincí (UNC)
+reference: BE2013SS01
+categories: Sypané sady
+price_eur: 44
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Belgicko
+- Rok: 2013
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2003-1.jpg

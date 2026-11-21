@@ -1,0 +1,20 @@
+product_id: 8701
+url: https://www.euromince.sk/sk/2010/8701-2-euro-taliansko-2010-200-vyrocie-narodenia-grofa-di-cavoura-camilla-bensa-bu.html
+status: ok
+name: 2 Euro Taliansko 2010 - 200. výročie narodenia grófa di Cavoura, Camilla Bensa (BU)
+reference: IT2010CK01
+categories: 2 Euro BU karty, 2010
+price_eur: 18.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2010
+- Náklad: 16.000
+- Kvalita: BU
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8701-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8701-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8701-3.jpg

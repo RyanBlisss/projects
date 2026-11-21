@@ -1,0 +1,19 @@
+product_id: 16977
+url: https://www.euromince.sk/sk/katalog/16977-slovinsko-2023-sada-10-eurominci-bu.html
+status: ok
+name: Slovinsko 2023 sada 10 euromincí (BU)
+reference: SL2023ST01
+categories: none
+price_eur: 36.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 8,88 Euro
+- Krajina: Slovinsko
+- Rok: 2023
+- Náklad: 6.000
+- Kvalita: BU
+- Balenie: Karta
+- Dátum emisie: 19.12.2023
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16977-1.jpg

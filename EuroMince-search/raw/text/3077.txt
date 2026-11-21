@@ -1,0 +1,18 @@
+product_id: 3077
+url: https://www.euromince.sk/sk/sypane-sady/3077-sada-7-nemeckych-minci-2012-g-unc.html
+status: ok
+name: Nemecko 2012 "G" - sada 7 mincí (UNC)
+reference: GE2012SS04
+categories: Sypané sady
+price_eur: 11.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1,88 Euro
+- Krajina: Nemecko
+- Rok: 2012
+- Kvalita: UNC
+- Balenie: Blister
+- Iné: "G" - Karlsruhe
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3077-1.jpg

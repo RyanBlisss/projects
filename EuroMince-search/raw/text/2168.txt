@@ -1,0 +1,20 @@
+product_id: 2168
+url: https://www.euromince.sk/sk/2-euro-proof-/2168-2-euro-portugalsko-2010-100-vyrocie-portugalskej-republiky-proof.html
+status: ok
+name: 2 Euro Portugalsko 2010 - 100. výročie Portugalskej republiky (Proof)
+reference: PT2010CP01
+categories: 2 Euro proof
+price_eur: 23
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Portugalsko
+- Rok: 2010
+- Náklad: 10.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2168-1.jpg

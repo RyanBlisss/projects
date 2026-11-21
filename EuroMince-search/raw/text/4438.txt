@@ -1,0 +1,20 @@
+product_id: 4438
+url: https://www.euromince.sk/sk/2-cent-obehove/4438-2-cent-nemecko-a-2014-unc.html
+status: ok
+name: 2 cent Nemecko "A" 2014 (UNC)
+reference: GE2014OC17
+categories: 2 cent obehové
+price_eur: 0.5
+availability: Vypredané
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Nemecko
+- Rok: 2014
+- Náklad: 61.800.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "A" - Berlin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4438-1.jpg

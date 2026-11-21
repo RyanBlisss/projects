@@ -1,0 +1,3 @@
+product_id: 17358
+url: https://www.euromince.sk/sk/katalog/17358-2-euro-velka-noc-2024-ii-farebna-unc.html
+status: 404, the sitemap lists this URL but the page is gone

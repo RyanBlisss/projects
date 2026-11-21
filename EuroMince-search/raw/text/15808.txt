@@ -1,0 +1,19 @@
+product_id: 15808
+url: https://www.euromince.sk/sk/1-cent-obehove/15808-1-cent-andorra-2022-unc.html
+status: ok
+name: 1 cent Andorra 2022 (UNC)
+reference: AN2022OC08
+categories: 1 cent obehové
+price_eur: 0.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Andorra
+- Rok: 2022
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15808-1.jpg

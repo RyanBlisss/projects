@@ -1,0 +1,21 @@
+product_id: 14653
+url: https://www.euromince.sk/sk/holandsko/14653-5-euro-holandsko-2022-maastricht-unc.html
+status: ok
+name: 5 Euro Holandsko 2022 - Maastricht (UNC)
+reference: NL2022VC02
+categories: 5 Euro pamätné, Holandsko
+price_eur: 6.75
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Holandsko
+- Rok: 2022
+- Kvalita: UNC
+- Prevedenie: Ag
+- Hmotnosť: 10,50 g
+- Balenie: Karta
+- Iné: 29 mm
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14653-1.jpg

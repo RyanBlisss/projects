@@ -1,0 +1,3 @@
+product_id: 17394
+url: https://www.euromince.sk/sk/katalog/17394-srbsko-100-dinarov-2022-nikola-tesla-generator-ozonu-1-oz-bu.html
+status: 404, the sitemap lists this URL but the page is gone

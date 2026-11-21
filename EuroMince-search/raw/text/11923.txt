@@ -1,0 +1,22 @@
+product_id: 11923
+url: https://www.euromince.sk/sk/andorra/11923-2-euro-andorra-2020-27-iberoamericky-samit-v-andorre-bu.html
+status: ok
+name: 2 Euro Andorra 2020 - 27. iberoamerický samit v Andorre (BU)
+reference: AN2020CK01
+categories: 2 Euro BU karty, Andorra
+price_eur: 25.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Andorra
+- Rok: 2020
+- Náklad: 73.500
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 26.11.2020
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11923-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11923-2.jpg

@@ -1,0 +1,17 @@
+product_id: 8992
+url: https://www.euromince.sk/sk/katalog/8992-kazachstan-5-minci-1993-unc.html
+status: ok
+name: Kazachstan 5 mincí 1993 (UNC)
+reference: WC30UST031
+categories: none
+price_eur: 3.9
+availability: Posledné kusy na sklade
+description_on_page: Tenge = 100 tıyn (тиын) je menou 9. najväčšieho štátu sveta od 1993, keď bol rubeľ nahradený 1 tenge = 500 rubľov. Prvá séria: Prvé mince v 1993 boli v nominálnej hodnote 2, 5, 10, 20 a 50 tiyin z bronzu a CuNi mince 1, 3, 5, 10 a 20 tenge. Druhá séria: Nové mince boli predstavené v roku 1998. 1 tenge sa stala najmenšou hodnotou. V 2002 pribudla minca 100 tenge. V 2005 sa zmenila 2 tenge, v 2013 sa zmenil materiál mincí. Celá séria teda boli 1, 2, 5, 10, 20, 50, 100 tenge. Tretia séria: V roku 2019 sa zmenil dizajn aj kompozícia mincí.
+facts:
+- Krajina: Kazachstan
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km. 1-5
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8992-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8992-2.jpg

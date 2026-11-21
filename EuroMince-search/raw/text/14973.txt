@@ -1,0 +1,21 @@
+product_id: 14973
+url: https://www.euromince.sk/sk/oficialne-sady/14973-rakusko-2022-sada-minci-erasmus-bu.html
+status: ok
+name: Rakúsko 2022 sada mincí Erasmus (BU)
+reference: AT2022ST03
+categories: Oficiálne sady
+price_eur: 32.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Rakúsko
+- Rok: 2022
+- Náklad: 50.000
+- Kvalita: BU
+- Balenie: Karta
+- Dátum emisie: 1.7.2022
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14973-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14973-2.jpg

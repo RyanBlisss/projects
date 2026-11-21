@@ -1,0 +1,21 @@
+product_id: 13462
+url: https://www.euromince.sk/sk/san-marino/13462-2-euro-san-marino-2021-albrecht-durer-bu.html
+status: ok
+name: 2 Euro San Marino 2021 - Albrecht Dürer (BU)
+reference: SM2021CK02
+categories: 2 Euro BU karty, San Marino
+price_eur: 55
+availability: Na sklade
+description_on_page: Albrecht Dürer mladší (1471-1528) bol jedným z najvýznamnejších umelcov ranej reformácie v Bavorsku, najznámejším predstaviteľom nemeckej renesancie doma i v zahraničí. Jeho diela sú portréty, oltárne obrazy a iné obrazy s náboženskou tematikou, ale vytvoril aj množstvo umeleckých leptov, drevorezov, knižných ilustrácií a autoportrétov. V jeho tvorbe vyvrcholilo nemecké medirytinové umenie, ktoré prekvitalo v 15. storočí. Vytvoril viac ako sto medených rytín a pomocou týchto rôznych odtieňov šedej vytvoril takmer malebné tóny. Numizmatici zo San Marina si vybrali ako tému novej 2 Euro mince jeho olejomaľbu "Madonna Bagnacavallo", ktorú namaľoval okolo roku 1505. Dielo, nazývané tiež Madonna del Patrocinio, bolo objavené po 2. svetovej vojne v ženskom kláštore kapucínov Bagnacavallo v provincii Ravenna. Pravdepodobne ide o jedno z diel, ktoré so sebou Dürer priniesol z Nemecka pri svojej druhej ceste do Talianska na financovanie svojich výdavkov. V roku 1961 ho historici uznali obraz za Dürerovu maľbu. Dielo získala nadácia Magnani-Rocca v Traversetolo v Taliansku.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: San Marino
+- Rok: 2021
+- Náklad: 54.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13462-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13462-2.jpg

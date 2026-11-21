@@ -1,0 +1,3 @@
+product_id: 12921
+url: https://www.euromince.sk/sk/sady-zo-sveta/12921-nepal-4-mince-1997-unc.html
+status: 404, the sitemap lists this URL but the page is gone

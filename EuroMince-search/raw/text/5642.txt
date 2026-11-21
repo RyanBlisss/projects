@@ -1,0 +1,20 @@
+product_id: 5642
+url: https://www.euromince.sk/sk/1-cent-obehove/5642-1-cent-nemecko-f-2008-unc.html
+status: ok
+name: 1 cent Nemecko 2008 "F" (UNC)
+reference: GE2008OC38
+categories: 1 cent obehové
+price_eur: 0.5
+availability: Vypredané
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Nemecko
+- Rok: 2008
+- Náklad: 121.440.000
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "F" - Stuttgart
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5642-1.jpg

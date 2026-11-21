@@ -1,0 +1,20 @@
+product_id: 14741
+url: https://www.euromince.sk/sk/2022/14741-2-euro-taliansko-2022-falcone-borsellino-bu.html
+status: ok
+name: 2 Euro Taliansko 2022 - Falcone - Borsellino (BU)
+reference: IT2022CK02
+categories: 2 Euro BU karty, 2022
+price_eur: 27.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2022
+- Náklad: 12.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14741-1.jpg

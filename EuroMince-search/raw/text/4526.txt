@@ -1,0 +1,18 @@
+product_id: 4526
+url: https://www.euromince.sk/sk/sypane-sady/4526-sada-8-nemeckych-minci-2005-a-unc.html
+status: ok
+name: Sada 8 nemeckých mincí 2005 "A" (UNC)
+reference: GE2005SS11
+categories: Sypané sady
+price_eur: 18.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Nemecko
+- Rok: 2005
+- Kvalita: UNC
+- Balenie: Blister
+- Iné: "D" - Mníchov
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4526-1.jpg

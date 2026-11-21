@@ -1,0 +1,20 @@
+product_id: 17115
+url: https://www.euromince.sk/sk/katalog/17115-1-dollar-usa-2024-obcianstvo-od-roku-1924-p-unc.html
+status: ok
+name: 1 dollar USA 2024 - Občianstvo od roku 1924 "P" (UNC)
+reference: US2024OD03
+categories: none
+price_eur: 3.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 USD
+- Krajina: USA
+- Rok: 2024
+- Kvalita: UNC
+- Prevedenie: 88,5% Cu - 6% Zn - 3,5% Mn - 2% Ni
+- Hmotnosť: 8,100 g
+- Iné: 26,49 mm
+- Mincovňa: Philadelphia
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17115-1.jpg

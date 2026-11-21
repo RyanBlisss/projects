@@ -1,0 +1,3 @@
+product_id: 6041
+url: https://www.euromince.sk/sk/finsko/6041-poskodena-2-euro-finsko-2014-tove-jansson-unc.html
+status: 404, the sitemap lists this URL but the page is gone

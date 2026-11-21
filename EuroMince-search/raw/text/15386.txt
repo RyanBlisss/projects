@@ -1,0 +1,3 @@
+product_id: 15386
+url: https://www.euromince.sk/sk/sypane-sady/15386-sada-8-rakuskych-minci-2002-unc.html
+status: 404, the sitemap lists this URL but the page is gone

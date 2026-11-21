@@ -1,0 +1,19 @@
+product_id: 9187
+url: https://www.euromince.sk/sk/amerika/9187-venezuela-7-minci-2007-2012-unc.html
+status: ok
+name: Venezuela 7 mincí 2007-2012 (UNC)
+reference: WC30UST087
+categories: Mince z Ameriky
+price_eur: 5.9
+availability: Na sklade
+description_on_page: Venezula používa bolívar od 1879. 1 bolivar = 100 centimo. V roku 2008 bola predstavená nová sada mincí bolívar fuerte kvôli vysokej inflácii. Ide o mince s nominálnou hodnotou 1, 5, 10, ​ 12 1 ⁄ 2 , 25, 50 céntimos a 1 bolívar. V decembri 2016 pribudli mince 10, 50, 100 bolívares. Od roku 2018 mince 50 céntimos a 1 bolívar soberano, nahradili staré mince (za 50.000 bolívares fuertes resp. 100.000 bolívares fuertes).
+facts:
+- Mena: Bolivar (VEF)
+- Krajina: Venezuela
+- Rok: 2007-2012
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.37-42
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9187-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9187-2.jpg

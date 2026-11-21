@@ -1,0 +1,3 @@
+product_id: 12570
+url: https://www.euromince.sk/sk/amerika/12570-brazilia-1-real-2019-25-rokov-meny-real-unc.html
+status: 404, the sitemap lists this URL but the page is gone

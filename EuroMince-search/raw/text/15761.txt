@@ -1,0 +1,21 @@
+product_id: 15761
+url: https://www.euromince.sk/sk/2022/15761-2-euro-taliansko-2022-talianska-narodna-policia-bu.html
+status: ok
+name: 2 Euro Taliansko 2022 - Talianska národná polícia (BU)
+reference: IT2022CK01
+categories: 2 Euro BU karty, 2022
+price_eur: 15.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2022
+- Náklad: 12.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15761-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15761-2.jpg

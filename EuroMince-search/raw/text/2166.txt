@@ -1,0 +1,20 @@
+product_id: 2166
+url: https://www.euromince.sk/sk/2-euro-proof-/2166-2-euro-portugalsko-2009-hry-lusofonie-proof.html
+status: ok
+name: 2 Euro Portugalsko 2009 - Hry Lusofónie (Proof)
+reference: PT2009CP01
+categories: 2 Euro proof
+price_eur: 23
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Portugalsko
+- Rok: 2009
+- Náklad: 10.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2166-1.jpg

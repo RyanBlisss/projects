@@ -1,0 +1,20 @@
+product_id: 2390
+url: https://www.euromince.sk/sk/2-euro-pamatne/2390-2-euro-portugalsko-2016-portugalsky-olympijsky-tim-unc.html
+status: ok
+name: 2 Euro Portugalsko 2016 - Portugalský olympijský tím (UNC)
+reference: PT2016CC01
+categories: 2 Euro pamätné
+price_eur: 5.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Portugalsko
+- Rok: 2016
+- Náklad: 650.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Dátum emisie: 03 / 2016
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2390-1.jpg

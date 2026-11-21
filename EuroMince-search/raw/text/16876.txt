@@ -1,0 +1,23 @@
+product_id: 16876
+url: https://www.euromince.sk/sk/portugalsko/16876-5-euro-portugalsko-2023-indo-portugalsky-nabytok-unc.html
+status: ok
+name: 5 Euro Portugalsko 2023 - Indo-portugalský nábytok (UNC)
+reference: PT2023VC12
+categories: 5 Euro pamätné, Portugalsko
+price_eur: 7.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Portugalsko
+- Rok: 2023
+- Náklad: 30.000
+- Kvalita: UNC
+- Prevedenie: Cu/Ni 
+- Hmotnosť: 14 g
+- Balenie: Zap. sáčok
+- Iné: Diameter 30 mm
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16876-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16876-2.jpg

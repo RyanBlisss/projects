@@ -1,0 +1,20 @@
+product_id: 10846
+url: https://www.euromince.sk/sk/5-euro-pamatne/10846-5-euro-grecko-2019-tulipa-goulimyi-bu.html
+status: ok
+name: 5 Euro Grécko 2019 - Tulipa goulimyi (BU)
+reference: GR2019VC71
+categories: 5 Euro pamätné
+price_eur: 28.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Grécko
+- Rok: 2019
+- Náklad: 5.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10846-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10846-2.jpg

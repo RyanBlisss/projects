@@ -1,0 +1,23 @@
+product_id: 11263
+url: https://www.euromince.sk/sk/8-euro-pamatne/11263-8-euro-estonsko-2017-tallinn-proof.html
+status: ok
+name: 8 Euro Estónsko 2017 - Tallinn (Proof)
+reference: ET2017VC82
+categories: 8 Euro pamätné
+price_eur: 45
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 8 Euro
+- Krajina: Estónsko
+- Rok: 2017
+- Náklad: 5.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 28,28 g
+- Balenie: Etui
+- Iné: Ø 38,61 mm
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11263-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11263-2.jpg

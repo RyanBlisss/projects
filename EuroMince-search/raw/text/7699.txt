@@ -1,0 +1,19 @@
+product_id: 7699
+url: https://www.euromince.sk/sk/san-marino/7699-san-marino-2009-oficialna-sada-9-minci-bu.html
+status: ok
+name: San Marino 2009 oficiálna sada 9 mincí (BU)
+reference: SM2009ST01
+categories: Oficiálne sady, San Marino
+price_eur: 53
+availability: Vypredané
+description_on_page: Oficiálna sada 9 mincí miništátu San Marino z roku 2009 v BU kvalite: od 1 centu po 2 Euro mincu a k tomu strieborná 5 Euro minca s motívom "Medzinárodný rok Astronómie".
+facts:
+- Nominálna hodnota: 8,88 Euro
+- Krajina: San Marino
+- Rok: 2009
+- Náklad: 50.000
+- Kvalita: BU
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7699-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7699-2.jpg

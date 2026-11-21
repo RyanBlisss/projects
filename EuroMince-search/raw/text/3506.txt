@@ -1,0 +1,21 @@
+product_id: 3506
+url: https://www.euromince.sk/sk/2-euro-pamatne/3506-2-euro-malta-2016-laska-francuzska-znacka-unc.html
+status: ok
+name: 2 Euro Malta 2016 - Láska - francúzska značka (UNC)
+reference: MT2016CC13
+categories: 2 Euro pamätné
+price_eur: 15.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Malta
+- Rok: 2016
+- Náklad: 30.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: December 2016
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3506-1.jpg

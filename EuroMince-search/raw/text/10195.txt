@@ -1,0 +1,18 @@
+product_id: 10195
+url: https://www.euromince.sk/sk/1-cent-obehove/10195-1-cent-estonsko-2019-unc.html
+status: ok
+name: 1 cent Estónsko 2019 (UNC)
+reference: ET2019OC08
+categories: 1 cent obehové
+price_eur: 0.5
+availability: Vypredané
+description_on_page: Estónsko sa rozhodlo o prijatí eura už v roku 2004 s plánom prijatia novej meny od roku 2007. Kritéria ale neboli splnené, preto oficiálne až od 1.1.2011 mohli mať novú menu. Mince majú rovnaký dizájn, sú výsledkom verejnej súťaže. Autorom je Lembit Luhmus a vyobrazuje siluetu krajiny a názov EESTI (Estónsko). Mince sú razené vo Fínsku.
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Estónsko
+- Rok: 2019
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10195-1.jpg

@@ -1,0 +1,19 @@
+product_id: 15399
+url: https://www.euromince.sk/sk/50-cent-obehove/15399-50-cent-rakusko-2023-unc.html
+status: ok
+name: 50 cent Rakúsko 2023 (UNC)
+reference: AT2023OC03
+categories: 50 cent obehové
+price_eur: 1.2
+availability: Na sklade
+description_on_page: Na 50 centovej minci je Výstavný pavilón secesie ( Wiener Secessionsgebäude ), táto budova symbolizuje zrod secesie v Rakúsku . P ostavená bola v roku 1898 v secesnom štýle ako výkladná skriňa pre umelcov secesie. Autorom je Joseph Maria Olbrich. V druhej svetovej vojne bola poškodená bombardovaním. Dizájnerom mince je Josef Kaiser.
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Rakúsko
+- Rok: 2023
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15399-1.jpg

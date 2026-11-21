@@ -1,0 +1,17 @@
+product_id: 2612
+url: https://www.euromince.sk/sk/sypane-sady/2612-sada-8-minci-slovinsko-2012-unc.html
+status: ok
+name: Slovinsko 2012 sada 8 mincí (UNC)
+reference: SL2012SS01
+categories: Sypané sady
+price_eur: 35
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovinsko
+- Rok: 2012
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2612-1.jpg

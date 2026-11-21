@@ -1,0 +1,23 @@
+product_id: 10760
+url: https://www.euromince.sk/sk/svajciarsko/10760-svajciarsko-20-frankov-2020-roger-federer-unc.html
+status: ok
+name: Svajčiarsko 20 frankov 2020 - Roger Federer (UNC)
+reference: WC09EU0003
+categories: Mince z Európy, Švajčiarsko
+price_eur: 79
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 20
+- Mena: Frank
+- Krajina: Švajčiarsko
+- Rok: 2020
+- Náklad: 100.000
+- Kvalita: UNC
+- Prevedenie: Ag 825
+- Hmotnosť: 20 g
+- Balenie: Zap. sáčok
+- Dátum emisie: 23.1.2020
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10760-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10760-2.jpg

@@ -1,0 +1,19 @@
+product_id: 11914
+url: https://www.euromince.sk/sk/belgicko/11914-25-euro-belgicko-2020-75-vyrocie-slobody-unc.html
+status: ok
+name: 2,5 Euro Belgicko 2020 - 75. výročie slobody (UNC)
+reference: BE2020TC65
+categories: 2,50 Euro pamätné, Belgicko
+price_eur: 6.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2,50 Euro
+- Krajina: Belgicko
+- Rok: 2020
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11914-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11914-2.jpg

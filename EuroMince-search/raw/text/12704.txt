@@ -1,0 +1,21 @@
+product_id: 12704
+url: https://www.euromince.sk/sk/2-euro-bu-karty/12704-2-euro-francuzsko-2015-30-rokov-europskej-vlajky-bu.html
+status: ok
+name: 2 Euro Francúzsko 2015 - 30 rokov Europskej vlajky  (BU)
+reference: FR2015CK51
+categories: 2 Euro BU karty
+price_eur: 39
+availability: Vypredané
+description_on_page: Na národnej strane mince je zobrazená vlajka Európskej únie ako symbol, ktorý spája ľudí rovnakými víziami a ideálmi lepšej spoločnej budúcnosti. Dvanásť hviezd, ktoré sa zmenili na ľudské postavy, predstavuje zrodenie novej Európy. Vpravo hore sa v opise nachádza názov vydávajúcej krajiny a letopočty „1985 – 2015“. Štylizované iniciálky autora výtvarného návrhu národnej strany mince Georgea Stamatopoulosa „ΓΣ“ sú umiestnené v pravej spodnej časti mincového poľa. Pri okraji pamätnej euromince je dvanásť do kruhu umiestnených hviezd Európskej únie.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Francúzsko
+- Rok: 2015
+- Náklad: 10.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 30.10.2015
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12704-1.jpg

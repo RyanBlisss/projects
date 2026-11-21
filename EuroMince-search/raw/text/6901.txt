@@ -1,0 +1,21 @@
+product_id: 6901
+url: https://www.euromince.sk/sk/vatikan/6901-2-euro-vatikan-2011-xxvi-svetove-stretnutie-mladeze-v-madride-numisbrief.html
+status: ok
+name: 2 Euro Vatikán 2011 - XXVI. svetové stretnutie mládeže v Madride (Numisbrief)
+reference: VT2011CK07
+categories: 2 Euro BU karty, Vatikán
+price_eur: 48
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Vatikan
+- Rok: 2011
+- Náklad: 98.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6901-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6901-2.jpg

@@ -1,0 +1,22 @@
+product_id: 735
+url: https://www.euromince.sk/sk/50-cent-obehove/735-50-cent-spanielsko-2013-unc.html
+status: ok
+name: 50 cent Španielsko 2013 (UNC)
+reference: SP2013OC03
+categories: 50 cent obehové
+price_eur: 1.25
+availability: Vypredané
+description_on_page: Minca vo všetkých ročníkoch vyobrazuje španielskeho novelistu, poeta Miguel de Cervantes, autora slávneho Don Quijote.
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Španielsko
+- Rok: 2013
+- Náklad: 4.000.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Dátum emisie: 02/2015
+- Emisná cena: 10 cent
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/735-1.jpg

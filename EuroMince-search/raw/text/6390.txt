@@ -1,0 +1,23 @@
+product_id: 6390
+url: https://www.euromince.sk/sk/10-euro-pamatne/6390-10-euro-portugalsko-2005-se-do-porto-unc.html
+status: ok
+name: 10 Euro Portugalsko 2005 - Se do Porto (UNC)
+reference: PT2005XC01
+categories: 10 Euro pamätné
+price_eur: 13.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Portugalsko
+- Rok: 2005
+- Náklad: 300.000
+- Kvalita: UNC
+- Prevedenie: Ag
+- Hmotnosť: 27 g
+- Balenie: Zap. sáčok
+- Iné: 40 mm
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6390-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6390-2.jpg

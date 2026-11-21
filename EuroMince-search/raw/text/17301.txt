@@ -1,0 +1,17 @@
+product_id: 17301
+url: https://www.euromince.sk/sk/katalog/17301-moldavsko-5-minci-2004-2006-unc.html
+status: ok
+name: Moldavsko 5 mincí 2004-2006 (UNC)
+reference: WC34UST006
+categories: none
+price_eur: 2.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Krajina: Moldavsko
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km 1-10
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17301-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17301-2.jpg

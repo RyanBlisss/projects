@@ -1,0 +1,19 @@
+product_id: 8028
+url: https://www.euromince.sk/sk/20-cent-obehove/8028-20-cent-spanielsko-2019-unc.html
+status: ok
+name: 20 cent Španielsko 2019 (UNC)
+reference: SP2019OC04
+categories: 20 cent obehové
+price_eur: 0.6
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Španielsko
+- Rok: 2019
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8028-1.jpg

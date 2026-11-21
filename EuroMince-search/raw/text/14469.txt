@@ -1,0 +1,19 @@
+product_id: 14469
+url: https://www.euromince.sk/sk/katalog/14469-turecko-1000000-lir-2004-unc.html
+status: ok
+name: Turecko 1000000 lír 2004 (UNC)
+reference: WC09AZ2027
+categories: none
+price_eur: 8.25
+availability: Vypredané
+description_on_page: Turecká líra = 100 Kurus bola predstavená v roku 1923 po páde otománskej líry. Platila až do roku 2005, keď po denominácii odstránili šesť núl z nominálnej hodnoty. Mince sú 1, 5, 10, 25, 50 kurus a ₺1.
+facts:
+- Mena: Lira (TRY) / kurus
+- Krajina: Turecko
+- Rok: 2004
+- Kvalita: UNC
+- Balenie: Kapsula
+- Iné: Km.1139b
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14469-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14469-2.jpg

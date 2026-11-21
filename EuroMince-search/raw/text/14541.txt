@@ -1,0 +1,19 @@
+product_id: 14541
+url: https://www.euromince.sk/sk/katalog/14541-eswatinske-kralovstvo-6-minci-2015-unc.html
+status: ok
+name: Eswatinské kráľovstvo 6 mincí 2015 (UNC)
+reference: WC01AF2089
+categories: none
+price_eur: 6.25
+availability: Vypredané
+description_on_page: Lilangeni (v množnom čísle emalangeni) = 100 centov je v platnosti od 1974. Prvé mince boli 1, 2, 5, 10, 20 a 50 centové a 1 lilangeni. 1 a 2 cent boli bronzové, ostatné CuNi. Zaujímavosťou je, ani jedna z centov nebola okruhlá. V roku 1982 zrušili 2 cent. V roku 1986 zmenili 1 cent na okruhlú medenú oceľovú mincu, 1 lilangeni zmenili na nikel-mosadz. 1995 nám priniesol 2 a 5 emalangeni mince. Druhá séria je z rokov 2009-2011, 5 a 10 cent sú z medenej ocele, 20 a 50 centové sú z niklovanej ocele, 1 lilangeni mosadz-oceľ. 50 centová minca sa do obehu nedostala. Tretia séria s letopočtom 2015 vyšla v roku 2016 a všetky ostatné mince boli zrušené, resp. demonetizované. Nové mince sa podobali na tie staré, málo sa zmenila váha aj rozmery. 1, 2 a 5 centové neboli vydané, 10, 20 a 50 centové sú z niklovanej ocele a 1, 2, 5 emalangeni sú z hliníka a bronzu.
+facts:
+- Mena: Lilangeni (SZL) / cent
+- Krajina: Eswatinské kráľovstvo
+- Rok: 2015
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km. new
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14541-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14541-2.jpg

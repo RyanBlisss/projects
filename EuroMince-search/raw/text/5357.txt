@@ -1,0 +1,23 @@
+product_id: 5357
+url: https://www.euromince.sk/sk/finsko/5357-5-euro-finsko-2005-atletika-unc.html
+status: ok
+name: 5 Euro Fínsko 2005 - Atletika (UNC)
+reference: FI2005VC01
+categories: 5 Euro pamätné, Fínsko
+price_eur: 9.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Fínsko
+- Rok: 2005
+- Náklad: 170.000
+- Kvalita: UNC
+- Prevedenie: CuNi + Nordic gold
+- Hmotnosť: 19,8 g
+- Balenie: Zap. sáčok
+- Iné: 35 mm
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5357-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5357-2.jpg

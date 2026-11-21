@@ -1,0 +1,17 @@
+product_id: 16884
+url: https://www.euromince.sk/sk/katalog/16884-5-euro-luxembourg-2023-eliomys-proof.html
+status: ok
+name: 5 Euro Luxembursko 2023 - Eliomys (Proof)
+reference: LX2023VC56
+categories: none
+price_eur: 59.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Luxemb.
+- Rok: 2023
+- Kvalita: Proof
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16884-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16884-2.jpg

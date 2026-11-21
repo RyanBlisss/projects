@@ -1,0 +1,20 @@
+product_id: 13520
+url: https://www.euromince.sk/sk/2021/13520-2-euro-litva-2021-dzukija-bu.html
+status: ok
+name: 2 Euro Litva 2021 - Dzūkija (BU)
+reference: LI2021CK02
+categories: 2 Euro BU karty, 2021
+price_eur: 29.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Litva
+- Rok: 2021
+- Náklad: 5.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Dátum emisie: 9.9.2021
+- Mincovňa: Národná mincovňa Litva - Vilnius
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13520-1.jpg

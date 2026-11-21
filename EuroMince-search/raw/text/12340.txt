@@ -1,0 +1,18 @@
+product_id: 12340
+url: https://www.euromince.sk/sk/2010/12340-nemecko-2010-d-sada-9-minci-bu.html
+status: ok
+name: Nemecko 2010 "D" sada 9 mincí (BU)
+reference: GE2010ST21
+categories: Oficiálne sady, 2010
+price_eur: 21.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Nemecko
+- Rok: 2010
+- Kvalita: BU
+- Balenie: Karta
+- Iné: "D" - Mníchov
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12340-1.jpg

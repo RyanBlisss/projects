@@ -1,0 +1,20 @@
+product_id: 309
+url: https://www.euromince.sk/sk/2-euro-bu-karty/309-2-euro-luxembursko-2014-50-vyrocie-nastupenia-jeana-luxemburskeho-na-tron-bu.html
+status: ok
+name: 2 Euro Luxembursko 2014 - 50. výročie nastúpenia Jeana Luxemburského na trón (BU)
+reference: LX2014CK03
+categories: 2 Euro BU karty
+price_eur: 17.5
+availability: Vypredané
+description_on_page: Druhá 2 Euro minca v roku 2014 z miništátu Luxembursko. Motív mince je 50. výročie nastúpenia veľkovojvodu Jeana Luxemburského na trón (vládol od roku 1964 až do roku 2000). Bol otcom veľkovojvodu Henriho, ktorý je najvyšším predstaviteľom veľkovojvodstva. Na minci sú vyobrazí práve oni dvaja z profilu, smerom doľava.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Luxemb.
+- Rok: 2014
+- Náklad: 50.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 6. 11. 2014
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/309-1.jpg

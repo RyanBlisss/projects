@@ -1,0 +1,20 @@
+product_id: 6296
+url: https://www.euromince.sk/sk/2-euro-obehove/6296-2-euro-finsko-2018-unc.html
+status: ok
+name: 2 Euro Fínsko 2018 (UNC)
+reference: FI2018OC01
+categories: 2 Euro obehové
+price_eur: 11
+availability: Vypredané
+description_on_page: Na minci je ostružina morušková alebo moruška. Ide o krík, ktorý dorastá do výšky 20 až 30 centimetrov. Na každej rastline vyrastie len jeden biely kvet a vytvorí sa jeden plod. Tento plod je v severských krajinách veľmi populárny. Design: Raimo Heino
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Fínsko
+- Rok: 2018
+- Náklad: 100.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6296-1.jpg

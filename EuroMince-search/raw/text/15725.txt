@@ -1,0 +1,21 @@
+product_id: 15725
+url: https://www.euromince.sk/sk/5-euro-pamatne/15725-5-euro-grecko-2022-200-rokov-od-masakru-na-chiose-bu.html
+status: ok
+name: 5 Euro Grécko 2022 - 200 rokov od masakru na Chiose (BU)
+reference: GR2022VC73
+categories: 5 Euro pamätné
+price_eur: 23.9
+availability: Vypredané
+description_on_page: Obyvatelia Chiosu povstali proti osmanskej nadvláde 11. marca 1822 pod vedením Lykourga Logothetisa. Sultán vyslal Kara Aliho a jeho flotilu proti privilegovanému ostrovu. Po ťažkom bombardovaní nasledovalo vylodenie 7000 osmanských vojakov. Zle naplánované povstanie bolo ľahko potlačené celý Chios bol zapálený a desaťtisíce kresťanov boli zmasakrované alebo zotročené. Udalosti vyvolali pobúrenie v celej Európe a vyvolali novú vlnu filhelénizmu. Masaker zvečnili aj Eugène Delacroix vo svojom obraze Scène des masacres de Scio a Victor Hugo vo svojej básni L'enfant.
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Grécko
+- Rok: 2022
+- Náklad: 5.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15725-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15725-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15725-3.jpg

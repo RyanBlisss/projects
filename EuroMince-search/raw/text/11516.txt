@@ -1,0 +1,20 @@
+product_id: 11516
+url: https://www.euromince.sk/sk/oficialne-sady/11516-nemecko-2006-j-sada-9-eurominci-bu.html
+status: ok
+name: Nemecko 2006 "J" sada 9 euromincí (BU)
+reference: GE2006ST05
+categories: Oficiálne sady
+price_eur: 20
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Nemecko
+- Rok: 2006
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Iné: "J" - Hamburg
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11516-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11516-2.jpg

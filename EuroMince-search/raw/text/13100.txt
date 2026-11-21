@@ -1,0 +1,23 @@
+product_id: 13100
+url: https://www.euromince.sk/sk/san-marino/13100-5-euro-san-marino-2003-1700-vyrocie-san-marina-bu.html
+status: ok
+name: 5 Euro San Marino 2003 - 1700. výročie San Marina (BU)
+reference: SM2003AG04
+categories: 5 Euro pamätné, San Marino
+price_eur: 22.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: San Marino
+- Rok: 2003
+- Náklad: 70.000
+- Kvalita: BU
+- Prevedenie: Ag 925/1000
+- Hmotnosť: 18 g
+- Balenie: Kapsula
+- Iné: Diameter 32 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13100-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13100-2.jpg

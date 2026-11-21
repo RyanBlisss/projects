@@ -1,0 +1,20 @@
+product_id: 4707
+url: https://www.euromince.sk/sk/novinky/4707-2-euro-malta-2017-unc.html
+status: ok
+name: 2 Euro Malta 2017 (UNC)
+reference: MT2017OC01
+categories: none
+price_eur: 14.9
+availability: Vypredané
+description_on_page: Malta prijala Euro 1.1.2008. 2 Eurová minca je prácou dizájnera Noel Galea Bason. Vyobrazuje slávny m altézsky kríž - symbol kresťanských bojovníkov, rytierov Hospitaller. Kríž je osemcípy a má tvar štyroch " V" písmen v zájomne spojených . Do roku 2011 boli mince razené v Paríži, o čom svedčí aj značka F v najspodnejšej hviezde. Od roku 2011 sú mince dodané z Holandska.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Malta
+- Rok: 2017
+- Náklad: 25.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4707-1.jpg

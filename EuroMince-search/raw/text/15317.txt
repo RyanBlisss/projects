@@ -1,0 +1,24 @@
+product_id: 15317
+url: https://www.euromince.sk/sk/taliansko/15317-5-euro-taliansko-2022-paolo-rossi-proof.html
+status: ok
+name: 5 Euro Taliansko 2022 - Paolo Rossi (Proof)
+reference: IT2022VXC06
+categories: 5 Euro pamätné, Taliansko
+price_eur: 99
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Taliansko
+- Rok: 2022
+- Náklad: 6.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 18 g
+- Balenie: Karta
+- Iné: 35 x 26,3 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15317-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15317-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15317-3.jpg

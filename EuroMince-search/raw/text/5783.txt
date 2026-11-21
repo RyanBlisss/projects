@@ -1,0 +1,20 @@
+product_id: 5783
+url: https://www.euromince.sk/sk/euromince/5783-2-euro-slovensko-2017-unc.html
+status: ok
+name: 2 Euro Slovensko 2017 (UNC)
+reference: SK2017OC01
+categories: Euromince
+price_eur: 2.9
+availability: Vypredané
+description_on_page: Slovenská národná 2 Euro minca vyobrazuje symbol Slovenskej Republiky - dvojitý kríž, vztýčený na strednom vyvýšenom vŕšku trojvršia. Autorom je Ivan Rehák.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Slovensko
+- Rok: 2017
+- Náklad: 3.018.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5783-1.jpg

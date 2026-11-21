@@ -1,0 +1,19 @@
+product_id: 13744
+url: https://www.euromince.sk/sk/slovensko/13744-slovensko-2021-sada-minci-jozef-murgas-bu.html
+status: ok
+name: Slovensko 2021 sada mincí - Jozef Murgaš (BU)
+reference: SK2021ST09
+categories: Oficiálne sady, Slovensko
+price_eur: 22
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovensko
+- Rok: 2021
+- Náklad: 2.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13744-1.jpg

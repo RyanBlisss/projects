@@ -1,0 +1,19 @@
+product_id: 17335
+url: https://www.euromince.sk/sk/katalog/17335-5-euro-taliansko-2024-financna-policia-proof.html
+status: ok
+name: 5 Euro Taliansko 2024 - Finančná polícia (Proof)
+reference: IT2024VC01
+categories: none
+price_eur: 75.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Taliansko
+- Rok: 2024
+- Kvalita: Proof
+- Balenie: Etui
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17335-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17335-2.jpg

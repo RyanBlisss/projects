@@ -1,0 +1,18 @@
+product_id: 11132
+url: https://www.euromince.sk/sk/2-euro-obehove/11132-2-euro-san-marino-2020-svaty-marinus-unc.html
+status: ok
+name: 2 Euro San Marino 2020 - Svätý Marinus (UNC)
+reference: SM2020OC01
+categories: 2 Euro obehové
+price_eur: 3.9
+availability: Vypredané
+description_on_page: ZMENA DESIGNU od 2017 - Svätý Marinus
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: San Marino
+- Rok: 2020
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11132-1.jpg

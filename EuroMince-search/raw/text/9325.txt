@@ -1,0 +1,20 @@
+product_id: 9325
+url: https://www.euromince.sk/sk/2-euro-pamatne/9325-2-euro-litva-2019-zemaitija-unc.html
+status: ok
+name: 2 Euro Litva 2019 - ZEMAITIJA (UNC)
+reference: LI2019CC02
+categories: 2 Euro pamätné
+price_eur: 3.35
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Litva
+- Rok: 2019
+- Náklad: 500.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Dátum emisie: 10.9.2019
+- Mincovňa: Národná mincovňa Litva - Vilnius
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9325-1.jpg

@@ -1,0 +1,23 @@
+product_id: 6391
+url: https://www.euromince.sk/sk/portugalsko/6391-5-euro-portugalsko-2010-justo-de-d-joao-ii-unc.html
+status: ok
+name: 5 Euro Portugalsko 2010 - Justo de D. João II (UNC)
+reference: PT2010VC01
+categories: 5 Euro pamätné, Portugalsko
+price_eur: 8.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Portugalsko
+- Rok: 2010
+- Náklad: 300.000
+- Kvalita: UNC
+- Prevedenie: Cu/Ni 
+- Hmotnosť: 14 g
+- Balenie: Zap. sáčok
+- Iné: Diameter 30 mm
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6391-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6391-2.jpg

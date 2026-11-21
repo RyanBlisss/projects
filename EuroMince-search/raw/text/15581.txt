@@ -1,0 +1,20 @@
+product_id: 15581
+url: https://www.euromince.sk/sk/oficialne-sady/15581-rakusko-2023-sada-8-minci-baby-bu.html
+status: ok
+name: Rakúsko 2023 sada 8 mincí baby (BU)
+reference: AT2023ST05
+categories: Oficiálne sady
+price_eur: 35.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Rakúsko
+- Rok: 2023
+- Kvalita: BU
+- Balenie: Karta
+- Dátum emisie: 30.11.2022
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15581-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15581-2.jpg

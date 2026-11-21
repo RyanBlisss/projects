@@ -1,0 +1,19 @@
+product_id: 13254
+url: https://www.euromince.sk/sk/2017/13254-nemecko-2017-a-sada-9-eurominci-bu.html
+status: ok
+name: Nemecko 2017 "A" sada 9 euromincí (BU)
+reference: GE2017ST11
+categories: Oficiálne sady, 2017
+price_eur: 16.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Nemecko
+- Rok: 2017
+- Kvalita: BU
+- Balenie: Karta
+- Iné: "A" - Berlin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13254-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13254-2.jpg

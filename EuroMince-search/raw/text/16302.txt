@@ -1,0 +1,19 @@
+product_id: 16302
+url: https://www.euromince.sk/sk/2022/16302-2-euro-portugalsko-2022-100-vyrocie-prveho-preletu-juzneho-atlantiku-bu.html
+status: ok
+name: 2 Euro Portugalsko 2022 - 100. výročie prvého preletu južného Atlantiku  (BU)
+reference: PT2022CK02
+categories: 2 Euro BU karty, 2022
+price_eur: 15.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Portugalsko
+- Rok: 2022
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16302-1.jpg

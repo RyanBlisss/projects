@@ -1,0 +1,17 @@
+product_id: 16911
+url: https://www.euromince.sk/sk/katalog/16911-2-euro-vatikan-2023-alessandro-manzoni-ii-farebna-unc.html
+status: ok
+name: 2 Euro Vatikán 2023 - Alessandro Manzoni II. (farebná UNC)
+reference: VT2023FCT42
+categories: none
+price_eur: 69
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Vatikan
+- Rok: 2023
+- Prevedenie: Farebné (vnútorná časť národnej strany farebne zvýraznená)
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16911-1.jpg

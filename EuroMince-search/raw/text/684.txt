@@ -1,0 +1,22 @@
+product_id: 684
+url: https://www.euromince.sk/sk/2015/684-2-euro-san-marino-2015-750-vyrocie-narodenia-dante-alighieri-bu.html
+status: ok
+name: 2 Euro San Marino 2015 - 750. výročie narodenia Dante Alighieri (BU)
+reference: SM2015CK01
+categories: 2 Euro BU karty, 2015
+price_eur: 25
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: San Marino
+- Rok: 2015
+- Náklad: 100.000
+- Kvalita: BU
+- Balenie: Folder
+- Dátum emisie: 15.04.2015
+- Emisná cena: 15 Euro + tax
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/684-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/684-2.jpg

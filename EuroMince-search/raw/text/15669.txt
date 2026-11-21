@@ -1,0 +1,23 @@
+product_id: 15669
+url: https://www.euromince.sk/sk/125-euro/15669-2-x-125-euro-andorra-2022-vevericka-a-st-joan-de-caselles-bu.html
+status: ok
+name: Andorra 2x 1,25 Euro 2022 - Veverička a St. Joan de Caselles (BU)
+reference: AN2022VC01
+categories: 1,25 Euro pamätné
+price_eur: 37.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 x 1,25 Euro
+- Krajina: Andorra
+- Rok: 2022
+- Náklad: 3000
+- Kvalita: BU
+- Prevedenie: CuNi
+- Hmotnosť: 17,7 g
+- Balenie: Karta
+- Iné: 34 mm
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15669-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15669-2.jpg

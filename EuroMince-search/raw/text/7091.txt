@@ -1,0 +1,21 @@
+product_id: 7091
+url: https://www.euromince.sk/sk/2-euro-obehove/7091-2-euro-nemecko-d-2005-unc.html
+status: ok
+name: 2 Euro Nemecko "D" 2005 (UNC)
+reference: GE2005OC21
+categories: 2 Euro obehové
+price_eur: 10
+availability: Vypredané
+description_on_page: V štátnom znaku Nemecka je orol . S poločne s rakúskym erbom je najstarším štátnym symbolom v Európe a patrí k najstarším odznakom na svete . Na minci je t radičný symbol nemeckej zvrchovanosti obklopený hviezdami, ktoré symbolizujú Európu .
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Nemecko
+- Rok: 2005
+- Náklad: 85.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Iné: "D" - Mníchov
+- Poznámka: len v sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7091-1.jpg

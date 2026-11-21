@@ -1,0 +1,24 @@
+product_id: 15513
+url: https://www.euromince.sk/sk/taliansko/15513-5-euro-taliansko-2022-panini-biele-proof.html
+status: ok
+name: 5 Euro Taliansko 2022 - Panini biele (Proof)
+reference: IT2022VXC40
+categories: 5 Euro pamätné, Taliansko
+price_eur: 65
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Taliansko
+- Rok: 2022
+- Náklad: 7.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 18 g
+- Balenie: Etui
+- Iné: 32 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15513-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15513-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15513-3.jpg

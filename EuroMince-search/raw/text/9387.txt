@@ -1,0 +1,21 @@
+product_id: 9387
+url: https://www.euromince.sk/sk/oficialne-sady/9387-10-dielna-sada-obehovych-minci-malta-2015-bu.html
+status: ok
+name: Malta 2015 - 10 dielna sada obehových mincí (BU)
+reference: MT2015ST01
+categories: Oficiálne sady
+price_eur: 34.9
+availability: Vypredané
+description_on_page: Sada Euro mincí Malty z roku 2015, ktorý sa skladá z 8 základných národných mincí 1 cent až 2 Euro. Autorom je Noel Galea Bason. Súčasťou sady je aj pamätná 2 Euro minca na počesť roku 1974, roku vyhlásenia republiky. Túto mincu navrhol Ġanni Bonnici a je posledná zo série piatich mincí na tému histórie Malty. Všetky mince boli razené v holandskej mincovni Royal Dutch Mint. Desiata minca je žeton - replika normanskej mince. Mince sú chránené kapsulami a sú uložené v krásnej krabici.
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Malta
+- Rok: 2015
+- Náklad: 30.000
+- Kvalita: BU
+- Balenie: Etui
+- Dátum emisie: 23.6.2015
+- Emisná cena: 30 Euro
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9387-1.jpg

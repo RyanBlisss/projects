@@ -1,0 +1,23 @@
+product_id: 13244
+url: https://www.euromince.sk/sk/taliansko/13244-5-euro-taliansko-2021-ennio-morricone-bu.html
+status: ok
+name: 5 Euro Taliansko 2021 - Ennio Morricone (BU)
+reference: IT2021VXC04
+categories: 5 Euro pamätné, Taliansko
+price_eur: 52.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Taliansko
+- Rok: 2021
+- Náklad: 8.000
+- Kvalita: BU
+- Prevedenie: Ag 925
+- Hmotnosť: 18 g
+- Balenie: Etui
+- Iné: 32 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13244-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13244-2.jpg

@@ -1,0 +1,24 @@
+product_id: 7946
+url: https://www.euromince.sk/sk/rakusko/7946-3-euro-rakusko-2019-korytnacka-unc.html
+status: ok
+name: 3 Euro Rakúsko 2019 - Korytnačka (UNC)
+reference: AT2019XC01
+categories: 3 Euro pamätné, Rakúsko
+price_eur: 28
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3 Euro
+- Krajina: Rakúsko
+- Rok: 2019
+- Náklad: 50.000
+- Kvalita: BU
+- Prevedenie: CuNi 25
+- Hmotnosť: 16 g
+- Iné: 34 mm
+- Dátum emisie: 13.2.2019
+- Emisná cena: 9,90 Euro
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7946-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7946-2.jpg

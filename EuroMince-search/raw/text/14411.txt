@@ -1,0 +1,18 @@
+product_id: 14411
+url: https://www.euromince.sk/sk/nemecko/14411-nemecko-2022-g-sada-8-minci-unc.html
+status: ok
+name: Nemecko 2022 "G" sada 8 mincí (UNC)
+reference: GE2022SS04
+categories: Sypané sady, Nemecko
+price_eur: 18.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Nemecko
+- Rok: 2022
+- Kvalita: UNC
+- Balenie: Blister
+- Iné: "G" - Karlsruhe
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14411-1.jpg

@@ -1,0 +1,17 @@
+product_id: 8986
+url: https://www.euromince.sk/sk/katalog/8986-komory-5-minci-1982-1999-unc.html
+status: ok
+name: Komory 5 mincí 1982-1999 (UNC)
+reference: WC30UST025
+categories: none
+price_eur: 8.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Krajina: Komory
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.14-18
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8986-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8986-2.jpg

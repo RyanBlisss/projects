@@ -1,0 +1,3 @@
+product_id: 10478
+url: https://www.euromince.sk/sk/afrika/10478-alzirsko-100-dinarov-2010-unc.html
+status: 404, the sitemap lists this URL but the page is gone

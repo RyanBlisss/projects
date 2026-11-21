@@ -1,0 +1,20 @@
+product_id: 3062
+url: https://www.euromince.sk/sk/5-euro-pamatne/3062-5-euro-finsko-2016-atletika-unc.html
+status: ok
+name: 5 Euro Fínsko 2016 - Atletika (UNC)
+reference: FI2016VC05
+categories: 5 Euro pamätné
+price_eur: 8.4
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Fínsko
+- Rok: 2016
+- Náklad: 50.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3062-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3062-2.jpg

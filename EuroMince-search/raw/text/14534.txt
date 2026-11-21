@@ -1,0 +1,3 @@
+product_id: 14534
+url: https://www.euromince.sk/sk/azia/14534-maldivska-republika-7-minci-1984-2017-unc.html
+status: 404, the sitemap lists this URL but the page is gone

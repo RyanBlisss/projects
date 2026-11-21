@@ -1,0 +1,20 @@
+product_id: 10768
+url: https://www.euromince.sk/sk/san-marino/10768-10-euro-san-marino-2020-adunata-alpini-unc.html
+status: ok
+name: 10 Euro San Marino 2020 - Adunata Alpini (UNC)
+reference: SM2020XC01
+categories: 10 Euro pamätné, San Marino
+price_eur: 12.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: San Marino
+- Rok: 2020
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Diameter 28 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10768-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10768-2.jpg

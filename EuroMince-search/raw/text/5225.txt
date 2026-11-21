@@ -1,0 +1,19 @@
+product_id: 5225
+url: https://www.euromince.sk/sk/rakusko/5225-rakusko-2013-sada-8-minci-bu.html
+status: ok
+name: Rakúsko 2013 sada 8 mincí (BU)
+reference: AT2013ST01
+categories: Oficiálne sady, Rakúsko
+price_eur: 34.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Rakúsko
+- Rok: 2013
+- Náklad: 50.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5225-1.jpg

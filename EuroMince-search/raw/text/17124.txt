@@ -1,0 +1,17 @@
+product_id: 17124
+url: https://www.euromince.sk/sk/katalog/17124-kostarika-6-minci-2007-2008-unc.html
+status: ok
+name: Kostarika 6 mincí 2007-2008 (UNC)
+reference: WC40AM1001
+categories: none
+price_eur: 9.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Mena: Colones
+- Krajina: Costa Rica
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Poznámka: Km.227b-239.1a
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17124-1.jpg

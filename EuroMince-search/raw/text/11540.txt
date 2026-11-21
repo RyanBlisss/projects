@@ -1,0 +1,19 @@
+product_id: 11540
+url: https://www.euromince.sk/sk/1-cent-obehove/11540-1-cent-nemecko-2009-g-unc.html
+status: ok
+name: 1 cent Nemecko 2009 "G" (UNC)
+reference: GE2009OC48
+categories: 1 cent obehové
+price_eur: 0.5
+availability: Vypredané
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Nemecko
+- Rok: 2009
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "G" - Karlsruhe
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11540-1.jpg

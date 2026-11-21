@@ -1,0 +1,19 @@
+product_id: 3735
+url: https://www.euromince.sk/sk/2004/3735-finsko-2004-sada-8-eurominci-bu.html
+status: ok
+name: Fínsko 2004 - sada 8 euromincí (BU)
+reference: FI2004ST01
+categories: Oficiálne sady, 2004
+price_eur: 25
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Fínsko
+- Rok: 2004
+- Náklad: 55.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3735-1.jpg

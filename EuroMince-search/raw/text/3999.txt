@@ -1,0 +1,19 @@
+product_id: 3999
+url: https://www.euromince.sk/sk/slovensko/3999-sada-slovenskych-minci-2011-majstrovstva-sveta-2011-iihf-bu.html
+status: ok
+name: Sada Slovenských mincí 2011 - Majstrovstvá sveta 2011 IIHF (BU)
+reference: SK2011ST01
+categories: Oficiálne sady, Slovensko
+price_eur: 19
+availability: Vypredané
+description_on_page: Ročníkový súbor slovenských euromincí "Majstrovstvá sveta 2011 IIHF" vydavaný pri historicky prvom šampionáte MS v ľadovom hokeji organizovanom v SR.
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovensko
+- Rok: 2011
+- Náklad: 25.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3999-1.jpg

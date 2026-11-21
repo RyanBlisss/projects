@@ -1,0 +1,20 @@
+product_id: 13977
+url: https://www.euromince.sk/sk/1-euro-obehove/13977-1-euro-francuzsko-2022-novy-motiv-unc.html
+status: ok
+name: 1 Euro Francúzsko 2022 nový motív (UNC)
+reference: FR2022OC02
+categories: 1 Euro obehové
+price_eur: 29
+availability: Vypredané
+description_on_page: Nový motív od roku 2022
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Francúzsko
+- Rok: 2022
+- Náklad: 37.000
+- Kvalita: BU
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13977-1.jpg

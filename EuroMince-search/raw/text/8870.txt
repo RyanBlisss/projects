@@ -1,0 +1,20 @@
+product_id: 8870
+url: https://www.euromince.sk/sk/san-marino/8870-san-marino-2004-sada-s-5-euro-pamatnou-ag-mincou-bu.html
+status: ok
+name: San Marino 2004 sada s 5 Euro pamätnou Ag mincou (BU)
+reference: SM2004ST01
+categories: Oficiálne sady, San Marino
+price_eur: 69
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 8,88 Euro
+- Krajina: San Marino
+- Rok: 2004
+- Náklad: 70.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8870-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8870-2.jpg

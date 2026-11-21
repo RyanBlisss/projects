@@ -1,0 +1,25 @@
+product_id: 15626
+url: https://www.euromince.sk/sk/rakusko/15626-20-euro-rakusko-2023-amerika-lieciva-sila-medveda-proof.html
+status: ok
+name: 20 Euro Rakúsko 2023 - Amerika: liečivá sila medveďa (Proof)
+reference: AT2023XC51
+categories: 20 Euro pamätné, Rakúsko
+price_eur: 69.9
+availability: Vypredané
+description_on_page: Oči sveta je nová séria piatich strieborných mincí s nominálnou hodnotou 20 Euro. Každá z nich obsahuje zviera so zvláštnou mytickou charakteristikou z rôznych kultúr. Oči piatich zvierat sú z krištáľu Swarovski®. Piatou mincou je medveď.
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Rakúsko
+- Rok: 2023
+- Náklad: 30.000
+- Kvalita: Proof
+- Prevedenie: Ag 925 / 0,66 OZ
+- Hmotnosť: 22,42 g
+- Balenie: Etui
+- Iné: 34 mm
+- Dátum emisie: 18.1.2023
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15626-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15626-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15626-3.jpg

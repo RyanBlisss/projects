@@ -1,0 +1,3 @@
+product_id: 9895
+url: https://www.euromince.sk/sk/afrika/9895-malawi-3-mince-1995-unc.html
+status: 404, the sitemap lists this URL but the page is gone

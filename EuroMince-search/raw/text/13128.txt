@@ -1,0 +1,18 @@
+product_id: 13128
+url: https://www.euromince.sk/sk/2009/13128-2-euro-belgicko-2009-10-vyrocie-hospodarskej-a-menovej-unie-bu.html
+status: ok
+name: 2 Euro Belgicko 2009 - 10. výročie hospodárskej a menovej únie  (BU)
+reference: BE2009CK09
+categories: 2 Euro BU karty, 2009
+price_eur: 11.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Belgicko
+- Rok: 2009
+- Kvalita: BU
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13128-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13128-2.jpg

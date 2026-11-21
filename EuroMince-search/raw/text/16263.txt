@@ -1,0 +1,23 @@
+product_id: 16263
+url: https://www.euromince.sk/sk/5-euro-pamatne/16263-5-euro-lotyssko-2023-hviezdny-prach-proof.html
+status: ok
+name: 5 Euro Lotyšsko 2023 - Hviezdny prach (Proof)
+reference: LT2023AG05
+categories: 5 Euro pamätné
+price_eur: 92.5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Lotyšsko
+- Rok: 2023
+- Náklad: 4.000
+- Kvalita: Proof
+- Prevedenie: Ag 999
+- Hmotnosť: 22 g
+- Balenie: Etui
+- Iné: 35 mm
+- Mincovňa: UAB Lietuvos monetu
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16263-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16263-2.jpg

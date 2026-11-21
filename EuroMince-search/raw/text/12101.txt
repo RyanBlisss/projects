@@ -1,0 +1,24 @@
+product_id: 12101
+url: https://www.euromince.sk/sk/750-euro-pamatne/12101-75-euro-portugalsko-2020-goncalo-byrne-unc.html
+status: ok
+name: 7,5 Euro Portugalsko 2020 - Goncalo Byrne (UNC)
+reference: PT2020VC26
+categories: 7,50 Euro pamätné
+price_eur: 9.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 7,50 Euro
+- Krajina: Portugalsko
+- Rok: 2020
+- Náklad: 20.000
+- Kvalita: BU
+- Prevedenie: Ag 500
+- Hmotnosť: 13,5 g
+- Balenie: Zap. sáčok
+- Iné: Diameter Ø 30 mm
+- Dátum emisie: 1.12.2020
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12101-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12101-2.jpg

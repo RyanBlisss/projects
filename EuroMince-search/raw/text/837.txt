@@ -1,0 +1,21 @@
+product_id: 837
+url: https://www.euromince.sk/sk/2015/837-oficialna-sada-9-minci-vatikan-2015-proof.html
+status: ok
+name: Vatikán 2015 sada 9 mincí (Proof)
+reference: VT2015ST201
+categories: Oficiálne sady, 2015
+price_eur: 230
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 8,88 Euro
+- Krajina: Vatikan
+- Rok: 2015
+- Náklad: 10.000
+- Kvalita: Proof
+- Balenie: Etui
+- Dátum emisie: 16.3.2015
+- Emisná cena: 160 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/837-1.jpg

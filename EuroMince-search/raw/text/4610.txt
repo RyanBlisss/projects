@@ -1,0 +1,21 @@
+product_id: 4610
+url: https://www.euromince.sk/sk/20-cent-obehove/4610-20-cent-francuzsko-2006-unc.html
+status: ok
+name: 20 cent Francúzsko 2006 (UNC)
+reference: FR2006OC04
+categories: 20 cent obehové
+price_eur: 5
+availability: Posledné kusy na sklade
+description_on_page: Francúzske euromince vstúpili do platnosti 1. januára 2002. Mince 10, 20 a 50 centov navrhol Laurent Jorio a je na nich rozsievačka (motív prevzatý z bývalého franku) ktorá prechádza pred lúčmi slnka a seje semená šťastia pre svoju krajinu na úsvit nového dňa. Tento moderný a nadčasový grafický design reprezentuje Francúzsko - krajinu, ktorá zostáva verná sama sebe, pričom sa integruje do spoločnej Európy. Hlavný motív doplňa 12 hviezd symbolizujúcich Európsku úniu, písmená RF - République Francaise a rok vyrazenia mince.
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Francúzsko
+- Rok: 2006
+- Náklad: 50.270
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+- Poznámka: dostupná len v sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4610-1.jpg

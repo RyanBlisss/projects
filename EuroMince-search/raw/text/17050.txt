@@ -1,0 +1,3 @@
+product_id: 17050
+url: https://www.euromince.sk/sk/azia/17050-izrael-100-new-sheqalim-1985-ze-ev-jabotinsky-au.html
+status: 404, the sitemap lists this URL but the page is gone

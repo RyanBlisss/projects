@@ -1,0 +1,24 @@
+product_id: 15003
+url: https://www.euromince.sk/sk/2022/15003-2-euro-estonsko-2022-ukrajina-a-sloboda-bu.html
+status: ok
+name: 2 Euro Estónsko 2022 - Ukrajina a sloboda (BU)
+reference: ET2022CK08
+categories: 2 Euro BU karty, 2022
+price_eur: 23.9
+availability: Posledné kusy na sklade
+description_on_page: Udalosti na susednej Ukrajine sú na prvom mieste v správach, médiach, bolo len otázkou času, kedy sa téma prenesie aj do numizmatiky. Prvou lastovičkou je druhá 2 Euro minca z Estónska "Slava Ukraini". Minca je zatiaľ dostupná len ako BU karta so zvýšeným nákladom 40000 mincí. Minca bola razená v Kremnici. Zaujímavosťou je, že výťažok z emisnej ceny 18 Euro pôjde na podporu Ukrajiny.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Estónsko
+- Rok: 2022
+- Náklad: 40.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Iné: 14 x 9 cm, 29 g
+- Dátum emisie: 1.7.2022
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15003-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15003-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15003-3.jpg

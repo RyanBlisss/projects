@@ -1,0 +1,18 @@
+product_id: 14326
+url: https://www.euromince.sk/sk/oficialne-sady/14326-holandsko-2014-sada-8-minci-willem-alexander-bu.html
+status: ok
+name: Holandsko 2014 sada 8 mincí Willem Alexander (BU)
+reference: NL2014ST66
+categories: Oficiálne sady
+price_eur: 21
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Holandsko
+- Rok: 2014
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14326-1.jpg

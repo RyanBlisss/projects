@@ -1,0 +1,21 @@
+product_id: 2200
+url: https://www.euromince.sk/sk/2-euro-bu-karty/2200-2-euro-belgicko-2016-olympijsky-team-belgicka-bu-karta-francuzska-strana.html
+status: ok
+name: 2 Euro Belgicko 2016 - Olympijský team Belgicka  (BU karta - francúzska strana)
+reference: BE2016CK03
+categories: 2 Euro BU karty
+price_eur: 15.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Belgicko
+- Rok: 2016
+- Náklad: 325.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 03 / 2016
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2200-1.jpg

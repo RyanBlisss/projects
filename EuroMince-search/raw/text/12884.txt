@@ -1,0 +1,17 @@
+product_id: 12884
+url: https://www.euromince.sk/sk/katalog/12884-malta-3-mince-1972-1981-unc.html
+status: ok
+name: Malta 3 mince 1972-1981 (UNC)
+reference: WC01EU2013
+categories: none
+price_eur: 6
+availability: Vypredané
+description_on_page: none
+facts:
+- Krajina: Malta
+- Rok: 1972-1981
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km. 5,6,7
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12884-1.jpg

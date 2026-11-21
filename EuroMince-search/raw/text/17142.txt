@@ -1,0 +1,17 @@
+product_id: 17142
+url: https://www.euromince.sk/sk/katalog/17142-iran-250-500-1000-rial-2009-unc.html
+status: ok
+name: Irán 250-500-1000 Rial 2009 (UNC)
+reference: WC34AZ0021
+categories: none
+price_eur: 7.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Krajina: Iran
+- Rok: 2009
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17142-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17142-2.jpg

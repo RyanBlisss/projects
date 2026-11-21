@@ -1,0 +1,20 @@
+product_id: 7557
+url: https://www.euromince.sk/sk/slovensko/7557-subor-8-minci-slovensko-2018-drevene-kostoliky-bu.html
+status: ok
+name: Súbor 8 mincí Slovensko 2018 Drevené kostolíky  (BU)
+reference: SK2018ST44
+categories: Oficiálne sady, Slovensko
+price_eur: 23
+availability: Vypredané
+description_on_page: none
+facts:
+- Krajina: Slovensko
+- Rok: 2018
+- Náklad: 2.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7557-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7557-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7557-3.jpg

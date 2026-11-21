@@ -1,0 +1,23 @@
+product_id: 15305
+url: https://www.euromince.sk/sk/litva/15305-150-euro-litva-2022-100-rokov-litovskej-banky-unc.html
+status: ok
+name: 1,50 Euro Litva 2022 - 100 rokov litovskej banky (UNC)
+reference: LI2022XC51
+categories: 1,50 Euro pamätné, Litva
+price_eur: 4.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1,50 Euro
+- Krajina: Litva
+- Rok: 2022
+- Náklad: 30.000
+- Kvalita: UNC
+- Prevedenie: CuNi
+- Hmotnosť: 11.10 g
+- Balenie: Zap. sáčok
+- Iné: Ø 27.50 mm
+- Mincovňa: Mint of Lithuania
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15305-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15305-2.jpg

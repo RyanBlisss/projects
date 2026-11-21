@@ -1,0 +1,23 @@
+product_id: 12096
+url: https://www.euromince.sk/sk/san-marino/12096-5-euro-san-marino-2013-federico-fellini-bu.html
+status: ok
+name: 5 Euro San Marino 2013 - Federico Fellini (BU)
+reference: SM2013AG01
+categories: San Marino
+price_eur: 21.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: San Marino
+- Rok: 2013
+- Náklad: 20.000
+- Kvalita: BU
+- Prevedenie: Ag 925/1000
+- Hmotnosť: 18 g
+- Balenie: Zap. sáčok
+- Iné: Diameter 32 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12096-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12096-2.jpg

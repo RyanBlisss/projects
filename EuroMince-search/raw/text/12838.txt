@@ -1,0 +1,21 @@
+product_id: 12838
+url: https://www.euromince.sk/sk/5-euro-pamatne/12838-5-euro-litva-2019-uzgavenes-proof.html
+status: ok
+name: 5 Euro Litva 2019 - Užgavėnės (Proof)
+reference: LI2019AG01
+categories: 5 Euro pamätné
+price_eur: 59
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Litva
+- Rok: 2019
+- Náklad: 3.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 12,44 g
+- Balenie: Etui
+- Dátum emisie: 19.02.2019
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12838-1.jpg

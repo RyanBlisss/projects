@@ -1,0 +1,18 @@
+product_id: 981
+url: https://www.euromince.sk/sk/sypane-sady/981-sada-8-nemeckych-minci-j-2002-unc.html
+status: ok
+name: Sada 8 nemeckých mincí 2002 "J" (UNC)
+reference: GE2002SS01
+categories: Sypané sady
+price_eur: 9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Nemecko
+- Rok: 2002
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: "J" - Hamburg
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/981-1.jpg

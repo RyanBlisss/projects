@@ -1,0 +1,19 @@
+product_id: 11859
+url: https://www.euromince.sk/sk/1-euro-obehove/11859-1-euro-slovensko-2016-unc.html
+status: ok
+name: 1 Euro Slovensko 2016 (UNC)
+reference: SK2016OC02
+categories: 1 Euro obehové
+price_eur: 9
+availability: Vypredané
+description_on_page: Slovenská národná 1 Euro minca vyobrazuje symbol Slovenskej Republiky - dvojitý kríž, vztýčený na strednom vyvýšenom vŕšku trojvršia. Autorom je Ivan Rehák.
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Slovensko
+- Rok: 2016
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11859-1.jpg

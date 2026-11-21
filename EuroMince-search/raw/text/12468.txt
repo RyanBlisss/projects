@@ -1,0 +1,19 @@
+product_id: 12468
+url: https://www.euromince.sk/sk/2009/12468-2-euro-taliansko-2009-10-vyrocie-hospodarskej-a-menovej-unie-bu.html
+status: ok
+name: 2 Euro Taliansko 2009 - 10. výročie hospodárskej a menovej únie  (BU)
+reference: IT2009CK02
+categories: 2 Euro BU karty, 2009
+price_eur: 23.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2009
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12468-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12468-2.jpg

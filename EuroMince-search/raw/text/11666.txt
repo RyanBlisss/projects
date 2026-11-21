@@ -1,0 +1,20 @@
+product_id: 11666
+url: https://www.euromince.sk/sk/oficialne-sady/11666-euro-set-monaco-2006-proof.html
+status: ok
+name: Euro set Monaco 2006 (Proof)
+reference: MC2006SP01
+categories: Oficiálne sady
+price_eur: 475
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Monaco
+- Rok: 2006
+- Náklad: 11.180
+- Kvalita: Proof
+- Balenie: Etui
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11666-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11666-2.jpg

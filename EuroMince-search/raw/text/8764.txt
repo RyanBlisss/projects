@@ -1,0 +1,20 @@
+product_id: 8764
+url: https://www.euromince.sk/sk/2019/8764-2-euro-luxembursko-2019-100-vyrocie-korunovania-velkovojvodkyne-charlotte-unc.html
+status: ok
+name: 2 Euro Luxembursko 2019 - 100. výročie korunovania veľkovojvodkyne Charlotte (UNC)
+reference: LX2019CK01
+categories: 2 Euro BU karty, 2019
+price_eur: 7.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Luxemb.
+- Rok: 2019
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8764-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8764-2.jpg

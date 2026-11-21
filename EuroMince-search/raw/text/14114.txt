@@ -1,0 +1,23 @@
+product_id: 14114
+url: https://www.euromince.sk/sk/rakusko/14114-10-euro-rakusko-2002-eggenberg-proof.html
+status: ok
+name: 10 Euro Rakúsko 2002 Eggenberg (Proof)
+reference: AT2002XC38
+categories: 10 Euro pamätné, Rakúsko
+price_eur: 20
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Rakúsko
+- Rok: 2002
+- Náklad: 60.000
+- Kvalita: Proof
+- Prevedenie: 900 Ag
+- Hmotnosť: 16 g 
+- Balenie: Kapsula
+- Iné: 32 mm
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14114-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14114-2.jpg

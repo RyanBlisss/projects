@@ -1,0 +1,22 @@
+product_id: 11024
+url: https://www.euromince.sk/sk/san-marino/11024-5-euro-san-marino-2020-atleticke-majstrovstva-proof.html
+status: ok
+name: 5 Euro San Marino 2020 - Atletické majstrovstvá (Proof)
+reference: SM2020AG46
+categories: San Marino
+price_eur: 45
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: San Marino
+- Rok: 2020
+- Náklad: 3.500
+- Kvalita: Proof
+- Prevedenie: Ag 925/1000
+- Hmotnosť: 18 g
+- Balenie: Etui
+- Iné: Diameter 32 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11024-1.jpg

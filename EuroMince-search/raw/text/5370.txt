@@ -1,0 +1,22 @@
+product_id: 5370
+url: https://www.euromince.sk/sk/holandsko/5370-10-euro-holandsko-2013-unc.html
+status: ok
+name: 10 Euro Holandsko 2013 (UNC)
+reference: NL2017XC01
+categories: 10 Euro pamätné, Holandsko
+price_eur: 13.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Holandsko
+- Rok: 2013
+- Náklad: 400.000
+- Kvalita: UNC
+- Prevedenie: medená, postriebrená
+- Hmotnosť: 15,50 g
+- Balenie: Zap. sáčok
+- Iné: 33 mm
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5370-1.jpg

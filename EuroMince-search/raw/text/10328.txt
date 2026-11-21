@@ -1,0 +1,20 @@
+product_id: 10328
+url: https://www.euromince.sk/sk/2020/10328-2-euro-estonsko-2020-200-vyrocie-prvej-expedicie-na-antarktidu-bu-karta.html
+status: ok
+name: 2 Euro Estónsko 2020 - 200. výročie prvej expedície na Antarktídu (BU karta)
+reference: ET2020CK02
+categories: 2 Euro BU karty, 2020
+price_eur: 22.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Estónsko
+- Rok: 2020
+- Náklad: 10.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 2.2.2020
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10328-1.jpg

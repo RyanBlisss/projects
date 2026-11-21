@@ -1,0 +1,3 @@
+product_id: 16112
+url: https://www.euromince.sk/sk/2-euro-farebne/16112-2-euro-slovensko-2016-metalicky-efekt-farebna-unc.html
+status: 404, the sitemap lists this URL but the page is gone

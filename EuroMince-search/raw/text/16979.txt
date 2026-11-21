@@ -1,0 +1,22 @@
+product_id: 16979
+url: https://www.euromince.sk/sk/katalog/16979-5-euro-lotyssko-2023-basketbal-proof.html
+status: ok
+name: 5 Euro Lotyšsko 2023 - Basketbal (Proof)
+reference: LT2023AG08
+categories: none
+price_eur: 94.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Lotyšsko
+- Rok: 2023
+- Náklad: 4.000
+- Kvalita: Proof
+- Hmotnosť: 22 g
+- Balenie: Etui
+- Iné: 35 mm
+- Dátum emisie: 7.9.2023
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16979-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16979-2.jpg

@@ -1,0 +1,19 @@
+product_id: 11331
+url: https://www.euromince.sk/sk/vatikan/11331-sada-8-eurominci-vatikan-2002-s-ag-medailou-proof.html
+status: ok
+name: Sada 8 euromincí Vatikan 2002 s Ag medailou (Proof)
+reference: VT2002ST61
+categories: Oficiálne sady, Vatikán
+price_eur: 799
+availability: Vypredané
+description_on_page: Prva eurosada Vatikanu s Janom Pavlom II.
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Vatikan
+- Rok: 2002
+- Kvalita: Proof
+- Balenie: Etui
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11331-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11331-2.jpg

@@ -1,0 +1,19 @@
+product_id: 13648
+url: https://www.euromince.sk/sk/oficialne-sady/13648-malta-2021-sada-s-pamatnou-2-euro-mincou-so-znackou-f-bu.html
+status: ok
+name: Malta 2021 sada s pamätnou 2 Euro mincou so značkou "F" (BU)
+reference: MT2021ST01
+categories: Oficiálne sady
+price_eur: 45.9
+availability: Na sklade
+description_on_page: Sada Euro mincí Malty z roku 2021, ktorý sa skladá z 8 základných národných mincí 1 cent až 2 Euro. Autorom je Noel Galea Bason. Súčasťou sady je aj pamätná 2 Euro minca Tarxien.
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Malta
+- Rok: 2021
+- Náklad: 11.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13648-1.jpg

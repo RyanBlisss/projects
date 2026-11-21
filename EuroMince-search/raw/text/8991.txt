@@ -1,0 +1,17 @@
+product_id: 8991
+url: https://www.euromince.sk/sk/sady-zo-sveta/8991-maldivska-republika-7-minci-2007-2012-unc.html
+status: ok
+name: Maldivská republika 7 mincí 2007-2012 (UNC)
+reference: WC30UST030
+categories: Mince z Ázie
+price_eur: 6.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Krajina: Maldives
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.68-88
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8991-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8991-2.jpg

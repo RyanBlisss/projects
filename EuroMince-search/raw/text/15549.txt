@@ -1,0 +1,23 @@
+product_id: 15549
+url: https://www.euromince.sk/sk/nemecko/15549-25-euro-nemecko-2021-narodenie-krista-proof.html
+status: ok
+name: 25 Euro Nemecko 2021 - Narodenie Krista (Proof)
+reference: GE2021XC98
+categories: 25 Euro pamätné, Nemecko
+price_eur: 49.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 Euro
+- Krajina: Nemecko
+- Rok: 2021
+- Náklad: 150.000
+- Kvalita: Proof
+- Prevedenie: Ag 999
+- Hmotnosť: 22 g
+- Balenie: Karta
+- Iné: Ø 30 mm
+- Dátum emisie: 18.11.2021
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15549-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15549-2.jpg

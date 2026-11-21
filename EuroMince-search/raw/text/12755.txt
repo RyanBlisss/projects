@@ -1,0 +1,18 @@
+product_id: 12755
+url: https://www.euromince.sk/sk/2-euro-proof-/12755-2-euro-portugalsko-2011-500-rokov-od-narodenia-mendesa-pinta-proof.html
+status: ok
+name: 2 Euro Portugalsko 2011 - 500 rokov od narodenia Mendesa Pinta  (Proof)
+reference: PT2011CP01
+categories: 2 Euro proof
+price_eur: 29.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Portugalsko
+- Rok: 2011
+- Náklad: 7.500
+- Kvalita: Proof
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12755-1.jpg

@@ -1,0 +1,20 @@
+product_id: 12140
+url: https://www.euromince.sk/sk/2020/12140-2-euro-vatikan-2020-raffaello-sanzio-numisbrief.html
+status: ok
+name: 2 Euro Vatikán 2020 - Raffaello Sanzio (Numisbrief)
+reference: VT2020CK52
+categories: 2 Euro BU karty, 2020
+price_eur: 56.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Vatikan
+- Rok: 2020
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12140-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12140-2.jpg

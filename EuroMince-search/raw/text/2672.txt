@@ -1,0 +1,20 @@
+product_id: 2672
+url: https://www.euromince.sk/sk/oficialne-sady/2672-san-marino-2016-sada-s-5-euro-ag-mincou-bu.html
+status: ok
+name: San Marino 2016 sada s 5 Euro Ag mincou (BU)
+reference: SM2016ST02
+categories: Oficiálne sady
+price_eur: 56
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 8,88 Euro
+- Krajina: San Marino
+- Rok: 2016
+- Náklad: 13.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2672-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2672-2.jpg

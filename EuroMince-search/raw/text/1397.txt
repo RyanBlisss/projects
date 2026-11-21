@@ -1,0 +1,20 @@
+product_id: 1397
+url: https://www.euromince.sk/sk/oficialne-sady/1397-portugalsko-2015-sada-8-minci-bu.html
+status: ok
+name: Portugalsko 2015 sada 8 mincí (BU)
+reference: PT2015ST01
+categories: Oficiálne sady
+price_eur: 36
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Portugalsko
+- Rok: 2015
+- Náklad: 8.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1397-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1397-2.jpg

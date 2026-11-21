@@ -1,0 +1,20 @@
+product_id: 5531
+url: https://www.euromince.sk/sk/2-euro-obehove/5531-2-euro-francuzsko-2013-unc.html
+status: ok
+name: 2 Euro Francúzsko 2013 (UNC)
+reference: FR2013OC01
+categories: 2 Euro obehové
+price_eur: 7
+availability: Vypredané
+description_on_page: Francúzske euromince vstúpili do platnosti 1. januára 2002. Mince 1 a 2 eurá navrhol Joaguim Jimanez. Minca vyobrazuje strom symbolizujúci život, kontinuitu a rast, ktorý je obsiahnutý v šesťuholníku a obklopené mottom Francúzskej revolúcie - "Voľnosť, rovnosť, bratstvo". Hlavný motív doplňa 12 hviezd symbolizujúcich Európsku úniu, písmená RF - République Francaise a rok vyrazenia mince.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Francúzsko
+- Rok: 2013
+- Náklad: 17.000.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5531-1.jpg

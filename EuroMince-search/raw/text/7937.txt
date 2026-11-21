@@ -1,0 +1,17 @@
+product_id: 7937
+url: https://www.euromince.sk/sk/oficialne-sady/7937-litva-2019-sada-9-eurominci-bu.html
+status: ok
+name: Litva 2019 sada 9 euromincí (BU)
+reference: LI2019ST01
+categories: Oficiálne sady
+price_eur: 79.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Krajina: Litva
+- Rok: 2019
+- Náklad: 6.000
+- Kvalita: BU
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7937-1.jpg

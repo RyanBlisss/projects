@@ -1,0 +1,3 @@
+product_id: 12542
+url: https://www.euromince.sk/sk/afrika/12542-egypt-1-libra-2019-alamain-new-city-unc.html
+status: 404, the sitemap lists this URL but the page is gone

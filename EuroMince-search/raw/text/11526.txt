@@ -1,0 +1,19 @@
+product_id: 11526
+url: https://www.euromince.sk/sk/2-cent-obehove/11526-2-cent-nemecko-2007-j-unc.html
+status: ok
+name: 2 cent Nemecko 2007 "J" (UNC)
+reference: GE2007OC57
+categories: 2 cent obehové
+price_eur: 0.5
+availability: Vypredané
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Nemecko
+- Rok: 2007
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "J" - Hamburg
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11526-1.jpg

@@ -1,0 +1,20 @@
+product_id: 10563
+url: https://www.euromince.sk/sk/2005/10563-portugalsko-2005-oficialna-sada-bu.html
+status: ok
+name: Portugalsko 2005 oficiálna sada (BU)
+reference: PT2005ST01
+categories: Oficiálne sady, 2005
+price_eur: 38
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Portugalsko
+- Rok: 2005
+- Náklad: 20.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10563-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10563-2.jpg

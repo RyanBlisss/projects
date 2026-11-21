@@ -1,0 +1,19 @@
+product_id: 15671
+url: https://www.euromince.sk/sk/1-cent-obehove/15671-1-cent-nemecko-2016-bu.html
+status: ok
+name: 1 cent Nemecko 2016 (BU)
+reference: GE2016OC118
+categories: 1 cent obehové
+price_eur: 3.9
+availability: Vypredané
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Nemecko
+- Rok: 2016
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15671-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15671-2.jpg

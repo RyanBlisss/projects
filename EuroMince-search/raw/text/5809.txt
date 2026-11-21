@@ -1,0 +1,20 @@
+product_id: 5809
+url: https://www.euromince.sk/sk/2-cent-obehove/5809-2-cent-spanielsko-2009-unc.html
+status: ok
+name: 2 cent Španielsko 2009 (UNC)
+reference: SP2009OC07
+categories: 2 cent obehové
+price_eur: 0.5
+availability: Vypredané
+description_on_page: Na minci je vyobrazená Katedrála v Santiagu de Compostela, najslávnejšia budova španielskej románskej architektúry. Motív je dielom Garcilasa Rollána. Na obvode je vyobrazených 12 hviezd európskej vlajky a slovo España, čo znamená v španielčine Španielsko.
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Španielsko
+- Rok: 2009
+- Náklad: 169.100.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5809-1.jpg

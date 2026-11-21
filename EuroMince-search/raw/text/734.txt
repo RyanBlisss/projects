@@ -1,0 +1,22 @@
+product_id: 734
+url: https://www.euromince.sk/sk/50-cent-obehove/734-50-cent-spanielsko-1999-unc.html
+status: ok
+name: 50 cent Španielsko 1999 (UNC)
+reference: SP1999OC03
+categories: 50 cent obehové
+price_eur: 1.25
+availability: Vypredané
+description_on_page: Minca vo všetkých ročníkoch vyobrazuje španielskeho novelistu, poeta Miguel de Cervantes, autora slávneho Don Quijote.
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Španielsko
+- Rok: 1999
+- Náklad: 370.950.970 
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Dátum emisie: 02/2015
+- Emisná cena: 50 cent
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/734-1.jpg

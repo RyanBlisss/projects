@@ -1,0 +1,24 @@
+product_id: 6306
+url: https://www.euromince.sk/sk/francuzsko/6306-150-euro-francuzsko-2004-rozsirenie-eu-unc.html
+status: ok
+name: 1,50 Euro Francúzsko 2004 - Rozšírenie EU (UNC)
+reference: FR2004XC58
+categories: 1,50 Euro pamätné, Francúzsko
+price_eur: 19
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1,50 Euro
+- Krajina: Francúzsko
+- Rok: 2004
+- Náklad: 40.000
+- Kvalita: UNC
+- Prevedenie: 900/1000 Ag
+- Hmotnosť: 22,2 g 
+
+- Balenie: Zap. sáčok
+- Iné: 37 mm
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6306-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6306-2.jpg

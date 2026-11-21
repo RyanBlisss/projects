@@ -1,0 +1,17 @@
+product_id: 17178
+url: https://www.euromince.sk/sk/katalog/17178-2-euro-luxembursko-2024-100-vyrocie-frankovych-minci-iv-farebna-unc.html
+status: ok
+name: 2 Euro Luxembursko 2024 - 100. výročie frankových mincí IV. (farebná UNC)
+reference: LX2024FCT14
+categories: none
+price_eur: 19.9
+availability: Posledné kusy na sklade
+description_on_page: 100. výročie frankových mincí s podobizňou Feierstëpplerovcov
+facts:
+- Krajina: Luxemb.
+- Rok: 2024
+- Kvalita: UNC
+- Prevedenie: Farebné (vnútorná časť národnej strany farebne zvýraznená)
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17178-1.jpg

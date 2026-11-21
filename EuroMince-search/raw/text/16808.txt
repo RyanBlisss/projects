@@ -1,0 +1,23 @@
+product_id: 16808
+url: https://www.euromince.sk/sk/portugalsko/16808-5-euro-portugalsko-2023-jednorozec-unc.html
+status: ok
+name: 5 Euro Portugalsko 2023 - Jednorožec (UNC)
+reference: PT2023VC11
+categories: 5 Euro pamätné, Portugalsko
+price_eur: 7.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Portugalsko
+- Rok: 2023
+- Náklad: 30.000
+- Kvalita: UNC
+- Prevedenie: Cu/Ni
+- Hmotnosť: 14 g
+- Balenie: Zap. sáčok
+- Iné: Diameter 30 mm
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16808-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16808-2.jpg

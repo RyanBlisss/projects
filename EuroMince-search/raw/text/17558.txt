@@ -1,0 +1,20 @@
+product_id: 17558
+url: https://www.euromince.sk/sk/katalog/17558-25-euro-belgicko-2024-james-ensor-nft-bu-s-francuzskym-textom.html
+status: ok
+name: 2,5 Euro Belgicko 2024 - James Ensor + NFT (BU s francúzskym textom)
+reference: BE2024TC61
+categories: none
+price_eur: 12.5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2,5 Euro
+- Krajina: Belgicko
+- Rok: 2024
+- Náklad: 5.000 BU + 5000 UNC
+- Kvalita: BU
+- Hmotnosť: 10,50 g  / 25,65 mm
+- Balenie: Karta
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17558-1.jpg

@@ -1,0 +1,3 @@
+product_id: 14601
+url: https://www.euromince.sk/sk/amerika/14601-ekvador-9-minci-1988-1997-unc.html
+status: 404, the sitemap lists this URL but the page is gone

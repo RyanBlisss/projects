@@ -1,0 +1,19 @@
+product_id: 11416
+url: https://www.euromince.sk/sk/katalog/11416-madagaskar-8-minci-1984-1994-unc.html
+status: ok
+name: Madagaskar 8 mincí 1984-1994 (UNC)
+reference: WC30UST126
+categories: none
+price_eur: 12.9
+availability: Vypredané
+description_on_page: 1 ariary = 5 iraimbilanja. V roku 1965 boli predstavené prvé mince: 1 a 2 frankové, o rok neskôr pribudla 5 franková a v 1970 10 a 20 franková. 1978 nám priniesol 10 a 20 ariary mince bez označenia vo frankoch, v roku 1992 pribudli 5, 10, 20 a 50 ariary. Od 2003 máme aj 1 a 2 ariary. Nominálna hodnota Názov Hodnota v MGF ​ 1 ⁄ 5 ariary Iraimbilanja 1 frank ​ 2 ⁄ 5 ariary Venty sy Kirobo 2 franky 1 ariary Ariary 5 frankov 2 ariary Ariary Roa 10 frankov 4 ariary Ariary Efatra 20 frankov 5 ariary Ariary Dimy 25 frankov 10 ariary Ariary Folo 50 frankov 20 ariary Ariary Roapolo 100 frankov 50 ariary Ariary Dimampolo 250 frankov
+facts:
+- Mena: Ariary (MGA)
+- Krajina: Madagaskar
+- Rok: 1984-1994
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: K.8 t/m.24
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11416-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11416-2.jpg

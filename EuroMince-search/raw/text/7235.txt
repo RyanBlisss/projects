@@ -1,0 +1,25 @@
+product_id: 7235
+url: https://www.euromince.sk/sk/rakusko/7235-20-euro-rakusko-2018-maria-terezia-rozvaznost-a-reformy-proof.html
+status: ok
+name: 20 Euro Rakúsko 2018 Maria Terézia: rozvážnosť a reformy (Proof)
+reference: AT2018XC22
+categories: 20 Euro pamätné, Rakúsko
+price_eur: 62.5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Rakúsko
+- Rok: 2018
+- Náklad: 30.000
+- Kvalita: Proof
+- Prevedenie: 900 /1000 Ag
+- Hmotnosť: 22,42 g
+- Balenie: Etui
+- Iné: 34 mm
+- Dátum emisie: 3.10.2018
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7235-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7235-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7235-3.jpg

@@ -1,0 +1,23 @@
+product_id: 10644
+url: https://www.euromince.sk/sk/usa-stvrtaky/10644-25-cent-usa-2008-alaska-p-unc.html
+status: ok
+name: 25 cent USA 2008 Alaska "P" (UNC)
+reference: US2008QD062
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 1.45
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 2008
+- Náklad: 251.800.000
+- Kvalita: UNC
+- Prevedenie: 91,67% Copper - 8,33% Nickel
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm
+- Mincovňa: Philadelphia
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10644-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10644-2.jpg

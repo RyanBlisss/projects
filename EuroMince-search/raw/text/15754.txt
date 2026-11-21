@@ -1,0 +1,3 @@
+product_id: 15754
+url: https://www.euromince.sk/sk/investicne-striebro/15754-5000-frankov-cad-2023-byk-a-medved-1-oz-ag.html
+status: 404, the sitemap lists this URL but the page is gone

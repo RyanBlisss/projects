@@ -1,0 +1,23 @@
+product_id: 14981
+url: https://www.euromince.sk/sk/10-euro-pamatne/14981-10-euro-portugalsko-2006-ms-vo-futbale-unc.html
+status: ok
+name: 10 Euro Portugalsko 2006 - MS vo futbale (UNC)
+reference: PT2006XC02
+categories: 10 Euro pamätné
+price_eur: 13.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Portugalsko
+- Rok: 2006
+- Náklad: 100.000
+- Kvalita: UNC
+- Prevedenie: Ag 500
+- Hmotnosť: 27 g
+- Balenie: Zap. sáčok
+- Iné: 40 mm
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14981-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14981-2.jpg

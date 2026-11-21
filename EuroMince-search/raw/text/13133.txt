@@ -1,0 +1,22 @@
+product_id: 13133
+url: https://www.euromince.sk/sk/10-euro-pamatne/13133-10-euro-irsko-2013-j-f-kennedy-proof.html
+status: ok
+name: 10 Euro Írsko 2013 - J. F. Kennedy (Proof)
+reference: IR2013XC01
+categories: 10 Euro pamätné
+price_eur: 59
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Írsko
+- Rok: 2013
+- Náklad: 15.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 28,28 g
+- Balenie: Etui
+- Iné: Diameter 38,61mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13133-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13133-2.jpg

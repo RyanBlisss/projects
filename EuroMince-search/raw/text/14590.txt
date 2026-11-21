@@ -1,0 +1,19 @@
+product_id: 14590
+url: https://www.euromince.sk/sk/katalog/14590-island-6-minci-1970-1980-unc.html
+status: ok
+name: Island 6 mincí 1970-1980 (UNC)
+reference: WC01EU2048
+categories: none
+price_eur: 6
+availability: Vypredané
+description_on_page: Króna je oficiálnou menou Islandu od 1922. Je druhá najmenšia mena na svete z pohľadu počtu obyvateľov po Seychellských ostrovoch. Prvé mince boli 10 a 25 aurar (haliere). V 1925 predstavili 1 a 2 krona a o rok neskôr 1, 2 a 5 aurar. Ziskanie nezávislosti od Dánska v 1944 nasledovala zmena dizájnu mincí - od 1946 už nie je na minciach monogram CXR. Od 1967 boli predstavené nové mince kvôli pádu meny. Najprv 10 krona, potom postupne 50 aurar, v 1969 5 krona a o rok neskôr 50 krona.
+facts:
+- Mena: Krona (ISK) / aurar
+- Krajina: Island
+- Rok: 1970-1980
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km. 10a,12a,15,17,18,19
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14590-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14590-2.jpg

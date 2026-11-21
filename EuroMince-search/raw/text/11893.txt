@@ -1,0 +1,22 @@
+product_id: 11893
+url: https://www.euromince.sk/sk/750-euro-pamatne/11893-75-euro-portugalsko-2020-circum-navegacao-unc.html
+status: ok
+name: 7,5 Euro Portugalsko 2020 - Circum Navegacao (UNC)
+reference: PT2020VC28
+categories: 7,50 Euro pamätné
+price_eur: 9.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 7,50 Euro
+- Krajina: Portugalsko
+- Rok: 2020
+- Náklad: 20.000
+- Kvalita: BU
+- Prevedenie: Ag 500
+- Hmotnosť: 13,5 g
+- Balenie: Zap. sáčok
+- Iné: Diameter Ø 30 mm
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11893-1.jpg

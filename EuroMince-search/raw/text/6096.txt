@@ -1,0 +1,20 @@
+product_id: 6096
+url: https://www.euromince.sk/sk/5-cent-obehove/6096-5-cent-rakusko-2011-unc.html
+status: ok
+name: 5 cent Rakúsko 2011 (UNC)
+reference: AT2011OC06
+categories: 5 cent obehové
+price_eur: 0.5
+availability: Vypredané
+description_on_page: Na 5 centovej minci je vyobrazená Alpská prvosienka. Séria kvetov na medených minciach symbolizuje zodpovednosť Rakúska voči životnému prostrediu. Prvosienka j e malá rastlina, zvyčajne nie viac ako 10 cm vysoká. Kvety sú od svetlo krémovej až po sýto žltú. Designer: Josef Kaiser
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Rakúsko
+- Rok: 2011
+- Náklad: 66.600.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6096-1.jpg

@@ -1,0 +1,22 @@
+product_id: 507
+url: https://www.euromince.sk/sk/2-euro-pamatne/507-2-euro-francuzsko-2015-mier-v-europe-unc.html
+status: ok
+name: 2 Euro Francúzsko 2015 - Mier v Európe (UNC)
+reference: FR2015CC01
+categories: 2 Euro pamätné
+price_eur: 4.3
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Francúzsko
+- Rok: 2015
+- Náklad: 4.000.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 2. 2. 2015
+- Emisná cena: 2 Euro
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/507-1.jpg

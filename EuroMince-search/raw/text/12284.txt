@@ -1,0 +1,23 @@
+product_id: 12284
+url: https://www.euromince.sk/sk/10-euro-pamatne/12284-10-euro-francuzsko-2020-berluti-excellence-a-la-francaise-proof.html
+status: ok
+name: 10 Euro Francúzsko 2020 - Berluti - Excellence a la Francaise (Proof)
+reference: FR2020XC89
+categories: 10 Euro pamätné
+price_eur: 69
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Francúzsko
+- Rok: 2020
+- Náklad: 2.000
+- Kvalita: Proof
+- Prevedenie: Ag 900
+- Hmotnosť: 22,2 g
+- Balenie: Etui
+- Iné: 37 mm
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12284-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12284-2.jpg

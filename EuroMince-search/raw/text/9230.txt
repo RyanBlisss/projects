@@ -1,0 +1,19 @@
+product_id: 9230
+url: https://www.euromince.sk/sk/rusko/9230-rusko-5-minci-1991-unc.html
+status: ok
+name: Rusko 5 mincí 1991 (UNC)
+reference: WC30UST163
+categories: Mince z Európy, Rusko
+price_eur: 5.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Mena: Rubeľ (RUB) / kopejka
+- Krajina: Rusko
+- Rok: 1991
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Yeo. 292-296
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9230-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9230-2.jpg

@@ -1,0 +1,23 @@
+product_id: 10960
+url: https://www.euromince.sk/sk/taliansko/10960-5-euro-taliansko-2019-biela-vespa-bu.html
+status: ok
+name: 5 Euro Taliansko 2019 - Biela Vespa (BU)
+reference: IT2019VXC38
+categories: 5 Euro pamätné, Taliansko
+price_eur: 55
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Taliansko
+- Rok: 2019
+- Kvalita: BU
+- Prevedenie: Ag 925
+- Hmotnosť: 18 g
+- Balenie: Etui
+- Iné: 32 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10960-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10960-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10960-3.jpg

@@ -1,0 +1,21 @@
+product_id: 6129
+url: https://www.euromince.sk/sk/2-euro-pamatne/6129-2-euro-estonsko-2018-100-rokov-nezavislosti-pobaltskych-krajin-unc.html
+status: ok
+name: 2 Euro Estónsko 2018 - 100 rokov nezávislosti pobaltských krajín (UNC)
+reference: ET2018CC01
+categories: 2 Euro pamätné
+price_eur: 4.9
+availability: Na sklade
+description_on_page: 100 rokov nezávislosti pobaltských krajín Estónska, Litvy a Lotyšska - spoločné vydanie
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Estónsko
+- Rok: 2018
+- Náklad: 500.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 30.1.2018
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6129-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6129-2.jpg

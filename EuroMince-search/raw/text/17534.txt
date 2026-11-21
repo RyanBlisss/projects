@@ -1,0 +1,19 @@
+product_id: 17534
+url: https://www.euromince.sk/sk/50-cent-obehove/17534-50-cent-nemecko-2024-g-unc.html
+status: ok
+name: 50 cent Nemecko 2024 "G" (UNC)
+reference: GE2024OC43
+categories: 50 cent obehové
+price_eur: 2.5
+availability: Vypredané
+description_on_page: Brandenburská brána je jedným z hlavných symbolov Berlína a Nemecka . N achádza sa na západ od centra mesta , na križovatke Unter den Linden a Ebertstrasse , bezprostredne na západ od Pariser Platz . Symbol rozdelenia Nemecka ako aj znovuzjednotenia . Perspektíva motívu zdôrazňuje otvorenie brány , s dôrazom na zjednotenie Nemecka a Európy.
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Nemecko
+- Rok: 2024
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Iné: "G" - Karlsruhe
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17534-1.jpg

@@ -1,0 +1,24 @@
+product_id: 15266
+url: https://www.euromince.sk/sk/rakusko/15266-100-euro-rakusko-2022-zlato-skytov-proof.html
+status: ok
+name: 100 Euro Rakúsko 2022 Zlato Skýtov (Proof)
+reference: AT2022AU01
+categories: 100 Euro pamätné, Rakúsko
+price_eur: 995
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 100 Euro
+- Krajina: Rakúsko
+- Rok: 2022
+- Náklad: 20.000
+- Kvalita: Proof
+- Prevedenie: Au 986
+- Hmotnosť: 15,56 gr / 0.5 Oz
+- Balenie: Etui
+- Dátum emisie: 12.10.2022
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15266-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15266-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15266-3.jpg

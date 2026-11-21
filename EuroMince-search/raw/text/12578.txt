@@ -1,0 +1,19 @@
+product_id: 12578
+url: https://www.euromince.sk/sk/amerika/12578-mexiko-10-pesos-1997-2013-unc.html
+status: ok
+name: Mexiko 10 Pesos 1997-2013 (UNC)
+reference: WC09AM2018
+categories: Mince z Ameriky
+price_eur: 4.5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 10
+- Mena: Peso (MXN)
+- Krajina: Mexico
+- Rok: 1997-2013
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: KM 616
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12578-1.jpg

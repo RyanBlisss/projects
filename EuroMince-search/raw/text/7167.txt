@@ -1,0 +1,21 @@
+product_id: 7167
+url: https://www.euromince.sk/sk/2-euro-pamatne/7167-2-euro-san-marino-2018-bernini-unc.html
+status: ok
+name: 2 Euro San Marino 2018 - Bernini (UNC)
+reference: SM2018CC05
+categories: 2 Euro pamätné
+price_eur: 44.5
+availability: Posledné kusy na sklade
+description_on_page: Gian Lorenzo Bernini (1598-1680) bol taliansky barokový sochár, architekt a maliar, jedna z popredných osobností európskeho umenia 17. storočia. So svojím širokým umeleckým záberom sa zaradil medzi popredné osobnosti svojej doby. Patril k tým umelcom, ktorým sláva a priazeň sveta bola dopriata ešte počas života: osem pápežov ho uznávalo a vzdávalo mu hold (niektorí ho dokonca považovali za svojho priateľa); v dvadsiatichtroch rokoch sa stal prezidentom rímskej Akadémie a čoskoro nato rytierom pápežského rádu.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: San Marino
+- Rok: 2018
+- Náklad: 60.500
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Kapsula
+- Dátum emisie: 22.9.2018
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7167-1.jpg

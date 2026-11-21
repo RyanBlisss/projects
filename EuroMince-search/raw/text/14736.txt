@@ -1,0 +1,20 @@
+product_id: 14736
+url: https://www.euromince.sk/sk/vatikan/14736-vatikan-2022-sada-s-5-euro-mincou-bu.html
+status: ok
+name: Vatikán 2022 sada s 5 Euro mincou (BU)
+reference: VT2022ST02
+categories: Oficiálne sady, Vatikán
+price_eur: 79
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 8,88 Euro
+- Krajina: Vatikan
+- Rok: 2022
+- Náklad: 8.000
+- Kvalita: BU
+- Balenie: Folder
+- Emisná cena: 59 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14736-1.jpg

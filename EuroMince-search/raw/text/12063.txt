@@ -1,0 +1,22 @@
+product_id: 12063
+url: https://www.euromince.sk/sk/usa-stvrtaky/12063-25-cent-usa-2009-us-virgin-islands-s-proof.html
+status: ok
+name: 25 cent USA 2009 US Virgin Islands "S" (Proof)
+reference: US2009QD569
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 2.95
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 2009
+- Náklad: 2.113.478
+- Kvalita: Proof
+- Prevedenie: 91,67% Copper - 8,33% Nickel
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm
+- Mincovňa: San Francisco
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12063-1.jpg

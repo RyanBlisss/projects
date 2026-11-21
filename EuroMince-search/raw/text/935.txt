@@ -1,0 +1,20 @@
+product_id: 935
+url: https://www.euromince.sk/sk/belgicko/935-25-euro-belgicko-2015-waterloo-bu.html
+status: ok
+name: 2,5 Euro Belgicko 2015 Waterloo (BU)
+reference: BE2015TC30
+categories: 2,50 Euro pamätné, Belgicko
+price_eur: 19
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2,50 Euro
+- Krajina: Belgicko
+- Rok: 2015
+- Náklad: 70.000
+- Kvalita: BU
+- Balenie: Karta
+- Dátum emisie: May 2015
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/935-1.jpg

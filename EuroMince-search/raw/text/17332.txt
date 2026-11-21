@@ -1,0 +1,17 @@
+product_id: 17332
+url: https://www.euromince.sk/sk/katalog/17332-75-centov-holandsko-2024-75-rokov-nato-bu.html
+status: ok
+name: 75 centov Holandsko 2024 - 75 rokov NATO (BU)
+reference: NL2024ZC01
+categories: none
+price_eur: 8.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 + 20 + 50 cent
+- Krajina: Holandsko
+- Rok: 2024
+- Kvalita: BU
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17332-1.jpg

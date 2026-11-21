@@ -1,0 +1,12 @@
+product_id: 10954
+url: https://www.euromince.sk/sk/na-viac-minci/10954-lindner-carus-drevena-kazeta-pre-120-ks-minci-37-mm.html
+status: ok
+name: Lindner CARUS drevená kazeta pre 120 ks mincí Ø 37 mm
+reference: LO2494AC9M
+categories: Zbieram iné, Na viac mincí
+price_eur: 82
+availability: Posledné kusy na sklade
+description_on_page: Čierna lakovaná kazeta Modrý velúr vo vnútri 4 poschodia po 30 mincí v kapsuliach Kapsule nie sú súčasťou dodávky 325 x 265 x 65 mm
+facts:
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10954-1.jpg

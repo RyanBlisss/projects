@@ -1,0 +1,20 @@
+product_id: 12315
+url: https://www.euromince.sk/sk/2-euro-proof-/12315-2-euro-cyprus-2020-cypersky-neurologicky-a-geneticky-ustav-proof.html
+status: ok
+name: 2 Euro Cyprus 2020 - Cyperský neurologický a genetický ústav (Proof)
+reference: CY2020CP01
+categories: 2 Euro proof
+price_eur: 59
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Cyprus
+- Rok: 2020
+- Náklad: 3.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12315-1.jpg

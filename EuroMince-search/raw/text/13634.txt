@@ -1,0 +1,20 @@
+product_id: 13634
+url: https://www.euromince.sk/sk/2021/13634-2-euro-malta-2021-znacka-francuzskej-mincovne-tarxien-bu.html
+status: ok
+name: 2 Euro Malta 2021 - značka francúzskej mincovne - Tarxien (BU)
+reference: MT2021CK04
+categories: 2 Euro BU karty, 2021
+price_eur: 20.9
+availability: Vypredané
+description_on_page: Tarxien (vyslovuje sa taršín), je malá osada na Malte, juhovýchodne od hlavného mesta. Preslávila sa megalitickým chrámom pochádzajúcim z roku 2800 pred n.l. Vyznačuje sa zachovalými ornamentmi a reliéfmi, dokonca je možné vidieť aj rôzne zvieracie motívy. Objavili tu aj torzo trojmetrovej figury Magna Mater.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Malta
+- Rok: 2021
+- Náklad: 20.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13634-1.jpg

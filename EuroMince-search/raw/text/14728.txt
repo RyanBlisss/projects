@@ -1,0 +1,23 @@
+product_id: 14728
+url: https://www.euromince.sk/sk/rakusko/14728-10-euro-rakusko-2012-carinthia-karnten-proof.html
+status: ok
+name: 10 Euro Rakúsko 2012 Carinthia - Kärnten (Proof)
+reference: AT2012XC06
+categories: 10 Euro pamätné, Rakúsko
+price_eur: 19
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Rakúsko
+- Rok: 2012
+- Náklad: 30.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 16 g / 17,3 g
+- Balenie: Etui
+- Iné: 32 mm
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14728-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14728-2.jpg

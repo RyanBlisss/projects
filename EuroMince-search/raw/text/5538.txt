@@ -1,0 +1,21 @@
+product_id: 5538
+url: https://www.euromince.sk/sk/5-cent-obehove/5538-5-cent-belgicko-2008-unc.html
+status: ok
+name: 5 cent Belgicko 2008 (UNC)
+reference: BE2008OC07
+categories: 5 cent obehové
+price_eur: 19
+availability: Vypredané
+description_on_page: Národná strana mince vyobrazuje portrét jeho výsosti Alberta II., kráľa Belgicka
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Belgicko
+- Rok: 2008
+- Náklad: 27.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Belgická kráľovská mincovňa
+- Poznámka: dostupná len v ofic. sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5538-1.jpg

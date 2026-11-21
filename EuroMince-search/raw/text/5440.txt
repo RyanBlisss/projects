@@ -1,0 +1,21 @@
+product_id: 5440
+url: https://www.euromince.sk/sk/10-cent-obehove/5440-10-cent-nemecko-d-2009-unc.html
+status: ok
+name: 10 cent Nemecko "D" 2009 (UNC)
+reference: GE2009OC25
+categories: 10 cent obehové
+price_eur: 5
+availability: Vypredané
+description_on_page: Brandenburská brána je jedným z hlavných symbolov Berlína a Nemecka . N achádza sa na západ od centra mesta , na križovatke Unter den Linden a Ebertstrasse , bezprostredne na západ od Pariser Platz . Symbol rozdelenia Nemecka ako aj znovuzjednotenia . Perspektíva motívu zdôrazňuje otvorenie brány , s dôrazom na zjednotenie Nemecka a Európy.
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Nemecko
+- Rok: 2009
+- Náklad: 60.000
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Iné: "D" - Mníchov
+- Poznámka: dostupná len v sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5440-1.jpg

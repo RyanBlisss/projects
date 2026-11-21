@@ -1,0 +1,19 @@
+product_id: 7847
+url: https://www.euromince.sk/sk/oficialne-sady/7847-sada-8-minci-holandsko-2006-vianoce-bu.html
+status: ok
+name: Holandsko 2006 sada 8 mincí Vianoce (BU)
+reference: NL2006ST02
+categories: Oficiálne sady
+price_eur: 15.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Holandsko
+- Rok: 2006
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7847-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7847-2.jpg

@@ -1,0 +1,20 @@
+product_id: 17471
+url: https://www.euromince.sk/sk/slovensko/17471-10-euro-slovensko-2024-jozef-dekret-matejovie-proof.html
+status: ok
+name: 10 Euro Slovensko 2024 - Jozef Dekret Matejovie (Proof)
+reference: SK2024AG05
+categories: 10 Euro pamätné, Slovensko
+price_eur: 51.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Slovensko
+- Rok: 2024
+- Náklad: 3 900 BU  / 8 600 Proof
+- Prevedenie: Ag 900/1000
+- Balenie: Etui
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17471-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17471-2.jpg

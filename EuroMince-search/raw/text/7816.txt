@@ -1,0 +1,14 @@
+product_id: 7816
+url: https://www.euromince.sk/sk/vatikan/7816-obal-na-2-euro-vatikan-2004-75-vyrocie-zalozenia-vatikanskeho-mestskeho-statu.html
+status: ok
+name: Obal na 2 Euro Vatikan 2004 - 75. výročie založenia Vatikánskeho mestského štátu
+reference: VT2004PB02
+categories: Zbieram iné, Originálne púzdra, Vatikán - 2 Euro
+price_eur: 9
+availability: Vypredané
+description_on_page: none
+facts:
+- Krajina: Vatikan
+- Rok: 2004
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7816-1.jpg

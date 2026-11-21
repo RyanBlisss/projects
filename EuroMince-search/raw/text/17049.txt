@@ -1,0 +1,3 @@
+product_id: 17049
+url: https://www.euromince.sk/sk/afrika/17049-uganda-50-cents-1976-unc.html
+status: 404, the sitemap lists this URL but the page is gone

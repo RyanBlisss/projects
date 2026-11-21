@@ -1,0 +1,3 @@
+product_id: 14496
+url: https://www.euromince.sk/sk/rusko/14496-rusko-10-rublov-2013-dagestan-unc.html
+status: 404, the sitemap lists this URL but the page is gone

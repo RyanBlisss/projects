@@ -1,0 +1,22 @@
+product_id: 10162
+url: https://www.euromince.sk/sk/spanielsko/10162-5-euro-spanielsko-2011-murcia-proof.html
+status: ok
+name: 5 Euro Španielsko 2011 Murcia (Proof)
+reference: SP2011VC56
+categories: 5 Euro pamätné, Španielsko
+price_eur: 19
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Španielsko
+- Rok: 2011
+- Náklad: 15.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 13,5 g
+- Balenie: Kapsula
+- Iné: 33 mm
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10162-1.jpg

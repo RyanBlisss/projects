@@ -1,0 +1,20 @@
+product_id: 8462
+url: https://www.euromince.sk/sk/2-euro-proof-/8462-2-euro-belgicko-2014-150-vyrocie-belgickeho-cerveneho-kriza-proof.html
+status: ok
+name: 2 Euro Belgicko 2014 - 150. výročie belgického Červeného kríža (Proof)
+reference: BE2014CP01
+categories: 2 Euro proof
+price_eur: 19
+availability: Vypredané
+description_on_page: Belgická 2 Euro minca z roku 2014 v proof kvalite prezentovaná v etue. 4. februára 1864 bola v Brusseli založená belgická zložka Červeného kríža. Dnes je táto divízia Červeného kríža najstaršia fungujúca zložka na svete.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Belgicko
+- Rok: 2014
+- Náklad: 12.500
+- Kvalita: Proof
+- Balenie: Etui
+- Dátum emisie: 18.09.2014
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8462-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8462-2.jpg

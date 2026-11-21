@@ -1,0 +1,24 @@
+product_id: 16861
+url: https://www.euromince.sk/sk/slovensko/16861-100-euro-slovensko-2023-vznik-samovej-rise-proof.html
+status: ok
+name: 100 Euro Slovensko 2023 - Vznik Samovej ríše (Proof)
+reference: SK2023AU01
+categories: 100 Euro pamätné, Slovensko
+price_eur: 969
+availability: Vypredané
+description_on_page: Zlatá zberateľská eurominca v nominálnej hodnote 100 € Vznik Samovej ríše – 1400. výročie Termín emisie: 14. novembra 2023 Náklad: 5 000 euromincí v proof vyhotovení Autor výtvarného návrhu: Karol Ličko Zdroj: nbs.sk
+facts:
+- Nominálna hodnota: 100 Euro
+- Krajina: Slovensko
+- Rok: 2023
+- Náklad: 5.000
+- Kvalita: Proof
+- Prevedenie: Au 900, Ag 75, Cu 25
+- Hmotnosť: 9,5 g
+- Balenie: Etui
+- Dátum emisie: 14.11.2023
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+- Poznámka: Diameter 26 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16861-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16861-2.jpg

@@ -1,0 +1,17 @@
+product_id: 2650
+url: https://www.euromince.sk/sk/1-euro-obehove/2650-1-euro-andorra-2015-unc.html
+status: ok
+name: 1 Euro Andorra 2015 (UNC)
+reference: AN2015OC02
+categories: 1 Euro obehové
+price_eur: 9.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Andorra
+- Rok: 2015
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2650-1.jpg

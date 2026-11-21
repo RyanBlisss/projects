@@ -1,0 +1,19 @@
+product_id: 16606
+url: https://www.euromince.sk/sk/1-euro-obehove/16606-1-euro-portugalsko-2010-bu.html
+status: ok
+name: 1 Euro Portugalsko 2010 (BU)
+reference: PT2010OC52
+categories: 1 Euro obehové
+price_eur: 7.9
+availability: Vypredané
+description_on_page: Portugalské euromince majú tri rôzne návrhy, aj keď na prvý pohľad sa môžu zdať rovnaké; vyobrazujú staré portugalské kráľovské pečate. Ide o kruh so siedmymi hradmi a piatimi štátnymi znakmi (rovnako ako na vlajke Portugalska) a nápis PORTUGAL. Všetky dizajny navrhol Vítor Manuel Fernandes dos Santos. Na obvode je 12 hviezd Európskej únie a rok vyrazenia. Na 1 Eurovej minci je kráľovská pečať z roku 1144.
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Portugalsko
+- Rok: 2010
+- Kvalita: BU
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Karta
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16606-1.jpg

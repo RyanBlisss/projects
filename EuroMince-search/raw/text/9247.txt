@@ -1,0 +1,19 @@
+product_id: 9247
+url: https://www.euromince.sk/sk/katalog/9247-mongolsko-7-minci-1970-1981-unc.html
+status: ok
+name: Mongolsko 7 mincí 1970-1981 (UNC)
+reference: WC30UST168
+categories: none
+price_eur: 11.9
+availability: Posledné kusy na sklade
+description_on_page: Mongolský tugrik = 100 menge je národná mena Mongolska. Prvýkrát bola vydaná v roku 1925. Počas socializmu boli nominálne hodnoty mincí 1, 2, 5, 10, 15, 20, 50 menge a 1 tugrik. Po zmenách v roku 1992 prišla inflácia a menge bolo zrušené, resp. prišli vyššie hodnoty mince tugrik. Aktuálne mince sú hliníkove 20 a 50 tugrik, CuNi 10, 200 a 500 tugrik. 500-ka je od roku 2001, ostatné od 1994.
+facts:
+- Mena: Tugrik (MNT) / menge
+- Krajina: Mongolsko
+- Rok: 1970-1981
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km. 27-33
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9247-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9247-2.jpg

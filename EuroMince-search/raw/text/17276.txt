@@ -1,0 +1,19 @@
+product_id: 17276
+url: https://www.euromince.sk/sk/katalog/17276-litva-4-x-2-litas-2013-unc.html
+status: ok
+name: Litva 4 x 2 Litas 2013 (UNC)
+reference: WC034EU103
+categories: none
+price_eur: 7.9
+availability: Na sklade
+description_on_page: Litva mala pred 1.1.2015, tj. pred zavedením Eura menu litovský litas = 100 centų. Mena je známa od 1922. Prvé mince z 1925 boli 1 centas, 2 centai, 5 centai, 10, 20, 50-centų a 1 litas, 2 litu, 5 litai.Litas boli strieborné. V roku 1936 pribudla 10 litai. Druhá generácia mincí bola od 1993 (letopočet 1991): 1 centas, 2, 5 centai (všetky 3 z hliníka), 10, 20, 50-centų (všetky 3 z bronzu) a 1 litas, 2, 5 litai (všetky 3 CuNi). V roku 1997 zmenili 10-20-50 centų na nikel-mosadz. Nasledovala zmena CuNi 1 litas a bimetalových 2 a 5 litai v roku 1998. Na týchto minciach bol vyobrazený erb a nadpis Lietuva.
+facts:
+- Nominálna hodnota: 4 x 2 Litas
+- Krajina: Litva
+- Rok: 2013
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km 187-90
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17276-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17276-2.jpg

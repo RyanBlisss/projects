@@ -1,0 +1,22 @@
+product_id: 7426
+url: https://www.euromince.sk/sk/2-euro-pamatne/7426-2-euro-grecko-2018-70-vyrocia-spojenia-dodekanez-s-greckom-unc.html
+status: ok
+name: 2 Euro Grécko 2018 - 70. výročia spojenia Dodekanéz s Gréckom (UNC)
+reference: GR2018CC02
+categories: 2 Euro pamätné
+price_eur: 4.9
+availability: Vypredané
+description_on_page: Ruža v strede mince predstavuje znak Rodosu, inšpirovaný mincou vyrazenou v starovekom Rhodose. Ide o jednu z najcharakteristickejších mincí Dodekanéz so štylizovanými vlnami vychádzajúcimi zo stredu. Pozdĺž okraja vnútornej časti mince je v gréčtine vyrytý nápis „1948 – 2018 SPOJENIE DODEKÁZ S GRÉCKOM“ a „HELÉNSKA REPUBLIKA“. Vľavo je značka gréckej mincovne, vpravo je zobrazený monogram umelca (George Stamatopoulos). Vo vonkajšom prstenci mince je vyobrazených dvanásť hviezd vlajky Európskej únie.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Grécko
+- Rok: 2018
+- Náklad: 750.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 31.10.2018
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7426-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7426-2.jpg

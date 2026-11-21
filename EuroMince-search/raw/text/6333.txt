@@ -1,0 +1,20 @@
+product_id: 6333
+url: https://www.euromince.sk/sk/taliansko/6333-taliansko-2009-sada-s-2-euro-a-5-euro-pamatnou-mincou-bu.html
+status: ok
+name: Taliansko 2009 sada s 2 Euro a 5 Euro pamätnou mincou (BU)
+reference: IT2009ST02
+categories: Oficiálne sady, Taliansko
+price_eur: 65
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10,88 Euro
+- Krajina: Taliansko
+- Rok: 2009
+- Náklad: 21.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6333-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6333-2.jpg

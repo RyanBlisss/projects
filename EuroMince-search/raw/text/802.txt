@@ -1,0 +1,21 @@
+product_id: 802
+url: https://www.euromince.sk/sk/1-cent-obehove/802-1-cent-francuzsko-2007-unc.html
+status: ok
+name: 1 cent Francúzsko 2007 (UNC)
+reference: FR2007OC08
+categories: 1 cent obehové
+price_eur: 0.5
+availability: Na sklade
+description_on_page: Francúzske euromince vstúpili do platnosti 1. januára 2002. Mince s hodnotou 1, 2 a 5 centov boli navrhnuté Fabrienne Courtiadovou a vyobrazujú portrét Marianne - symbol Francúzskej republiky stelesňujúci slobodu. Bronzová socha sa nachádza na Place de la Nation v Paríži. Hlavný motív doplňa 12 hviezd symbolizujúcich Európsku úniu, písmená RF - République Francaise a rok vyrazenia mince.
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Francúzsko
+- Rok: 2007
+- Náklad: 320.142.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Emisná cena: 1 cent
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/802-1.jpg

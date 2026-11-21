@@ -1,0 +1,22 @@
+product_id: 2998
+url: https://www.euromince.sk/sk/san-marino/2998-10-euro-san-marino-2004-olympijske-hry-proof.html
+status: ok
+name: 10 Euro San Marino 2004 - Olympijské hry (Proof)
+reference: SM2004AG02
+categories: 10 Euro pamätné, San Marino
+price_eur: 25
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: San Marino
+- Rok: 2004
+- Náklad: 37.000
+- Kvalita: Proof
+- Prevedenie: Ag 925/1000
+- Hmotnosť: 22 g
+- Balenie: Kapsula
+- Iné: Diameter 34 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2998-1.jpg

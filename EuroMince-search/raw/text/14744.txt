@@ -1,0 +1,22 @@
+product_id: 14744
+url: https://www.euromince.sk/sk/luxembursko/14744-25-euro-luxembursko-2002-sudy-bu.html
+status: ok
+name: 25 Euro Luxembursko 2002 - Súdy (BU)
+reference: LX2002AG01
+categories: 25 Euro pamätné, Luxembursko
+price_eur: 29
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 Euro
+- Krajina: Luxemb.
+- Rok: 2002
+- Náklad: 65.000
+- Kvalita: BU
+- Prevedenie: Ag 925
+- Hmotnosť: 22,85 g
+- Balenie: Kapsula
+- Iné: 37 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14744-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14744-2.jpg

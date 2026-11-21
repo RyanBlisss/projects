@@ -1,0 +1,20 @@
+product_id: 1913
+url: https://www.euromince.sk/sk/10-cent-obehove/1913-10-cent-grecko-2008-unc.html
+status: ok
+name: 10 cent Grécko 2008 (UNC)
+reference: GR2008OC05
+categories: 10 cent obehové
+price_eur: 0.6
+availability: Vypredané
+description_on_page: Rigas Velestinlis Fereos bol grécky autor, diplomat, novinár, filozof (1757–1798). Bol vedúcou osobnosťou gréckej konfederácie a riešil otázku oslobodenia Balkánu od Ottomanskej ríše.
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Grécko
+- Rok: 2008
+- Náklad: 40.000.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1913-1.jpg

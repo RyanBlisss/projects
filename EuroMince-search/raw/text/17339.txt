@@ -1,0 +1,19 @@
+product_id: 17339
+url: https://www.euromince.sk/sk/katalog/17339-1-dollar-usa-2024-alabama-d-unc.html
+status: ok
+name: 1 dollar USA 2024 Alabama "D" (UNC)
+reference: US2024OD12
+categories: none
+price_eur: 2.45
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 USD
+- Krajina: USA
+- Rok: 2024
+- Kvalita: UNC
+- Prevedenie: 88,5% Cu - 6% Zn - 3,5% Mn - 2% Ni
+- Hmotnosť: 8,1 g  /  26,49 mm
+- Mincovňa: D - Denver
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17339-1.jpg

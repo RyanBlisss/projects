@@ -1,0 +1,23 @@
+product_id: 16271
+url: https://www.euromince.sk/sk/san-marino/16271-10-euro-san-marino-2023-saint-agatha-unc.html
+status: ok
+name: 10 Euro San Marino 2023 - Saint Agatha (UNC)
+reference: SM2023AG45
+categories: 10 Euro pamätné, San Marino
+price_eur: 54.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: San Marino
+- Rok: 2023
+- Náklad: 2.500
+- Kvalita: UNC
+- Prevedenie: Ag 925/1000
+- Hmotnosť: 22 g
+- Balenie: Etui
+- Iné: Diameter 34 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16271-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16271-2.jpg

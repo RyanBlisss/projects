@@ -1,0 +1,19 @@
+product_id: 11419
+url: https://www.euromince.sk/sk/katalog/11419-zapadoafricky-cfa-frank-5-minci-2002-unc.html
+status: ok
+name: Západoafrický CFA frank 5 mincí 2002 (UNC)
+reference: WC30UST721
+categories: none
+price_eur: 7.25
+availability: Na sklade
+description_on_page: Západoafrický CFA frank (XOF) sa používa v 8 nezávislých štátoch: Benin, Burkina Faso, Guinea-Bissau, Ivory Coast, Mali, Niger, Senegal a Togo. Oficiálne je 1 frank = 100 centimes , mince ale nikdy neboli vydané. CFA frank existuje od 1945, najprv prišli hliníkove 1 a 2 franky v roku 1948, následne 10, 20, 25 franky bronz-hliník 1956. 100 franková niklová minca je od 1967, 50 franková od 1972. Bimetálove 250 franková existovala od 1992 do 1996 a v roku 2003 predstavili 200 a 500 frankovú bimetálovu mincu.
+facts:
+- Mena: Franc (XOF)
+- Krajina: Západofrické štáty
+- Rok: 2002
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km 2a - 10
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11419-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11419-2.jpg

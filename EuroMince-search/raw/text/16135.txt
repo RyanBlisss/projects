@@ -1,0 +1,17 @@
+product_id: 16135
+url: https://www.euromince.sk/sk/oficialne-sady/16135-sada-8-minci-holandsko-1999-proof-bez-certifikatu.html
+status: ok
+name: Holandsko 1999 sada 8 mincí (Proof)
+reference: NL1999ST05
+categories: Oficiálne sady
+price_eur: 19
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Holandsko
+- Rok: 1999
+- Kvalita: Proof
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16135-1.jpg

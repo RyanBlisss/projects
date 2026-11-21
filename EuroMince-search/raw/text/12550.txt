@@ -1,0 +1,19 @@
+product_id: 12550
+url: https://www.euromince.sk/sk/amerika/12550-kolumbia-500-pesos-1996-2012-unc.html
+status: ok
+name: Kolumbia 500 Pesos 1996-2012 (UNC)
+reference: WC09AM2008
+categories: Mince z Ameriky
+price_eur: 3.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 500 Pesos
+- Mena: Peso (COP)
+- Krajina: Kolumbia
+- Rok: 1996-2012
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: KM: 286
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12550-1.jpg

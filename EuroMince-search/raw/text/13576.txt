@@ -1,0 +1,21 @@
+product_id: 13576
+url: https://www.euromince.sk/sk/2-euro-pamatne/13576-2-euro-estonsko-2021-vlk-unc.html
+status: ok
+name: 2 Euro Estónsko 2021 - Vlk (UNC)
+reference: ET2021CC04
+categories: 2 Euro pamätné
+price_eur: 3.9
+availability: Na sklade
+description_on_page: Druhá 2 Euro minca z Estónska v roku 2021 má tému Canis Lupus - čiže Vlk. Ide o zviera, ktoré sa pôvodne vyskytoval po celom svete, dnes sa jeho priestor zúžil a v niektorých západných štátoch sa nevyskytuje už stáročia. V Estónsku sa vlk stal národným zvieraťom. Na lícnej strane mince je znázornený vlk na vrchole hory pred ihličnatým lesom.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Estónsko
+- Rok: 2021
+- Náklad: 1.000.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 20.10.2021
+- Mincovňa: Národná mincovňa Litva - Vilnius
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13576-1.jpg

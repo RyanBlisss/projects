@@ -1,0 +1,22 @@
+product_id: 3781
+url: https://www.euromince.sk/sk/san-marino/3781-5-euro-san-marino-2006-andrea-mantegna-proof.html
+status: ok
+name: 5 Euro San Marino 2006 - Andrea Mantegna (Proof)
+reference: SM2006AG01
+categories: San Marino
+price_eur: 36
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: San Marino
+- Rok: 2006
+- Náklad: 18.986
+- Kvalita: Proof
+- Prevedenie: Ag 925/1000
+- Hmotnosť: 18 g
+- Balenie: Kapsula
+- Iné: Diameter 32 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3781-1.jpg

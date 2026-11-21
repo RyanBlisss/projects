@@ -1,0 +1,19 @@
+product_id: 6533
+url: https://www.euromince.sk/sk/2-euro-farebne/6533-2-euro-grecko-2011-specialne-letne-olympijske-hry-v-athenach-iii-farebna-unc.html
+status: ok
+name: 2 Euro Grécko 2011 - Špeciálne letné olympijské hry v Athénach III. (farebná UNC)
+reference: GR2011FCH20
+categories: 2 Euro farebné
+price_eur: 9.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Grécko
+- Rok: 2011
+- Náklad: 995.000
+- Kvalita: UNC
+- Prevedenie: Farebné (vnútorná časť národnej strany farebne zvýraznená)
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6533-1.jpg

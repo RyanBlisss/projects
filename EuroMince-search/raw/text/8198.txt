@@ -1,0 +1,20 @@
+product_id: 8198
+url: https://www.euromince.sk/sk/5-cent-obehove/8198-5-cent-nemecko-d-2013-unc.html
+status: ok
+name: 5 cent Nemecko "D" 2013 (UNC)
+reference: GE2013OC26
+categories: 5 cent obehové
+price_eur: 0.5
+availability: Vypredané
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Nemecko
+- Rok: 2013
+- Náklad: 33.600.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "D" - Mníchov
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8198-1.jpg

@@ -1,0 +1,21 @@
+product_id: 4155
+url: https://www.euromince.sk/sk/10-euro-pamatne/4155-10-euro-nemecko-a-2015-otto-von-bismarck-unc.html
+status: ok
+name: 10 Euro Nemecko "A" 2015 Otto von Bismarck (UNC)
+reference: GE2015XC01
+categories: 10 Euro pamätné
+price_eur: 13.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Nemecko
+- Rok: 2015
+- Kvalita: UNC
+- Prevedenie: CuNi 
+- Hmotnosť: 14 g
+- Balenie: Zap. sáčok
+- Iné: 32,5 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4155-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4155-2.jpg

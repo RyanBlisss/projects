@@ -1,0 +1,20 @@
+product_id: 4204
+url: https://www.euromince.sk/sk/holandsko/4204-5-euro-holandsko-2013-palac-mieru-unc.html
+status: ok
+name: 5 Euro Holandsko 2013 Palác mieru (UNC)
+reference: NL2013VC41
+categories: 5 Euro pamätné, Holandsko
+price_eur: 7.4
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Holandsko
+- Rok: 2013
+- Kvalita: UNC
+- Prevedenie: medená, postriebrená
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4204-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4204-2.jpg

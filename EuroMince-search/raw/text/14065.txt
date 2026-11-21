@@ -1,0 +1,18 @@
+product_id: 14065
+url: https://www.euromince.sk/sk/2022/14065-litva-2022-sada-8-minci-unc.html
+status: ok
+name: Litva 2022 sada 8 mincí (UNC)
+reference: LI2022SS01
+categories: Sypané sady, 2022
+price_eur: 41.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Krajina: Litva
+- Rok: 2022
+- Náklad: 6.000
+- Kvalita: BU
+- Balenie: Blister
+- Mincovňa: Lithuania mint
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14065-1.jpg

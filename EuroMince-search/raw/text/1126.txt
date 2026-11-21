@@ -1,0 +1,20 @@
+product_id: 1126
+url: https://www.euromince.sk/sk/2-cent-obehove/1126-2-cent-slovinsko-2009-unc.html
+status: ok
+name: 2 cent Slovinsko 2009 (UNC)
+reference: SL2009OC07
+categories: 2 cent obehové
+price_eur: 0.5
+availability: Vypredané
+description_on_page: Slovinské euromince boli prvé s novou spoločnou stranou mince - vyobrazená modifikovaná, nová mapa Európy. Na 2 centovej minci je Kniežací kameň (po slovinsky Knezji kamen), časť starovekého rímskeho stĺpu, ktorý sa používal pri rituáli korunovania vládcov Korutánska (dnes Rakúsko). Rakúšania pod vedením Heidera už v roku 2005 poslali oficiálny protest, ale Slovinská vláda sa rozhodla mincu vydať podľa pôvodneho návrhu.
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Slovinsko
+- Rok: 2009
+- Náklad: 12.300.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1126-1.jpg

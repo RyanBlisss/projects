@@ -1,0 +1,21 @@
+product_id: 2249
+url: https://www.euromince.sk/sk/5-cent-obehove/2249-5-cent-nemecko-a-2006-unc.html
+status: ok
+name: 5 cent Nemecko "A" 2006 (UNC)
+reference: GE2006OC16
+categories: 5 cent obehové
+price_eur: 0.5
+availability: Vypredané
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Nemecko
+- Rok: 2006
+- Náklad: 27.000.000
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "A" - Berlin
+- Emisná cena: 5 cent
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2249-1.jpg

@@ -1,0 +1,22 @@
+product_id: 11908
+url: https://www.euromince.sk/sk/2-euro-bu-karty/11908-2-euro-slovensko-2020-20-vyrocie-vstupu-do-oecd-bu.html
+status: ok
+name: 2 Euro Slovensko 2020 - 20. výročie vstupu do OECD (BU)
+reference: SK2020CK01
+categories: 2 Euro BU karty
+price_eur: 9.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Slovensko
+- Rok: 2020
+- Náklad: 5.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 11.11.2020
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11908-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11908-2.jpg

@@ -1,0 +1,20 @@
+product_id: 8878
+url: https://www.euromince.sk/sk/2-euro-pamatne/8878-2-euro-litva-2019-sutartines-litovske-piesne-unc.html
+status: ok
+name: 2 Euro Litva 2019 - SUTARTINĖS - litovské piesne (UNC)
+reference: LI2019CC01
+categories: 2 Euro pamätné
+price_eur: 3.5
+availability: Na sklade
+description_on_page: Minca je venovaná je tzv. sutartinės, čo sú litovske multipartove piesne. Tie sú zapísané aj do zoznamu nehmotného kultúrneho dedičstva UNESCO. Sutartinės možete počuť na medzinárodných folklórnych festivaloch a stali sa jedným z najdôležitejších kultúrnych symbolov litovskej identity. Mincu navrhol Liudas Parulskis. Lineárne motívy symbolizujú polyfónne melódie sutartinės. Linky sa opäť rozširujú a zužujú, otáčajú sa do víru. Mince boli razené v litovskej mincovni.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Litva
+- Rok: 2019
+- Náklad: 500.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Dátum emisie: 10.7.2019
+- Mincovňa: Národná mincovňa Litva - Vilnius
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8878-1.jpg

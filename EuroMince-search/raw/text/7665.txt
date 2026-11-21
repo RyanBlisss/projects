@@ -1,0 +1,14 @@
+product_id: 7665
+url: https://www.euromince.sk/sk/vatikan/7665-obal-na-2-euro-vatikan-2018-pater-pio.html
+status: ok
+name: Obal na 2 Euro Vatikán 2018 - Páter Pio
+reference: VT2018PB02
+categories: Zbieram iné, Originálne púzdra, Vatikán - 2 Euro
+price_eur: 2
+availability: Vypredané
+description_on_page: Svätý Pio z Pietrelciny (niekedy aj Páter Pio či Otec Pio, rodným menom Francesco Forgione) bol taliansky kapucínsky kňaz a svätec. Do františkánskeho rádu kapucínov vstúpil v roku 1903. Od roku 1918 sa na jeho tele objavili stigmy, kvôli čomu ho začalo vyhľadávať stále viac ľudí. Kvôli rozruchu okolo neho mu bola obmedzovaná činnosť. Bol obľúbený ako spovedník a duchovný vodca. Pápež Ján Pavol II. ho v roku 2002 vyhlásil za svätého.
+facts:
+- Krajina: Vatikan
+- Rok: 2018
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7665-1.jpg

@@ -1,0 +1,21 @@
+product_id: 1022
+url: https://www.euromince.sk/sk/san-marino/1022-san-marino-2015-sada-bu.html
+status: ok
+name: San Marino 2015 sada (BU)
+reference: SM2015ST02
+categories: Oficiálne sady, San Marino
+price_eur: 39
+availability: Vypredané
+description_on_page: Oficiálna sada 8 mincí miništátu San Marino z roku 2015 v BU kvalite.
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: San Marino
+- Rok: 2015
+- Náklad: 15.000
+- Kvalita: BU
+- Balenie: Karta
+- Dátum emisie: 23.6.2015
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1022-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1022-2.jpg

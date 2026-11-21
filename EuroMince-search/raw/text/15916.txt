@@ -1,0 +1,19 @@
+product_id: 15916
+url: https://www.euromince.sk/sk/2-cent-obehove/15916-2-cent-nemecko-2023-f-unc.html
+status: ok
+name: 2 cent Nemecko 2023 "F" (UNC)
+reference: GE2023OC37
+categories: 2 cent obehové
+price_eur: 2
+availability: Posledné kusy na sklade
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Nemecko
+- Rok: 2023
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "F" - Stuttgart
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15916-1.jpg

@@ -1,0 +1,21 @@
+product_id: 6202
+url: https://www.euromince.sk/sk/2-euro-bu-karty/6202-2-euro-andorra-2017-100-rokov-hymny-bu-karta.html
+status: ok
+name: 2 Euro Andorra 2017 - 100 rokov hymny (BU karta)
+reference: AN2017CK02
+categories: 2 Euro BU karty
+price_eur: 23.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Andorra
+- Rok: 2017
+- Náklad: 85.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 7.2.2018
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6202-1.jpg

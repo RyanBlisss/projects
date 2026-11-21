@@ -1,0 +1,3 @@
+product_id: 16614
+url: https://www.euromince.sk/sk/oceania/16614-tristan-da-cunha-1-koruna-2008-unc.html
+status: 404, the sitemap lists this URL but the page is gone

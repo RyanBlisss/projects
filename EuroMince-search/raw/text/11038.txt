@@ -1,0 +1,19 @@
+product_id: 11038
+url: https://www.euromince.sk/sk/2-euro-obehove/11038-2-euro-lotyssko-2020-unc.html
+status: ok
+name: 2 Euro Lotyšsko 2020 (UNC)
+reference: LT2020OC01
+categories: 2 Euro obehové
+price_eur: 29
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Lotyšsko
+- Rok: 2020
+- Náklad: 7.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11038-1.jpg

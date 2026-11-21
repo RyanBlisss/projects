@@ -1,0 +1,23 @@
+product_id: 13167
+url: https://www.euromince.sk/sk/usa-1-dolar/13167-1-dollar-usa-1973-s-eisenhower-bu.html
+status: ok
+name: 1 dollar USA 1973 "S" Eisenhower (BU)
+reference: US1973OD004
+categories: Mince z Ameriky, USA 1 dolár
+price_eur: 15.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 dolár
+- Krajina: USA
+- Rok: 1973
+- Náklad: 1.833.140
+- Kvalita: UNC
+- Prevedenie: 40% Ag - 60% Cu
+- Hmotnosť: 24,59 g
+- Balenie: Zap. sáčok
+- Iné: 38,1 mm
+- Mincovňa: San Francisco
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13167-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13167-2.jpg

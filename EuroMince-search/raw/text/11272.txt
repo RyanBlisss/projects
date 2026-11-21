@@ -1,0 +1,23 @@
+product_id: 11272
+url: https://www.euromince.sk/sk/taliansko/11272-3x-5-euro-taliansko-2020-olivetti-22-bu.html
+status: ok
+name: 5 Euro Taliansko 2020 - Olivetti 22 (3x BU)
+reference: IT2020VXC39
+categories: 5 Euro pamätné, Taliansko
+price_eur: 189
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3x 5 Euro
+- Krajina: Taliansko
+- Rok: 2020
+- Náklad: 2.500
+- Kvalita: BU
+- Prevedenie: Ag 925
+- Hmotnosť: 18 g
+- Balenie: Etui
+- Iné: 32 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11272-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11272-2.jpg

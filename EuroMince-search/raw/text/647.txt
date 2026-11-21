@@ -1,0 +1,18 @@
+product_id: 647
+url: https://www.euromince.sk/sk/1-euro-obehove/647-1-euro-irsko-2006-unc.html
+status: ok
+name: 1 Euro Írsko 2006 (UNC)
+reference: IR2006OC02
+categories: 1 Euro obehové
+price_eur: 4
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Írsko
+- Rok: 2006
+- Náklad: 4.000.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/647-1.jpg

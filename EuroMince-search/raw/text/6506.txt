@@ -1,0 +1,21 @@
+product_id: 6506
+url: https://www.euromince.sk/sk/2-euro-bu-karty/6506-2-euro-andorra-2018-25-vyrocie-ustavy-andorry-bu-karta.html
+status: ok
+name: 2 Euro Andorra 2018 - 25. výročie ústavy Andorry (BU karta)
+reference: AN2018CK01
+categories: 2 Euro BU karty
+price_eur: 24.9
+availability: Posledné kusy na sklade
+description_on_page: Motív : 25. výročie andorrskej ústavy Vecný opis vzoru : Motív znázorňuje „pamätník andorrským mužom a ženám, ktorí sa zasadili za ústavu", ktorý stojí na námestí andorrského parlamentu Consell General. Pamätník zobrazuje siluetu muža a ženy a pripomína prianie andorrských občanov vyjadrené v referende, ktoré sa konalo 14. marca 1993, stať sa demokratickým a sociálnym ústavným štátom, ako sa stanovuje v článku 1 ústavy. Napravo od pamätníka je mapa Andorry s latinským nápisom „VIRTVS VNITA FORTIOR" (v jednote je sila), čo je štátnym mottom Andorrského kniežatstva. Okolo motívu je nápis „25è ANIVERSARI DE LA CONSTITUCIÓ 1993-2018" (25. výročie ústavy 1993 – 2018) a názov krajiny „ANDORRA". Vo vonkajšom prstenci mince je vyobrazených dvanásť hviezd vlajky Európskej únie. Odhadovaný náklad : 75 000 mincí
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Andorra
+- Rok: 2018
+- Náklad: 75.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 5.4.2018
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6506-1.jpg

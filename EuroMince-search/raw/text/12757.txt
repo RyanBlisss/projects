@@ -1,0 +1,18 @@
+product_id: 12757
+url: https://www.euromince.sk/sk/2-euro-bu-karty/12757-2-euro-luxembursko-2009-90-vyrocie-nastupenia-velkovojvodkyna-charlotte-na-tron-bu.html
+status: ok
+name: 2 Euro Luxembursko 2009 - 90. výročie nastúpenia veľkovojvodkyňa Charlotte na trón (BU)
+reference: LX2009CK01
+categories: 2 Euro BU karty
+price_eur: 21.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Luxemb.
+- Rok: 2009
+- Náklad: 10.000
+- Kvalita: BU
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12757-1.jpg

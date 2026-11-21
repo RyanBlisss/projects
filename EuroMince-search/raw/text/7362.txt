@@ -1,0 +1,18 @@
+product_id: 7362
+url: https://www.euromince.sk/sk/2018/7362-2-euro-lotyssko-2018-region-zemgale-bu.html
+status: ok
+name: 2 Euro Lotyšsko 2018 - Región Zemgale (BU)
+reference: LT2018CK02
+categories: 2 Euro BU karty, 2018
+price_eur: 14.9
+availability: Vypredané
+description_on_page: Na východe od Kuršov v oblasti Lielupe žili Zemgalovia, na juhu hraničiaci s územím dnešnej Litvy. Od fínskych kmeňov ich rozdelovala rieka Daugava. Motív zobrazuje erb oblasti Zemgale. V hornej časti mince sa nachádza názov vydávajúcej krajiny „LATVIJA" a v jej dolnej časti je umiestnený nápis „ZEMGALE". Na pravej strane je uvedený rok vydania „2018". Vo vonkajšom prstenci mince je vyobrazených dvanásť hviezd vlajky Európskej únie.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Lotyšsko
+- Rok: 2018
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7362-1.jpg

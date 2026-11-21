@@ -1,0 +1,20 @@
+product_id: 11950
+url: https://www.euromince.sk/sk/20-cent-obehove/11950-20-cent-slovinsko-2020-unc.html
+status: ok
+name: 20 cent Slovinsko 2020 (UNC)
+reference: SL2020OC04
+categories: 20 cent obehové
+price_eur: 3
+availability: Posledné kusy na sklade
+description_on_page: Slovinské euromince boli prvé s novou spoločnou stranou mince - vyobrazená modifikovaná, nová mapa Európy. Na 20 centovej minci sú dvaja lipicáni a nápis „Lipicanec“. Lipicáni predstavujú svetoznáme plemeno koní spojené so španielskou jazdeckou školou v Rakúsku. Svoje meno dostali od slovinského mesta Lipica.
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Slovinsko
+- Rok: 2020
+- Náklad: 7.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11950-1.jpg

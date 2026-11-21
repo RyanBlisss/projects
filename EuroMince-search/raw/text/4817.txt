@@ -1,0 +1,19 @@
+product_id: 4817
+url: https://www.euromince.sk/sk/2017/4817-portugalsko-2017-sada-8-minci-bu.html
+status: ok
+name: Portugalsko 2017 sada 8 mincí (BU)
+reference: PT2017ST02
+categories: Oficiálne sady, 2017
+price_eur: 35
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Portugalsko
+- Rok: 2017
+- Náklad: 8000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4817-1.jpg

@@ -1,0 +1,19 @@
+product_id: 11026
+url: https://www.euromince.sk/sk/taliansko/11026-2-euro-taliansko-2020-maria-montessori-unc.html
+status: ok
+name: 2 Euro Taliansko 2020 - Maria Montessori (UNC)
+reference: IT2020CC02
+categories: 2 Euro pamätné, Taliansko
+price_eur: 3.7
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2020
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11026-1.jpg

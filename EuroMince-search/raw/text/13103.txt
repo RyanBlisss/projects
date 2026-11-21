@@ -1,0 +1,20 @@
+product_id: 13103
+url: https://www.euromince.sk/sk/lotyssko/13103-2-euro-lotyssko-2020-latgalska-keramika-bu.html
+status: ok
+name: 2 Euro Lotyšsko 2020 - Latgalská keramika (BU)
+reference: LT2020CK01
+categories: 2 Euro BU karty, Lotyšsko
+price_eur: 39.9
+availability: Vypredané
+description_on_page: Minca je venovaná latgalskej keramike. Táto tradičná keramika bola dlho rozšírená v regiónoch Latgale a Kurzeme, zachovala sa však len v Latgale. Odovzdáva sa z generácie na generáciu a je zaradená do lotyšského kultúrneho dedičstva.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Lotyšsko
+- Rok: 2020
+- Náklad: 5.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: UAB Lietuvos monetų kalykla
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13103-1.jpg

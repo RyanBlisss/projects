@@ -1,0 +1,22 @@
+product_id: 17446
+url: https://www.euromince.sk/sk/vatikan/17446-20-euro-vatikan-2024-umenie-a-viera-sv-peter-a-kohut-unc.html
+status: ok
+name: 20 Euro Vatikán 2024 - Umenie a viera: Sv. Peter a kohút (UNC)
+reference: VT2024XC02
+categories: 20 Euro pamätné, Vatikán
+price_eur: 26.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Vatikan
+- Rok: 2024
+- Náklad: 15.000 UNC + 8.000 Proof
+- Kvalita: UNC
+- Prevedenie: Cu
+- Hmotnosť: 32.00 mm / 15.00 g
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17446-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17446-2.jpg

@@ -1,0 +1,3 @@
+product_id: 12910
+url: https://www.euromince.sk/sk/azia/12910-turecko-6-minci-2009-2018-unc.html
+status: 404, the sitemap lists this URL but the page is gone

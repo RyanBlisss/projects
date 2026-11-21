@@ -1,0 +1,20 @@
+product_id: 14474
+url: https://www.euromince.sk/sk/panama/14474-panama-1-balboa-2019-kostol-san-felipe-de-neri-unc.html
+status: ok
+name: Panama 1 balboa 2019 - Kostol San Felipe de Neri (UNC)
+reference: WC09AM2035
+categories: Mince z Ameriky, Panama
+price_eur: 4.5
+availability: Na sklade
+description_on_page: 1 balboa = 100 centésimos nahradila kolumbijské peso v roku 1904. Mince sú: 1 centésimo 1935-1982 Cu resp. od 1983 doteraz Zn. 5 centésimo 1929- 10 a 25 centésimo od roku 1966 50 centésimo od roku 1973 1 balboa má dve verzie: Cu medzi 1973–2010 a bimetal od 2011
+facts:
+- Nominálna hodnota: 1
+- Mena: Balboa (PAB) / centesimo
+- Krajina: Panama
+- Rok: 2019
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km 167
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14474-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14474-2.jpg

@@ -1,0 +1,21 @@
+product_id: 17126
+url: https://www.euromince.sk/sk/nemecko/17126-5-mariek-ndr-1971-johannes-kepler-unc.html
+status: ok
+name: 5 Mariek NDR 1971 Johannes Kepler (UNC)
+reference: WC40EU1002
+categories: Mince z Európy, Nemecko
+price_eur: 11.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Mena: Marka
+- Krajina: NDR
+- Rok: 1971
+- Kvalita: UNC
+- Prevedenie: Cu-Ni-Zn
+- Hmotnosť: 12,2 g
+- Balenie: Zap. sáčok
+- Mincovňa: Berlin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17126-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17126-2.jpg

@@ -1,0 +1,18 @@
+product_id: 2416
+url: https://www.euromince.sk/sk/2-euro-farebne/2416-2-euro-litva-2016-balticka-kultura-farebna-unc.html
+status: ok
+name: 2 Euro Litva 2016 - Baltická kultúra (farebná UNC)
+reference: LI2016FCM02
+categories: 2 Euro farebné
+price_eur: 7.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Litva
+- Rok: 2016
+- Kvalita: UNC
+- Prevedenie: Farebné (vnútorná časť národnej strany farebne zvýraznená)
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2416-1.jpg

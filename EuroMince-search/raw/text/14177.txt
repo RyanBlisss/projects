@@ -1,0 +1,19 @@
+product_id: 14177
+url: https://www.euromince.sk/sk/2-euro-pamatne/14177-2-euro-lotyssko-2015-bocian-cierny-bu.html
+status: ok
+name: 2 Euro Lotyšsko 2015 - Bocian čierny (BU)
+reference: LT2015CC55
+categories: 2 Euro pamätné
+price_eur: 6.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Lotyšsko
+- Rok: 2015
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Kapsula
+- Dátum emisie: November 2015
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14177-1.jpg

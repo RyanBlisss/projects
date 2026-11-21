@@ -1,0 +1,22 @@
+product_id: 9601
+url: https://www.euromince.sk/sk/spanielsko/9601-10-euro-spanielsko-2019-500-vyrocie-cesty-okolo-sveta-proof.html
+status: ok
+name: 10 Euro Španielsko 2019 - 500. výročie cesty okolo sveta (Proof)
+reference: SP2019XC46
+categories: 10 Euro pamätné, Španielsko
+price_eur: 79
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Španielsko
+- Rok: 2019
+- Náklad: 5.000
+- Kvalita: Proof
+- Prevedenie: Ag
+- Hmotnosť: 31,41 g
+- Iné: 36 mm
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9601-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9601-2.jpg

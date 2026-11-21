@@ -1,0 +1,19 @@
+product_id: 11636
+url: https://www.euromince.sk/sk/slovensko/11636-subor-8-slovenskych-minci-2015-bratislavsky-maraton-bu.html
+status: ok
+name: Súbor 8 Slovenských mincí 2015 Bratislavský maratón (BU)
+reference: SK2015ST05
+categories: Oficiálne sady, Slovensko
+price_eur: 19.9
+availability: Vypredané
+description_on_page: Súbor obehových mincí 2015 vydáný pri príležitosti 10. jubilejného ročníku Bratislavského maratónu.
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovensko
+- Rok: 2015
+- Náklad: 4000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11636-1.jpg

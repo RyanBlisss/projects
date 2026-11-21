@@ -1,0 +1,19 @@
+product_id: 15011
+url: https://www.euromince.sk/sk/luxembursko/15011-luxembursko-2022-sada-s-pamatnou-mincou-vlajka-bu.html
+status: ok
+name: Luxembursko 2022 sada s pamätnou mincou Vlajka (BU) 
+reference: LX2022ST01
+categories: Oficiálne sady, Luxembursko
+price_eur: 69
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Luxemb.
+- Rok: 2022
+- Náklad: 2.500
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15011-1.jpg

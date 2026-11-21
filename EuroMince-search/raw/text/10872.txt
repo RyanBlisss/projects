@@ -1,0 +1,20 @@
+product_id: 10872
+url: https://www.euromince.sk/sk/5-cent-obehove/10872-5-cent-vatikan-2014-bu.html
+status: ok
+name: 5 cent Vatikán 2014 (BU)
+reference: VT2014OC06
+categories: 5 cent obehové
+price_eur: 7.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Vatikan
+- Rok: 2014
+- Náklad: 85.000
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10872-1.jpg

@@ -1,0 +1,19 @@
+product_id: 14828
+url: https://www.euromince.sk/sk/2-euro-obehove/14828-2-euro-holandsko-2022-unc.html
+status: ok
+name: 2 Euro Holandsko 2022 (UNC)
+reference: NL2022OC01
+categories: 2 Euro obehové
+price_eur: 12.5
+availability: Vypredané
+description_on_page: Euromince s holandským národným motívom sú v obehu od 1. januára 2002 a až do roku 2014 boli bez zmeny. Prvá veľká zmena prišla v roku 2014 - minca vyobrazuje kráľa Willema-Alexandra, resp. jeho pravý profil. Texty sú medzi 3 zvislými čiarami - najprv rok a značka, potom meno "Willem-Alexander" a nakoniec "Koning der Nederlanden" (Kráľ Holandska).
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Holandsko
+- Rok: 2022
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14828-1.jpg

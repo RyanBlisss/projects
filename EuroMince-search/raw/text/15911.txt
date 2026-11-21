@@ -1,0 +1,19 @@
+product_id: 15911
+url: https://www.euromince.sk/sk/5-cent-obehove/15911-5-cent-nemecko-2023-f-unc.html
+status: ok
+name: 5 cent Nemecko 2023 "F" (UNC)
+reference: GE2023OC36
+categories: 5 cent obehové
+price_eur: 2
+availability: Posledné kusy na sklade
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Nemecko
+- Rok: 2023
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "F" - Stuttgart
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15911-1.jpg

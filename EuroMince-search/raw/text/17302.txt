@@ -1,0 +1,18 @@
+product_id: 17302
+url: https://www.euromince.sk/sk/katalog/17302-maledivy-4-lariat-1902-vf.html
+status: ok
+name: Maledivy 4 Lariat 1902 (Vf)
+reference: WC034AZ103
+categories: none
+price_eur: 3
+availability: Vypredané
+description_on_page: none
+facts:
+- Mena: Lariat
+- Krajina: Maldives
+- Rok: 1902 (1320)
+- Kvalita: Vf
+- Iné: KM#40.1 / 2.88-3.28 grams
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17302-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17302-2.jpg

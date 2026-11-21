@@ -1,0 +1,21 @@
+product_id: 10898
+url: https://www.euromince.sk/sk/slovensko/10898-slovensko-2020-sada-minci-75-vyrocie-vitazstva-nad-fasizmom-bu.html
+status: ok
+name: Slovensko 2020 sada mincí - 75. výročie víťazstva nad fašizmom (BU)
+reference: SK2020ST02
+categories: Oficiálne sady, Slovensko
+price_eur: 23.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovensko
+- Rok: 2020
+- Náklad: 4.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10898-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10898-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10898-3.jpg

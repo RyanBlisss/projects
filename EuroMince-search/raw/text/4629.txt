@@ -1,0 +1,20 @@
+product_id: 4629
+url: https://www.euromince.sk/sk/1-cent-obehove/4629-1-cent-slovinsko-2012-unc.html
+status: ok
+name: 1 cent Slovinsko 2012 (UNC)
+reference: SL2012OC08
+categories: 1 cent obehové
+price_eur: 5.5
+availability: Vypredané
+description_on_page: Slovinské euromince boli prvé s novou spoločnou stranou mince - vyobrazená modifikovaná, nová mapa Európy. Na 1 centovej minci je bocian (prevzatý z 20 SIT), ktorý symbolizuje narodenie a dlhý život.
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Slovinsko
+- Rok: 2012
+- Náklad: 15.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4629-1.jpg

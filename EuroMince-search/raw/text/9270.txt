@@ -1,0 +1,19 @@
+product_id: 9270
+url: https://www.euromince.sk/sk/katalog/9270-korejska-ludovodemokraticka-republika-4-mince-2005-unc.html
+status: ok
+name: Kórejská ľudovodemokratická republika 4 mince 2005 (UNC)
+reference: WC30UST144
+categories: none
+price_eur: 5.5
+availability: Vypredané
+description_on_page: 1 won = 100 chon nahradil yen v roku 1947. Prvé mince boli z roku 1959 v hodnote 1, 5 a 10 chon. Zaujímavosťou je, že dlhé roky boli razené s pôvodnym letopočtom. Výnimkou sú len 1 a 5 chon z roku 1970 a 1974. V roku 1978 pribudla minca 50 chon a v roku 1987 aj 1 won. Od roku 2001 mince stratili svoju hodnotu, po roku 2003 sa skoro úplne stratili z obehu. V roku 2005 prišli úplne nové mince 5, 10, 50 a 100 won. Tieto boli z hliníka a mali univerzálny design. Mince pre zahraničných návštevníkov boli špeciálne označované. Mince bez hviezdy boli pre domácich, s 1 hviezdou boli pre návštevy zo socialistických krajín a 2 hviezdami pre návštevy z kapitalistických krajín. Existovala aj štvrtá sada mincí, kde namiesto hviezdy bol korejský znak značiaci "specimen". Tieto predávali hlavne do zahraničia numizmatikom. Tretia séria mincí sa datuje od 2002, ide o 10, 50 chon a 1 won, resp. o 1 a 5 chon z roku 2008. Všetky mince boli hliníkove.
+facts:
+- Mena: Won (KPW) / chon
+- Krajina: Kórejská ľudovodemokratická republika
+- Rok: 2005
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.425-1015
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9270-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9270-2.jpg

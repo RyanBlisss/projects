@@ -1,0 +1,22 @@
+product_id: 16270
+url: https://www.euromince.sk/sk/vatikan/16270-5-euro-vatikan-2023-lorenzo-milani-proof.html
+status: ok
+name: 5 Euro Vatikán 2023 - Lorenzo Milani (Proof)
+reference: VT2023VC82
+categories: 5 Euro pamätné, Vatikán
+price_eur: 69.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Vatikan
+- Rok: 2023
+- Náklad: 4.300
+- Kvalita: Proof
+- Prevedenie: Bimetal
+- Balenie: Etui
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16270-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16270-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16270-3.jpg

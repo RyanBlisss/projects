@@ -1,0 +1,21 @@
+product_id: 15225
+url: https://www.euromince.sk/sk/2-euro-pamatne/15225-2-euro-slovensko-2022-potterov-parny-stroj-25x-unc.html
+status: ok
+name: 2 Euro Slovensko 2022 - Potterov parný stroj (25x UNC)
+reference: SK2022CC52
+categories: 2 Euro pamätné
+price_eur: 55
+availability: Objednateľné
+description_on_page: 300. výročie zostrojenia prvého parného stroja na odčerpanie vôd z baní v kontinentálnej Európe
+facts:
+- Nominálna hodnota: 25x 2 Euro
+- Krajina: Slovensko
+- Rok: 2022
+- Náklad: 995.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Rolka
+- Dátum emisie: 5.10.2022
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15225-1.jpg

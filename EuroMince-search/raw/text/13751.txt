@@ -1,0 +1,23 @@
+product_id: 13751
+url: https://www.euromince.sk/sk/rakusko/13751-5-euro-rakusko-2022-novorocna-minca-unc.html
+status: ok
+name: 5 Euro Rakúsko 2022 - Novoročná minca (UNC)
+reference: AT2022VC01
+categories: 5 Euro pamätné, Rakúsko
+price_eur: 6.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Rakúsko
+- Rok: 2022
+- Náklad: 200.000
+- Kvalita: UNC
+- Prevedenie: 999/1000 Cu
+- Hmotnosť: 8,9 g
+- Balenie: Zap. sáčok
+- Iné: 28,5 mm
+- Dátum emisie: 1.12.2021
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13751-1.jpg

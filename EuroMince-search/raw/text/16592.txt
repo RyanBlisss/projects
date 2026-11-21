@@ -1,0 +1,20 @@
+product_id: 16592
+url: https://www.euromince.sk/sk/oficialne-sady/16592-francuzsko-2021-2022-sada-4-eurominci-bu.html
+status: ok
+name: Francúzsko 2021-2022 sada 4 euromincí (BU)
+reference: FR2022ST02
+categories: Oficiálne sady
+price_eur: 39.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 6 Euro
+- Krajina: Francúzsko
+- Rok: 2021-2022
+- Náklad: 10.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16592-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16592-2.jpg

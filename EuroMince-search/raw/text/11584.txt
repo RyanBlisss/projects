@@ -1,0 +1,19 @@
+product_id: 11584
+url: https://www.euromince.sk/sk/1-cent-obehove/11584-1-cent-nemecko-d-2011-unc.html
+status: ok
+name: 1 cent Nemecko 2011 "D" (UNC)
+reference: GE2011OC28
+categories: 1 cent obehové
+price_eur: 0.5
+availability: Vypredané
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Nemecko
+- Rok: 2011
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "D" - Mníchov
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11584-1.jpg

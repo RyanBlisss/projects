@@ -1,0 +1,20 @@
+product_id: 5255
+url: https://www.euromince.sk/sk/1-cent-obehove/5255-1-cent-vatikan-2007-benedikt-xvi-bu.html
+status: ok
+name: 1 cent Vatikán 2007 Benedikt XVI. (BU)
+reference: VT2007OC08
+categories: 1 cent obehové
+price_eur: 13
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Vatikan
+- Rok: 2007
+- Náklad: 85.000
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5255-1.jpg

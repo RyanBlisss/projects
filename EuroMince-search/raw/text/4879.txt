@@ -1,0 +1,19 @@
+product_id: 4879
+url: https://www.euromince.sk/sk/nemecko/4879-5-euro-nemecko-adfgj-2017-tropicke-pasmo-5x-proof.html
+status: ok
+name: 5 Euro Nemecko 2017 "ADFGJ" Tropické pásmo (5x Proof)
+reference: GE2017VC99
+categories: 5 Euro pamätné, Nemecko
+price_eur: 335
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Nemecko
+- Rok: 2017
+- Náklad: 60.000
+- Kvalita: Proof
+- Balenie: Zap. sáčok
+- Iné: ADFGJ sada
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4879-1.jpg

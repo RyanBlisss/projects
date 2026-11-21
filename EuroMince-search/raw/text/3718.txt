@@ -1,0 +1,20 @@
+product_id: 3718
+url: https://www.euromince.sk/sk/2004/3718-belgicko-2004-oficialna-sada-bu.html
+status: ok
+name: Belgicko 2004 oficiálna sada (BU)
+reference: BE2004ST01
+categories: Oficiálne sady, 2004
+price_eur: 19
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Belgicko
+- Rok: 2004
+- Náklad: 60.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3718-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3718-2.jpg

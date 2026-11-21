@@ -1,0 +1,19 @@
+product_id: 559
+url: https://www.euromince.sk/sk/san-marino/559-minikit-san-marino-2007-bu.html
+status: ok
+name: Minikit San Marino 2007 (BU)
+reference: SM2007OC14
+categories: Oficiálne sady, San Marino
+price_eur: 18
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2,30 Euro
+- Krajina: San Marino
+- Rok: 2007
+- Náklad: 5000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/559-1.jpg

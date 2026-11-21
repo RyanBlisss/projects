@@ -1,0 +1,19 @@
+product_id: 7849
+url: https://www.euromince.sk/sk/oficialne-sady/7849-sada-8-minci-holandsko-2004-vianocna-sada-bu.html
+status: ok
+name: Holandsko 2004 - Vianočná sada 8 mincí (BU)
+reference: NL2004ST02
+categories: Oficiálne sady
+price_eur: 17.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Holandsko
+- Rok: 2004
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7849-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7849-2.jpg

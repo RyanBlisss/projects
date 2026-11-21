@@ -1,0 +1,18 @@
+product_id: 15002
+url: https://www.euromince.sk/sk/sypane-sady/15002-luxembursko-2022-sada-8-minci-so-znackou-havran-unc.html
+status: ok
+name: Luxembursko 2022 sada 8 mincí so značkou "Havran" (UNC)
+reference: LX2022SS01
+categories: Sypané sady
+price_eur: 6.9
+availability: Na sklade
+description_on_page: Nová značka "Havran" - Majstra mincovne Drs. B. van Ravenswaaij
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Luxemb.
+- Rok: 2022
+- Kvalita: UNC
+- Balenie: Blister
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15002-1.jpg

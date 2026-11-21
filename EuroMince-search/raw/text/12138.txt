@@ -1,0 +1,3 @@
+product_id: 12138
+url: https://www.euromince.sk/sk/portugalsko/12138-poskodena-2-euro-portugalsko-2021-portugalske-predsednictvo-eu-unc-s-bodkami.html
+status: 404, the sitemap lists this URL but the page is gone

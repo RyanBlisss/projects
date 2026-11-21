@@ -1,0 +1,18 @@
+product_id: 3308
+url: https://www.euromince.sk/sk/sypane-sady/3308-nemecko-2014-d-sada-8-eurominci-unc.html
+status: ok
+name: Nemecko 2014 "D" sada 8 euromincí (UNC)
+reference: GE2014SS02
+categories: Sypané sady
+price_eur: 14.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Nemecko
+- Rok: 2014
+- Kvalita: UNC
+- Balenie: Blister
+- Iné: "D" - Mníchov
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3308-1.jpg

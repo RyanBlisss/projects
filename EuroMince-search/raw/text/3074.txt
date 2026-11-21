@@ -1,0 +1,18 @@
+product_id: 3074
+url: https://www.euromince.sk/sk/sypane-sady/3074-sada-7-nemeckych-minci-2009-d-unc.html
+status: ok
+name: Sada 7 nemeckých mincí 2009 "D" (UNC)
+reference: GE2009SS02
+categories: Sypané sady
+price_eur: 19.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1,88 Euro
+- Krajina: Nemecko
+- Rok: 2009
+- Kvalita: UNC
+- Balenie: Blister
+- Iné: "D" - Mníchov
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3074-1.jpg

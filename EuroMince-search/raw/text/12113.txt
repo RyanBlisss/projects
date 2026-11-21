@@ -1,0 +1,25 @@
+product_id: 12113
+url: https://www.euromince.sk/sk/rakusko/12113-20-euro-rakusko-2021-australia-duhovy-had-proof.html
+status: ok
+name: 20 Euro Rakúsko 2021 - Austrália: Dúhový had (Proof)
+reference: AT2021XC01
+categories: 20 Euro pamätné, Rakúsko
+price_eur: 94.9
+availability: Vypredané
+description_on_page: Oči sveta je nová séria piatich strieborných mincí s nominálnou hodnotou 20 Euro. Každá z nich obsahuje zviera so zvláštnou mytickou charakteristikou z rôznych kultúr. Oči piatich zvierat sú z krištáľu Swarovski®. Prvá minca zo série je dúhový had z Austrálie, ktorý je podľa domorodcov tvorcom sveta. Tento had podľa nich vytvára hory, údolia a aj zdroj života - vodu. Dúhový had je hermafroditové stvorenie, ktoré je schopné sa rozmnožovať. Pretože dokáže zhodiť svoju kožu, znamená aj symbol znovunarodenia.
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Rakúsko
+- Rok: 2021
+- Náklad: 30.000
+- Kvalita: Proof
+- Prevedenie: Ag 925 / 0,66 OZ
+- Hmotnosť: 22,42 g
+- Balenie: Etui
+- Iné: 34 mm
+- Dátum emisie: 20.1.2021
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12113-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12113-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12113-3.jpg

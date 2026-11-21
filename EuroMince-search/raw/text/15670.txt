@@ -1,0 +1,19 @@
+product_id: 15670
+url: https://www.euromince.sk/sk/1-cent-obehove/15670-1-cent-nemecko-2015-bu.html
+status: ok
+name: 1 cent Nemecko 2015 (BU)
+reference: GE2015OC118
+categories: 1 cent obehové
+price_eur: 3.9
+availability: Vypredané
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Nemecko
+- Rok: 2015
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15670-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15670-2.jpg

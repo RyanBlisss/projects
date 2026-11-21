@@ -1,0 +1,3 @@
+product_id: 17570
+url: https://www.euromince.sk/sk/katalog/17570-2-euro-taliansko-2017-tito-livio-iv-farebna-unc.html
+status: 404, the sitemap lists this URL but the page is gone

@@ -1,0 +1,22 @@
+product_id: 16282
+url: https://www.euromince.sk/sk/usa-ostatne/16282-10-cent-usa-2023-p-roosevelt-dimes-unc.html
+status: ok
+name: 10 cent USA 2023 "P" Roosevelt Dimes (UNC)
+reference: US2023QD901
+categories: Mince z Ameriky, USA ostatné
+price_eur: 0.75
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: USA
+- Rok: 2023
+- Kvalita: UNC
+- Prevedenie: 91.67% Copper - 8.33% Nickel
+- Hmotnosť: 2,27 g
+- Balenie: Zap. sáčok
+- Iné: 17,9 mm 
+- Mincovňa: Philadelphia
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16282-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16282-2.jpg

@@ -1,0 +1,19 @@
+product_id: 9654
+url: https://www.euromince.sk/sk/2019/9654-2-euro-irsko-2019-100-vyrocie-prveho-stretnutia-v-dail-eireann-iv-farebna-unc.html
+status: ok
+name: 2 Euro Írsko 2019 - 100. výročie prvého stretnutia v Dáil Éireann IV. (farebná UNC)
+reference: IR2019FCX08
+categories: 2 Euro farebné, 2019
+price_eur: 10.5
+availability: Na sklade
+description_on_page: Dáil Éireann (Írske zhromaždenie) je hlavná komora írskej zákonodarnej moci Oireachtas. Dáil Éireann je volený priamo a najmenej raz za päť rokov. Jeho moc je obmedzená írskou ústavou - má možnosť prijímať zákony, menovať a odvolávať predsedu vlády. Od roku 1922 Dáil Éireann zasadá v Leinster House v Dubline.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Írsko
+- Rok: 2019
+- Kvalita: UNC
+- Prevedenie: Farebné (vnútorná časť národnej strany farebne zvýraznená)
+- Balenie: Kapsula
+- Mincovňa: Írska mincovňa Dublin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9654-1.jpg

@@ -1,0 +1,18 @@
+product_id: 17403
+url: https://www.euromince.sk/sk/oceania/17403-papua-nova-guinea-4-mince-2009-2010-unc.html
+status: ok
+name: Papua-Nová Guinea 4 mince 2009-2010 (UNC)
+reference: WC34UST206
+categories: Mince z Oceánie
+price_eur: 6.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Krajina: Papua-Nová Guinea
+- Rok: 2009-2010
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km 3a-6b
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17403-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17403-2.jpg

@@ -1,0 +1,18 @@
+product_id: 652
+url: https://www.euromince.sk/sk/sypane-sady/652-grecko-2002-efs-sada-8-eurominci-unc.html
+status: ok
+name: Grécko 2002 EFS sada 8 euromincí (UNC)
+reference: GR2002SS01
+categories: Sypané sady
+price_eur: 15
+availability: Vypredané
+description_on_page: Grécko v roku 2001 nebolo pripravené načas naštartovať produkciu vlastných euromincí, preto skoro polovicu mincí dodali iné štáty: Fínsko (1 a 2 Euro) Francúzsko (1, 2, 5, 10 a 50 cent) Španielsko (20 cent) Tieto mince sa líšia od štandardných gréckych mincí malými písmenami, ktoré sú skryté v hviezdach.
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Grécko
+- Rok: 2002
+- Kvalita: UNC
+- Balenie: Blister
+- Mincovňa: Finsko, Španielsko, Francúzsko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/652-1.jpg

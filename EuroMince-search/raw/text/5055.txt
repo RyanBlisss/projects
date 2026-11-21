@@ -1,0 +1,19 @@
+product_id: 5055
+url: https://www.euromince.sk/sk/taliansko/5055-taliansko-2017-oficialna-sada-s-pamatnou-2-euro-mincou-bu.html
+status: ok
+name: Taliansko 2017 oficiálna sada s pamätnou 2 Euro mincou (BU)
+reference: IT2017ST01
+categories: Oficiálne sady, Taliansko
+price_eur: 32
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Taliansko
+- Rok: 2017
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5055-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5055-2.jpg

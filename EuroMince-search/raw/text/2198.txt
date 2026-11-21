@@ -1,0 +1,18 @@
+product_id: 2198
+url: https://www.euromince.sk/sk/sypane-sady/2198-sada-8-belgickych-minci-2002-unc.html
+status: ok
+name: Belgicko 2002 sada 8 mincí (UNC)
+reference: BE2002SS01
+categories: Sypané sady
+price_eur: 20
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Belgicko
+- Rok: 2002
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2198-1.jpg

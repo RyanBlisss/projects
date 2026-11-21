@@ -1,0 +1,20 @@
+product_id: 14783
+url: https://www.euromince.sk/sk/2-euro-obehove/14783-2-euro-vatikan-2022-bu.html
+status: ok
+name: 2 Euro Vatikán 2022 (BU)
+reference: VT2022OC01
+categories: 2 Euro obehové
+price_eur: 47
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Vatikan
+- Rok: 2022
+- Náklad: 45.000 BU + 4.000 Proof
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Kapsula
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14783-1.jpg

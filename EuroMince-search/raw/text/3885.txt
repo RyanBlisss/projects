@@ -1,0 +1,21 @@
+product_id: 3885
+url: https://www.euromince.sk/sk/2-euro-pamatne/3885-2-euro-slovinsko-2017-10-vyrocie-zavedenia-eura-unc.html
+status: ok
+name: 2 Euro Slovinsko 2017 - 10. výročie zavedenia Eura (UNC)
+reference: SL2017CC01
+categories: 2 Euro pamätné
+price_eur: 3.5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Slovinsko
+- Rok: 2017
+- Náklad: 1.000.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 2.2.2017
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3885-1.jpg

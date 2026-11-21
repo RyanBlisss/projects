@@ -1,0 +1,22 @@
+product_id: 16175
+url: https://www.euromince.sk/sk/usa-ostatne/16175-half-dollar-usa-2023-d-unc.html
+status: ok
+name: Half dollar USA 2023 "D" (UNC)
+reference: US2023HD101
+categories: Mince z Ameriky, USA ostatné
+price_eur: 2.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1/2 dollar
+- Krajina: USA
+- Rok: 2023
+- Kvalita: UNC
+- Prevedenie: 91.67% Cu - 8.33% Ni
+- Hmotnosť: 11,34 g
+- Balenie: Zap. sáčok
+- Iné: 30,6 mm
+- Mincovňa: Denver
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16175-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16175-2.jpg

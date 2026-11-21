@@ -1,0 +1,20 @@
+product_id: 752
+url: https://www.euromince.sk/sk/20-cent-obehove/752-20-cent-irsko-2008-unc.html
+status: ok
+name: 20 cent Írsko 2008 (UNC)
+reference: IR2008OC04
+categories: 20 cent obehové
+price_eur: 2.3
+availability: Posledné kusy na sklade
+description_on_page: Všetky írske euromince majú povnaký design podľa Jarlatha Hayesa. Vyobrazujú keltskú harfu , tradičný symbol Írska od stredoveku. Ide o harfu kráľa Briana Boru, ktorý je aj v štátnom znaku Írska. Na minciach je írske označenie krajiny EIRE typickým písmom a z druhej strany rok vydania mince. Írske euromince existujú od roku 2002.
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Írsko
+- Rok: 2008
+- Náklad: 45.990.533
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Emisná cena: 20 cent
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/752-1.jpg

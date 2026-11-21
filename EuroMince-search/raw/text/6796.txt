@@ -1,0 +1,20 @@
+product_id: 6796
+url: https://www.euromince.sk/sk/belgicko/6796-25-euro-belgicko-2018-cerveni-diabli-bu.html
+status: ok
+name: 2,5 Euro Belgicko 2018 Červení diabli (BU)
+reference: BE2018TC30
+categories: 2,50 Euro pamätné, Belgicko
+price_eur: 9.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2,50 Euro
+- Krajina: Belgicko
+- Rok: 2018
+- Náklad: 500.000
+- Kvalita: BU
+- Balenie: Karta
+- Dátum emisie: 06 / 2018
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6796-1.jpg

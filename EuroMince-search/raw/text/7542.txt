@@ -1,0 +1,22 @@
+product_id: 7542
+url: https://www.euromince.sk/sk/portugalsko/7542-5-euro-portugalsko-2018-armisticio-unc.html
+status: ok
+name: 5 Euro Portugalsko 2018 - Armisticio (UNC)
+reference: PT2018VC64
+categories: 5 Euro pamätné, Portugalsko
+price_eur: 7.25
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Portugalsko
+- Rok: 2018
+- Náklad: 60.000
+- Kvalita: UNC
+- Prevedenie: Cu/Ni 10g Ø 30mm
+- Hmotnosť: 14 g
+- Balenie: Zap. sáčok
+- Iné: Diameter 30 mm
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7542-1.jpg

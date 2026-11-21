@@ -1,0 +1,15 @@
+product_id: 14084
+url: https://www.euromince.sk/sk/vatikan/14084-obal-na-2-euro-vatikan-2021-dante-alighieri.html
+status: ok
+name: Obal na 2 Euro Vatikán 2021 - Dante Alighieri
+reference: VT2021PB02
+categories: Zbieram iné, Originálne púzdra, Vatikán - 2 Euro
+price_eur: 1
+availability: Vypredané
+description_on_page: none
+facts:
+- Krajina: Vatikan
+- Rok: 2021
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14084-1.jpg

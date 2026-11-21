@@ -1,0 +1,20 @@
+product_id: 14663
+url: https://www.euromince.sk/sk/oficialne-sady/14663-finsko-2022-sada-8-eurominci-mladomanzelia-bu.html
+status: ok
+name: Fínsko 2022 - sada 8 euromincí - Mladomanželia (BU)
+reference: FI2022ST02
+categories: Oficiálne sady
+price_eur: 38.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Fínsko
+- Rok: 2022
+- Náklad: 1.500
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Suomen Moneta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14663-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14663-2.jpg

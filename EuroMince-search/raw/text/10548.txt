@@ -1,0 +1,20 @@
+product_id: 10548
+url: https://www.euromince.sk/sk/1-euro-obehove/10548-1-euro-monaco-2006-proof.html
+status: ok
+name: 1 Euro Monaco 2006 (Proof)
+reference: MC2006OC02
+categories: 1 Euro obehové
+price_eur: 69
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Monaco
+- Rok: 2006
+- Náklad: 11.180
+- Kvalita: Proof
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Kapsula
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10548-1.jpg

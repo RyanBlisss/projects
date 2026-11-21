@@ -1,0 +1,19 @@
+product_id: 17227
+url: https://www.euromince.sk/sk/katalog/17227-holandsko-2015-sada-8-minci-wmf-bu.html
+status: ok
+name: Holandsko 2015 sada 8 mincí WMF (BU)
+reference: NL2015ST53
+categories: none
+price_eur: 44.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Holandsko
+- Rok: 2015
+- Náklad: 500
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17227-1.jpg

@@ -1,0 +1,19 @@
+product_id: 12544
+url: https://www.euromince.sk/sk/egypt/12544-egypt-1-libra-2019-elektrarne-unc.html
+status: ok
+name: Egypt 1 libra 2019 Elektrárne (UNC)
+reference: WC09AF2013
+categories: Mince z Afriky, Egypt
+price_eur: 3
+availability: Na sklade
+description_on_page: 1 egyptská libra = 100 piastre = 1000 millieme. Mena má bohatú históriu od roku 1837. 5 piastrov má 3 verzie: od 1984 medená, od 1992 zmenšená, od 2004 oceľová a ešte zmenšená. 10 piastrov má 3 verzie: od 1984 CuNi, od 1992 medená, zmenšená, od 2004 oceľová a ešte zmenšená. 20 piastrov: CuNi od 1984, od 1992 zmenšená, medená minca 50 piastrov: medená od 2005, oceľová od 2007 1 libra: od 2005 bimetal CuNi / CuZn, od 2007 oceľ a bimetalový design je dosiahnutý 4% Cu / niklovaním.
+facts:
+- Nominálna hodnota: 1
+- Mena: Pound  (EGP) / piaster
+- Krajina: Egypt
+- Rok: 2019
+- Kvalita: UNC
+- Hmotnosť: 8,5 g / 25 mm
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12544-1.jpg

@@ -1,0 +1,23 @@
+product_id: 15681
+url: https://www.euromince.sk/sk/san-marino/15681-5-euro-san-marino-2022-leon-battista-alberti-proof.html
+status: ok
+name: 5 Euro San Marino 2022 - Leon Battista Alberti  (Proof)
+reference: SM2022AG46
+categories: San Marino
+price_eur: 54
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: San Marino
+- Rok: 2022
+- Náklad: 2.500
+- Kvalita: Proof
+- Prevedenie: Ag 925/1000
+- Hmotnosť: 18 g
+- Balenie: Etui
+- Iné: Diameter 32 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15681-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15681-2.jpg

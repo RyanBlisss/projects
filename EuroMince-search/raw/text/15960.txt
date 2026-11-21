@@ -1,0 +1,19 @@
+product_id: 15960
+url: https://www.euromince.sk/sk/taliansko/15960-2-euro-taliansko-2023-talianske-vzdusne-sily-unc.html
+status: ok
+name: 2 Euro Taliansko 2023 - Talianske vzdušné sily (UNC)
+reference: IT2023CC01
+categories: 2 Euro pamätné, Taliansko
+price_eur: 3.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2023
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15960-1.jpg

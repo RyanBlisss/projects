@@ -1,0 +1,19 @@
+product_id: 12635
+url: https://www.euromince.sk/sk/afrika/12635-maroko-10-dirham-mohammed-vi-2002-unc.html
+status: ok
+name: Maroko 10 Dirham - Mohammed VI. 2002 (UNC)
+reference: WC09AF2036
+categories: Mince z Afriky
+price_eur: 5.75
+availability: Na sklade
+description_on_page: 1 dirham = 100 centimes platí od roku 1882. Moderné mince datujeme od 1960, keď predstavili strieborný 1 dirham. O 5 rokov neskôr nasledovali 1 a 5 dirham z niklu. Veľká zmena prišla v roku 1974, keď prvýkrát vydali centimes a to v hodnotách 1, 5, 10, 20 a 50, ako aj nové 1 a 5 dirham. 1 centimes minca bola z hliníka, 5-10-20 mosadz a ostatné CuNi. V roku 1980 prišla nová CuNi 5 dirham minca, ktorá sa v 1987 zmenila na bimetalovú. Tieto mince majú letopočet aj podľa Gregoriánskeho kalendára = 1987, aj podľa Islamského = 1407. V roku 1987 50 centimes nahradili mincou 1/2 dirham, pričom veľkosť ani materiál sa nezmenili. Od roku 1995 existuje aj 10 dirhamova minca, v roku 2002 pribudla CuNi 2 dirham. Nová sada minca bola razená v roku 2012.
+facts:
+- Nominálna hodnota: 10
+- Mena: Dirham (DH) / centimes
+- Krajina: Maroko
+- Rok: 2002
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km 110
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12635-1.jpg

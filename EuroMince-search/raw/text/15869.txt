@@ -1,0 +1,23 @@
+product_id: 15869
+url: https://www.euromince.sk/sk/vatikan/15869-10-euro-vatikan-2022-svaty-andrej-proof.html
+status: ok
+name: 10 Euro Vatikán 2022 - Svätý Andrej (Proof)
+reference: VT2022VC89
+categories: 10 Euro pamätné, Vatikán
+price_eur: 89
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Vatikan
+- Rok: 2022
+- Náklad: 4.300
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 22 g
+- Balenie: Etui
+- Iné: 34 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15869-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15869-2.jpg

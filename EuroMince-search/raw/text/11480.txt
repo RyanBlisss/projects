@@ -1,0 +1,22 @@
+product_id: 11480
+url: https://www.euromince.sk/sk/2-euro-pamatne/11480-2-euro-san-marino-2015-zjednotenie-nemecka-unc-bez-foldra.html
+status: ok
+name: 2 Euro San Marino 2015 - Zjednotenie Nemecka (UNC bez foldra)
+reference: SM2015CC02
+categories: 2 Euro pamätné
+price_eur: 24.5
+availability: Posledné kusy na sklade
+description_on_page: 29. septembra 2015 bola emisia novej 2 Euro pamätnej mince k 25. výročiu zjednotenia Nemecka. Minca je štandardne dodávaná vo foldri a vyobrazuje Brandenburgskú bránu ako spojenie dvoch rúk, čím symbolizuje spojenie východnej a západnej časti po páde Berlínskeho múru.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: San Marino
+- Rok: 2015
+- Náklad: 100.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Kapsula
+- Dátum emisie: 29.09.2015
+- Emisná cena: 15 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11480-1.jpg

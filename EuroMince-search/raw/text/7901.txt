@@ -1,0 +1,23 @@
+product_id: 7901
+url: https://www.euromince.sk/sk/rakusko/7901-10-euro-rakusko-2007-st-paul-v-lavanttal-bu.html
+status: ok
+name: 10 Euro Rakúsko 2007 - St. Paul v Lavanttal (BU)
+reference: AT2007XC70
+categories: 10 Euro pamätné, Rakúsko
+price_eur: 19
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Rakúsko
+- Rok: 2007
+- Náklad: max. 40.000
+- Kvalita: BU
+- Prevedenie: Ag 925
+- Hmotnosť: 16 g
+- Balenie: Karta
+- Iné: 32 mm
+- Dátum emisie: 10.10.2007
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7901-1.jpg

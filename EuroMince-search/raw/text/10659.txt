@@ -1,0 +1,22 @@
+product_id: 10659
+url: https://www.euromince.sk/sk/usa-stvrtaky/10659-25-cent-usa-2000-south-carolina-p-unc.html
+status: ok
+name: 25 cent USA 2000 South Carolina "P" (UNC)
+reference: US2000QD076
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 1.65
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 2000
+- Náklad: 742.576.000
+- Kvalita: UNC
+- Prevedenie: 91,67% Copper - 8,33% Nickel
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm
+- Mincovňa: Philadelphia
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10659-1.jpg

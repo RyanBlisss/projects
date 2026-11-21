@@ -1,0 +1,18 @@
+product_id: 12931
+url: https://www.euromince.sk/sk/sady-zo-sveta/12931-pakistan-4-mince-2007-2019-unc.html
+status: ok
+name: Pakistan 4 mince 2007-2019 (UNC)
+reference: WC01AZ2032
+categories: Mince z Ázie
+price_eur: 5.95
+availability: Vypredané
+description_on_page: none
+facts:
+- Mena: Rupia (PKR)
+- Krajina: Pakistan
+- Rok: 2007-2019
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: KM: 67, 68, 75, 77
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12931-1.jpg

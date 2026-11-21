@@ -1,0 +1,23 @@
+product_id: 1392
+url: https://www.euromince.sk/sk/slovinsko/1392-pamatne-minca-3-euro-slovinsko-2008-unc.html
+status: ok
+name: 3 Euro Slovinsko 2008 (UNC)
+reference: SL2008OC51
+categories: 3 Euro pamätné, Slovinsko
+price_eur: 6.5
+availability: Vypredané
+description_on_page: EU predsedníctvo Slovinska - prvá 3 Euro minca.
+facts:
+- Nominálna hodnota: 3 Euro
+- Krajina: Slovinsko
+- Rok: 2008
+- Náklad: 350.000
+- Kvalita: UNC
+- Hmotnosť: 15 g
+- Balenie: Zap. sáčok
+- Dátum emisie: 3.1.2008
+- Emisná cena: 3 Euro
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1392-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1392-2.jpg

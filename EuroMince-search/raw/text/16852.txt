@@ -1,0 +1,18 @@
+product_id: 16852
+url: https://www.euromince.sk/sk/2023/16852-2-euro-grecko-2023-constantin-caratheodory-iii-farebna-unc.html
+status: ok
+name: 2 Euro Grécko 2023 - Constantin Carathéodory III. (farebná UNC)
+reference: GR2023FCT08
+categories: 2 Euro farebné, 2023
+price_eur: 9.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Grécko
+- Rok: 2023
+- Kvalita: UNC
+- Prevedenie: Farebné (vnútorná časť národnej strany farebne zvýraznená)
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16852-1.jpg

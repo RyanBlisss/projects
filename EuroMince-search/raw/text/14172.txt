@@ -1,0 +1,24 @@
+product_id: 14172
+url: https://www.euromince.sk/sk/slovensko/14172-10-euro-slovensko-2022-janko-kral-200-vyrocie-narodenia-proof.html
+status: ok
+name: 10 Euro Slovensko 2022 - Janko Kráľ – 200. výročie narodenia (Proof)
+reference: SK2022AG02
+categories: 10 Euro pamätné, Slovensko
+price_eur: 39.9
+availability: Vypredané
+description_on_page: Termín emisie: 15. marec 2022 Náklad: v bežnom vyhotovení: 2 600 euromincí v proof vyhotovení: 6 150 euromincí Autor výtvarného návrhu: Branislav Ronai
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Slovensko
+- Rok: 2022
+- Náklad: 6.150
+- Kvalita: Proof
+- Prevedenie: Ag 900/1000
+- Hmotnosť: 18 g
+- Balenie: Etui
+- Iné: 34 mm
+- Dátum emisie: 15.3.2022
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14172-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14172-2.jpg

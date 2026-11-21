@@ -1,0 +1,18 @@
+product_id: 15000
+url: https://www.euromince.sk/sk/oficialne-sady/15000-holandsko-2022-sada-8-minci-den-mincovne-bu.html
+status: ok
+name: Holandsko 2022 sada 8 mincí - Deň mincovne (BU) 
+reference: NL2022ST04
+categories: Oficiálne sady
+price_eur: 39.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Holandsko
+- Rok: 2022
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15000-1.jpg

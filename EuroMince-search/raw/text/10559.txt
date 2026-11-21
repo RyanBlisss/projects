@@ -1,0 +1,20 @@
+product_id: 10559
+url: https://www.euromince.sk/sk/oficialne-sady/10559-grecko-2009-sada-astronomia-so-striebornou-10-euro-mincou-unc.html
+status: ok
+name: Grécko 2009 sada Astronómia so striebornou 10 Euro mincou (UNC)
+reference: GR2009ST06
+categories: Oficiálne sady
+price_eur: 62
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 13,88 Euro
+- Krajina: Grécko
+- Rok: 2009
+- Náklad: 5.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10559-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10559-2.jpg

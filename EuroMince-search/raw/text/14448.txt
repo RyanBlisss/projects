@@ -1,0 +1,21 @@
+product_id: 14448
+url: https://www.euromince.sk/sk/5-euro-pamatne/14448-5-euro-lotyssko-2022-satversme-proof.html
+status: ok
+name: 5 Euro Lotyšsko 2022 Satversme (Proof)
+reference: LT2022AG01
+categories: 5 Euro pamätné
+price_eur: 105
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Lotyšsko
+- Rok: 2022
+- Náklad: 2.500
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 26,24 g
+- Balenie: Etui
+- Iné: 45x30 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14448-1.jpg

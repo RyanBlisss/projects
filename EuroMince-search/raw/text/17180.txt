@@ -1,0 +1,21 @@
+product_id: 17180
+url: https://www.euromince.sk/sk/katalog/17180-5-euro-rakusko-2024-na-ceste-unc.html
+status: ok
+name: 5 Euro Rakúsko 2024 - Na ceste (UNC)
+reference: AT2024VC07
+categories: none
+price_eur: 6.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Rakúsko
+- Rok: 2024
+- Náklad: 200.000
+- Kvalita: UNC
+- Prevedenie: Cu 999
+- Hmotnosť: 8,9 g
+- Balenie: Zap. sáčok
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17180-1.jpg

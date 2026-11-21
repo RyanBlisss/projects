@@ -1,0 +1,24 @@
+product_id: 12711
+url: https://www.euromince.sk/sk/rakusko/12711-10-euro-rakusko-2021-pribehy-rytierov-v-unc.html
+status: ok
+name: 10 Euro Rakúsko 2021 - Príbehy rytierov V. (UNC)
+reference: AT2021XC17
+categories: 10 Euro pamätné, Rakúsko
+price_eur: 11.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Rakúsko
+- Rok: 2021
+- Náklad: 130.000
+- Kvalita: UNC
+- Prevedenie: CU
+- Hmotnosť: 15 g
+- Balenie: Zap. sáčok
+- Iné: 32 mm
+- Dátum emisie: 14.4.2021
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12711-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12711-2.jpg

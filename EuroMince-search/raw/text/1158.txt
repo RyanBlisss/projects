@@ -1,0 +1,18 @@
+product_id: 1158
+url: https://www.euromince.sk/sk/sypane-sady/1158-grecko-2010-sada-8-eurominci-unc.html
+status: ok
+name: Grécko 2010 sada 8 euromincí (UNC)
+reference: GR2010SS01
+categories: Sypané sady
+price_eur: 9.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Grécko
+- Rok: 2010
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1158-1.jpg

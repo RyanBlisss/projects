@@ -1,0 +1,22 @@
+product_id: 2525
+url: https://www.euromince.sk/sk/2-euro-farebne/2525-2-euro-finsko-2015-akseli-gallen-kallela-iii-farebna-unc.html
+status: ok
+name: 2 Euro Fínsko 2015 - Akseli Gallen Kallela III. (farebná UNC)
+reference: FI2015FCV09
+categories: 2 Euro farebné
+price_eur: 9.9
+availability: Posledné kusy na sklade
+description_on_page: Fínska 2 Euro pamätná minca je venovaná fínskemu maliarovi, architektovi Akseli Gallen Kallela, ktorý sa narodil pred 150 rokmi v roku 1865.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Fínsko
+- Rok: 2015
+- Náklad: 1.000.000
+- Kvalita: UNC
+- Prevedenie: Farebné (vnútorná časť národnej strany farebne zvýraznená)
+- Balenie: Kapsula
+- Dátum emisie: October 2015
+- Emisná cena: 2 Euro
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2525-1.jpg

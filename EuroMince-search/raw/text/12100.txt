@@ -1,0 +1,23 @@
+product_id: 12100
+url: https://www.euromince.sk/sk/5-euro-pamatne/12100-5-euro-lotyssko-2020-osobna-sloboda-proof.html
+status: ok
+name: 5 Euro Lotyšsko 2020 - Osobná sloboda (Proof)
+reference: LT2020AG01
+categories: 5 Euro pamätné
+price_eur: 65
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Lotyšsko
+- Rok: 2020
+- Náklad: 3.500
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 22 g
+- Balenie: Etui
+- Iné: 35 mm
+- Emisná cena: 53 Euro
+- Mincovňa: Mennica Polska S.A.
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12100-1.jpg

@@ -1,0 +1,20 @@
+product_id: 5868
+url: https://www.euromince.sk/sk/1-euro-obehove/5868-1-euro-spanielsko-2000-unc.html
+status: ok
+name: 1 Euro Španielsko 2000 (UNC)
+reference: SP2000OC02
+categories: 1 Euro obehové
+price_eur: 3.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Španielsko
+- Rok: 2000
+- Náklad: 89.100.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5868-1.jpg

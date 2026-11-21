@@ -1,0 +1,14 @@
+product_id: 11298
+url: https://www.euromince.sk/sk/vatikan/11298-obal-na-2-euro-vatikan-2020-100-vyrocie-narodenia-jana-pavla-ii.html
+status: ok
+name: Obal na 2 Euro Vatikán 2020 - 100. výročie narodenia Jána Pavla II.
+reference: VT2020PB01
+categories: Zbieram iné, Originálne púzdra, Vatikán - 2 Euro
+price_eur: 2
+availability: Vypredané
+description_on_page: none
+facts:
+- Krajina: Vatikan
+- Rok: 2020
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11298-1.jpg

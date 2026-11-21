@@ -1,0 +1,21 @@
+product_id: 8693
+url: https://www.euromince.sk/sk/2-euro-pamatne/8693-2-euro-francuzsko-2019-asterix-unc.html
+status: ok
+name: 2 Euro Francúzsko 2019 - Asterix (UNC)
+reference: FR2019CC02
+categories: 2 Euro pamätné
+price_eur: 49
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Francúzsko
+- Rok: 2019
+- Náklad: 300.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 6.6.2019
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8693-1.jpg

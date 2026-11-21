@@ -1,0 +1,19 @@
+product_id: 14389
+url: https://www.euromince.sk/sk/2-cent-obehove/14389-2-cent-nemecko-2022-a-unc.html
+status: ok
+name: 2 cent Nemecko 2022 "A" (UNC)
+reference: GE2022OC17
+categories: 2 cent obehové
+price_eur: 2
+availability: Vypredané
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Nemecko
+- Rok: 2022
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "A" - Berlin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14389-1.jpg

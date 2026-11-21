@@ -1,0 +1,23 @@
+product_id: 4021
+url: https://www.euromince.sk/sk/rakusko/4021-5-euro-rakusko-2008-herbert-von-karajan-unc.html
+status: ok
+name: 5 Euro Rakúsko 2008 - Herbert von Karajan (UNC)
+reference: AT2008VC01
+categories: 5 Euro pamätné, Rakúsko
+price_eur: 13.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Rakúsko
+- Rok: 2008
+- Náklad: 150.000
+- Kvalita: UNC
+- Prevedenie: Striebro
+- Hmotnosť: 10 g
+- Balenie: Zap. sáčok
+- Iné: 28,5 mm
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4021-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4021-2.jpg

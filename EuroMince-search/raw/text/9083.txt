@@ -1,0 +1,19 @@
+product_id: 9083
+url: https://www.euromince.sk/sk/2016/9083-nemecko-2016-g-sada-9-eurominci-bu.html
+status: ok
+name: Nemecko 2016 "G" sada 9 euromincí (BU)
+reference: GE2016ST14
+categories: Oficiálne sady, 2016
+price_eur: 16.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Nemecko
+- Rok: 2016
+- Kvalita: BU
+- Balenie: Karta
+- Iné: "G" - Karlsruhe
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9083-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9083-2.jpg

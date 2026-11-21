@@ -1,0 +1,20 @@
+product_id: 3584
+url: https://www.euromince.sk/sk/2-cent-obehove/3584-2-cent-vatikan-2004-jan-pavol-ii-bu.html
+status: ok
+name: 2 cent Vatikán 2004 Ján Pavol II (BU)
+reference: VT2004OC07
+categories: 2 cent obehové
+price_eur: 17
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Vatikan
+- Rok: 2004
+- Náklad: 85.000
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3584-1.jpg

@@ -1,0 +1,23 @@
+product_id: 17231
+url: https://www.euromince.sk/sk/slovensko/17231-10-euro-slovensko-2024-jozef-kroner-proof.html
+status: ok
+name: 10 Euro Slovensko 2024 - Jozef Kroner (Proof)
+reference: SK2024AG03
+categories: 10 Euro pamätné, Slovensko
+price_eur: 119
+availability: Posledné kusy na sklade
+description_on_page: Strieborná zberateľská eurominca v nominálnej hodnote 10 € Jozef Kroner – 100. výročie narodenia
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Slovensko
+- Rok: 2024
+- Náklad: 4.500 BU / 10.500 Proof
+- Kvalita: Proof
+- Prevedenie: Ag 900/1000
+- Hmotnosť: 18 g / 34 mm
+- Balenie: Etui
+- Dátum emisie: 18.3.2024
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17231-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17231-2.jpg

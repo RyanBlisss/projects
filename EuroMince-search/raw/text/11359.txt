@@ -1,0 +1,3 @@
+product_id: 11359
+url: https://www.euromince.sk/sk/portugalsko/11359-poskodena-2-euro-portugalsko-2020-universita-v-coimbre-unc.html
+status: 404, the sitemap lists this URL but the page is gone

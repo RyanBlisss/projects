@@ -1,0 +1,18 @@
+product_id: 1455
+url: https://www.euromince.sk/sk/sypane-sady/1455-holandsko-2010-sada-8-minci-unc.html
+status: ok
+name: Holandsko 2010 sada 8 mincí (UNC)
+reference: NL2010SS01
+categories: Sypané sady
+price_eur: 9.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Holandsko
+- Rok: 2010
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1455-1.jpg

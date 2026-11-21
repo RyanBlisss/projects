@@ -1,0 +1,19 @@
+product_id: 8153
+url: https://www.euromince.sk/sk/1-euro-obehove/8153-1-euro-lotyssko-2019-unc.html
+status: ok
+name: 1 Euro Lotyšsko 2019 (UNC)
+reference: LT2019OC02
+categories: 1 Euro obehové
+price_eur: 8
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Lotyšsko
+- Rok: 2019
+- Náklad: 7.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8153-1.jpg

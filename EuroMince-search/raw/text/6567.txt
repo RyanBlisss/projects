@@ -1,0 +1,19 @@
+product_id: 6567
+url: https://www.euromince.sk/sk/slovensko/6567-subor-8-slovenskych-minci-banic-bu.html
+status: ok
+name: Súbor 8 Slovenských mincí Banic (BU)
+reference: SK2018ST32
+categories: Oficiálne sady, Slovensko
+price_eur: 23
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovensko
+- Rok: 2018
+- Náklad: 2.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6567-1.jpg

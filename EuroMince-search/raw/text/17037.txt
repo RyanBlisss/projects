@@ -1,0 +1,23 @@
+product_id: 17037
+url: https://www.euromince.sk/sk/katalog/17037-5-euro-lotyssko-2023-moda-v-rige-proof.html
+status: ok
+name: 5 Euro Lotyšsko 2023 - Móda v Rige (Proof)
+reference: LT2023AG10
+categories: none
+price_eur: 84.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Lotyšsko
+- Rok: 2023
+- Náklad: 3.000
+- Kvalita: Proof
+- Prevedenie: Ag
+- Hmotnosť: 22 g
+- Balenie: Etui
+- Iné: 35 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17037-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17037-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17037-3.jpg

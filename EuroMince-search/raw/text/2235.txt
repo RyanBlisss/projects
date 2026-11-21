@@ -1,0 +1,19 @@
+product_id: 2235
+url: https://www.euromince.sk/sk/10-cent-obehove/2235-10-cent-irsko-2002-unc.html
+status: ok
+name: 10 cent Írsko 2002  (UNC)
+reference: IR2002OC05
+categories: 10 cent obehové
+price_eur: 1
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Írsko
+- Rok: 2002
+- Náklad: 275.910.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2235-1.jpg

@@ -1,0 +1,22 @@
+product_id: 15068
+url: https://www.euromince.sk/sk/10-euro-pamatne/15068-9x-10-euro-francuzsko-2022-asterix-bu.html
+status: ok
+name: 10 Euro Francúzsko 2022 Asterix (9 x BU karta)
+reference: FR2022XC75
+categories: 10 Euro pamätné
+price_eur: 169.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 9 x 10 Euro
+- Krajina: Francúzsko
+- Rok: 2022
+- Náklad: 5.000
+- Kvalita: BU
+- Prevedenie: Ag 333
+- Hmotnosť: 15,3 g
+- Balenie: Karta
+- Iné: 31 mm
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15068-1.jpg

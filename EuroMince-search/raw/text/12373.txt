@@ -1,0 +1,20 @@
+product_id: 12373
+url: https://www.euromince.sk/sk/2-euro-bu-karty/12373-2-euro-nemecko-2017-porynie-falcko-porta-nigra-bu-karta.html
+status: ok
+name: 2 Euro Nemecko 2017 - Porýnie-Falcko:  Porta Nigra  (BU karta)
+reference: GE2017CK06
+categories: 2 Euro BU karty
+price_eur: 27.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Nemecko
+- Rok: 2017
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Iné: ADFGJ sada
+- Dátum emisie: 02/2017
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12373-1.jpg

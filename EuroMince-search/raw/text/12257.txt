@@ -1,0 +1,20 @@
+product_id: 12257
+url: https://www.euromince.sk/sk/oficialne-sady/12257-holandsko-2021-sada-8-minci-utrecht-bu.html
+status: ok
+name: Holandsko 2021 sada 8 mincí - Utrecht (BU)
+reference: NL2021ST01
+categories: Oficiálne sady
+price_eur: 26.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Holandsko
+- Rok: 2021
+- Náklad: 15.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12257-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12257-2.jpg

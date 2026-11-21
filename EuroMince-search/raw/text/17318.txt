@@ -1,0 +1,18 @@
+product_id: 17318
+url: https://www.euromince.sk/sk/katalog/17318-maledivy-2-larin-1901-vf.html
+status: ok
+name: Maledivy 2 Larin 1901 (Vf)
+reference: WC034AZ106
+categories: none
+price_eur: 3.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Mena: Lariat
+- Krajina: Maldives
+- Rok: 1901 (1319)
+- Kvalita: Vf
+- Iné: KM#39
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17318-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17318-2.jpg

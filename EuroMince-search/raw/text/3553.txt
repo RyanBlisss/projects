@@ -1,0 +1,23 @@
+product_id: 3553
+url: https://www.euromince.sk/sk/rakusko/3553-10-euro-rakusko-2004-artstetten-proof.html
+status: ok
+name: 10 Euro Rakúsko 2004 Artstetten (Proof)
+reference: AT2004XC18
+categories: 10 Euro pamätné, Rakúsko
+price_eur: 29
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Rakúsko
+- Rok: 2004
+- Náklad: 60.000
+- Kvalita: Proof
+- Prevedenie: 925 Ag
+- Hmotnosť: 17,3g 
+- Balenie: Kapsula
+- Iné: 32 mm
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3553-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3553-2.jpg

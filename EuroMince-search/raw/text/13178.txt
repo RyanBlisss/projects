@@ -1,0 +1,23 @@
+product_id: 13178
+url: https://www.euromince.sk/sk/spanielsko/13178-10-euro-spanielsko-2021-prva-plavba-okolo-sveta-proof.html
+status: ok
+name: 10 Euro Španielsko 2021 - Prvá plavba okolo sveta (Proof)
+reference: SP2021XC03
+categories: 10 Euro pamätné, Španielsko
+price_eur: 69
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Španielsko
+- Rok: 2021
+- Náklad: 5.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 27 g
+- Balenie: Etui
+- Iné: 40 mm
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13178-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13178-2.jpg

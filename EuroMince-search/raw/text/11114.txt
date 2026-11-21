@@ -1,0 +1,18 @@
+product_id: 11114
+url: https://www.euromince.sk/sk/oficialne-sady/11114-sada-nbs-2016-predsednictvo-2-euro-a-10-euro-ag-proof.html
+status: ok
+name: Sada NBS 2016 Predsedníctvo 2 Euro a 10 Euro Ag (Proof)
+reference: SK2016SP01
+categories: Oficiálne sady
+price_eur: 699
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 12 Euro
+- Krajina: Slovensko
+- Rok: 2016
+- Kvalita: Proof
+- Balenie: Etui
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11114-1.jpg

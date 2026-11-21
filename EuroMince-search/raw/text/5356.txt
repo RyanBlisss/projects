@@ -1,0 +1,22 @@
+product_id: 5356
+url: https://www.euromince.sk/sk/finsko/5356-5-euro-finsko-2012-iihf-ladovy-hokej-unc.html
+status: ok
+name: 5 Euro Fínsko 2012 - IIHF ľadový hokej (UNC)
+reference: FI2012VC16
+categories: 5 Euro pamätné, Fínsko
+price_eur: 9.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Fínsko
+- Rok: 2012
+- Náklad: 55.000
+- Kvalita: UNC
+- Hmotnosť: 9,8 g
+- Balenie: Zap. sáčok
+- Iné: 27,25 mm
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5356-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5356-2.jpg

@@ -1,0 +1,23 @@
+product_id: 3546
+url: https://www.euromince.sk/sk/750-euro-pamatne/3546-75-euro-portugalsko-2015-viriato-unc.html
+status: ok
+name: 7,5 Euro Portugalsko 2015 - Viriato (UNC)
+reference: PT2015VC66
+categories: 7,50 Euro pamätné
+price_eur: 9.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 7,50 Euro
+- Krajina: Portugalsko
+- Rok: 2015
+- Náklad: 75.000
+- Kvalita: UNC
+- Prevedenie: Cu/Ni 
+- Hmotnosť: 18,5 g
+- Balenie: Zap. sáčok
+- Iné: Diameter Ø 33mm
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3546-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3546-2.jpg

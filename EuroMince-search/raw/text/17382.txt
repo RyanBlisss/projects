@@ -1,0 +1,14 @@
+product_id: 17382
+url: https://www.euromince.sk/sk/katalog/17382-dymovy-tmavocerveny-leuchtturm-plastovy-prezentacny-box-pre-20-kapsul-41-mm.html
+status: ok
+name: Dymový / tmavočervený Leuchtturm plastový prezentačný box pre 20 kapsúl 41 mm
+reference: LM312454AC
+categories: none
+price_eur: 24.9
+availability: Posledné kusy na sklade
+description_on_page: Box z tvrdého plastu rozmerov 236 x 20 x 303 pre 35 kapsúl (32 mm, ideálne Leuchtturm), pre 2 Euro, 50 centových mincí. Jednotlivé boxy sa dajú na seba položiť a vznikne tak priestor na prezentovanie zbierky. Vrch boxu je tmavý, ale priesvitný plast, spodná časť pripomínajúca zamat s mincami sa vysúva dopredu. Plát je tmavočervenej farby.
+facts:
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17382-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17382-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17382-3.jpg

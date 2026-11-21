@@ -1,0 +1,19 @@
+product_id: 5346
+url: https://www.euromince.sk/sk/2-euro-obehove/5346-2-euro-san-marino-2012-dom-vlady-bu-karta-so-znamkou.html
+status: ok
+name: 2 Euro San Marino 2012 - Dom vlády (BU karta so známkou)
+reference: SM2012OC07
+categories: 2 Euro obehové
+price_eur: 9
+availability: Vypredané
+description_on_page: Palazzo Pubblico je radnica mesta San Marino a zároveň sídlo vlády mikroštátu San Marino.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: San Marino
+- Rok: 2012
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5346-1.jpg

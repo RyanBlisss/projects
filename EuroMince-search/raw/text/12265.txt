@@ -1,0 +1,18 @@
+product_id: 12265
+url: https://www.euromince.sk/sk/2020/12265-2-euro-nemecko-2020-brandenburg-iii-farebna-unc.html
+status: ok
+name: 2 Euro Nemecko 2020 - Brandenburg III. (farebná UNC)
+reference: GE2020FCK01
+categories: 2 Euro farebné, 2020
+price_eur: 7.9
+availability: Na sklade
+description_on_page: 70. výročie založenia Spolkovej rady (Bundesrat) Viac tu: https://www.eumince.sk/mince-2e-commemorative-coins/a2019/ 14. minca zo série 16 mincí s temou Spolkové krajiny Nemecka.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Nemecko
+- Rok: 2020
+- Kvalita: UNC
+- Prevedenie: Farebné (vnútorná časť národnej strany farebne zvýraznená)
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12265-1.jpg

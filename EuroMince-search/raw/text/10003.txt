@@ -1,0 +1,24 @@
+product_id: 10003
+url: https://www.euromince.sk/sk/6-euro-pamatne/10003-6-euro-grecko-2019-clovek-na-mesiaci-proof.html
+status: ok
+name: 6 Euro Grécko 2019 - Človek na mesiaci (Proof)
+reference: GR2019VC01
+categories: 6 Euro pamätné
+price_eur: 99
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 6 Euro
+- Krajina: Grécko
+- Rok: 2019
+- Náklad: 1.200
+- Kvalita: Proof
+- Prevedenie: 925 Ag
+- Hmotnosť: 10 g
+- Balenie: Etui
+- Iné: Ø 28.5 mm
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10003-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10003-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10003-3.jpg

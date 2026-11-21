@@ -1,0 +1,19 @@
+product_id: 7718
+url: https://www.euromince.sk/sk/2-euro-obehove/7718-2-euro-luxembursko-2019-unc.html
+status: ok
+name: 2 Euro Luxembursko 2019 so značkou "lev" (UNC)
+reference: LX2019OC01
+categories: 2 Euro obehové
+price_eur: 3.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Luxemb.
+- Rok: 2019
+- Náklad: 50.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7718-1.jpg

@@ -1,0 +1,20 @@
+product_id: 3813
+url: https://www.euromince.sk/sk/20-cent-obehove/3813-20-cent-grecko-2005-unc.html
+status: ok
+name: 20 cent Grécko 2005 (UNC)
+reference: GR2005OC04
+categories: 20 cent obehové
+price_eur: 1.25
+availability: Vypredané
+description_on_page: Grécko je Parlamentná republika. Demokracia síce vznikla práve v Aténach, v novovekom Grécku však musela byť po oslobodení spod tureckej nadvlády nanovo nastolená. Definitívne presadiť ju sa podarilo až začiatkom 20. storočia. Prvou hlavou štátu bol vzdelaný politik pôvodom z ostrova Korfu, Ioannis Kapodistrias, ktorý je vyobrazený na 20 centovej minci.
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Grécko
+- Rok: 2005
+- Náklad: 1.000.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3813-1.jpg

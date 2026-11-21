@@ -1,0 +1,20 @@
+product_id: 5602
+url: https://www.euromince.sk/sk/belgicko/5602-belgicko-2010-sada-s-medailou-bu.html
+status: ok
+name: Belgicko 2010 sada s medailou (BU)
+reference: BE2010ST01
+categories: Oficiálne sady, Belgicko
+price_eur: 29
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Belgicko
+- Rok: 2010
+- Náklad: 30.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5602-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5602-2.jpg

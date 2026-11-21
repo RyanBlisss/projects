@@ -1,0 +1,20 @@
+product_id: 435
+url: https://www.euromince.sk/sk/50-cent-karty/435-50-cent-vatikan-2011-oficialna-karta-no-2-bu.html
+status: ok
+name: 50 cent Vatikán 2011 oficiálna karta No. 2 (BU)
+reference: VT2011CFK71
+categories: 50 cent karty
+price_eur: 6.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Vatikan
+- Rok: 2011
+- Náklad: 120.000
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/435-1.jpg

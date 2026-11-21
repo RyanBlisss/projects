@@ -1,0 +1,20 @@
+product_id: 14486
+url: https://www.euromince.sk/sk/katalog/14486-jordansko-1-2-dinar-1997-unc.html
+status: ok
+name: Jordánsko 1/2 Dinar 1997 (UNC)
+reference: WC09AZ2034
+categories: none
+price_eur: 6
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 1/2
+- Mena: Dinar
+- Krajina: Jordánsko
+- Rok: 1997
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.63
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14486-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14486-2.jpg

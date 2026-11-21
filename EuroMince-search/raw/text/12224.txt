@@ -1,0 +1,18 @@
+product_id: 12224
+url: https://www.euromince.sk/sk/50-cent-obehove/12224-50-cent-lotyssko-2021-unc.html
+status: ok
+name: 50 cent Lotyšsko 2021 (UNC)
+reference: LT2021OC03
+categories: 50 cent obehové
+price_eur: 4.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Lotyšsko
+- Rok: 2021
+- Náklad: 7.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12224-1.jpg

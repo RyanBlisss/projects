@@ -1,0 +1,19 @@
+product_id: 5901
+url: https://www.euromince.sk/sk/5-cent-obehove/5901-5-cent-irsko-2010-unc.html
+status: ok
+name: 5 cent Írsko 2010 (UNC)
+reference: IR2010OC06
+categories: 5 cent obehové
+price_eur: 1
+availability: Vypredané
+description_on_page: Všetky írske euromince majú povnaký design podľa Jarlatha Hayesa. Vyobrazujú keltskú harfu , tradičný symbol Írska od stredoveku. Ide o harfu kráľa Briana Boru, ktorý je aj v štátnom znaku Írska. Na minciach je írske označenie krajiny EIRE typickým písmom a z druhej strany rok vydania mince. Írske euromince existujú od roku 2002.
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Írsko
+- Rok: 2010
+- Náklad: 990.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5901-1.jpg

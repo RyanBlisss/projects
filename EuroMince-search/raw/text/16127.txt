@@ -1,0 +1,21 @@
+product_id: 16127
+url: https://www.euromince.sk/sk/2023/16127-2-euro-estonsko-2023-lastovicka-bu.html
+status: ok
+name: 2 Euro Estónsko 2023 - Lastovička (BU)
+reference: ET2023CK01
+categories: 2 Euro BU karty, 2023
+price_eur: 17.9
+availability: Vypredané
+description_on_page: Udalosti na susednej Ukrajine sú na prvom mieste v správach, médiach, bolo len otázkou času, kedy sa téma prenesie aj do numizmatiky. Prvou lastovičkou je druhá 2 Euro minca z Estónska "Slava Ukraini". Minca bola razená v Kremnici.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Estónsko
+- Rok: 2023
+- Náklad: 12.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16127-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16127-2.jpg

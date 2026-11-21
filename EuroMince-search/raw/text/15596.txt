@@ -1,0 +1,23 @@
+product_id: 15596
+url: https://www.euromince.sk/sk/10-euro-pamatne/15596-10-euro-litva-2022-ukrajinsky-boj-za-slobodu-proof.html
+status: ok
+name: 10 Euro Litva 2022 - Ukrajinský boj za slobodu (Proof)
+reference: LI2022XC52
+categories: 10 Euro pamätné
+price_eur: 120
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Litva
+- Rok: 2022
+- Náklad: 5.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 23,3 g
+- Balenie: Etui
+- Iné: Ø 34 mm
+- Mincovňa: Národná mincovňa Litva - Vilnius
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15596-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15596-2.jpg

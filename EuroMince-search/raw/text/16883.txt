@@ -1,0 +1,13 @@
+product_id: 16883
+url: https://www.euromince.sk/sk/katalog/16883-leuchtturm-album-na-5-euro-mince-nemecko-svet-hmyzu.html
+status: ok
+name: Leuchtturm album na 5 Euro mince Nemecko - Svet hmyzu
+reference: LM367503AC
+categories: none
+price_eur: 24.9
+availability: Vypredané
+description_on_page: none
+facts:
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16883-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16883-2.jpg

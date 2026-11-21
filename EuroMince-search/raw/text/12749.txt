@@ -1,0 +1,17 @@
+product_id: 12749
+url: https://www.euromince.sk/sk/oficialne-sady/12749-benelux-2013-sada-24-eurominci-bu.html
+status: ok
+name: BeNeLux 2013 - sada 24 euromincí (BU)
+reference: BX2013ST01
+categories: Oficiálne sady
+price_eur: 109
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3 x 3,88 Euro
+- Rok: 2013
+- Náklad: 7.500
+- Kvalita: BU
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12749-1.jpg

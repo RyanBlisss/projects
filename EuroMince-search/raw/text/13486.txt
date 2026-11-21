@@ -1,0 +1,3 @@
+product_id: 13486
+url: https://www.euromince.sk/sk/rusko/13486-rusko-10-rublov-2021-tazba-ropy-mmd-unc.html
+status: 404, the sitemap lists this URL but the page is gone

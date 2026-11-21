@@ -1,0 +1,18 @@
+product_id: 3437
+url: https://www.euromince.sk/sk/sypane-sady/3437-sada-5-eurominci-monaco-2003-unc.html
+status: ok
+name: Sada 5 euromincí Monaco 2003 (UNC)
+reference: MC2003SS02
+categories: Sypané sady
+price_eur: 55
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,80 Euro
+- Krajina: Monaco
+- Rok: 2003
+- Kvalita: UNC
+- Balenie: Blister
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3437-1.jpg

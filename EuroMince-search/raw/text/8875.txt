@@ -1,0 +1,20 @@
+product_id: 8875
+url: https://www.euromince.sk/sk/10-cent-obehove/8875-10-cent-andorra-2014-unc.html
+status: ok
+name: 10 cent Andorra 2014 (UNC)
+reference: AN2014OC95
+categories: 10 cent obehové
+price_eur: 13
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Andorra
+- Rok: 2014
+- Náklad: 500
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8875-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8875-2.jpg

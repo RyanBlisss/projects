@@ -1,0 +1,21 @@
+product_id: 8700
+url: https://www.euromince.sk/sk/2009/8700-2-euro-taliansko-2009-200-vyrocie-narodenia-louisa-brailla-bu.html
+status: ok
+name: 2 Euro Taliansko 2009 - 200. výročie narodenia Louisa Brailla (BU)
+reference: IT2009CK01
+categories: 2 Euro BU karty, 2009
+price_eur: 19.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2009
+- Náklad: 15.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8700-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8700-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8700-3.jpg

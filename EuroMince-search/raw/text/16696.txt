@@ -1,0 +1,3 @@
+product_id: 16696
+url: https://www.euromince.sk/sk/2-euro-farebne/16696-2-euro-finsko-2004-rozsirenie-eu-o-10-novych-krajin-iv-farebna-unc.html
+status: 404, the sitemap lists this URL but the page is gone

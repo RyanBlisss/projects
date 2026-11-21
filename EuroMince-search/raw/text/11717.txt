@@ -1,0 +1,21 @@
+product_id: 11717
+url: https://www.euromince.sk/sk/2013/11717-2-euro-belgicko-2013-100-vyrocie-kralovskej-meteorologickej-institucie-bu-karta.html
+status: ok
+name: 2 Euro Belgicko 2013 - 100. výročie královskej meteorologickej inštitúcie (BU karta)
+reference: BE2013CK01
+categories: 2 Euro BU karty, 2013
+price_eur: 13.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Belgicko
+- Rok: 2013
+- Náklad: 5.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11717-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11717-2.jpg

@@ -1,0 +1,19 @@
+product_id: 16001
+url: https://www.euromince.sk/sk/2023/16001-2-euro-luxembursko-2023-175-vyrocie-vzniku-poslaneckej-snemovne-bu-holandska-znacka-mincovne.html
+status: ok
+name: 2 Euro Luxembursko 2023 - 175. výročie vzniku Poslaneckej snemovne (BU - holandská značka mincovne)
+reference: LX2023CK11
+categories: 2 Euro BU karty, 2023
+price_eur: 39.9
+availability: Vypredané
+description_on_page: 175. výročie vzniku Poslaneckej snemovne a prvej ústavy v roku 1848
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Luxemb.
+- Rok: 2023
+- Náklad: 7.500
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16001-1.jpg

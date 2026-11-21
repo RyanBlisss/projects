@@ -1,0 +1,3 @@
+product_id: 12246
+url: https://www.euromince.sk/sk/na-1-mincu/12246-leuchtturm-cierne-samolepiace-papierove-puzdro-na-2-euro-mincu-matrix-10-ks.html
+status: 404, the sitemap lists this URL but the page is gone

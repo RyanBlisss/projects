@@ -1,0 +1,25 @@
+product_id: 5939
+url: https://www.euromince.sk/sk/holandsko/5939-5-euro-holandsko-2017-stelling-van-amsterdam-unc.html
+status: ok
+name: 5 Euro Holandsko 2017 - Stelling van Amsterdam (UNC)
+reference: NL2017VC60
+categories: 5 Euro pamätné, Holandsko
+price_eur: 6.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Holandsko
+- Rok: 2017
+- Náklad: max. 50.000
+- Kvalita: UNC
+- Prevedenie: medená, postriebrená
+- Hmotnosť: 10,50 g
+- Balenie: Karta
+- Iné: 29 mm
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5939-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5939-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5939-3.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5939-4.jpg

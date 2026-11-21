@@ -1,0 +1,23 @@
+product_id: 15604
+url: https://www.euromince.sk/sk/strieborne-a-zlate/15604-5-euro-rakusko-2002-schonbrunn-v2-unc.html
+status: ok
+name: 5 Euro Rakúsko 2002 Schönbrunn v2 (UNC)
+reference: AT2002VC03
+categories: none
+price_eur: 12.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Rakúsko
+- Rok: 2002
+- Náklad: 500.000
+- Kvalita: UNC
+- Prevedenie: 800 Ag
+- Hmotnosť: 10 g 
+- Balenie: Karta
+- Iné: 28,5 mm
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15604-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15604-2.jpg

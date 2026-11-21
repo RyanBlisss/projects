@@ -1,0 +1,24 @@
+product_id: 16811
+url: https://www.euromince.sk/sk/rakusko/16811-100-euro-rakusko-2023-zlato-indie-proof.html
+status: ok
+name: 100 Euro Rakúsko 2023 Zlato Indie (Proof)
+reference: AT2023AU01
+categories: 100 Euro pamätné, Rakúsko
+price_eur: 999
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 100 Euro
+- Krajina: Rakúsko
+- Rok: 2023
+- Náklad: 20.000
+- Kvalita: Proof
+- Prevedenie: Au 986
+- Hmotnosť: 15,56 gr / 0.5 Oz
+- Balenie: Etui
+- Dátum emisie: 19.10.2023
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16811-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16811-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16811-3.jpg

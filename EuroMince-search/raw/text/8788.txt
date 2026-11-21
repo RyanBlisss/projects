@@ -1,0 +1,19 @@
+product_id: 8788
+url: https://www.euromince.sk/sk/1-euro-obehove/8788-1-euro-san-marino-2019-druha-veza-unc.html
+status: ok
+name: 1 Euro San Marino 2019 - Druhá veža (UNC)
+reference: SM2019OC02
+categories: 1 Euro obehové
+price_eur: 1.9
+availability: Vypredané
+description_on_page: Druhá veža na Monte Titano sa volá La Cesta.
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: San Marino
+- Rok: 2019
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8788-1.jpg

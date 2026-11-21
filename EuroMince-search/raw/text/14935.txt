@@ -1,0 +1,19 @@
+product_id: 14935
+url: https://www.euromince.sk/sk/20-cent-obehove/14935-20-cent-andorra-2022-unc.html
+status: ok
+name: 20 cent Andorra 2022 (UNC)
+reference: AN2022OC04
+categories: 20 cent obehové
+price_eur: 1.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Andorra
+- Rok: 2022
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14935-1.jpg

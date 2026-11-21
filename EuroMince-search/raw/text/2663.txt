@@ -1,0 +1,20 @@
+product_id: 2663
+url: https://www.euromince.sk/sk/oficialne-sady/2663-portugalsko-2011-sada-8-minci-bu.html
+status: ok
+name: Portugalsko 2011 sada 8 mincí (BU)
+reference: PT2011ST01
+categories: Oficiálne sady
+price_eur: 29
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Portugalsko
+- Rok: 2011
+- Náklad: 20.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2663-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2663-2.jpg

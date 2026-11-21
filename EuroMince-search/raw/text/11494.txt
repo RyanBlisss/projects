@@ -1,0 +1,20 @@
+product_id: 11494
+url: https://www.euromince.sk/sk/2013/11494-2-euro-portugalsko-2013-250-rokov-veze-clerigos-bu-karta.html
+status: ok
+name: 2 Euro Portugalsko 2013 - 250 rokov veže Clérigos (BU karta)
+reference: PT2013CK01
+categories: 2 Euro BU karty, 2013
+price_eur: 15.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Portugalsko
+- Rok: 2013
+- Náklad: 10.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11494-1.jpg

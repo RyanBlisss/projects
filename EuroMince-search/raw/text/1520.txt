@@ -1,0 +1,20 @@
+product_id: 1520
+url: https://www.euromince.sk/sk/2-euro-bu-karty/1520-2-euro-slovensko-2013-karta-prichod-byzantskej-misie-sv-cyrila-a-sv-metoda-na-velku-moravu-1150-vyrocie-bu.html
+status: ok
+name: 2 Euro Slovensko 2013 - Karta Príchod byzantskej misie sv. Cyrila a sv. Metoda na Veľkú Moravu - 1150. výročie (BU)
+reference: SK2013CK41
+categories: 2 Euro BU karty
+price_eur: 11.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Slovensko
+- Rok: 2013
+- Náklad: 7.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1520-1.jpg

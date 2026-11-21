@@ -1,0 +1,20 @@
+product_id: 14782
+url: https://www.euromince.sk/sk/5-cent-obehove/14782-5-cent-vatikan-2022-bu.html
+status: ok
+name: 5 cent Vatikán 2022 (BU)
+reference: VT2022OC06
+categories: 5 cent obehové
+price_eur: 4
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Vatikan
+- Rok: 2022
+- Náklad: 45.000 BU + 4.000 Proof
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14782-1.jpg

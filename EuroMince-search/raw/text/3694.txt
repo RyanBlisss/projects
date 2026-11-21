@@ -1,0 +1,25 @@
+product_id: 3694
+url: https://www.euromince.sk/sk/vatikan/3694-10-euro-vatikan-2015-10-rokov-od-umrtia-jana-pavla-ii-proof.html
+status: ok
+name: 10 Euro Vatikán 2015 - 10 rokov od úmrtia Jána Pavla II.  (Proof)
+reference: VT2015AG02
+categories: 10 Euro pamätné, Vatikán
+price_eur: 92.5
+availability: Posledné kusy na sklade
+description_on_page: Popis: MISERANDO ATQUE ELIGENDO + MMXV Version: Proof Design: Cristina De Giorgi Rytec: Maria Grazia Urbani
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Vatikan
+- Rok: 2015
+- Náklad: 6.999
+- Kvalita: Proof
+- Prevedenie: Ag 925/1000
+- Hmotnosť: 22 g
+- Balenie: Etui
+- Iné: Diameter 34 mm
+- Dátum emisie: 06.10.2015
+- Emisná cena: 69 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3694-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3694-2.jpg

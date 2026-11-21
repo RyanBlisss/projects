@@ -1,0 +1,20 @@
+product_id: 3321
+url: https://www.euromince.sk/sk/2-euro-proof-/3321-2-euro-nemecko-2012-10-vyrocia-vzniku-eura-proof.html
+status: ok
+name: 2 Euro Nemecko 2012 - 10. výročia vzniku Eura (Proof)
+reference: GE2012CP01
+categories: 2 Euro proof
+price_eur: 35
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Nemecko
+- Rok: 2012
+- Náklad: 55.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Iné: ADFGJ sada
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3321-1.jpg

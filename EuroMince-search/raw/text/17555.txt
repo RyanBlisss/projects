@@ -1,0 +1,23 @@
+product_id: 17555
+url: https://www.euromince.sk/sk/estonsko/17555-10-euro-estonsko-2024-olympijske-hry-pariz-proof.html
+status: ok
+name: 10 Euro Estónsko 2024 - Olympijské hry Paríž (Proof)
+reference: ET2024XC01
+categories: 10 Euro pamätné, Estónsko
+price_eur: 109
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Estónsko
+- Rok: 2024
+- Náklad: 4.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 38.61 mm / 28,28 g
+- Balenie: Etui
+- Mincovňa: Lithuanian Mint (Litva)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17555-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17555-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17555-3.jpg

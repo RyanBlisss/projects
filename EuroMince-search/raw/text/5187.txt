@@ -1,0 +1,12 @@
+product_id: 5187
+url: https://www.euromince.sk/sk/na-1-mincu/5187-nimbus-cierna-kazeta-100x100x25-mm.html
+status: ok
+name: NIMBUS čierna kazeta 100x100x25 mm
+reference: LO1011AC03
+categories: Zbieram iné, Na 1 mincu
+price_eur: 9.5
+availability: Posledné kusy na sklade
+description_on_page: Špeciálna čierna darčeková kazeta. Jedinečný nápad, kde minca je umiestnená medzi dvomi flexibilnými silikonovými membránami zaručuje, že NIMBUS je ideálnym darčekovým balením. 4836S
+facts:
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5187-1.jpg

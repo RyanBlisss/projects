@@ -1,0 +1,20 @@
+product_id: 10583
+url: https://www.euromince.sk/sk/spanielsko/10583-spanielsko-2020-sada-s-pamatnou-2-euro-mincou-bu.html
+status: ok
+name: Španielsko 2020 sada s pamätnou 2 Euro mincou (BU)
+reference: SP2020ST01
+categories: Oficiálne sady, Španielsko
+price_eur: 29.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Španielsko
+- Rok: 2020
+- Náklad: 15.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10583-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10583-2.jpg

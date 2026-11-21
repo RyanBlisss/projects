@@ -1,0 +1,20 @@
+product_id: 5631
+url: https://www.euromince.sk/sk/5-cent-obehove/5631-5-cent-nemecko-g-2008-unc.html
+status: ok
+name: 5 cent Nemecko "G" 2008 (UNC)
+reference: GE2008OC46
+categories: 5 cent obehové
+price_eur: 0.5
+availability: Vypredané
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Nemecko
+- Rok: 2008
+- Náklad: 20.440.000
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "G" - Karlsruhe
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5631-1.jpg

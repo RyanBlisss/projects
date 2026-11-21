@@ -1,0 +1,3 @@
+product_id: 17306
+url: https://www.euromince.sk/sk/europa/17306-albansko-50-leke-2004-unc.html
+status: 404, the sitemap lists this URL but the page is gone

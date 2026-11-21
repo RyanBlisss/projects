@@ -1,0 +1,19 @@
+product_id: 12606
+url: https://www.euromince.sk/sk/kena/12606-kena-10-shilling-2005-2010-unc.html
+status: ok
+name: Keňa 10 shilling 2005-2010 (UNC)
+reference: WC09AF2028
+categories: Mince z Afriky, Keňa
+price_eur: 3
+availability: Posledné kusy na sklade
+description_on_page: 1 shilling = 100 cent nahradil východoafrický shilling v roku 1966. Prvé mince boli v nominálnych hodnotách 5, 10, 25 a 50 centov a 1, 2 shilling. Zaujímavosťou je, že 25 centovú mincu po 1969 už nerazili okrem sady v 1973. Od 1973 máme aj 5 shillingovú mincu, v 1994 pribudol 10 shilling a o 4 roky neskôr aj 20 shilling. Medzi 1967 a 1978 bol na minciach portrét Joma Kenyattu, prvého prezidenta. V roku 1980 sa to zmenilo na portrét Daniela arap Moi, ale od 2005 sa vrátili k pôvodnemu portrétu. Od mince 5 shilling vyššie sú všetky bimetalové. V roku 2003 oslávili 40. výročie nezávislosti 40 shillingovou mincou. V roku 2018 vyšla nová séria mincí 1, 5, 10 a 20 shilling, na minciach je erb Kene.
+facts:
+- Nominálna hodnota: 10
+- Mena: Shilling (KES)
+- Krajina: Keňa
+- Rok: 2005-2010
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: KM 35
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12606-1.jpg

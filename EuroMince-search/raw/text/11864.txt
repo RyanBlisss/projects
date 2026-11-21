@@ -1,0 +1,19 @@
+product_id: 11864
+url: https://www.euromince.sk/sk/10-cent-obehove/11864-10-cent-slovensko-2011-unc.html
+status: ok
+name: 10 cent Slovensko 2011 (UNC)
+reference: SK2011OC05
+categories: 10 cent obehové
+price_eur: 2.5
+availability: Vypredané
+description_on_page: Bratislavský hrad je charakteristickou dominantou hlavného mesta Slovenskej republiky Bratislavy. Je národnou kultúrnou pamiatkou, patrí k najznámejším symbolom Bratislavy a je jej najnavštevovanejšou pamätihodnosťou. Do motívu hradu je zakomponovaný štátny znak, jeden z oficiálnych štátnych symbolov Slovenskej republiky. Autori výtvarného návrhu: Ján Černaj, Mincovňa Kremnica, š. p. Pavel Károly, Škola úžitkového výtvarníctva, Kremnica
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Slovensko
+- Rok: 2011
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11864-1.jpg

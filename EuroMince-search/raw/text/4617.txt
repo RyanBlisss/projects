@@ -1,0 +1,19 @@
+product_id: 4617
+url: https://www.euromince.sk/sk/5-cent-obehove/4617-5-cent-nemecko-d-2016-unc.html
+status: ok
+name: 5 cent Nemecko "D" 2016 (UNC)
+reference: GE2016OC26
+categories: 5 cent obehové
+price_eur: 2
+availability: Vypredané
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Nemecko
+- Rok: 2016
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "D" - Mníchov
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4617-1.jpg

@@ -1,0 +1,20 @@
+product_id: 5869
+url: https://www.euromince.sk/sk/50-cent-obehove/5869-50-cent-grecko-2009-unc.html
+status: ok
+name: 50 cent Grécko 2009 (UNC)
+reference: GR2009OC03
+categories: 50 cent obehové
+price_eur: 1.9
+availability: Vypredané
+description_on_page: Eleftherios Venizelos (1864-1936) bol významný grécky revolucionár, prominentný štátnik pôsobiaci v prevej polovici 20. storočia. Venizelos zastával niekoľkokrát za sebou post predsedy vlády gréckeho štátu. Vďaka jeho významnému vplyvu na vnútorné ale aj vonkajšie záležitosti gréckeho štátu si zaslúžil titul "tvorca moderného Grécka". Tiež ho nazývajú Velký Kréťan.
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Grécko
+- Rok: 2009
+- Náklad: 7.000.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5869-1.jpg

@@ -1,0 +1,21 @@
+product_id: 17181
+url: https://www.euromince.sk/sk/katalog/17181-5-euro-rakusko-2024-na-ceste-bu.html
+status: ok
+name: 5 Euro Rakúsko 2024 - Na ceste (BU)
+reference: AT2024VC06
+categories: none
+price_eur: 20.5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Rakúsko
+- Rok: 2024
+- Náklad: 50.000
+- Kvalita: BU
+- Prevedenie: Ag 925
+- Hmotnosť: 0,25 oz / 28.5 mm
+- Balenie: Karta
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17181-1.jpg

@@ -1,0 +1,22 @@
+product_id: 9758
+url: https://www.euromince.sk/sk/usa-1-dolar/9758-1-dollar-usa-2013-treaty-with-the-delawares-1778-p-unc.html
+status: ok
+name: 1 dollar USA 2013 Treaty With The Delawares 1778 "P" (UNC)
+reference: US2013OD014
+categories: Mince z Ameriky, USA 1 dolár
+price_eur: 4.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 dolár
+- Krajina: USA
+- Rok: 2013
+- Náklad: 1.820.000
+- Kvalita: UNC
+- Prevedenie: 88,5% Cu - 6% Zn - 3,5% Mn - 2% Ni
+- Hmotnosť: 8,100 g
+- Balenie: Zap. sáčok
+- Iné: 26,49 mm
+- Mincovňa: Philadelphia
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9758-1.jpg

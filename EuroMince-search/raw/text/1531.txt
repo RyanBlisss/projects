@@ -1,0 +1,21 @@
+product_id: 1531
+url: https://www.euromince.sk/sk/10-cent-obehove/1531-10-cent-taliansko-2003-unc.html
+status: ok
+name: 10 cent Taliansko 2003 (UNC)
+reference: IT2003OC05
+categories: 10 cent obehové
+price_eur: 1
+availability: Vypredané
+description_on_page: Minca vyobrazuje hlavu bohyne Venuša podľa maľby slávneho maliara Sandra Botticelliho, ako sa vynorila z mora ako dospelá žena.
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Taliansko
+- Rok: 2003
+- Náklad: 29.826.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Emisná cena: 10 cent
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1531-1.jpg

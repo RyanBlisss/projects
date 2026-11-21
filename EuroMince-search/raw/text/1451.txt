@@ -1,0 +1,24 @@
+product_id: 1451
+url: https://www.euromince.sk/sk/vatikan/1451-5-euro-vatikan-2015-sinodo-dei-vescovi-proof.html
+status: ok
+name: 5 Euro Vatikán 2015 Sinodo dei Vescovi (Proof)
+reference: VT2015AG01
+categories: 5 Euro pamätné, Vatikán
+price_eur: 79
+availability: Vypredané
+description_on_page: Popis: MISERANDO ATQUE ELIGENDO + MMXV Version: Proof Design: Daniela Longo Rytec: Claudia Momoni
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Vatikan
+- Rok: 2015
+- Náklad: 6.500
+- Kvalita: Proof
+- Prevedenie: Ag 925/1000
+- Hmotnosť: 18 g
+- Balenie: Etui
+- Iné: Diameter 32 mm
+- Dátum emisie: 06.10.2015
+- Emisná cena: 58 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1451-1.jpg

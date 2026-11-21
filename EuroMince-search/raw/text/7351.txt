@@ -1,0 +1,22 @@
+product_id: 7351
+url: https://www.euromince.sk/sk/taliansko/7351-5-euro-taliansko-2008-antonio-meucci-proof.html
+status: ok
+name: 5 Euro Taliansko 2008 - Antonio Meucci (Proof)
+reference: IT2008VC45
+categories: 5 Euro pamätné, Taliansko
+price_eur: 35
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Taliansko
+- Rok: 2008
+- Náklad: 9.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 18 g
+- Balenie: Etui
+- Iné: 32 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7351-1.jpg

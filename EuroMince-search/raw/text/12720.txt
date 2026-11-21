@@ -1,0 +1,19 @@
+product_id: 12720
+url: https://www.euromince.sk/sk/2-euro-bu-karty/12720-2-euro-holandsko-2021-tyzden-penazi-bu.html
+status: ok
+name: 2 Euro Holandsko 2021 - Týždeň peňazí (BU)
+reference: NL2021CK02
+categories: 2 Euro BU karty
+price_eur: 12.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Holandsko
+- Rok: 2021
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12720-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12720-2.jpg

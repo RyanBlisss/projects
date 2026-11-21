@@ -1,0 +1,3 @@
+product_id: 14513
+url: https://www.euromince.sk/sk/amerika/14513-bahamy-5-minci-1974-2016-v2-unc.html
+status: 404, the sitemap lists this URL but the page is gone

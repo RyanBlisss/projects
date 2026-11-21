@@ -1,0 +1,20 @@
+product_id: 6057
+url: https://www.euromince.sk/sk/2-euro-obehove/6057-2-euro-rakusko-2010-unc.html
+status: ok
+name: 2 Euro Rakúsko 2010 (UNC)
+reference: AT2010OC01
+categories: 2 Euro obehové
+price_eur: 5
+availability: Vypredané
+description_on_page: 2 Euro minca vyobrazuje portrét pacifistky Bertha von Suttner , ktorá je symbolom mnohoročného úsilia Rakúska na podporu mieru . Bertha von Suttner bola spisovateľkou a prvou ženou, ktorá získala Nobelovu cenu za mier. Jej kniha Die Waffen Nieder bola vydaná v 37 vydaniach a preložená do 12 jazykov . Dizájnerom mince je Josef Kaiser.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Rakúsko
+- Rok: 2010
+- Náklad: 17.000.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6057-1.jpg

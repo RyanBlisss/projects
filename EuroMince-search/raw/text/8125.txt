@@ -1,0 +1,19 @@
+product_id: 8125
+url: https://www.euromince.sk/sk/oficialne-sady/8125-sada-9-spanielskych-minci-2017-bu.html
+status: ok
+name: Sada 9 španielskych mincí 2017 (BU)
+reference: SP2017ST01
+categories: Oficiálne sady
+price_eur: 28
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Španielsko
+- Rok: 2017
+- Náklad: 20.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8125-1.jpg

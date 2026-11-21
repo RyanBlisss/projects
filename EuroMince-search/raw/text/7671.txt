@@ -1,0 +1,21 @@
+product_id: 7671
+url: https://www.euromince.sk/sk/1-euro-obehove/7671-1-euro-belgicko-2010-bu.html
+status: ok
+name: 1 Euro Belgicko 2010 (BU)
+reference: BE2010OC02
+categories: 1 Euro obehové
+price_eur: 17
+availability: Vypredané
+description_on_page: Národná strana mince vyobrazuje portrét jeho výsosti Alberta II., kráľa Belgicka
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Belgicko
+- Rok: 2010
+- Náklad: 42.000
+- Kvalita: BU
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Mincovňa: Belgická kráľovská mincovňa
+- Poznámka: Dostupná len v ofic.sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7671-1.jpg

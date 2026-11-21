@@ -1,0 +1,24 @@
+product_id: 5359
+url: https://www.euromince.sk/sk/finsko/5359-5-euro-finsko-2006-predsednictvo-eu-unc.html
+status: ok
+name: 5 Euro Fínsko 2006 - Predsedníctvo EU (UNC)
+reference: FI2005VC02
+categories: 5 Euro pamätné, Fínsko
+price_eur: 17.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Fínsko
+- Rok: 2006
+- Náklad: 100.000
+- Kvalita: BU
+- Prevedenie: CuNi
+- Hmotnosť: 9,81 g
+- Balenie: Karta
+- Iné: 27,25 mm
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5359-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5359-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5359-3.jpg

@@ -1,0 +1,20 @@
+product_id: 2993
+url: https://www.euromince.sk/sk/5-cent-obehove/2993-5-cent-taliansko-2003-unc.html
+status: ok
+name: 5 cent Taliansko 2003 (UNC)
+reference: IT2003OC06
+categories: 5 cent obehové
+price_eur: 19
+availability: Vypredané
+description_on_page: Koloseum je architektonická dominanta Ríma - ruina veľkého amfiteátra v strede mesta. Stojí na mieste umelého jazera v záhrade Neronovho Zlatého domu (domus aurea Neronis) na konci Forum Romanum. Pôvodne slúžil ako amfiteáter a bola to najväčšia budova v Rímskej ríši.Pôvodne sa nazývalo Flaviovský amfiteáter podľa dynastie, z ktorej pochádzali obaja jeho stavitelia. Až neskôr sa vžil názov Koloseum, znamenajúci "obrovský". V súčasnosti sa z Kolosea zachovala iba časť pôvodnej stavby, vďaka zemetraseniam a rozkrádaniu materiálu.
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Taliansko
+- Rok: 2003
+- Náklad: 1.956.000 
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2993-1.jpg

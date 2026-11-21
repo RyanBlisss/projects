@@ -1,0 +1,19 @@
+product_id: 16540
+url: https://www.euromince.sk/sk/oficialne-sady/16540-nemecko-2004-a-sada-8-eurominci-proof.html
+status: ok
+name: Nemecko 2004 "A" sada 8 euromincí (Proof)
+reference: GE2004ST51
+categories: Oficiálne sady
+price_eur: 10
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Nemecko
+- Rok: 2004
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Iné: "A" - Berlin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16540-1.jpg

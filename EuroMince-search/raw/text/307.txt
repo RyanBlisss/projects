@@ -1,0 +1,12 @@
+product_id: 307
+url: https://www.euromince.sk/sk/na-1-mincu/307-plastove-puzdro-pre-pamatne-2-euro-mince-san-marino-od-roku-2006.html
+status: ok
+name: Plastové púzdro pre pamätné 2 Euro mince San Marino od roku 2006
+reference: MA0001AC01
+categories: Zbieram 2 Euro, Na 1 mincu
+price_eur: 1
+availability: Vypredané
+description_on_page: Silné plastové púzdro na dokonalú ochranu rohov, aj samotného foldra.
+facts:
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/307-1.jpg

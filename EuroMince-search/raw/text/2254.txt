@@ -1,0 +1,20 @@
+product_id: 2254
+url: https://www.euromince.sk/sk/10-cent-obehove/2254-10-cent-nemecko-a-2006-unc.html
+status: ok
+name: 10 cent Nemecko "A" 2006 (UNC)
+reference: GE2006OC15
+categories: 10 cent obehové
+price_eur: 5
+availability: Posledné kusy na sklade
+description_on_page: Brandenburská brána je jedným z hlavných symbolov Berlína a Nemecka . N achádza sa na západ od centra mesta , na križovatke Unter den Linden a Ebertstrasse , bezprostredne na západ od Pariser Platz . Symbol rozdelenia Nemecka ako aj znovuzjednotenia . Perspektíva motívu zdôrazňuje otvorenie brány , s dôrazom na zjednotenie Nemecka a Európy.
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Nemecko
+- Rok: 2006
+- Náklad: 100.000
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Iné: "A" - Berlin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2254-1.jpg

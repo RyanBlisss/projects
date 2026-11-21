@@ -1,0 +1,19 @@
+product_id: 15979
+url: https://www.euromince.sk/sk/2023/15979-2-euro-taliansko-2023-talianske-vzdusne-sily-proof.html
+status: ok
+name: 2 Euro Taliansko 2023 - Talianske vzdušné sily (Proof)
+reference: IT2023CP01
+categories: 2 Euro proof, 2023
+price_eur: 37.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2023
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15979-1.jpg

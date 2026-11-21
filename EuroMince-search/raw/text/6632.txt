@@ -1,0 +1,21 @@
+product_id: 6632
+url: https://www.euromince.sk/sk/2-euro-obehove/6632-2-euro-estonsko-2018-unc.html
+status: ok
+name: 2 Euro Estónsko 2018 (UNC)
+reference: ET2018OC01
+categories: 2 Euro obehové
+price_eur: 3.9
+availability: Vypredané
+description_on_page: Estónsko sa rozhodlo o prijatí eura už v roku 2004 s plánom prijatia novej meny od roku 2007. Kritéria ale neboli splnené, preto oficiálne až od 1.1.2011 mohli mať novú menu. Mince majú rovnaký dizájn, sú výsledkom verejnej súťaže. Autorom je Lembit Luhmus a vyobrazuje siluetu krajiny a názov EESTI (Estónsko). Mince sú razené vo Fínsku.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Estónsko
+- Rok: 2018
+- Náklad: 5.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Suomen Rahapaja (Fínsko)
+- Poznámka: dostupnosť len v sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6632-1.jpg

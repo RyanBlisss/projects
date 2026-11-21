@@ -1,0 +1,19 @@
+product_id: 14902
+url: https://www.euromince.sk/sk/2-euro-pamatne/14902-2-euro-litva-2022-erasmus-program-35-vyrocie-vzniku-unc.html
+status: ok
+name: 2 Euro Litva 2022 - Erasmus program - 35. výročie vzniku (UNC)
+reference: LI2022CC91
+categories: 2 Euro pamätné
+price_eur: 3.5
+availability: Na sklade
+description_on_page: 35. výročia programu Erasmus V roku 2022 oslavuje program Erasmus svoje 35. narodeniny. Program bol spustený v roku 1987 rozhodnutím 87/327/EHS. Názov Erasmus je na počasť holandského renesančného humanistu Erasma Rotterdamského, ale zároveň je aj akronymom European Action Scheme for the Mobility of University Students ( Európska akčná schéma pre mobilitu vysokoškolských študentov ). Je to teda program EÚ, pomáha vycestovať za prácou, štúdiom alebo odbornou prípravou do inej krajiny únie. Pobyt môže trvať od 2 dní do 30 dní alebo od 2 týždňov do roka v závislosti od typu projektu. Od jeho vzniku sa už zapojilo viac ako 9 miliónov ľudí, cca. 300.000 každý rok. Spoločnú mincu vydá 19 krajín, rovnako ako vlajku v roku 2015. Nemecko vydáva 5 rôznych mincí (značiek), spolu teda bude 23 mincí.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Litva
+- Rok: 2022
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 1.7.2022
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14902-1.jpg

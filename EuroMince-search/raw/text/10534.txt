@@ -1,0 +1,21 @@
+product_id: 10534
+url: https://www.euromince.sk/sk/2007/10534-2-euro-holandsko-2007-50-rokov-rimskej-zmluvy-bu-karta.html
+status: ok
+name: 2 Euro Holandsko 2007 - 50 rokov Rímskej zmluvy (BU karta)
+reference: NL2007CK01
+categories: 2 Euro BU karty, 2007
+price_eur: 39
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Holandsko
+- Rok: 2007
+- Náklad: 5.320
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 26.03.2007
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10534-1.jpg

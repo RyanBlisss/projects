@@ -1,0 +1,20 @@
+product_id: 590
+url: https://www.euromince.sk/sk/1-euro-obehove/590-1-euro-vatikan-2006-benedikt-xvi-bu.html
+status: ok
+name: 1 Euro Vatikán 2006 Benedikt XVI. (BU)
+reference: VT2006OC02
+categories: 1 Euro obehové
+price_eur: 39
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Vatikan
+- Rok: 2006
+- Náklad: 85.000
+- Kvalita: BU
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/590-1.jpg

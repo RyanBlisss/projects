@@ -1,0 +1,21 @@
+product_id: 8854
+url: https://www.euromince.sk/sk/5-euro-pamatne/8854-5-euro-grecko-2017-nikolaos-gysis-bu.html
+status: ok
+name: 5 Euro Grécko 2017 - Nikolaos Gysis (BU)
+reference: GR2017VC01
+categories: 5 Euro pamätné
+price_eur: 19.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Grécko
+- Rok: 2017
+- Náklad: 5.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8854-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8854-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8854-3.jpg

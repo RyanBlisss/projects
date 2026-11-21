@@ -1,0 +1,23 @@
+product_id: 11256
+url: https://www.euromince.sk/sk/grecko/11256-5-euro-grecko-2020-myrtis-proof.html
+status: ok
+name: 5 Euro Grécko 2020 - Myrtis (Proof)
+reference: GR2020VC72
+categories: 5 Euro pamätné, Grécko
+price_eur: 69
+availability: Posledné kusy na sklade
+description_on_page: Nová grécka päťeurová minca má názov „Myrtis“. Je to ženské meno, ktoré ktoré dali archeológovia 11-ročnému dievčatku. Jej pozostatky boli objavené v 2500 ročnom masovom hrobe, ktorý našli na území Grécka. Keďže v tom čase boli zosnulí skoro vždy spopolnení, tento objav je naozaj unikátny. Na zadnej strane mince sú farebné, zvlnené čiary reprezentujúce DNA Myrtis, ktorú použili na rekonštrukciu jej tváre.
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Grécko
+- Rok: 2020
+- Náklad: 2.500
+- Kvalita: Proof
+- Prevedenie: Ag
+- Hmotnosť: 10 g
+- Balenie: Etui
+- Iné: 30 mm
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11256-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11256-2.jpg

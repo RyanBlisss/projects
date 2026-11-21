@@ -1,0 +1,23 @@
+product_id: 9825
+url: https://www.euromince.sk/sk/rakusko/9825-5-euro-rakusko-2005-ludwig-van-beethoven-bu.html
+status: ok
+name: 5 Euro Rakúsko 2005 - Ludwig van Beethoven (BU)
+reference: AT2005VC91
+categories: 5 Euro pamätné, Rakúsko
+price_eur: 12.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Rakúsko
+- Rok: 2005
+- Náklad: 100.000
+- Kvalita: BU
+- Prevedenie: Striebro
+- Hmotnosť: 10 g
+- Balenie: Karta
+- Iné: 28,5 mm
+- Dátum emisie: 11.5.2005
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9825-1.jpg

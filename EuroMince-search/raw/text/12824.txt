@@ -1,0 +1,20 @@
+product_id: 12824
+url: https://www.euromince.sk/sk/2-euro-pamatne/12824-2-euro-grecko-2021-200-vyrocie-greckej-revolucie-unc.html
+status: ok
+name: 2 Euro Grécko 2021 - 200. výročie Gréckej revolúcie (UNC)
+reference: GR2021CC01
+categories: 2 Euro pamätné
+price_eur: 3.3
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Grécko
+- Rok: 2021
+- Náklad: 750.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12824-1.jpg

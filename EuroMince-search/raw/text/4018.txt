@@ -1,0 +1,23 @@
+product_id: 4018
+url: https://www.euromince.sk/sk/rakusko/4018-5-euro-rakusko-2006-w-a-mozart-unc.html
+status: ok
+name: 5 Euro Rakúsko 2006 - W. A. Mozart (UNC)
+reference: AT2006VC02
+categories: 5 Euro pamätné, Rakúsko
+price_eur: 7.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Rakúsko
+- Rok: 2006
+- Náklad: 375.000
+- Kvalita: UNC
+- Prevedenie: Striebro
+- Hmotnosť: 10 g
+- Balenie: Zap. sáčok
+- Iné: 28,5 mm
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4018-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4018-2.jpg

@@ -1,0 +1,19 @@
+product_id: 14396
+url: https://www.euromince.sk/sk/5-cent-obehove/14396-5-cent-nemecko-2022-g-unc.html
+status: ok
+name: 5 cent Nemecko 2022 "G" (UNC)
+reference: GE2022OC46
+categories: 5 cent obehové
+price_eur: 2
+availability: Posledné kusy na sklade
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Nemecko
+- Rok: 2022
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "G" - Karlsruhe
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14396-1.jpg

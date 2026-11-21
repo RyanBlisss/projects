@@ -1,0 +1,23 @@
+product_id: 14111
+url: https://www.euromince.sk/sk/strieborne-a-zlate/14111-20-euro-rakusko-2002-neuzeit-proof.html
+status: ok
+name: 20 Euro Rakúsko 2002 Neuzeit (Proof)
+reference: AT2002XC07
+categories: none
+price_eur: 29
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Rakúsko
+- Rok: 2002
+- Náklad: 50.000
+- Kvalita: Proof
+- Prevedenie: 900 Ag
+- Hmotnosť: 18 g 
+- Balenie: Kapsula
+- Iné: 34 mm
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14111-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14111-2.jpg

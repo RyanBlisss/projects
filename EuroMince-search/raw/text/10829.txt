@@ -1,0 +1,19 @@
+product_id: 10829
+url: https://www.euromince.sk/sk/20-cent-obehove/10829-20-cent-spanielsko-2020-unc.html
+status: ok
+name: 20 cent Španielsko 2020 (UNC)
+reference: SP2020OC04
+categories: 20 cent obehové
+price_eur: 0.6
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Španielsko
+- Rok: 2020
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10829-1.jpg

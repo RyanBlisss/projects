@@ -1,0 +1,18 @@
+product_id: 16519
+url: https://www.euromince.sk/sk/2009/16519-nemecko-2009-j-sada-9-eurominci-proof.html
+status: ok
+name: Nemecko 2009 "J" sada 9 euromincí (Proof)
+reference: GE2009ST55
+categories: Oficiálne sady, 2009
+price_eur: 24.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Nemecko
+- Rok: 2009
+- Kvalita: Proof
+- Balenie: Karta
+- Iné: "J" - Hamburg
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16519-1.jpg

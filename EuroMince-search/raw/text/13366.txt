@@ -1,0 +1,20 @@
+product_id: 13366
+url: https://www.euromince.sk/sk/2017/13366-2-euro-taliansko-2017-tito-livio-proof.html
+status: ok
+name: 2 Euro Taliansko 2017 - Tito Livio (Proof)
+reference: IT2017CP04
+categories: 2 Euro proof, 2017
+price_eur: 37.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2017
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13366-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13366-2.jpg

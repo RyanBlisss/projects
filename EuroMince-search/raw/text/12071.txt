@@ -1,0 +1,22 @@
+product_id: 12071
+url: https://www.euromince.sk/sk/usa-stvrtaky/12071-25-cent-usa-2011-olympic-s-proof.html
+status: ok
+name: 25 cent USA 2011 Olympic "S" (Proof)
+reference: US2011QD553
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 3.95
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 2011
+- Náklad: 1.267.691
+- Kvalita: Proof
+- Prevedenie: 91,67% Copper - 8,33% Nickel
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm
+- Mincovňa: San Francisco
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12071-1.jpg

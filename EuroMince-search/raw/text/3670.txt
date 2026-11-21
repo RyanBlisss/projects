@@ -1,0 +1,23 @@
+product_id: 3670
+url: https://www.euromince.sk/sk/rakusko/3670-5-euro-rakusko-2017-valcik-unc.html
+status: ok
+name: 5 Euro Rakúsko 2017 Valčík (UNC)
+reference: AT2017VC01
+categories: 5 Euro pamätné, Rakúsko
+price_eur: 6.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Rakúsko
+- Rok: 2017
+- Náklad: 200.000
+- Kvalita: UNC
+- Prevedenie: 999/1000 Cu
+- Hmotnosť: 8,9 g
+- Balenie: Zap. sáčok
+- Iné: 28,5 mm
+- Dátum emisie: December 2016
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3670-1.jpg

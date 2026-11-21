@@ -1,0 +1,18 @@
+product_id: 17487
+url: https://www.euromince.sk/sk/katalog/17487-2-euro-portugalsko-2024-50-vyrocie-karafiatovej-revolucie-iii-farebna-unc.html
+status: ok
+name: 2 Euro Portugalsko 2024 - 50. výročie karafiátovej revolúcie III. (farebná UNC)
+reference: PT2024FCT20
+categories: none
+price_eur: 9.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Portugalsko
+- Rok: 2024
+- Kvalita: UNC
+- Prevedenie: Farebné (vnútorná časť národnej strany farebne zvýraznená)
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17487-1.jpg

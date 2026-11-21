@@ -1,0 +1,19 @@
+product_id: 17137
+url: https://www.euromince.sk/sk/egypt/17137-egypt-3-x-5-qirsh-1984-unc.html
+status: ok
+name: Egypt 3 x 5 Qirsh 1984 (UNC)
+reference: WC34AF0007
+categories: Mince z Afriky, Egypt
+price_eur: 2.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Krajina: Egypt
+- Rok: 1984
+- Kvalita: UNC
+- Prevedenie: Aluminium bronze
+- Hmotnosť: 4.9 g / 23 mm
+- Balenie: Zap. sáčok
+- Iné: KM# 622, KM#555.1, KM#555.2
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17137-1.jpg

@@ -1,0 +1,20 @@
+product_id: 1655
+url: https://www.euromince.sk/sk/1-cent-obehove/1655-1-cent-rakusko-2007-unc.html
+status: ok
+name: 1 cent Rakúsko 2007 (UNC)
+reference: AT2007OC08
+categories: 1 cent obehové
+price_eur: 0.5
+availability: Na sklade
+description_on_page: Horec (lat. Gentiana) je rod rastlín z čeľade horcovité s väčšinou modrými zvoncovitými kvetmi, vyskytujúci sa najmä v horách. Je rozšírený takmer po celom svete. Na Rakúskej 1 centovke reprezentuje pozitívny vzťah Rakúska k prírode.
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Rakúsko
+- Rok: 2007
+- Náklad: 111.900.000 
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1655-1.jpg

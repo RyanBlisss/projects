@@ -1,0 +1,20 @@
+product_id: 11295
+url: https://www.euromince.sk/sk/oficialne-sady/11295-luxembursko-2012-sada-10-minci-bu.html
+status: ok
+name: Luxembursko 2012 sada 10 mincí (BU)
+reference: LX2012ST01
+categories: Oficiálne sady
+price_eur: 39.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 7,88 Euro
+- Krajina: Luxemb.
+- Rok: 2012
+- Náklad: 10.500
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11295-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11295-2.jpg

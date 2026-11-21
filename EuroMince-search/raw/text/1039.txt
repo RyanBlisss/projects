@@ -1,0 +1,20 @@
+product_id: 1039
+url: https://www.euromince.sk/sk/2-euro-obehove/1039-2-euro-vatikan-2015-bu.html
+status: ok
+name: 2 Euro Vatikán 2015 (BU)
+reference: VT2015OC01
+categories: 2 Euro obehové
+price_eur: 49
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Vatikan
+- Rok: 2015
+- Náklad: 88.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Kapsula
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1039-1.jpg

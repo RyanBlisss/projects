@@ -1,0 +1,20 @@
+product_id: 436
+url: https://www.euromince.sk/sk/50-cent-karty/436-50-cent-vatikan-2014-oficialna-karta-no-5-bu.html
+status: ok
+name: 50 cent Vatikán 2014 oficiálna karta No. 5 (BU)
+reference: VT2014CFK71
+categories: 50 cent karty
+price_eur: 5.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Vatikan
+- Rok: 2014
+- Náklad: 70.000
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/436-1.jpg

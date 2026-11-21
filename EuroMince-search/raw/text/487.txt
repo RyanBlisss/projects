@@ -1,0 +1,20 @@
+product_id: 487
+url: https://www.euromince.sk/sk/2-euro-pamatne/487-2-euro-lotyssko-2015-lotysske-predsednictvo-eu-unc.html
+status: ok
+name: 2 Euro Lotyšsko 2015 - Lotyšské predsedníctvo EU (UNC)
+reference: LT2015CC01
+categories: 2 Euro pamätné
+price_eur: 3.5
+availability: Na sklade
+description_on_page: Predsedníctvo sa rotuje medzi členmi EU každých 6 mesiacov. Prvý polrok 2015 patrí Lotyšsku, ktoré prevezme štafetu od Talianska a potom odovzdá ďalej Luxembursku. Minca z dielne Gunārsa Lūsisa vyobrazuje oficiálne logo Lotyšského predsedníctva. Text "LATVIJAS PREZIDENTŪRA ES PADOMĒ" znamená Lotyšské predsedníctvo rady Európskej únie a linku na oficiálne stránky - EU2015.LV.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Lotyšsko
+- Rok: 2015
+- Náklad: 2.000.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 23.1.2015
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/487-1.jpg

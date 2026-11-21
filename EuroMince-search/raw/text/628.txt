@@ -1,0 +1,17 @@
+product_id: 628
+url: https://www.euromince.sk/sk/sypane-sady/628-sada-8-minci-irsko-2014-unc.html
+status: ok
+name: Írsko 2014 sada 8 mincí (UNC)
+reference: IR2014SS01
+categories: Sypané sady
+price_eur: 13.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Írsko
+- Rok: 2014
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/628-1.jpg

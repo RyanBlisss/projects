@@ -1,0 +1,19 @@
+product_id: 1935
+url: https://www.euromince.sk/sk/2-cent-obehove/1935-2-cent-irsko-2007-unc.html
+status: ok
+name: 2 cent Írsko 2007 (UNC)
+reference: IR2007OC07
+categories: 2 cent obehové
+price_eur: 0.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Írsko
+- Rok: 2007
+- Náklad: 200.870.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1935-1.jpg

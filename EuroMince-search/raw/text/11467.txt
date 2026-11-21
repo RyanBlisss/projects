@@ -1,0 +1,21 @@
+product_id: 11467
+url: https://www.euromince.sk/sk/2018/11467-2-euro-litva-2018-festival-piesne-a-tanca-bu-karta.html
+status: ok
+name: 2 Euro Litva 2018 - Festival piesne a tanca (BU karta)
+reference: LI2018CK02
+categories: 2 Euro BU karty, 2018
+price_eur: 29
+availability: Vypredané
+description_on_page: Motív : Litovská Oslava piesní a tancov (zapísaná do Reprezentatívneho zoznamu nehmotného kultúrneho dedičstva ľudstva Unesco) Vecný opis vzoru : Vzor znázorňuje štylizované postavy ľudí a vtákov typické pre jeden z litovských žánrov ľudového umenia – výstrižky z papiera, ktoré majú symbolický význam pre ľudové tance a piesne. V strede spodnej časti mince je označenie vydávajúcej krajiny „LIETUVA". Na ľavej strane je uvedený rok vydania „2018" a na pravej strane je značka litovskej mincovne. Vo vonkajšom prstenci mince je vyobrazených dvanásť hviezd vlajky Európskej únie.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Litva
+- Rok: 2018
+- Náklad: 5.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 26.6.2018
+- Mincovňa: Národná mincovňa Litva - Vilnius
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11467-1.jpg

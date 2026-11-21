@@ -1,0 +1,20 @@
+product_id: 13004
+url: https://www.euromince.sk/sk/vatikan/13004-vatikan-2021-sada-8-eurominci-bu.html
+status: ok
+name: Vatikán 2021 sada 8 euromincí (BU)
+reference: VT2021ST01
+categories: Oficiálne sady, Vatikán
+price_eur: 59.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Vatikan
+- Rok: 2021
+- Náklad: 37.000
+- Kvalita: BU
+- Balenie: Folder
+- Emisná cena: 39 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13004-1.jpg

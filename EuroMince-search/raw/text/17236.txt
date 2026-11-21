@@ -1,0 +1,17 @@
+product_id: 17236
+url: https://www.euromince.sk/sk/katalog/17236-komory-250-frankov-2013-unc.html
+status: ok
+name: Komory 250 Frankov 2013 (UNC)
+reference: WC34AF0017
+categories: none
+price_eur: 6.7
+availability: Na sklade
+description_on_page: none
+facts:
+- Krajina: Komory
+- Rok: 2013
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km 21
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17236-1.jpg

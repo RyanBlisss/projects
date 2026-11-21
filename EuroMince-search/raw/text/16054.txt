@@ -1,0 +1,19 @@
+product_id: 16054
+url: https://www.euromince.sk/sk/vatikan/16054-vatikan-2023-sada-8-eurominci-unc.html
+status: ok
+name: Vatikán 2023 sada 8 euromincí (UNC)
+reference: VT2023SS01
+categories: Sypané sady, Vatikán
+price_eur: 64.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Vatikan
+- Rok: 2023
+- Náklad: 37.000
+- Kvalita: BU
+- Balenie: Blister
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16054-1.jpg

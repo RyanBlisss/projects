@@ -1,0 +1,18 @@
+product_id: 5593
+url: https://www.euromince.sk/sk/2-euro-obehove/5593-2-euro-cyprus-2010-unc.html
+status: ok
+name: 2 Euro Cyprus 2010 (UNC)
+reference: CY2010OC01
+categories: 2 Euro obehové
+price_eur: 4
+availability: Vypredané
+description_on_page: Cyprus patrí do menovej únie od 1.1.2008. Cyperská libra bola nahradená pri fixnom kurze 1€ = 0,585274 CYP. Autormi sú americký umelec Erik Maell a grécka umelkyňa Tatiana Soteropoulos. Minca vyobrazuje balvan Pomos - modlu v tvare kríža, ktorá vznikla 3000 rokov pred našim letopočtom a našli ju pri dedine Pomos. Je to typický príklad prehistorického umenia na Cypre a symbol postavenia ostrova v centre civilizácie. Názov Cyprus je na minci gréckymi aj latinskými písmenami, čo reprezentuje zastúpenie grékov aj turkov na Cypre.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Cyprus
+- Rok: 2010
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5593-1.jpg

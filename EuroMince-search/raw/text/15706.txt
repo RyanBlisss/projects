@@ -1,0 +1,18 @@
+product_id: 15706
+url: https://www.euromince.sk/sk/katalog/15706-bahrain-5-minci-2007-2016-unc.html
+status: ok
+name: Bahrain 5 mincí 2007-2016 (UNC)
+reference: WC55UST011
+categories: none
+price_eur: 4.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Mena: Dinar (BHD) / fils
+- Krajina: Bahrain
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.28,1-30,1
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15706-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15706-2.jpg

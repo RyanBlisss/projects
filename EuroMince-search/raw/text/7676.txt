@@ -1,0 +1,21 @@
+product_id: 7676
+url: https://www.euromince.sk/sk/20-cent-obehove/7676-20-cent-belgicko-2013-unc.html
+status: ok
+name: 20 cent Belgicko 2013 (UNC)
+reference: BE2013OC04
+categories: 20 cent obehové
+price_eur: 3
+availability: Vypredané
+description_on_page: Národná strana mince vyobrazuje portrét jeho výsosti Alberta II., kráľa Belgicka
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Belgicko
+- Rok: 2013
+- Náklad: 18.600
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Belgická kráľovská mincovňa
+- Poznámka: dostupná len v sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7676-1.jpg

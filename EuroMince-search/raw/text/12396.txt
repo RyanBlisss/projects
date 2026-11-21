@@ -1,0 +1,19 @@
+product_id: 12396
+url: https://www.euromince.sk/sk/10-cent-obehove/12396-10-cent-spanielsko-2021-unc.html
+status: ok
+name: 10 cent Španielsko 2021 (UNC)
+reference: SP2021OC05
+categories: 10 cent obehové
+price_eur: 0.5
+availability: Na sklade
+description_on_page: Minca vo všetkých ročníkoch vyobrazuje španielskeho novelistu, poeta Miguel de Cervantes, autora slávneho Don Quijote.
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Španielsko
+- Rok: 2021
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12396-1.jpg

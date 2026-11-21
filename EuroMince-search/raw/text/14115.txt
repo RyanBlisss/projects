@@ -1,0 +1,24 @@
+product_id: 14115
+url: https://www.euromince.sk/sk/rakusko/14115-10-euro-rakusko-2007-melk-proof.html
+status: ok
+name: 10 Euro Rakúsko 2007 - Melk (Proof)
+reference: AT2007XC44
+categories: 10 Euro pamätné, Rakúsko
+price_eur: 21
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Rakúsko
+- Rok: 2007
+- Náklad: 60.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 16 g
+- Balenie: Kapsula
+- Iné: 32 mm
+- Dátum emisie: 18.4.2007
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14115-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14115-2.jpg

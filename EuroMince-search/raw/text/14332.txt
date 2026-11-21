@@ -1,0 +1,24 @@
+product_id: 14332
+url: https://www.euromince.sk/sk/holandsko/14332-5-euro-holandsko-2010-150-rokov-max-havelaar-proof-karta.html
+status: ok
+name: 5 Euro Holandsko 2010 - 150 rokov Max Havelaar (Proof karta)
+reference: NL2010VC51
+categories: 5 Euro pamätné, Holandsko
+price_eur: 25
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Holandsko
+- Rok: 2010
+- Náklad: 15.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 15,5 g
+- Balenie: Karta
+- Iné: 33 mm
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14332-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14332-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14332-3.jpg

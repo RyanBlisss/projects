@@ -1,0 +1,19 @@
+product_id: 11544
+url: https://www.euromince.sk/sk/2-cent-obehove/11544-2-cent-nemecko-2009-f-unc.html
+status: ok
+name: 2 cent Nemecko 2009 "F" (UNC)
+reference: GE2009OC37
+categories: 2 cent obehové
+price_eur: 0.5
+availability: Vypredané
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Nemecko
+- Rok: 2009
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "F" - Stuttgart
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11544-1.jpg

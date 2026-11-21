@@ -1,0 +1,23 @@
+product_id: 14246
+url: https://www.euromince.sk/sk/rakusko/14246-5-euro-rakusko-2022-velkonocna-minca-bu.html
+status: ok
+name: 5 Euro Rakúsko 2022 - Veľkonočná minca (BU)
+reference: AT2022VC08
+categories: 5 Euro pamätné, Rakúsko
+price_eur: 19
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Rakúsko
+- Rok: 2022
+- Náklad: 50.000
+- Kvalita: BU
+- Prevedenie: Ag .925
+- Hmotnosť: 0,25 Oz / 7,78 g
+- Balenie: Karta
+- Iné: 28,5 mm
+- Dátum emisie: 10.3.2021
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14246-1.jpg

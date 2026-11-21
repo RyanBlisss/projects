@@ -1,0 +1,20 @@
+product_id: 2671
+url: https://www.euromince.sk/sk/oficialne-sady/2671-san-marino-2016-sada-bu.html
+status: ok
+name: San Marino 2016 sada (BU)
+reference: SM2016ST01
+categories: Oficiálne sady
+price_eur: 41
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: San Marino
+- Rok: 2016
+- Náklad: 15.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2671-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2671-2.jpg

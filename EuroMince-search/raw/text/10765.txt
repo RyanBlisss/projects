@@ -1,0 +1,20 @@
+product_id: 10765
+url: https://www.euromince.sk/sk/50-cent-obehove/10765-50-cent-vatikan-2018-unc.html
+status: ok
+name: 50 cent Vatikán 2018 (UNC)
+reference: VT2018OC03
+categories: 50 cent obehové
+price_eur: 1.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Vatikan
+- Rok: 2018
+- Náklad: 60.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10765-1.jpg

@@ -1,0 +1,19 @@
+product_id: 479
+url: https://www.euromince.sk/sk/10-cent-obehove/479-10-cent-monaco-2014-bu.html
+status: ok
+name: 10 cent Monaco 2014 (BU)
+reference: MC2014OC06
+categories: 10 cent obehové
+price_eur: 29
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Monaco
+- Rok: 2014
+- Náklad: 8.000
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/479-1.jpg

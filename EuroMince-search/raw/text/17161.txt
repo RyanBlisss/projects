@@ -1,0 +1,20 @@
+product_id: 17161
+url: https://www.euromince.sk/sk/katalog/17161-25-cent-usa-2024-dr-pauli-murray-s-unc.html
+status: ok
+name: 25 cent USA 2024 Dr. Pauli Murray "S" (UNC)
+reference: US2024QD03
+categories: none
+price_eur: 1.95
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 centov
+- Krajina: USA
+- Rok: 2024
+- Kvalita: UNC
+- Prevedenie: 91,67% Cu - 8,33% Ni
+- Hmotnosť: 5,67 g / 24,3 mm
+- Balenie: Zap. sáčok
+- Mincovňa: San Francisco
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17161-1.jpg

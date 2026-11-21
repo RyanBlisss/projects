@@ -1,0 +1,18 @@
+product_id: 16889
+url: https://www.euromince.sk/sk/estonsko/16889-2-euro-estonsko-2023-unc.html
+status: ok
+name: 2 Euro Estónsko 2023 (UNC)
+reference: ET2023OC01
+categories: 2 Euro obehové, Estónsko
+price_eur: 3.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Estónsko
+- Rok: 2023
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16889-1.jpg

@@ -1,0 +1,22 @@
+product_id: 10064
+url: https://www.euromince.sk/sk/usa-1-dolar/10064-1-dollar-usa-2015-john-f-kennedy-p-unc.html
+status: ok
+name: 1 dollar USA 2015 John F. Kennedy "P" (UNC)
+reference: US2015OD104
+categories: Mince z Ameriky, USA 1 dolár
+price_eur: 5.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 dolár
+- Krajina: USA
+- Rok: 2015
+- Náklad: 6,160,000
+- Kvalita: UNC
+- Prevedenie: 88,5% Cu - 6% Zn - 3,5% Mn - 2% Ni
+- Hmotnosť: 8,100 g
+- Balenie: Zap. sáčok
+- Iné: 26,49 mm
+- Mincovňa: Philadelphia
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10064-1.jpg

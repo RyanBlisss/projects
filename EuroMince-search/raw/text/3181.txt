@@ -1,0 +1,21 @@
+product_id: 3181
+url: https://www.euromince.sk/sk/2-euro-pamatne/3181-2-euro-francuzsko-2016-francois-mitterrand-unc.html
+status: ok
+name: 2 Euro Francúzsko 2016 - Francois Mitterrand (UNC)
+reference: FR2016CC05
+categories: 2 Euro pamätné
+price_eur: 3.9
+availability: Posledné kusy na sklade
+description_on_page: Na minci je načrtnutá tvár zamysleného Françoisa Mitterranda z profilu. Vedľa je zobrazený Mitterandov osobný emblém, prepletené vetvy duba a olivovníka. V hornej časti je uvedený jeho dátum narodenia a stého výročia narodenia („1916" a „2016"), ako aj jeho meno. Dole je uvedené označenie vydávajúcej krajiny „RF". Vo vonkajšom prstenci mince je vyobrazených dvanásť hviezd vlajky Európskej únie.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Francúzsko
+- Rok: 2016
+- Náklad: 10.000.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 12.09.2016
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3181-1.jpg

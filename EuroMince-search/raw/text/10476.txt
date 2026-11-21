@@ -1,0 +1,20 @@
+product_id: 10476
+url: https://www.euromince.sk/sk/2-euro-obehove/10476-2-euro-taliansko-2020-unc.html
+status: ok
+name: 2 Euro Taliansko 2020 (UNC)
+reference: IT2020OC01
+categories: 2 Euro obehové
+price_eur: 5.9
+availability: Na sklade
+description_on_page: Dante Alighieri
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2020
+- Náklad: 20.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10476-1.jpg

@@ -1,0 +1,21 @@
+product_id: 17390
+url: https://www.euromince.sk/sk/ukrajina/17390-5-hrivna-ukrajina-2024-ukrajinsky-urad-statnej-bezpecnosti-proof.html
+status: ok
+name: 5 hrivna Ukrajina 2024 - Ukrajinský úrad štátnej bezpečnosti (Proof)
+reference: WC035EU003
+categories: Mince z Európy, Ukrajina
+price_eur: 16.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Krajina: Ukrajina
+- Rok: 2023
+- Náklad: 50.000
+- Kvalita: Proof
+- Prevedenie: nikel striebro
+- Hmotnosť: 16,5 g /  35 mm
+- Balenie: Kapsula
+- Mincovňa: National Bank of Ukraine
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17390-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17390-2.jpg

@@ -1,0 +1,22 @@
+product_id: 7831
+url: https://www.euromince.sk/sk/2-euro-proof-/7831-2-euro-monaco-2018-francois-joseph-bosio-proof.html
+status: ok
+name: 2 Euro Monaco 2018 - François-Joseph Bosio (Proof)
+reference: MC2018CP01
+categories: 2 Euro proof
+price_eur: 450
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Monaco
+- Rok: 2018
+- Náklad: 16.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Dátum emisie: 25.06.2018
+- Emisná cena: 120 Euro
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7831-1.jpg

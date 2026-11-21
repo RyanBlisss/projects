@@ -1,0 +1,17 @@
+product_id: 3163
+url: https://www.euromince.sk/sk/1-euro-obehove/3163-1-euro-monaco-2016-unc.html
+status: ok
+name: 1 Euro Monaco 2016 (UNC)
+reference: MC2016OC02
+categories: 1 Euro obehové
+price_eur: 2.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Monaco
+- Rok: 2016
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3163-1.jpg

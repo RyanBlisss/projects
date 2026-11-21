@@ -1,0 +1,20 @@
+product_id: 16793
+url: https://www.euromince.sk/sk/grecko/16793-2-euro-grecko-2023-maria-callas-bu.html
+status: ok
+name: 2 Euro Grécko 2023 - Maria Callas (BU)
+reference: GR2023CK02
+categories: 2 Euro BU karty, Grécko
+price_eur: 49.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Grécko
+- Rok: 2023
+- Náklad: 6.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16793-1.jpg

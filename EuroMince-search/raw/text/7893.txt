@@ -1,0 +1,20 @@
+product_id: 7893
+url: https://www.euromince.sk/sk/oficialne-sady/7893-belgicko-2008-sada-medaila-bu.html
+status: ok
+name: Belgicko 2008 sada + medaila (BU)
+reference: BE2008ST01
+categories: Oficiálne sady
+price_eur: 73
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Belgicko
+- Rok: 2008
+- Náklad: 25.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7893-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7893-2.jpg

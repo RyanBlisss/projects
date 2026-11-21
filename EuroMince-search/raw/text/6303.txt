@@ -1,0 +1,20 @@
+product_id: 6303
+url: https://www.euromince.sk/sk/1-euro-obehove/6303-1-euro-finsko-2018-unc.html
+status: ok
+name: 1 Euro Fínsko 2018 (UNC)
+reference: FI2018OC02
+categories: 1 Euro obehové
+price_eur: 3.9
+availability: Vypredané
+description_on_page: Výroba fínskych e uromincí začala na jeseň 1998 . Designerom 1 Eurove j mince bol Pertti Mäkinen, ktorý sa rozhodol pre vyobrazenie labute spevavej, národného vtáka Fínska.
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Fínsko
+- Rok: 2018
+- Náklad: 100.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6303-1.jpg

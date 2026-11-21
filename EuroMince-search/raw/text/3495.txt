@@ -1,0 +1,19 @@
+product_id: 3495
+url: https://www.euromince.sk/sk/slovensko/3495-subor-8-slovenskych-minci-2012-london-bu.html
+status: ok
+name: Súbor 8 Slovenských mincí 2012 London (BU)
+reference: SK2012ST19
+categories: Oficiálne sady, Slovensko
+price_eur: 20
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovensko
+- Rok: 2012
+- Náklad: 23.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3495-1.jpg

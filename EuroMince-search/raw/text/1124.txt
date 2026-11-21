@@ -1,0 +1,21 @@
+product_id: 1124
+url: https://www.euromince.sk/sk/5-cent-obehove/1124-5-cent-cyprus-2009-unc.html
+status: ok
+name: 5 cent Cyprus 2009 (UNC)
+reference: CY2009OC06
+categories: 5 cent obehové
+price_eur: 0.5
+availability: Na sklade
+description_on_page: Cyprus patrí do menovej únie od 1.1.2008. Cyperská libra bola nahradená pri fixnom kurze 1€ = 0,585274 CYP. Autormi sú americký umelec Erik Maell a grécka umelkyňa Tatiana Soteropoulos. Na minci sa nachádza symbol muflóna, typického predstaviteľa cyperskej fauny, ktorá reprezentuje prírodu na ostrove. Názov Cyprus je na minci gréckymi aj latinskými písmenami, čo reprezentuje zastúpenie grékov aj turkov na Cypre.
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Cyprus
+- Rok: 2009
+- Náklad: 5.985.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Dátum emisie: 10.12.2013
+- Emisná cena: 5 cent
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1124-1.jpg

@@ -1,0 +1,19 @@
+product_id: 8040
+url: https://www.euromince.sk/sk/5-cent-obehove/8040-5-cent-taliansko-2004-proof.html
+status: ok
+name: 5 cent Taliansko 2004 (Proof)
+reference: IT2004OC56
+categories: 5 cent obehové
+price_eur: 3
+availability: Vypredané
+description_on_page: Koloseum je architektonická dominanta Ríma - ruina veľkého amfiteátra v strede mesta. Stojí na mieste umelého jazera v záhrade Neronovho Zlatého domu (domus aurea Neronis) na konci Forum Romanum. Pôvodne slúžil ako amfiteáter a bola to najväčšia budova v Rímskej ríši.Pôvodne sa nazývalo Flaviovský amfiteáter podľa dynastie, z ktorej pochádzali obaja jeho stavitelia. Až neskôr sa vžil názov Koloseum, znamenajúci "obrovský". V súčasnosti sa z Kolosea zachovala iba časť pôvodnej stavby, vďaka zemetraseniam a rozkrádaniu materiálu.
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Taliansko
+- Rok: 2004
+- Kvalita: Proof
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Kapsula
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8040-1.jpg

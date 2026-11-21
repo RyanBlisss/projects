@@ -1,0 +1,20 @@
+product_id: 3053
+url: https://www.euromince.sk/sk/finsko/3053-5-euro-finsko-2015-krasokorculovanie-unc.html
+status: ok
+name: 5 Euro Fínsko 2015 - Krasokorčulovanie (UNC)
+reference: FI2015VC01
+categories: 5 Euro pamätné, Fínsko
+price_eur: 8.4
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Fínsko
+- Rok: 2015
+- Náklad: 50.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3053-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3053-2.jpg

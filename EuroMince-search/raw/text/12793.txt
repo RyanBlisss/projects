@@ -1,0 +1,19 @@
+product_id: 12793
+url: https://www.euromince.sk/sk/1-cent-obehove/12793-1-cent-finsko-2021-unc.html
+status: ok
+name: 1 cent Fínsko 2021 (UNC)
+reference: FI2021OC08
+categories: 1 cent obehové
+price_eur: 4.5
+availability: Vypredané
+description_on_page: Výroba fínskych e uromincí začala na jeseň 1998 . Za design 1 centovej mince bola zodpovedná Heikki Haivaoja a v rokoch 1998- 2013 bola len jedna malá zmena , keď v roku 2006 sa značka mincovne zmenila z M ( podľa riaditeľa mincovne - Raimo Makkonen ) na Fi . Vo Fínsku sa táto (1 centová) minca nepoužíva , preto ich razia veľmi málo - hlavne pre zberateľov a kvôli tomu, že to stále vyžaduje EMU ( Európska menová únia ). Minca vyobrazuje heraldický lev Fínska .
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Fínsko
+- Rok: 2021
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12793-1.jpg

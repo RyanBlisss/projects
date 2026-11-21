@@ -1,0 +1,19 @@
+product_id: 4534
+url: https://www.euromince.sk/sk/20-cent-obehove/4534-20-cent-spanielsko-2017-unc.html
+status: ok
+name: 20 cent Španielsko 2017 (UNC)
+reference: SP2017OC04
+categories: 20 cent obehové
+price_eur: 0.6
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Španielsko
+- Rok: 2017
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4534-1.jpg

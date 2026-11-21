@@ -1,0 +1,21 @@
+product_id: 5776
+url: https://www.euromince.sk/sk/2-euro-pamatne/5776-2-euro-malta-2017-solidarita-s-detmi-unc.html
+status: ok
+name: 2 Euro Malta 2017 Solidarita s deťmi (UNC)
+reference: MT2017CC08
+categories: 2 Euro pamätné
+price_eur: 4.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Malta
+- Rok: 2017
+- Náklad: 350.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5776-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5776-2.jpg

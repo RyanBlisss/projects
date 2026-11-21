@@ -1,0 +1,20 @@
+product_id: 2790
+url: https://www.euromince.sk/sk/1-euro-obehove/2790-1-euro-irsko-2011-unc.html
+status: ok
+name: 1 Euro Írsko 2011 (UNC)
+reference: IR2011OC02
+categories: 1 Euro obehové
+price_eur: 3
+availability: Vypredané
+description_on_page: Všetky írske euromince majú povnaký design podľa Jarlatha Hayesa. Vyobrazujú keltskú harfu , tradičný symbol Írska od stredoveku. Ide o harfu kráľa Briana Boru, ktorý je aj v štátnom znaku Írska. Na minciach je írske označenie krajiny EIRE typickým písmom a z druhej strany rok vydania mince. Írske euromince existujú od roku 2002.
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Írsko
+- Rok: 2011
+- Náklad: 1.060.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Mincovňa: Írska mincovňa Dublin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2790-1.jpg

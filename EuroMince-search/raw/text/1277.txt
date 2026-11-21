@@ -1,0 +1,21 @@
+product_id: 1277
+url: https://www.euromince.sk/sk/2-euro-pamatne/1277-2-euro-luxembursko-2015-dynastia-nassau-weilburg-unc.html
+status: ok
+name: 2 Euro Luxembursko 2015 - Dynastia Nassau-Weilburg (UNC)
+reference: LX2015CC02
+categories: 2 Euro pamätné
+price_eur: 4.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Luxemb.
+- Rok: 2015
+- Náklad: 500.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: October 2015
+- Emisná cena: 2 Euro
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1277-1.jpg

@@ -1,0 +1,19 @@
+product_id: 567
+url: https://www.euromince.sk/sk/50-cent-karty/567-50-cent-vatikan-2014-oficialna-znamkova-a-mincova-karta-no-5-bu.html
+status: ok
+name: 50 cent Vatikán 2014 oficiálna známková a mincová karta No. 5 (BU)
+reference: VT2014CFK07
+categories: 50 cent karty
+price_eur: 9.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Vatikan
+- Rok: 2014
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/567-1.jpg

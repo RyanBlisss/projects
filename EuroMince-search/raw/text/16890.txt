@@ -1,0 +1,17 @@
+product_id: 16890
+url: https://www.euromince.sk/sk/katalog/16890-5-euro-nemecko-2023-motylica-leskla-unc.html
+status: ok
+name: 5 Euro Nemecko 2023 - Motýlica lesklá (UNC)
+reference: GE2023VC87
+categories: none
+price_eur: 8.25
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Nemecko
+- Rok: 2023
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16890-1.jpg

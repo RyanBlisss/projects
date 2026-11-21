@@ -1,0 +1,20 @@
+product_id: 1930
+url: https://www.euromince.sk/sk/1-cent-obehove/1930-1-cent-taliansko-2010-unc.html
+status: ok
+name: 1 cent Taliansko 2010 (UNC)
+reference: IT2010OC08
+categories: 1 cent obehové
+price_eur: 0.5
+availability: Na sklade
+description_on_page: Castel del Monte je citadela zo 13. storočia. N achádza sa v Andria v regióne Apúlia v juhovýchodnom Taliansku . Budova s tojí na ostrohu , postavený bol cisárom Fridrichom II . okolo roku 1240. Veľká Talianska e nciklopédia označuje Castel del Monte ako " najviac fascinujúci hrad postavený Frederickom II ," a je súčasťou svetového kultúrneho dedičstva UNESCO .
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Taliansko
+- Rok: 2010
+- Náklad: 125.500.000 
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1930-1.jpg

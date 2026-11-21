@@ -1,0 +1,3 @@
+product_id: 17355
+url: https://www.euromince.sk/sk/katalog/17355-2-euro-finsko-2024-hlasujte-za-demokraciu-iv-farebna-unc.html
+status: 404, the sitemap lists this URL but the page is gone

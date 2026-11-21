@@ -1,0 +1,21 @@
+product_id: 11981
+url: https://www.euromince.sk/sk/spanielsko/11981-10-euro-spanielsko-2020-500-vyrocie-cesty-okolo-sveta-proof.html
+status: ok
+name: 10 Euro Španielsko 2020 - 500. výročie cesty okolo sveta (Proof)
+reference: SP2020XC46
+categories: 10 Euro pamätné, Španielsko
+price_eur: 65
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Španielsko
+- Rok: 2020
+- Náklad: 6.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 27 g
+- Iné: 40 mm
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11981-1.jpg

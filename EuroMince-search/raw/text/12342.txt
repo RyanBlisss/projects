@@ -1,0 +1,18 @@
+product_id: 12342
+url: https://www.euromince.sk/sk/2010/12342-nemecko-2010-g-sada-9-minci-bu.html
+status: ok
+name: Nemecko 2010 "G" sada 9 mincí (BU)
+reference: GE2010ST41
+categories: Oficiálne sady, 2010
+price_eur: 21.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Nemecko
+- Rok: 2010
+- Kvalita: BU
+- Balenie: Karta
+- Iné: "G" - Karlsruhe
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12342-1.jpg

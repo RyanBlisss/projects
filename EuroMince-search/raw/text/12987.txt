@@ -1,0 +1,21 @@
+product_id: 12987
+url: https://www.euromince.sk/sk/2021/12987-2-cent-san-marino-2021-novy-design-unc.html
+status: ok
+name: 2 cent San Marino 2021 (UNC)
+reference: SM2021OC07
+categories: 2 cent obehové, 2021
+price_eur: 8
+availability: Vypredané
+description_on_page: Brána San Marino
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: San Marino
+- Rok: 2021
+- Náklad: 21.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+- Poznámka: dostupná len v sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12987-1.jpg

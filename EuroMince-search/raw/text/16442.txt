@@ -1,0 +1,3 @@
+product_id: 16442
+url: https://www.euromince.sk/sk/malta/16442-poskodena-2-euro-malta-2022-al-saflieni-hypogeum-unc.html
+status: 404, the sitemap lists this URL but the page is gone

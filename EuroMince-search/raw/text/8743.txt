@@ -1,0 +1,3 @@
+product_id: 8743
+url: https://www.euromince.sk/sk/2019/8743-2-euro-slovensko-2019-milan-rastislav-stefanik-anticka-imitacia.html
+status: 404, the sitemap lists this URL but the page is gone

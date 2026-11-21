@@ -1,0 +1,18 @@
+product_id: 11598
+url: https://www.euromince.sk/sk/2020/11598-2-euro-finsko-2020-100-vyrocie-univerzity-v-turku-ii-farebna-unc.html
+status: ok
+name: 2 Euro Fínsko 2020 - 100. výročie Univerzity v Turku II. (farebná UNC)
+reference: FI2020FCK02
+categories: 2 Euro farebné, 2020
+price_eur: 17.5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Fínsko
+- Rok: 2020
+- Kvalita: UNC
+- Prevedenie: Farebné (vnútorná časť národnej strany farebne zvýraznená)
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11598-1.jpg

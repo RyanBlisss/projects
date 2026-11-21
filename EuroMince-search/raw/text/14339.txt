@@ -1,0 +1,23 @@
+product_id: 14339
+url: https://www.euromince.sk/sk/holandsko/14339-5-euro-holandsko-2007-de-ruyter-proof-karta.html
+status: ok
+name: 5 Euro Holandsko 2007 - de Ruyter (Proof karta)
+reference: NL2007VC61
+categories: 5 Euro pamätné, Holandsko
+price_eur: 25
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Holandsko
+- Rok: 2007
+- Náklad: 17.500
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 11,9 g
+- Balenie: Karta
+- Iné: 29 mm
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14339-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14339-2.jpg

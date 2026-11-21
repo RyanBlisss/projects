@@ -1,0 +1,21 @@
+product_id: 13568
+url: https://www.euromince.sk/sk/15-euro-pamatne/13568-15-euro-irsko-2012-duric-proof.html
+status: ok
+name: 15 Euro Írsko 2012 - Durič (Proof)
+reference: IR2012XC01
+categories: 15 Euro pamätné
+price_eur: 45
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 15 Euro
+- Krajina: Írsko
+- Rok: 2012
+- Náklad: 8.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 28,28 g
+- Balenie: Etui
+- Iné: Diameter 38,61mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13568-1.jpg

@@ -1,0 +1,19 @@
+product_id: 7860
+url: https://www.euromince.sk/sk/holandsko/7860-sada-8-minci-holandsko-2011-baby-set-chlapec-unc.html
+status: ok
+name: Holandsko 2011 baby sada 8 mincí - Chlapec (BU)
+reference: NL2011ST30
+categories: Oficiálne sady, Holandsko
+price_eur: 23.5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Holandsko
+- Rok: 2011
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7860-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7860-2.jpg

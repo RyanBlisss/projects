@@ -1,0 +1,19 @@
+product_id: 8538
+url: https://www.euromince.sk/sk/5-cent-obehove/8538-5-cent-nemecko-j-2018-unc.html
+status: ok
+name: 5 cent Nemecko "J" 2018 (UNC)
+reference: GE2018OC56
+categories: 5 cent obehové
+price_eur: 0.5
+availability: Vypredané
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Nemecko
+- Rok: 2018
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "J" - Hamburg
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8538-1.jpg

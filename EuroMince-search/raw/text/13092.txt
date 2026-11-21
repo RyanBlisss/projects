@@ -1,0 +1,23 @@
+product_id: 13092
+url: https://www.euromince.sk/sk/rakusko/13092-20-euro-rakusko-2020-festival-v-salzburgu-proof.html
+status: ok
+name: 20 Euro Rakúsko 2020 - Festival v Salzburgu (Proof)
+reference: AT2020XC01
+categories: 20 Euro pamätné, Rakúsko
+price_eur: 75
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Rakúsko
+- Rok: 2020
+- Náklad: 30.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 22,42 g
+- Balenie: Etui
+- Iné: 34 mm
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13092-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13092-2.jpg

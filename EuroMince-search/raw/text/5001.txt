@@ -1,0 +1,19 @@
+product_id: 5001
+url: https://www.euromince.sk/sk/grecko/5001-poskodena-2-euro-grecko-2014-150-vyrocie-unia-grecka-a-ionskych-ostrovov-unc.html
+status: ok
+name: Poškodená 2 Euro Grécko 2014 - 150. výročie únia Grécka a Iónskych ostrovov (UNC)
+reference: GR2014DC02
+categories: Poškodené mince, Grécko
+price_eur: 4.3
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Grécko
+- Rok: 2014
+- Náklad: 742.000
+- Kvalita: Poškodená
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5001-1.jpg

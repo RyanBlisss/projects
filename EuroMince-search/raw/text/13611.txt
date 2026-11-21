@@ -1,0 +1,20 @@
+product_id: 13611
+url: https://www.euromince.sk/sk/2-euro-pamatne/13611-2-euro-san-marino-2005-galileo-galilei-medzinarodny-rok-fyziky-unc-bez-foldra.html
+status: ok
+name: 2 Euro San Marino 2005 - Galileo Galilei, medzinárodný rok fyziky (UNC bez foldra)
+reference: SM2005CC04
+categories: 2 Euro pamätné
+price_eur: 127
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: San Marino
+- Rok: 2005
+- Náklad: 130.000
+- Kvalita: UNC
+- Balenie: Kapsula
+- Dátum emisie: 14.10.2005
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13611-1.jpg

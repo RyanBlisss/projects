@@ -1,0 +1,20 @@
+product_id: 13067
+url: https://www.euromince.sk/sk/1-cent-obehove/13067-1-cent-luxembursko-2021-so-znackou-most-unc.html
+status: ok
+name: 1 cent Luxembursko 2021 so značkou "most" (UNC) 
+reference: LX2021OC58
+categories: 1 cent obehové
+price_eur: 3
+availability: Vypredané
+description_on_page: Na všetkých luxemburských minciach je portrét Jeho kráľovskej výsosti veľkovojvodu Henriho. Henri Albert Gabriel Felix Marie Guillaume je hlava stavu Luxemburska od 7. októbra 2000 . Je najstarším synom veľkovojvodu Jeana Luxemburska a veľkokňažnej Josephine-Charlotte. Designer: Yvette Gastauer-Claire
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Luxemb.
+- Rok: 2021
+- Náklad: 5.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13067-1.jpg

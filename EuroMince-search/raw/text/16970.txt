@@ -1,0 +1,21 @@
+product_id: 16970
+url: https://www.euromince.sk/sk/katalog/16970-25-cent-usa-2023-maria-tallchief-d-unc.html
+status: ok
+name: 25 cent USA 2023 Maria Tallchief "D" (UNC)
+reference: US2023QD60
+categories: none
+price_eur: 1.65
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 centov
+- Krajina: USA
+- Rok: 2023
+- Kvalita: UNC
+- Prevedenie: 91,67% Cu - 8,33% Ni
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm
+- Mincovňa: Denver
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16970-1.jpg

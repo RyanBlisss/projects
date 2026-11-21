@@ -1,0 +1,20 @@
+product_id: 5497
+url: https://www.euromince.sk/sk/20-cent-obehove/5497-20-cent-rakusko-2013-unc.html
+status: ok
+name: 20 cent Rakúsko 2013 (UNC)
+reference: AT2013OC04
+categories: 20 cent obehové
+price_eur: 0.75
+availability: Posledné kusy na sklade
+description_on_page: Na 20 centovej minci je vyobrazený palác Belvedere, najväčší barokový klenot Viedne. Tu bola v roku 1955 podpísaná nezávislosť Rakúska, preto sa pre väčšinu spája so slobodou. Belvedere sú dva nádherné paláce, Horné a Dolné Belvedere , ktoré boli postavené v 18. storočí ako letné sídlo pre princa Eugena Savojského. Okolo paláca sú rozsiahle, nádherné záhrady. Designer: Josef Kaiser
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Rakúsko
+- Rok: 2013
+- Náklad: 25.200.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5497-1.jpg

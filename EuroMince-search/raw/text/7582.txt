@@ -1,0 +1,20 @@
+product_id: 7582
+url: https://www.euromince.sk/sk/1-cent-obehove/7582-1-cent-francuzsko-2019-unc.html
+status: ok
+name: 1 cent Francúzsko 2019 (UNC)
+reference: FR2019OC08
+categories: 1 cent obehové
+price_eur: 3
+availability: Vypredané
+description_on_page: Francúzske euromince vstúpili do platnosti 1. januára 2002. Mince s hodnotou 1, 2 a 5 centov boli navrhnuté Fabrienne Courtiadovou a vyobrazujú portrét Marianne - symbol Francúzskej republiky stelesňujúci slobodu. Bronzová socha sa nachádza na Place de la Nation v Paríži. Hlavný motív doplňa 12 hviezd symbolizujúcich Európsku úniu, písmená RF - République Francaise a rok vyrazenia mince.
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Francúzsko
+- Rok: 2019
+- Náklad: 25.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7582-1.jpg

@@ -1,0 +1,20 @@
+product_id: 6763
+url: https://www.euromince.sk/sk/1-euro-obehove/6763-1-euro-belgicko-2018-kral-filip-unc.html
+status: ok
+name: 1 Euro Belgicko 2018 - Kráľ Filip (UNC)
+reference: BE2018OC02
+categories: 1 Euro obehové
+price_eur: 6
+availability: Vypredané
+description_on_page: Belgické euromince sa zmenili v roku 2014, keď kráľ Filip nastúpil na trón.
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Belgicko
+- Rok: 2018
+- Kvalita: UNC
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Mincovňa: Belgická kráľovská mincovňa
+- Poznámka: dostupná len v oficiálnych sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6763-1.jpg

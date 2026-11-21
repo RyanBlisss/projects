@@ -1,0 +1,19 @@
+product_id: 9909
+url: https://www.euromince.sk/sk/afrika/9909-angola-20-kwanza-2014-unc.html
+status: ok
+name: Angola 20 kwanza 2014 (UNC)
+reference: WC09AF0011
+categories: Mince z Afriky
+price_eur: 5.7
+availability: Posledné kusy na sklade
+description_on_page: Kwanza = 100 centimo platí od roku 1977. Prvá generácia 1977 - 1990 Prvé mince boli bez letopočtu s textom "11 de Novembro de 1975". Hodnota mincí bola 50 lwei, 1, 2, 5 a 10 kwanzas. Minca 20 kwanza existuje od roku 1978. Posledné mince prvej generácie majú letopočet 1979. Všetky mince kwanza boli CuNi. Druhá generácia 1990 - 2012 V roku 1990 sa zamenila mena 1:1 milion. Nové mince mali hodnotu 10 a 50 cêntimos (medená oceľ) a 1, 2, 5 kwanza (CuNi). Od roku 2012 bola predstavená druhá séria: 50 cêntimos (oceľ pokrytá Ni a Cu), 1 kwanza (oceľ pokrytá mosadzou), 5 a 10 kwanza (bimetál). V roku 2014 pribudla 20 kwanza (bimetál), o rok neskôr 50 a 100 kwanza.
+facts:
+- Mena: Kwanza (AOA) / cêntimo
+- Krajina: Angola
+- Rok: 2014
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.111
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9909-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9909-2.jpg

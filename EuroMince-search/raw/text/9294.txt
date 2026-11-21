@@ -1,0 +1,22 @@
+product_id: 9294
+url: https://www.euromince.sk/sk/2019/9294-2-euro-san-marino-2019-filippo-lippi-bu.html
+status: ok
+name: 2 Euro San Marino 2019 - Filippo Lippi (BU)
+reference: SM2019CK02
+categories: 2 Euro BU karty, 2019
+price_eur: 129
+availability: Posledné kusy na sklade
+description_on_page: Filippo Lippi (1406-1469) bol Taliansky renesančný maliar.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: San Marino
+- Rok: 2019
+- Náklad: 54.150
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 29.8.2019
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9294-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9294-2.jpg

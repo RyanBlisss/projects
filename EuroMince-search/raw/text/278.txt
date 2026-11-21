@@ -1,0 +1,17 @@
+product_id: 278
+url: https://www.euromince.sk/sk/1-euro-obehove/278-1-euro-san-marino-2014-unc.html
+status: ok
+name: 1 Euro San Marino 2014 (UNC)
+reference: SM2014OC02
+categories: 1 Euro obehové
+price_eur: 2
+availability: Vypredané
+description_on_page: Na minci 1 Euro je vyobrazený erb San Marína. Ten pravdepodobne vznikol v štrnástom storočí a symbolizuje slobodu a nezávislosti najstaršej republiky . Designer: Frantisek Chochola Rytec: Ettore Lorenzo Frapiccini (ELF INC) Značka: R (Rím)
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: San Marino
+- Rok: 2014
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/278-1.jpg

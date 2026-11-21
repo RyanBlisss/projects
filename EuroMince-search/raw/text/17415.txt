@@ -1,0 +1,20 @@
+product_id: 17415
+url: https://www.euromince.sk/sk/katalog/17415-5-euro-holandsko-2024-knrm-unc.html
+status: ok
+name: 5 Euro Holandsko 2024 - KNRM (UNC)
+reference: NL2024VC01
+categories: none
+price_eur: 6.5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Holandsko
+- Rok: 2024
+- Náklad: 50.000
+- Kvalita: UNC
+- Hmotnosť: 33.00 mm /  15.50 g
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17415-1.jpg

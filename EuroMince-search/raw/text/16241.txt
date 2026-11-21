@@ -1,0 +1,17 @@
+product_id: 16241
+url: https://www.euromince.sk/sk/2-euro-pamatne/16241-2-euro-lotyssko-2023-slava-ukrainai-unc.html
+status: ok
+name: 2 Euro Lotyšsko 2023 - Slava Ukrainai! (UNC)
+reference: LT2023CC01
+categories: 2 Euro pamätné
+price_eur: 3.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Lotyšsko
+- Rok: 2023
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16241-1.jpg

@@ -1,0 +1,19 @@
+product_id: 5042
+url: https://www.euromince.sk/sk/20-cent-obehove/5042-20-cent-san-marino-2017-unc.html
+status: ok
+name: 20 cent San Marino 2017  (UNC)
+reference: SM2017OC04
+categories: 20 cent obehové
+price_eur: 1.2
+availability: Vypredané
+description_on_page: Tri veže Monte Titano.
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: San Marino
+- Rok: 2017
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5042-1.jpg

@@ -1,0 +1,20 @@
+product_id: 13746
+url: https://www.euromince.sk/sk/oficialne-sady/13746-monaco-2013-sada-9-minci-bu.html
+status: ok
+name: Monaco 2013 sada 9 mincí (BU)
+reference: MC2013ST01
+categories: Oficiálne sady
+price_eur: 229
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Monaco
+- Rok: 2013
+- Náklad: 10.000
+- Kvalita: BU
+- Balenie: Folder
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13746-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13746-2.jpg

@@ -1,0 +1,20 @@
+product_id: 17503
+url: https://www.euromince.sk/sk/20-cent-obehove/17503-20-cent-francuzsko-2024-josephine-baker-unc.html
+status: ok
+name: 20 cent Francúzsko 2024 - Josephine Baker (UNC)
+reference: FR2024OC04
+categories: 20 cent obehové
+price_eur: 5.9
+availability: Posledné kusy na sklade
+description_on_page: Francúzske euromince vstúpili do platnosti 1. januára 2002. Od roku 2024 je na minci Josephine Baker.
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Francúzsko
+- Rok: 2024
+- Náklad: 25.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17503-1.jpg

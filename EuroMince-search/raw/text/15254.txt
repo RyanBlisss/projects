@@ -1,0 +1,19 @@
+product_id: 15254
+url: https://www.euromince.sk/sk/1-euro-obehove/15254-1-euro-vatikan-2022-karta-c-1-bu.html
+status: ok
+name: 1 Euro Vatikán 2022 - karta č. 1 (BU)
+reference: VT2022OC52
+categories: 1 Euro obehové
+price_eur: 9.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Vatikan
+- Rok: 2022
+- Kvalita: BU
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15254-1.jpg

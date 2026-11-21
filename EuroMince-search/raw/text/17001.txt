@@ -1,0 +1,21 @@
+product_id: 17001
+url: https://www.euromince.sk/sk/katalog/17001-2-libry-velka-britania-2023-edward-jenner-bu.html
+status: ok
+name: 2 libry Veľká Británia 2023 - Edward Jenner (BU)
+reference: UK2023P5N8
+categories: none
+price_eur: 12.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: £2
+- Krajina: Veľká Británia
+- Rok: 2021
+- Kvalita: BU
+- Prevedenie: CuNi
+- Hmotnosť: 12 g
+- Balenie: Karta
+- Iné: 28,4 mm
+- Mincovňa: The Royal Mint
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17001-1.jpg

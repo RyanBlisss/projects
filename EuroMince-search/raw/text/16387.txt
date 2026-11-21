@@ -1,0 +1,19 @@
+product_id: 16387
+url: https://www.euromince.sk/sk/portugalsko/16387-portugalsko-2023-sada-8-minci-unc.html
+status: ok
+name: Portugalsko 2023 sada 8 mincí (UNC)
+reference: PT2023SS03
+categories: Sypané sady, Portugalsko
+price_eur: 27.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Portugalsko
+- Rok: 2023
+- Náklad: 20.000 UNC/BU + 1500 Proof
+- Kvalita: UNC
+- Balenie: Blister
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16387-1.jpg

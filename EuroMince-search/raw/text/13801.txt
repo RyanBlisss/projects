@@ -1,0 +1,19 @@
+product_id: 13801
+url: https://www.euromince.sk/sk/2018/13801-vatikan-2018-sada-8-eurominci-unc-bez-foldra.html
+status: ok
+name: Vatikán 2018 sada 8 euromincí (UNC bez foldra)
+reference: VT2018SS01
+categories: Sypané sady, 2018
+price_eur: 59.5
+availability: Posledné kusy na sklade
+description_on_page: Druhá sada s novým motívom - znakom štátu Vatikán.
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Vatikan
+- Rok: 2018
+- Náklad: 60.000
+- Kvalita: BU
+- Balenie: Blister
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13801-1.jpg

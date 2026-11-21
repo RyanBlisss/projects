@@ -1,0 +1,19 @@
+product_id: 17550
+url: https://www.euromince.sk/sk/2-euro-obehove/17550-2-euro-nemecko-2024-j-unc.html
+status: ok
+name: 2 Euro Nemecko 2024 "J" (UNC)
+reference: GE2024OC51
+categories: 2 Euro obehové
+price_eur: 20
+availability: Vypredané
+description_on_page: V štátnom znaku Nemecka je orol . S poločne s rakúskym erbom je najstarším štátnym symbolom v Európe a patrí k najstarším odznakom na svete . Na minci je t radičný symbol nemeckej zvrchovanosti obklopený hviezdami, ktoré symbolizujú Európu .
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Nemecko
+- Rok: 2024
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Iné: "J" - Hamburg
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17550-1.jpg

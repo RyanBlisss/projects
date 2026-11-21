@@ -1,0 +1,22 @@
+product_id: 9928
+url: https://www.euromince.sk/sk/usa-stvrtaky/9928-25-cent-usa-2019-river-of-no-return-s-unc.html
+status: ok
+name: 25 cent USA 2019 River of no return "S" (UNC)
+reference: US2019QD014
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 1.95
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 2019
+- Náklad: 787.397
+- Kvalita: UNC
+- Prevedenie: 91,67% Copper - 8,33% Nickel
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm
+- Mincovňa: San Francisco
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9928-1.jpg

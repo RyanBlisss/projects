@@ -1,0 +1,24 @@
+product_id: 6844
+url: https://www.euromince.sk/sk/slovensko/6844-10-euro-slovensko-2018-dusan-samuel-jurkovic-proof.html
+status: ok
+name: 10 Euro Slovensko 2018 - Dušan Samuel Jurkovič (Proof bez letáka)
+reference: SK2018AG32
+categories: 10 Euro pamätné, Slovensko
+price_eur: 69.9
+availability: Vypredané
+description_on_page: Dušan Samuel Jurkovič (23. 8. 1868 – 21. 12. 1947) je jednou z najvýraznejších osobností architektúry Slovenska v 20. storočí. Jeho početné a rozmanité dielo, ktoré sa vyznačuje charakteristickým autorským prejavom, sa stalo súčasťou mnohotvárneho procesu formovania modernej slovenskej architektúry. Koncom 19. storočia navrhol stavby, ktoré patria medzi jeho najznámejšie diela inšpirované folklórom – Pustevny na Radhošti. V roku 1928 vytvoril jedno z ikonických diel modernej architektúry – Mohylu Milana Rastislava Štefánika na Bradle. Do tohto diela sa naplno premietli jeho idey v oblasti pamätníkovej tvorby. Jurkovičovu všestrannosť dokladujú aj industriálne stavby, ktoré vytvoril v tridsiatych rokoch minulého storočia. Medzi nimi majú výnimočné postavenie stanice lanovej dráhy na Lomnický štít vo Vysokých Tatrách. Lícna strana: Na líci mince sú zobrazené dve vrcholné architektonické diela Dušana Samuela Jurkoviča – mohyla Milana Rastislava Štefánika na Bradle a vrcholová stanica lanovky na Lomnickom štíte. Štátny znak Slovenskej republiky je v spodnej časti mincového poľa. Pod ním sú v dvoch riadkoch letopočet 2018 a názov štátu SLOVENSKO. Označenie nominálnej hodnoty mince 10 EURO je v hornej časti mincového poľa. Štylizované iniciálky autora výtvarného návrhu mince Karola Lička KL a značka Mincovne Kremnica, ktorú tvorí skratka MK umiestnená medzi dvoma razidlami, sú vpravo od mohyly. Rubová strana: Na rube mince je zobrazený portrét Dušana Samuela Jurkoviča, ktorý je v pravej hornej a spodnej časti mincového poľa doplnený motívmi vitráží z jeho architektonických diel. Medzi vitrážami sú v riadkoch uvedené mená a priezvisko „DUŠAN SAMUEL JURKOVIČ“ a letopočty jeho narodenia a úmrtia 1868 – 1947. Údaje o minci Autor: Karol Ličko Materiál: Ag 900, Cu 100 Hmotnosť: 18 g Priemer: 34 mm Hrana: nápis: „OSOBNOSŤ SLOVENSKEJ ARCHITEKTÚRY“ Výrobca: Mincovňa Kremnica Rytec: Filip Čerťaský Náklad: v bežnom vyhotovení 2 550 ks v proof vyhotovení 5 050 ks Emisia: 10. 7. 2018 zdroj: nbs.sk
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Slovensko
+- Rok: 2018
+- Náklad: 5.050
+- Kvalita: Proof
+- Prevedenie: Ag 900/1000
+- Hmotnosť: 18 g
+- Balenie: Etui
+- Iné: 34 mm
+- Dátum emisie: 10.7.2018
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6844-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6844-2.jpg

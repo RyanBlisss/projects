@@ -1,0 +1,22 @@
+product_id: 17296
+url: https://www.euromince.sk/sk/slovensko/17296-slovensko-2024-sada-14-minci-20-rokov-od-vstupu-ceska-a-slovenska-do-eu-bu.html
+status: ok
+name: Slovensko 2024 sada 14 mincí - 20 rokov od vstupu Česka a Slovenska do EU (BU)
+reference: SK2024ST01
+categories: Oficiálne sady, Slovensko
+price_eur: 64.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro + 88 Kč
+- Mena: Euro a české koruny
+- Krajina: Slovensko a Česká republika
+- Rok: 2024
+- Náklad: 15.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Kremnica a Česká mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17296-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17296-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17296-3.jpg

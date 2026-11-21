@@ -1,0 +1,20 @@
+product_id: 17509
+url: https://www.euromince.sk/sk/1-cent-obehove/17509-1-cent-vatikan-2024-bu.html
+status: ok
+name: 1 cent Vatikán 2024 (BU)
+reference: VT2024OC08
+categories: 1 cent obehové
+price_eur: 5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Vatikan
+- Rok: 2024
+- Náklad: 37.000 BU + 4.000 Proof
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17509-1.jpg

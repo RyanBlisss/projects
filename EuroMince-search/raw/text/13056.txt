@@ -1,0 +1,20 @@
+product_id: 13056
+url: https://www.euromince.sk/sk/oficialne-bu-sady/13056-san-marino-2021-sada-8-minci-bu.html
+status: ok
+name: San Marino 2021 sada 8 mincí (BU)
+reference: SM2021ST03
+categories: Oficiálne BU sady
+price_eur: 39.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: San Marino
+- Rok: 2021
+- Náklad: 11.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13056-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13056-2.jpg

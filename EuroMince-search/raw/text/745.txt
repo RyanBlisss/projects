@@ -1,0 +1,21 @@
+product_id: 745
+url: https://www.euromince.sk/sk/1-euro-obehove/745-1-euro-grecko-2004-unc.html
+status: ok
+name: 1 Euro Grécko 2004 (UNC)
+reference: GR2004OC02
+categories: 1 Euro obehové
+price_eur: 2.5
+availability: Posledné kusy na sklade
+description_on_page: Sova je symbolom bohyne Athény. Bola vyobrazená už aj na starovekej gréckej tetradrachme v 5. storočí pred našim letopočtom. Athéna je v gréckej mytologii dcérou najvyššieho boha Dia. Je bohyňou múdrosti, víťaznej vojny, ochránkyňa statočnosti, práva, spravodlivosti a umenia.
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Grécko
+- Rok: 2004
+- Náklad: 9.970.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Emisná cena: 1 Euro
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/745-1.jpg

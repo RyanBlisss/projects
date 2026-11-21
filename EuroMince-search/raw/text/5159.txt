@@ -1,0 +1,20 @@
+product_id: 5159
+url: https://www.euromince.sk/sk/1-cent-obehove/5159-1-cent-vatikan-2008-bu.html
+status: ok
+name: 1 cent Vatikán 2008 (BU)
+reference: VT2008OC08
+categories: 1 cent obehové
+price_eur: 9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Vatikan
+- Rok: 2008
+- Náklad: 91.400
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5159-1.jpg

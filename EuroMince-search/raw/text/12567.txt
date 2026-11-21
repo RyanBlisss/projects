@@ -1,0 +1,18 @@
+product_id: 12567
+url: https://www.euromince.sk/sk/europa/12567-bulharsko-2-leva-2018-unc.html
+status: ok
+name: Bulharsko 2 Leva 2018 (UNC)
+reference: WC09EU2012
+categories: Mince z Európy
+price_eur: 4.55
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2
+- Mena: Leva
+- Krajina: Bulharsko
+- Rok: 2018
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12567-1.jpg

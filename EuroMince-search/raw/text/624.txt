@@ -1,0 +1,18 @@
+product_id: 624
+url: https://www.euromince.sk/sk/sypane-sady/624-sada-8-minci-spanielsko-2006-unc.html
+status: ok
+name: Sada 8 mincí Španielsko 2006 (UNC)
+reference: SP2006SS01
+categories: Sypané sady
+price_eur: 9.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Španielsko
+- Rok: 2006
+- Náklad: 4.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/624-1.jpg

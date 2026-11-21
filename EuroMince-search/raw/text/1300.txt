@@ -1,0 +1,20 @@
+product_id: 1300
+url: https://www.euromince.sk/sk/oficialne-sady/1300-portugalsko-2008-sada-8-minci-bu.html
+status: ok
+name: Portugalsko 2008 sada 8 mincí (BU)
+reference: PT2008ST01
+categories: Oficiálne sady
+price_eur: 49
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Portugalsko
+- Rok: 2008
+- Náklad: 15.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1300-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1300-2.jpg

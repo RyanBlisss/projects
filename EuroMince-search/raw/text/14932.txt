@@ -1,0 +1,23 @@
+product_id: 14932
+url: https://www.euromince.sk/sk/750-euro-pamatne/14932-75-euro-portugalsko-2022-magellan-conclusion-1522-unc.html
+status: ok
+name: 7,5 Euro Portugalsko 2022 - Magellan: Conclusion 1522 (UNC)
+reference: PT2022VC09
+categories: 7,50 Euro pamätné
+price_eur: 9.9
+availability: Vypredané
+description_on_page: Táto minca od Luísa Filipe de Abreu je štvrtou a poslednou v pamätnej sérii "Plavba okolo Zeme pred 500 rokmi". M inca pripomína záver eposu, čím sa séria dopĺňa. Na oboch stranách mince vidíme loď Victoria, ktorá sa vracia do prístavu s ťažko poškodenými plachtami, a armilárnu guľu, symbol pokroku v umení navigácie, ku ktorému Magellan svojou cestou prispel.
+facts:
+- Nominálna hodnota: 7,50 Euro
+- Krajina: Portugalsko
+- Rok: 2022
+- Náklad: 50.000
+- Kvalita: BU
+- Prevedenie: Ag 500
+- Hmotnosť: 13,5 g
+- Balenie: Zap. sáčok
+- Iné: Diameter Ø 33 mm
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14932-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14932-2.jpg

@@ -1,0 +1,17 @@
+product_id: 16598
+url: https://www.euromince.sk/sk/oficialne-sady/16598-benelux-2008-sada-24-eurominci-medaila-bu.html
+status: ok
+name: BeNeLux 2008 - sada 24 euromincí + medaila (BU)
+reference: BX2008ST01
+categories: Oficiálne sady
+price_eur: 85
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3 x 3,88 Euro
+- Rok: 2008
+- Náklad: 12.500
+- Kvalita: BU
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16598-1.jpg

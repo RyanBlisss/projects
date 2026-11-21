@@ -1,0 +1,19 @@
+product_id: 7857
+url: https://www.euromince.sk/sk/oficialne-sady/7857-8-dielna-sada-holandsko-2008-svadobna-sada-bu.html
+status: ok
+name: Holandsko 2008 svadobná sada 8 mincí (BU)
+reference: NL2008ST06
+categories: Oficiálne sady
+price_eur: 19
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Holandsko
+- Rok: 2008
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7857-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7857-2.jpg

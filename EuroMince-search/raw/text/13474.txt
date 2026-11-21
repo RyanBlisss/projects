@@ -1,0 +1,21 @@
+product_id: 13474
+url: https://www.euromince.sk/sk/2012/13474-2-euro-belgicko-2012-75-vyrocie-hudobnej-sutaze-kralovnej-alzbety-bu-karta.html
+status: ok
+name: 2 Euro Belgicko 2012 - 75. výročie hudobnej súťaže Královnej Alžbety (BU karta)
+reference: BE2012CK01
+categories: 2 Euro BU karty, 2012
+price_eur: 19.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Belgicko
+- Rok: 2012
+- Náklad: 6.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13474-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13474-2.jpg

@@ -1,0 +1,23 @@
+product_id: 14322
+url: https://www.euromince.sk/sk/rakusko/14322-5-euro-rakusko-2015-netopier-bu.html
+status: ok
+name: 5 Euro Rakúsko 2015 Netopier (BU)
+reference: AT2015VC56
+categories: 5 Euro pamätné, Rakúsko
+price_eur: 17.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Rakúsko
+- Rok: 2015
+- Náklad: 50.000
+- Kvalita: BU
+- Prevedenie: Ag 800
+- Hmotnosť: 10 g / 8 g Ag
+- Balenie: Karta
+- Iné: 28,5 mm
+- Dátum emisie: 3.12.2014
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14322-1.jpg

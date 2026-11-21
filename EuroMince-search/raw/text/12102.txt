@@ -1,0 +1,23 @@
+product_id: 12102
+url: https://www.euromince.sk/sk/portugalsko/12102-5-euro-portugalsko-2020-gotika-unc.html
+status: ok
+name: 5 Euro Portugalsko 2020 - Gotika (UNC)
+reference: PT2020VC19
+categories: 5 Euro pamätné, Portugalsko
+price_eur: 7.25
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Portugalsko
+- Rok: 2020
+- Náklad: 20.000
+- Kvalita: UNC
+- Prevedenie: Cu/Ni
+- Hmotnosť: 14 g
+- Balenie: Zap. sáčok
+- Iné: Diameter 30 mm
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12102-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12102-2.jpg

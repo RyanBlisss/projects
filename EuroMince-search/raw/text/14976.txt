@@ -1,0 +1,22 @@
+product_id: 14976
+url: https://www.euromince.sk/sk/10-euro-pamatne/14976-10-euro-portugalsko-2004-letne-olympijske-hry-unc.html
+status: ok
+name: 10 Euro Portugalsko 2004 - Letné olympijské hry (UNC)
+reference: PT2004XC01
+categories: 10 Euro pamätné
+price_eur: 13.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Portugalsko
+- Rok: 2004
+- Kvalita: UNC
+- Prevedenie: Ag 500
+- Hmotnosť: 27 g
+- Balenie: Zap. sáčok
+- Iné: 40 mm
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14976-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14976-2.jpg

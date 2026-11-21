@@ -1,0 +1,21 @@
+product_id: 15246
+url: https://www.euromince.sk/sk/2022/15246-2-euro-vatikan-2022-papez-pavol-vi-bu.html
+status: ok
+name: 2 Euro Vatikán 2022 - Pápež Pavol VI. (BU)
+reference: VT2022CK02
+categories: 2 Euro BU karty, 2022
+price_eur: 32.9
+availability: Posledné kusy na sklade
+description_on_page: Giovanni Battista Montini - od 1963 známy ako Pavol VI.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Vatikan
+- Rok: 2022
+- Náklad: 68.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Folder
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15246-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15246-2.jpg

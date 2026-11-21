@@ -1,0 +1,17 @@
+product_id: 12928
+url: https://www.euromince.sk/sk/katalog/12928-tunisko-6-minci-1960-2007-unc.html
+status: ok
+name: Tunisko 6 mincí 1960-2007 (UNC)
+reference: WC01AF2013
+categories: none
+price_eur: 7.15
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Krajina: Tunisko
+- Rok: 1960-2007
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: KM: 280, 281, 282, 306, 307, 308
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12928-1.jpg

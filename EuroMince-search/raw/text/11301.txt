@@ -1,0 +1,14 @@
+product_id: 11301
+url: https://www.euromince.sk/sk/vatikan/11301-obal-na-2-euro-vatikan-2005-20-svetovy-den-mladeze-kolin-ad-rynom.html
+status: ok
+name: Obal na 2 Euro Vatikán 2005 - 20. svetový deň mládeže - Kolín ad Rýnom
+reference: VT2005PB01
+categories: Zbieram iné, Originálne púzdra, Vatikán - 2 Euro
+price_eur: 12
+availability: Vypredané
+description_on_page: none
+facts:
+- Krajina: Vatikan
+- Rok: 2005
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11301-1.jpg

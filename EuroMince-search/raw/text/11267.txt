@@ -1,0 +1,23 @@
+product_id: 11267
+url: https://www.euromince.sk/sk/grecko/11267-10-euro-grecko-2020-bitka-pri-salamine-proof.html
+status: ok
+name: 10 Euro Grécko 2020 - Bitka pri Salamíne (Proof)
+reference: GR2020XC75
+categories: 10 Euro pamätné, Grécko
+price_eur: 109
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Grécko
+- Rok: 2020
+- Náklad: 3.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 34,1 g
+- Balenie: Etui
+- Iné: 40 mm
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11267-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11267-2.jpg

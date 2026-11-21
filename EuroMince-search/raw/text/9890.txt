@@ -1,0 +1,20 @@
+product_id: 9890
+url: https://www.euromince.sk/sk/vatikan/9890-2-euro-vatikan-2019-sixtinska-kaplnka-numisbrief-bu.html
+status: ok
+name: 2 Euro Vatikán 2019 - Sixtínska kaplnka numisbrief (BU)
+reference: VT2019CK12
+categories: 2 Euro BU karty, Vatikán
+price_eur: 53.5
+availability: Vypredané
+description_on_page: Sixtínska kaplnka je súčasťou Apoštolského paláca vo Vatikáne. Kaplnku si dal postaviť pápež Sixtus IV. v rokoch 1473 – 1484 ako vlastnú, súkromnú kaplnku. Ako podklad pre stavbu slúžili plány Giovanniho de Dolciho a Baccia Pontelliho. Sixtínska kaplnka je preslávená najmä freskovou výzdobou stien a stropu dielami talianskych renesančných umelcov ako Pinturicchio, Sandro Botticelli, Cosimo Roselli, ... Zároveň je aj živým sakrálnym priestorom, od roku 1870 je totiž pravidelným miestom konania tzv. konkláve, t. j. voľby nového pontifika.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Vatikan
+- Rok: 2019
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Folder
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9890-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9890-2.jpg

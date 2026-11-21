@@ -1,0 +1,25 @@
+product_id: 8790
+url: https://www.euromince.sk/sk/taliansko/8790-5-euro-taliansko-2019-50-rokov-carabinieri-na-ochranu-pamiatok-proof.html
+status: ok
+name: 5 Euro Taliansko 2019 - 50 rokov carabinieri na ochranu pamiatok (Proof)
+reference: IT2019VXC02
+categories: 5 Euro pamätné, Taliansko
+price_eur: 42
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Taliansko
+- Rok: 2019
+- Náklad: 5.000
+- Kvalita: Proof
+- Prevedenie: bronz / CuNi
+- Hmotnosť: 9,5 g
+- Balenie: Etui
+- Iné: 27,5 mm
+- Dátum emisie: 29.4.2019
+- Emisná cena: 30 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8790-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8790-2.jpg

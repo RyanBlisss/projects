@@ -1,0 +1,19 @@
+product_id: 13045
+url: https://www.euromince.sk/sk/cyprus/13045-cyprus-2021-sada-minci-bu.html
+status: ok
+name: Cyprus 2021 sada mincí (BU)
+reference: CY2021ST01
+categories: Oficiálne sady, Cyprus
+price_eur: 29.9
+availability: Na sklade
+description_on_page: Cyprus patrí do menovej únie od 1.1.2008. Cyperská libra bola nahradená pri fixnom kurze 1€ = 0,585274 CYP. Autormi sú americký umelec Erik Maell a grécka umelkyňa Tatiana Soteropoulos. 1 a 2 euro mince vyobrazujú balvan Pomos - modlu v tvare kríža, ktorá vznikla 3000 rokov pred našim letopočtom a našli ju pri dedine Pomos. Je to typický príklad prehistorického umenia na Cypre a symbol postavenia ostrova v centre civilizácie. Na minciach 10 cent, 20 cent a 50 cent sa nachádza kyrénska obchodná loď zo štvrtého storočia pred naším letopočtom, ktorá symbolizuje námornú históriu ostrova a jeho kľúčovú úlohu v obchodnej výmene. 1, 2 a 5 centové mince nám ukážu symbol muflóna, typického predstaviteľa cyperskej fauny, ktorá reprezentuje prírodu na ostrove. Názov Cyprus je na minci gréckymi aj latinskými písmenami, čo reprezentuje zastúpenie grékov aj turkov na Cypre.
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Cyprus
+- Rok: 2021
+- Náklad: 5.000
+- Kvalita: BU
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13045-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13045-2.jpg

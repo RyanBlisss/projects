@@ -1,0 +1,3 @@
+product_id: 13024
+url: https://www.euromince.sk/sk/oceania/13024-50-cent-niue-2008-futbal-proof.html
+status: 404, the sitemap lists this URL but the page is gone

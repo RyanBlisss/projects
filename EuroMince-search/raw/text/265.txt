@@ -1,0 +1,19 @@
+product_id: 265
+url: https://www.euromince.sk/sk/2-euro-proof-/265-2-euro-francuzsko-2012-100-vyrocie-narodenia-abbe-pierre-proof.html
+status: ok
+name: 2 Euro Francúzsko 2012 -100. výročie narodenia Abbé Pierre (Proof)
+reference: FR2012CP21
+categories: 2 Euro proof
+price_eur: 27
+availability: Vypredané
+description_on_page: Proof minca v etui s číslovaným certifikátom
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Francúzsko
+- Rok: 2012
+- Náklad: 10.000
+- Kvalita: Proof
+- Balenie: Etui
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/265-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/265-2.jpg

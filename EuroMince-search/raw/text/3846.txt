@@ -1,0 +1,20 @@
+product_id: 3846
+url: https://www.euromince.sk/sk/1-euro-obehove/3846-1-euro-spanielsko-2004-unc.html
+status: ok
+name: 1 Euro Španielsko 2004 (UNC)
+reference: SP2004OC02
+categories: 1 Euro obehové
+price_eur: 3.2
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Španielsko
+- Rok: 2004
+- Náklad: 98.700.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3846-1.jpg

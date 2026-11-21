@@ -1,0 +1,20 @@
+product_id: 8702
+url: https://www.euromince.sk/sk/2013/8702-2-euro-taliansko-2013-200-rokov-od-narodenia-giuseppe-verdiho-bu.html
+status: ok
+name: 2 Euro Taliansko 2013 - 200. rokov od narodenia Giuseppe Verdiho (BU)
+reference: IT2013CK02
+categories: 2 Euro BU karty, 2013
+price_eur: 19.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2013
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8702-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8702-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8702-3.jpg

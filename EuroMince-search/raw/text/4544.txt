@@ -1,0 +1,18 @@
+product_id: 4544
+url: https://www.euromince.sk/sk/5-euro-pamatne/4544-5-euro-belgicko-2017-transplantacia-srdca-proof.html
+status: ok
+name: 5 Euro Belgicko 2017 Transplantácia srdca  (Proof)
+reference: BE2017VC70
+categories: 5 Euro pamätné
+price_eur: 41.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Belgicko
+- Rok: 2017
+- Kvalita: Proof
+- Balenie: Etui
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4544-1.jpg

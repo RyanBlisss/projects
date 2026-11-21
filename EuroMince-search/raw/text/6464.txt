@@ -1,0 +1,19 @@
+product_id: 6464
+url: https://www.euromince.sk/sk/estonsko/6464-sada-10-eurominci-estonsko-2018-bu.html
+status: ok
+name: Sada 10 euromincí Estónsko 2018 (BU)
+reference: ET2018ST01
+categories: Oficiálne sady, Estónsko
+price_eur: 135
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 7.88 Euro
+- Krajina: Estónsko
+- Rok: 2018
+- Náklad: 5.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6464-1.jpg

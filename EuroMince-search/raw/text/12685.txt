@@ -1,0 +1,19 @@
+product_id: 12685
+url: https://www.euromince.sk/sk/taliansko/12685-taliansko-2005-sada-s-5-euro-pamatnou-mincou-proof.html
+status: ok
+name: Taliansko 2005 sada s 5 Euro pamätnou mincou  (Proof)
+reference: IT2005ST03
+categories: Oficiálne sady, Taliansko
+price_eur: 95
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 8,88 Euro
+- Krajina: Taliansko
+- Rok: 2005
+- Náklad: 12.000
+- Kvalita: Proof
+- Balenie: Etui
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12685-1.jpg

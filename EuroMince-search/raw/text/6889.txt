@@ -1,0 +1,20 @@
+product_id: 6889
+url: https://www.euromince.sk/sk/2-euro-obehove/6889-2-euro-spanielsko-2001-unc.html
+status: ok
+name: 2 Euro Španielsko 2001 (UNC)
+reference: SP2001OC01
+categories: 2 Euro obehové
+price_eur: 7.9
+availability: Vypredané
+description_on_page: Juan Carlos I - kráľ Španielska bol vyobrazený na mincianch 1999-2014, pričom design mince sa menil v roku 2010.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Španielsko
+- Rok: 2001
+- Náklad: 140.100.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6889-1.jpg

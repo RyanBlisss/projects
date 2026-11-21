@@ -1,0 +1,19 @@
+product_id: 17539
+url: https://www.euromince.sk/sk/5-cent-obehove/17539-5-cent-nemecko-2024-d-unc.html
+status: ok
+name: 5 cent Nemecko 2024 "D" (UNC)
+reference: GE2024OC26
+categories: 5 cent obehové
+price_eur: 2
+availability: Vypredané
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Nemecko
+- Rok: 2024
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "D" - Mníchov
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17539-1.jpg

@@ -1,0 +1,3 @@
+product_id: 16119
+url: https://www.euromince.sk/sk/investicne-zlato/16119-4-euro-rakusko-2022-wiener-philharmoniker-1-25-oz.html
+status: 404, the sitemap lists this URL but the page is gone

@@ -1,0 +1,19 @@
+product_id: 3388
+url: https://www.euromince.sk/sk/1-cent-obehove/3388-1-cent-san-marino-2012-unc.html
+status: ok
+name: 1 cent San Marino 2012 (UNC)
+reference: SM2012OC08
+categories: 1 cent obehové
+price_eur: 3.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: San Marino
+- Rok: 2012
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3388-1.jpg

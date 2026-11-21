@@ -1,0 +1,20 @@
+product_id: 845
+url: https://www.euromince.sk/sk/slovinsko/845-pamatne-minca-3-euro-slovinsko-2014-unc.html
+status: ok
+name: 3 Euro Slovinsko 2014 - Janez Puhar (UNC)
+reference: SL2014OC51
+categories: 3 Euro pamätné, Slovinsko
+price_eur: 4.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3 Euro
+- Krajina: Slovinsko
+- Rok: 2014
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Emisná cena: 3 Euro
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/845-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/845-2.jpg

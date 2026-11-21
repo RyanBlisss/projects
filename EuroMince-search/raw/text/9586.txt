@@ -1,0 +1,19 @@
+product_id: 9586
+url: https://www.euromince.sk/sk/nemecko/9586-5x5-euro-nemecko-adfgj-2019-stredna-zona-proof.html
+status: ok
+name: 5 Euro Nemecko 2019 "ADFGJ" Stredná zóna (5x Proof)
+reference: GE2019VC99
+categories: 5 Euro pamätné, Nemecko
+price_eur: 129
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Nemecko
+- Rok: 2019
+- Náklad: 80.000
+- Kvalita: Proof
+- Balenie: Etui
+- Iné: ADFGJ sada
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9586-1.jpg

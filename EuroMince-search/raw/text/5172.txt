@@ -1,0 +1,19 @@
+product_id: 5172
+url: https://www.euromince.sk/sk/2017/5172-2-euro-grecko-2017-nikos-kazantzakis-bu-karta.html
+status: ok
+name: 2 Euro Grécko 2017 - Nikos Kazantzakis (BU karta)
+reference: GR2017CK01
+categories: 2 Euro BU karty, 2017
+price_eur: 12.9
+availability: Vypredané
+description_on_page: Nikos Kazantzakis (1883-1957) je najvýznamnejší grécky spisovateľ a filozof 20. storočia. Celosvetovo sa stal známym až po roku 1964, keď bol natočený film Grék Zorba podľa jeho hlavného románu.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Grécko
+- Rok: 2017
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5172-1.jpg

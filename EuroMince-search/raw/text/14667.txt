@@ -1,0 +1,21 @@
+product_id: 14667
+url: https://www.euromince.sk/sk/2022/14667-2-euro-spanielsko-2022-narodny-park-garajonay-proof.html
+status: ok
+name: 2 Euro Španielsko 2022 - Národný park Garajonay (Proof)
+reference: SP2022CP01
+categories: 2 Euro proof, 2022
+price_eur: 26.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Španielsko
+- Rok: 2022
+- Náklad: 5.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14667-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14667-2.jpg

@@ -1,0 +1,3 @@
+product_id: 12516
+url: https://www.euromince.sk/sk/afrika/12516-kena-40-shilling-2003-unc.html
+status: 404, the sitemap lists this URL but the page is gone

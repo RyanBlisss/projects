@@ -1,0 +1,19 @@
+product_id: 836
+url: https://www.euromince.sk/sk/sypane-sady/836-sada-8-talianskych-minci-2002-unc.html
+status: ok
+name: Sada 8 talianskych mincí 2002 (UNC)
+reference: IT2002SS01
+categories: Sypané sady
+price_eur: 8.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Taliansko
+- Rok: 2002
+- Náklad: 4.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/836-1.jpg

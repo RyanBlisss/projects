@@ -1,0 +1,3 @@
+product_id: 9075
+url: https://www.euromince.sk/sk/taliansko/9075-poskodena-2-euro-taliansko-2019-500-vyrocie-umrtia-leonarda-da-vinci-unc.html
+status: 404, the sitemap lists this URL but the page is gone

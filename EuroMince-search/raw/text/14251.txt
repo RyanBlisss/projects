@@ -1,0 +1,22 @@
+product_id: 14251
+url: https://www.euromince.sk/sk/portugalsko/14251-5-euro-portugalsko-2022-klima-unc.html
+status: ok
+name: 5 Euro Portugalsko 2022 - Klima (UNC)
+reference: PT2022VC401
+categories: 5 Euro pamätné, Portugalsko
+price_eur: 7.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Portugalsko
+- Rok: 2022
+- Kvalita: UNC
+- Prevedenie: Cu/Ni 10g Ø 30mm
+- Hmotnosť: 14 g
+- Balenie: Zap. sáčok
+- Iné: Diameter 30 mm
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14251-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14251-2.jpg

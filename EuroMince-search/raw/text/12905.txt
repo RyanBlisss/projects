@@ -1,0 +1,17 @@
+product_id: 12905
+url: https://www.euromince.sk/sk/katalog/12905-singapur-5-minci-2013-2016-unc.html
+status: ok
+name: Singapur 5 mincí 2013-2016 (UNC)
+reference: WC01AZ2024
+categories: none
+price_eur: 7.15
+availability: Vypredané
+description_on_page: none
+facts:
+- Krajina: Singapur
+- Rok: 2013-2016
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: KM: 345, 346, 347, 348, 314
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12905-1.jpg

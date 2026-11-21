@@ -1,0 +1,18 @@
+product_id: 15597
+url: https://www.euromince.sk/sk/oficialne-sady/15597-finsko-2003-sada-8-eurominci-bu.html
+status: ok
+name: Fínsko 2003 - sada 8 euromincí (BU)
+reference: FI2003ST02
+categories: Oficiálne sady
+price_eur: 17
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Fínsko
+- Rok: 2003
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15597-1.jpg

@@ -1,0 +1,23 @@
+product_id: 14720
+url: https://www.euromince.sk/sk/10-euro-pamatne/14720-10-euro-finsko-2003-anders-chydenius-proof.html
+status: ok
+name: 10 Euro Fínsko 2003 - Anders Chydenius (Proof)
+reference: FI2003XC32
+categories: 10 Euro pamätné
+price_eur: 19.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Fínsko
+- Rok: 2003
+- Náklad: 30.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 25,5 g
+- Balenie: Kapsula
+- Iné: 38.6 mm
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14720-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14720-2.jpg

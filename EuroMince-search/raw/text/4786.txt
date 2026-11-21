@@ -1,0 +1,21 @@
+product_id: 4786
+url: https://www.euromince.sk/sk/1-euro-obehove/4786-1-euro-belgicko-2005-unc.html
+status: ok
+name: 1 Euro Belgicko 2005 (UNC)
+reference: BE2005OC02
+categories: 1 Euro obehové
+price_eur: 10.5
+availability: Vypredané
+description_on_page: Národná strana mince vyobrazuje portrét jeho výsosti Alberta II., kráľa Belgicka
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Belgicko
+- Rok: 2005
+- Náklad: 53.100
+- Kvalita: UNC
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Mincovňa: Belgická kráľovská mincovňa
+- Poznámka: Dostupná len v ofic.sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4786-1.jpg

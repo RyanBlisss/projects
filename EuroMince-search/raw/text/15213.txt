@@ -1,0 +1,23 @@
+product_id: 15213
+url: https://www.euromince.sk/sk/rakusko/15213-10-euro-rakusko-2022-nechtik-proof.html
+status: ok
+name: 10 Euro Rakúsko 2022 - Nechtík (Proof)
+reference: AT2022XC28
+categories: 10 Euro pamätné, Rakúsko
+price_eur: 46
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Rakúsko
+- Rok: 2022
+- Náklad: 30.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 15,56 g  (1/2 oz)
+- Balenie: Etui
+- Iné: 32 mm
+- Dátum emisie: 14.9.2022
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15213-1.jpg

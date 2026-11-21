@@ -1,0 +1,19 @@
+product_id: 3998
+url: https://www.euromince.sk/sk/oficialne-sady/3998-prva-sada-slovenskych-minci-2009-proof.html
+status: ok
+name: Prvá sada Slovenských mincí 2009 (Proof)
+reference: SK2009PS01
+categories: Oficiálne sady
+price_eur: 43
+availability: Vypredané
+description_on_page: Prvý súbor slovenských euromincí 2009 - vo vyhotovení FDC. Súbor obsahuje všetky slovenské euromince a ako raritu aj strieborný žetón pripomínajúci zavedenie novej meny. Žetón má špeciálny sklopný efekt - naklapaním žetónu sa mení znak Sk na €.
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovensko
+- Rok: 2009
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3998-1.jpg

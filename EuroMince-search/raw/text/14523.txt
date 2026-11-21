@@ -1,0 +1,18 @@
+product_id: 14523
+url: https://www.euromince.sk/sk/katalog/14523-bolivia-6-minci-2008-2010-unc.html
+status: ok
+name: Bolívia 6 mincí 2008-2010 (UNC)
+reference: WC01AM2040
+categories: none
+price_eur: 6.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Krajina: Bolivia
+- Rok: 2008-2010
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km. 214-219
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14523-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14523-2.jpg

@@ -1,0 +1,3 @@
+product_id: 12937
+url: https://www.euromince.sk/sk/afrika/12937-lesotho-7-minci-1996-2018-unc.html
+status: 404, the sitemap lists this URL but the page is gone

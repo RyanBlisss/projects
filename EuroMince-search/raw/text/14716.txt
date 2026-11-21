@@ -1,0 +1,23 @@
+product_id: 14716
+url: https://www.euromince.sk/sk/rakusko/14716-5-euro-rakusko-2010-skok-na-lyziach-unc.html
+status: ok
+name: 5 Euro Rakúsko 2010 Skok na lyžiach (UNC)
+reference: AT2010VC32
+categories: 5 Euro pamätné, Rakúsko
+price_eur: 9.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Rakúsko
+- Rok: 2010
+- Náklad: 225.000
+- Kvalita: UNC
+- Prevedenie: Striebro
+- Hmotnosť: 10 g
+- Balenie: Karta
+- Iné: 28,5 mm
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14716-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14716-2.jpg

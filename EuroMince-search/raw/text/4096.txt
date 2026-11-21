@@ -1,0 +1,21 @@
+product_id: 4096
+url: https://www.euromince.sk/sk/20-cent-obehove/4096-20-cent-belgicko-2001-unc.html
+status: ok
+name: 20 cent Belgicko 2001 (UNC)
+reference: BE2001OC04
+categories: 20 cent obehové
+price_eur: 10
+availability: Posledné kusy na sklade
+description_on_page: Národná strana mince vyobrazuje portrét jeho výsosti Alberta II., kráľa Belgicka
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Belgicko
+- Rok: 2001
+- Náklad: 40.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Belgická kráľovská mincovňa
+- Poznámka: Dostupná len v ofic.sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4096-1.jpg

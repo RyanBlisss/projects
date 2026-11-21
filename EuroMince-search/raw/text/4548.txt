@@ -1,0 +1,20 @@
+product_id: 4548
+url: https://www.euromince.sk/sk/1-euro-obehove/4548-1-euro-monaco-2002-unc.html
+status: ok
+name: 1 Euro Monaco 2002 (UNC)
+reference: MC2002OC02
+categories: 1 Euro obehové
+price_eur: 13.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Monaco
+- Rok: 2002
+- Náklad: 512.500
+- Kvalita: UNC
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4548-1.jpg

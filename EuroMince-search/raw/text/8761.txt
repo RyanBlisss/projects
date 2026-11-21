@@ -1,0 +1,18 @@
+product_id: 8761
+url: https://www.euromince.sk/sk/oficialne-sady/8761-sada-8-holandskych-minci-2019-maastricht-unc.html
+status: ok
+name: Holandsko 2019 sada 8 mincí Maastricht (UNC)
+reference: NL2019ST02
+categories: Oficiálne sady
+price_eur: 13.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Holandsko
+- Rok: 2019
+- Kvalita: UNC
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8761-1.jpg

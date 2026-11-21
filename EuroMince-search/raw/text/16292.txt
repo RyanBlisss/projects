@@ -1,0 +1,20 @@
+product_id: 16292
+url: https://www.euromince.sk/sk/1-cent-obehove/16292-1-cent-portugalsko-2023-unc.html
+status: ok
+name: 1 cent Portugalsko 2023 (UNC)
+reference: PT2023OC08
+categories: 1 cent obehové
+price_eur: 2.9
+availability: Vypredané
+description_on_page: Portugalské euromince majú tri rôzne návrhy, aj keď na prvý pohľad sa môžu zdať rovnaké; vyobrazujú staré portugalské kráľovské pečate. Ide o kruh so siedmymi hradmi a piatimi štátnymi znakmi (rovnako ako na vlajke Portugalska) a nápis PORTUGAL. Všetky dizajny navrhol Vítor Manuel Fernandes dos Santos. Na obvode je 12 hviezd Európskej únie a rok vyrazenia. Na 1 centovej minci je kráľovská pečať z roku 1134.
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Portugalsko
+- Rok: 2023
+- Náklad: 20.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16292-1.jpg

@@ -1,0 +1,17 @@
+product_id: 10198
+url: https://www.euromince.sk/sk/oficialne-sady/10198-litva-2020-oficialna-sada-minci-bu.html
+status: ok
+name: Litva 2020 oficiálna sada mincí (BU)
+reference: LI2020ST01
+categories: Oficiálne sady
+price_eur: 49
+availability: Vypredané
+description_on_page: none
+facts:
+- Krajina: Litva
+- Rok: 2020
+- Kvalita: BU
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10198-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10198-2.jpg

@@ -1,0 +1,17 @@
+product_id: 17153
+url: https://www.euromince.sk/sk/4-euro-pamaetne/17153-4-euro-chorvatsko-2024-trsatsky-drak-proof.html
+status: ok
+name: 4 Euro Chorvátsko 2024 - Trsatsky drak (Proof)
+reference: HO2024XC01
+categories: 4 Euro pamätné
+price_eur: 64.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 4 Euro
+- Krajina: Chorvátsko
+- Rok: 2024
+- Balenie: Etui
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17153-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17153-2.jpg

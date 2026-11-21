@@ -1,0 +1,24 @@
+product_id: 12389
+url: https://www.euromince.sk/sk/slovensko/12389-10-euro-slovensko-2021-spevacky-zbor-slovenskych-ucitelov-bu.html
+status: ok
+name: 10 Euro Slovensko 2021 - Spevácky zbor slovenských učiteľov (BU)
+reference: SK2021AG04
+categories: 10 Euro pamätné, Slovensko
+price_eur: 25.5
+availability: Vypredané
+description_on_page: 100. výročie vzniku Speváckeho zboru slovenských učiteľov Spevácky zbor slovenských učiteľov (SZSU) je celoslovenské, doma i vo svete uznávané učiteľské mužské spevácke teleso. Vznik spolku sa spája s mestom Trenčín a s menami ako G. Valocký a M. Ruppeldt. Od 3. marca 1921 nepretržite a dôstojne napĺňa cieľ umeleckej činnosti zachytený v hesle M. Rázusa: „Spevom budiť lásku k rodu.“ Ľudovou, národnou či sakrálnou piesňou sa zbor predstavil na tisíckach vystúpení. Spev tenoru i basu cibrili dirigenti: M. Ruppeldt, J. Strelec, J. Valach, J. Haluzický, P. Hradil a Š. Sedlický. Zbor získal mnohé významné ocenenia, lebo mnohí skladatelia ako M. Moyzes, M. S. Trnavský, J. V. Dolinský, V. Figuš-Bystrý, J. Cikker, E. Suchoň, P. Špilák či T. Vrškový tvorili hudbu priamo pre zbor. Domov SZSU si zbor vybudoval v Trenčianskych Tepliciach v roku 1933 vďaka J. Gerykovi, daru od kúpeľov i príspevkom učiteľov. Dodnes poskytuje kvalitné zázemie pre umeleckú prácu aj oddych. Od r. 1968 je Domov SZSU priamo riadenou organizáciou MŠVVaŠ SR. Lícna strana: Na líci zberateľskej euromince je časť loga Speváckeho zboru slovenských učiteľov, ktoré tvorí profil ženskej tváre s rozviatymi vlasmi. V pravej časti loga sa nachádzajú štylizované iniciálky autora výtvarného návrhu loga, akad. soch. Mariána Polonského. V hornej časti mincového poľa je na linajkovej štruktúre štátny znak Slovenskej republiky a pod ním nápis „SLOVENSKO“. V dolnej časti mincového poľa je označenie nominálnej hodnoty „10 EURO“. Nad ním je zjednodušená silueta trenčianskeho hradu s nápisom „TRENČÍN 1921“, nad ktorou je letopočet „2021“. Značka Mincovne Kremnica, štátny podnik, ktorú tvorí skratka „MK“ umiestnená medzi dvoma razidlami a štylizované iniciálky autora zberateľskej euromince ak. soch. Zbyňka Fojtů „ZF“ sú pod letopočtom. Rubová strana: Na rube zberateľskej euromince je v troch riadkoch notový zápis nápevu štátnej hymny Slovenskej republiky. V prvých dvoch riadkoch je na začiatku husľový kľúč. Jednotlivé noty sú vyplnené písmenami, ktoré tvoria text „SPEVÁCKY ZBOR SLOVENSKÝCH UČITEĽOV.“ V hornej časti mincového poľa je štylizovaná lýra. Vľavo od nej je letopočet „1921“ a vpravo letopočet „2021“. Údaje o minci Autor: ak. soch. Zbyněk Fojtů Materiál: Ag 900/1000, Cu 100/1000 Hmotnosť: 18 g Priemer: 34 mm Hrana: • DUCH NÁRODA ŽIJE V PIESNI, V ŇOM SA VZNÁŠA K VÝŠINÁM Výrobca: Mincovňa Kremnica, š.p. Rytec: Dalibor Schmidt Náklad: v bežnom vyhotovení 2 800 kusov euromincí v proof vyhotovení 6 500 kusov euromincí Zdroj: www.nbs.sk
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Slovensko
+- Rok: 2021
+- Náklad: 2.800
+- Kvalita: BU
+- Prevedenie: Ag 900/1000
+- Hmotnosť: 18 g
+- Balenie: Kapsula
+- Iné: 34 mm
+- Dátum emisie: 12.3.2021
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12389-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12389-2.jpg

@@ -1,0 +1,23 @@
+product_id: 16682
+url: https://www.euromince.sk/sk/san-marino/16682-5-euro-san-marino-2023-otvoreny-tenisovy-turnaj-v-san-marine-proof.html
+status: ok
+name: 5 Euro San Marino 2023 - Otvorený tenisový turnaj v San Maríne (Proof)
+reference: SM2023AG48
+categories: San Marino
+price_eur: 59.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: San Marino
+- Rok: 2023
+- Náklad: 2.500
+- Kvalita: Proof
+- Prevedenie: Ag 925/1000
+- Hmotnosť: 18 g
+- Balenie: Etui
+- Iné: Diameter 32 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16682-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16682-2.jpg

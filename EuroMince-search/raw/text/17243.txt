@@ -1,0 +1,20 @@
+product_id: 17243
+url: https://www.euromince.sk/sk/katalog/17243-2-euro-spanielsko-2024-narodna-policia-unc.html
+status: ok
+name: 2 Euro Španielsko 2024 - Národná polícia (UNC)
+reference: SP2024CC01
+categories: none
+price_eur: 3.3
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Španielsko
+- Rok: 2024
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Hmotnosť: 8,5 g
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17243-1.jpg

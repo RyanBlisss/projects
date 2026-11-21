@@ -1,0 +1,20 @@
+product_id: 5242
+url: https://www.euromince.sk/sk/1-cent-obehove/5242-1-cent-san-marino-2014-unc.html
+status: ok
+name: 1 cent San Marino 2014 (UNC)
+reference: SM2014OC08
+categories: 1 cent obehové
+price_eur: 4
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: San Marino
+- Rok: 2014
+- Náklad: 39.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5242-1.jpg

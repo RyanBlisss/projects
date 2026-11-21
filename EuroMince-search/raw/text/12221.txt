@@ -1,0 +1,20 @@
+product_id: 12221
+url: https://www.euromince.sk/sk/lotyssko/12221-2-euro-lotyssko-2021-100-vyrocie-uznania-nezavislosti-lotysska-bu.html
+status: ok
+name: 2 Euro Lotyšsko 2021 - 100. výročie uznania nezávislosti Lotyšska (BU)
+reference: LT2021CK01
+categories: 2 Euro BU karty, Lotyšsko
+price_eur: 29.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Lotyšsko
+- Rok: 2021
+- Náklad: 5.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: UAB Lietuvos monetų kalykla
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12221-1.jpg

@@ -1,0 +1,18 @@
+product_id: 3072
+url: https://www.euromince.sk/sk/sypane-sady/3072-sada-7-nemeckych-minci-2009-g-unc.html
+status: ok
+name: Sada 7 nemeckých mincí 2009 "G" (UNC)
+reference: GE2009SS04
+categories: Sypané sady
+price_eur: 14.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1,88 Euro
+- Krajina: Nemecko
+- Rok: 2009
+- Kvalita: UNC
+- Balenie: Blister
+- Iné: "G" - Karlsruhe
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3072-1.jpg

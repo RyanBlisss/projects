@@ -1,0 +1,19 @@
+product_id: 6690
+url: https://www.euromince.sk/sk/2-euro-obehove/6690-2-euro-san-marino-2018-svaty-marinus-unc.html
+status: ok
+name: 2 Euro San Marino 2018 - Svätý Marinus (UNC)
+reference: SM2018OC01
+categories: 2 Euro obehové
+price_eur: 14
+availability: Vypredané
+description_on_page: ZMENA DESIGNU - Svätý Marinus
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: San Marino
+- Rok: 2018
+- Náklad: 35.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6690-1.jpg

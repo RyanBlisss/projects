@@ -1,0 +1,21 @@
+product_id: 1532
+url: https://www.euromince.sk/sk/katalog/1532-2-euro-taliansko-2007-unc.html
+status: ok
+name: 2 Euro Taliansko 2007 (UNC)
+reference: IT2007OC01
+categories: none
+price_eur: 9
+availability: Vypredané
+description_on_page: Dante Alighieri
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2007
+- Náklad: 5.000.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Emisná cena: 1 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1532-1.jpg

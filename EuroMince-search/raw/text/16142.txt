@@ -1,0 +1,19 @@
+product_id: 16142
+url: https://www.euromince.sk/sk/grecko/16142-grecko-2023-sada-minci-nafplio-bu.html
+status: ok
+name: Grécko 2023 sada mincí - Nafplio (BU)
+reference: GR2023ST01
+categories: Oficiálne sady, Grécko
+price_eur: 29.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Grécko
+- Rok: 2023
+- Náklad: 7.500
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16142-1.jpg

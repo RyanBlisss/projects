@@ -1,0 +1,19 @@
+product_id: 16102
+url: https://www.euromince.sk/sk/50-cent-obehove/16102-50-cent-spanielsko-2024-unc.html
+status: ok
+name: 50 cent Španielsko 2024 (UNC)
+reference: SP2024OC03
+categories: 50 cent obehové
+price_eur: 1.4
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Španielsko
+- Rok: 2024
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16102-1.jpg

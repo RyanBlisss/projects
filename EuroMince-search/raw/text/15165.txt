@@ -1,0 +1,18 @@
+product_id: 15165
+url: https://www.euromince.sk/sk/malta/15165-3-euro-malta-2022-caravaggio-farebna-bu.html
+status: ok
+name: 3 Euro Malta 2022 - Caravaggio (farebná BU)
+reference: MT2022VC09
+categories: 3 Euro pamätné, Malta
+price_eur: 16.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3 Euro
+- Krajina: Malta
+- Rok: 2022
+- Kvalita: BU
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15165-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15165-2.jpg

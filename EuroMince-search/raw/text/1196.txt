@@ -1,0 +1,20 @@
+product_id: 1196
+url: https://www.euromince.sk/sk/20-cent-obehove/1196-20-cent-monaco-2001-unc.html
+status: ok
+name: 20 cent Monaco 2001 (UNC)
+reference: MC2001OC60
+categories: 20 cent obehové
+price_eur: 10
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Monaco
+- Rok: 2001
+- Náklad: 389.900
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Kapsula
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1196-1.jpg

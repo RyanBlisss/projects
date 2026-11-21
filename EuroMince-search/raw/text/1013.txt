@@ -1,0 +1,21 @@
+product_id: 1013
+url: https://www.euromince.sk/sk/2-euro-pamatne/1013-2-euro-portugalsko-2015-500-rokov-objavenia-timoru-unc.html
+status: ok
+name: 2 Euro Portugalsko 2015 - 500 rokov objavenia Timoru (UNC)
+reference: PT2015CC02
+categories: 2 Euro pamätné
+price_eur: 4.9
+availability: Posledné kusy na sklade
+description_on_page: Témou druhej portugalskej mince v roku 2015 je spomienka na objavenie ostrovu Timor pred 500 rokmi Antóniom de Abreu. Portugalský Timor bol od 1586 do 1975 (resp. do roku 2002) portugalskou kolóniou. Dnes je nezávislou krajinou pod názvom Timor-Leste (Východný Timor).
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Portugalsko
+- Rok: 2015
+- Náklad: 500.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Dátum emisie: July 2015
+- Emisná cena: 2 Euro
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1013-1.jpg

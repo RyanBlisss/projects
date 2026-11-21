@@ -1,0 +1,23 @@
+product_id: 15193
+url: https://www.euromince.sk/sk/14-euro-pamatne-/15193-1-4-euro-francuzsko-2021-oh-2024-tenis-na-invalidnom-voziku-unc.html
+status: ok
+name: 1/4 Euro Francúzsko 2021 - OH 2024 - Tenis na invalidnom vozíku (UNC)
+reference: FR2021XC05
+categories: 1/4 Euro pamätné
+price_eur: 6.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 1/4 Euro
+- Krajina: Francúzsko
+- Rok: 2021
+- Náklad: 1.000.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Hmotnosť: 17  g
+- Balenie: Zap. sáčok
+- Iné: 34 mm
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15193-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15193-2.jpg

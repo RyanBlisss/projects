@@ -1,0 +1,24 @@
+product_id: 8010
+url: https://www.euromince.sk/sk/taliansko/8010-5-euro-taliansko-2004-50-rokov-tv-v-taliansku-proof.html
+status: ok
+name: 5 Euro Taliansko 2004 - 50 rokov TV v Taliansku (Proof)
+reference: IT2004VXC88
+categories: 5 Euro pamätné, Taliansko
+price_eur: 50
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Taliansko
+- Rok: 2004
+- Náklad: 10.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 18 g
+- Balenie: Kapsula
+- Iné: 32 mm
+- Dátum emisie: 4.10.2004
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8010-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8010-2.jpg

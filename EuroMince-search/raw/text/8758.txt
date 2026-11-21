@@ -1,0 +1,19 @@
+product_id: 8758
+url: https://www.euromince.sk/sk/taliansko/8758-2-euro-taliansko-2019-500-vyrocie-umrtia-leonarda-da-vinci-unc.html
+status: ok
+name: 2 Euro Taliansko 2019 - 500. výročie úmrtia Leonarda da Vinci (UNC)
+reference: IT2019CC01
+categories: 2 Euro pamätné, Taliansko
+price_eur: 4.5
+availability: Na sklade
+description_on_page: Motív : 500. výročie úmrtia Leonarda da Vinci Vecný opis vzoru : Na minci je vyobrazený detail maľby Leonarda da Vinci „Dama con l’ermellino" (Dáma s hranostajom, Múzeum Czartoryských v Krakove). Naľavo sa nachádza nápis „Leonardo", iniciály autorky Marie Angely Cassolovej „MAC" a skratka Talianskej republiky „RI", vpravo je značka rímskej mincovne „R" a letopočty „1519 – 2019", teda rok Leonardovho úmrtia a rok vydania mince. Vo vonkajšom prstenci mince je vyobrazených dvanásť hviezd vlajky Európskej únie.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2019
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8758-1.jpg

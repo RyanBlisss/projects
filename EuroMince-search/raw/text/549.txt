@@ -1,0 +1,12 @@
+product_id: 549
+url: https://www.euromince.sk/sk/na-1-sadu/549-plastove-puzdro-na-sadu-eurominci-z-vatikanu.html
+status: ok
+name: Plastové púzdro na sadu euromincí z Vatikánu
+reference: MA0001AC03
+categories: Zbieram sady, Na 1 sadu
+price_eur: 1
+availability: Vypredané
+description_on_page: none
+facts:
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/549-1.jpg

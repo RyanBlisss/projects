@@ -1,0 +1,20 @@
+product_id: 10258
+url: https://www.euromince.sk/sk/2-euro-obehove/10258-2-euro-holandsko-1999-kralovna-beatrix-unc.html
+status: ok
+name: 2 Euro Holandsko 1999 - Kráľovná Beatrix (UNC)
+reference: NL1999OC01
+categories: 2 Euro obehové
+price_eur: 12.9
+availability: Na sklade
+description_on_page: Euromince s holandským národným motívom sú v obehu od 1. januára 2002 a až do roku 2014 sú bez zmeny. Na všetkých minciach je do roku 2014 portrét kráľovnej Beatrix, autorom je Bruno Ninaber van Eyben.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Holandsko
+- Rok: 1999
+- Náklad: 9.900.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10258-1.jpg

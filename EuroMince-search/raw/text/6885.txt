@@ -1,0 +1,20 @@
+product_id: 6885
+url: https://www.euromince.sk/sk/san-marino/6885-san-marino-2012-oficialna-sada-8-minci-bu.html
+status: ok
+name: San Marino 2012 oficiálna sada 8 mincí (BU)
+reference: SM2012ST04
+categories: Oficiálne sady, San Marino
+price_eur: 39
+availability: Vypredané
+description_on_page: Oficiálna sada miništátu San Marino z roku 2012 v BU kvalite: od 1 centu po 2 Euro mincu.
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: San Marino
+- Rok: 2012
+- Náklad: 40.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6885-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6885-2.jpg

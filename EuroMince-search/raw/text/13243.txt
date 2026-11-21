@@ -1,0 +1,25 @@
+product_id: 13243
+url: https://www.euromince.sk/sk/vatikan/13243-5-euro-vatikan-2021-svaty-peter-a-pavol-proof.html
+status: ok
+name: 5 Euro Vatikán 2021 Svätý Peter a Pavol (Proof)
+reference: VT2021VC11
+categories: 5 Euro pamätné, Vatikán
+price_eur: 82.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Vatikan
+- Rok: 2021
+- Náklad: 3.300
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 18 g
+- Balenie: Etui
+- Iné: 32 mm
+- Emisná cena: 58 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13243-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13243-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13243-3.jpg

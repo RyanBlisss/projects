@@ -1,0 +1,21 @@
+product_id: 16141
+url: https://www.euromince.sk/sk/belgicko/16141-5-euro-belgicko-2023-robbedoes-color-bu-karta.html
+status: ok
+name: 5 Euro Belgicko 2023 Robbedoes color (BU karta)
+reference: BE2023VC52
+categories: 5 Euro pamätné, Belgicko
+price_eur: 16.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Belgicko
+- Rok: 2023
+- Kvalita: BU
+- Prevedenie: CuNi
+- Hmotnosť: 12 g
+- Balenie: Karta
+- Iné: 30 mm
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16141-1.jpg

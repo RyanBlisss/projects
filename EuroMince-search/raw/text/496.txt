@@ -1,0 +1,17 @@
+product_id: 496
+url: https://www.euromince.sk/sk/sypane-sady/496-sada-8-minci-spanielsko-2014-unc.html
+status: ok
+name: Sada 8 mincí Španielsko 2014 (UNC)
+reference: SP2014SS01
+categories: Sypané sady
+price_eur: 7.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Španielsko
+- Rok: 2014
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/496-1.jpg

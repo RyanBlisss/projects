@@ -1,0 +1,19 @@
+product_id: 7851
+url: https://www.euromince.sk/sk/oficialne-sady/7851-sada-8-minci-holandsko-2012-svadobna-sada-bu.html
+status: ok
+name: Holandsko 2012 Svadobná sada 8 mincí (BU)
+reference: NL2012ST02
+categories: Oficiálne sady
+price_eur: 22.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Holandsko
+- Rok: 2012
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7851-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7851-2.jpg

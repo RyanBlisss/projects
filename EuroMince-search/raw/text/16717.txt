@@ -1,0 +1,20 @@
+product_id: 16717
+url: https://www.euromince.sk/sk/1-euro-obehove/16717-1-euro-malta-2023-unc.html
+status: ok
+name: 1 Euro Malta 2023 (UNC)
+reference: MT2023OC02
+categories: 1 Euro obehové
+price_eur: 5
+availability: Posledné kusy na sklade
+description_on_page: Malta prijala Euro 1.1.2008. 1 Eurová minca je prácou dizájnera Noel Galea Bason. Vyobrazuje slávny m altézsky kríž - symbol kresťanských bojovníkov, rytierov Hospitaller. Kríž je osemcípy a má tvar štyroch " V" písmen v zájomne spojených . Do roku 2011 boli mince razené v Paríži, o čom svedčí aj značka F v najspodnejšej hviezde. Od roku 2011 sú mince dodané z Holandska.
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Malta
+- Rok: 2023
+- Náklad: 10.000
+- Kvalita: BU
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16717-1.jpg

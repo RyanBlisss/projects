@@ -1,0 +1,18 @@
+product_id: 12407
+url: https://www.euromince.sk/sk/nemecko/12407-nemecko-2021-f-sada-8-minci-unc.html
+status: ok
+name: Nemecko 2021 "F" sada 8 mincí (UNC)
+reference: GE2021SS03
+categories: Sypané sady, Nemecko
+price_eur: 17.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Nemecko
+- Rok: 2021
+- Kvalita: UNC
+- Balenie: Blister
+- Iné: "F" - Stuttgart
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12407-1.jpg

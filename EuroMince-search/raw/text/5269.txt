@@ -1,0 +1,20 @@
+product_id: 5269
+url: https://www.euromince.sk/sk/5-cent-obehove/5269-5-cent-monaco-2017-bu.html
+status: ok
+name: 5 cent Monaco 2017 (BU)
+reference: MC2017OC06
+categories: 5 cent obehové
+price_eur: 45
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Monaco
+- Rok: 2017
+- Náklad: 8.000
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Kapsula
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5269-1.jpg

@@ -1,0 +1,20 @@
+product_id: 4356
+url: https://www.euromince.sk/sk/1-cent-obehove/4356-1-cent-nemecko-a-2005-unc.html
+status: ok
+name: 1 cent Nemecko 2005 "A" (UNC)
+reference: GE2005OC18
+categories: 1 cent obehové
+price_eur: 0.5
+availability: Na sklade
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Nemecko
+- Rok: 2005
+- Náklad: 120.000.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "A" - Berlin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4356-1.jpg

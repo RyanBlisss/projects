@@ -1,0 +1,21 @@
+product_id: 11473
+url: https://www.euromince.sk/sk/2019/11473-2-euro-francuzsko-2019-asterix-proof.html
+status: ok
+name: 2 Euro Francúzsko 2019 - Asterix (Proof)
+reference: FR2019CP01
+categories: 2 Euro proof, 2019
+price_eur: 72.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Francúzsko
+- Rok: 2019
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Dátum emisie: 6.6.2019
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11473-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11473-2.jpg

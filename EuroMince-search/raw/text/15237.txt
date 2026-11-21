@@ -1,0 +1,20 @@
+product_id: 15237
+url: https://www.euromince.sk/sk/nemecko/15237-20-euro-nemecko-2018-peter-behrens-unc.html
+status: ok
+name: 20 Euro Nemecko 2018 - Peter Behrens (UNC)
+reference: GE2018XC38
+categories: 20 Euro pamätné, Nemecko
+price_eur: 26.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Nemecko
+- Rok: 2018
+- Prevedenie: Ag 925
+- Hmotnosť: 18 g
+- Balenie: Zap. sáčok
+- Iné: "A" - Berlin
+- Dátum emisie: 13.9.2018
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15237-1.jpg

@@ -1,0 +1,22 @@
+product_id: 9091
+url: https://www.euromince.sk/sk/san-marino/9091-5-euro-san-marino-2006-delfico-melchiorre-bu.html
+status: ok
+name: 5 Euro San Marino 2006 - Delfico Melchiorre (BU)
+reference: SM2006AG61
+categories: San Marino
+price_eur: 22.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: San Marino
+- Rok: 2006
+- Kvalita: BU
+- Prevedenie: Ag 925/1000
+- Hmotnosť: 18 g
+- Balenie: Zap. sáčok
+- Iné: Diameter 32 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9091-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9091-2.jpg

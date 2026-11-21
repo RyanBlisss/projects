@@ -1,0 +1,20 @@
+product_id: 12469
+url: https://www.euromince.sk/sk/2005/12469-2-euro-taliansko-2005-1-vyrocie-podpisania-europskej-ustavy-bu.html
+status: ok
+name: 2 Euro Taliansko 2005 - 1. výročie podpísania Európskej ústavy (BU)
+reference: IT2005CK01
+categories: 2 Euro BU karty, 2005
+price_eur: 23.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2005
+- Kvalita: BU
+- Balenie: Karta
+- Dátum emisie: 29.10.2005
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12469-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12469-2.jpg

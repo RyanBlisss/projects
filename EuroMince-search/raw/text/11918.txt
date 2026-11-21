@@ -1,0 +1,21 @@
+product_id: 11918
+url: https://www.euromince.sk/sk/irsko/11918-20-euro-irsko-2010-gaisce-proof.html
+status: ok
+name: 20 Euro Írsko 2010 - Gaisce (Proof)
+reference: IR2011VC06
+categories: 20 Euro pamätné, Írsko
+price_eur: 79
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Írsko
+- Rok: 2010
+- Kvalita: Proof
+- Prevedenie: .9999 Au
+- Hmotnosť: 1 g
+- Balenie: Kapsula
+- Mincovňa: Írska mincovňa Dublin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11918-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11918-2.jpg

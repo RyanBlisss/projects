@@ -1,0 +1,19 @@
+product_id: 16246
+url: https://www.euromince.sk/sk/san-marino/16246-san-marino-2023-sada-8-minci-unc.html
+status: ok
+name: San Marino 2023 sada 8 mincí (UNC)
+reference: SM2023SS01
+categories: Sypané sady, San Marino
+price_eur: 39.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: San Marino
+- Rok: 2023
+- Náklad: 21.000
+- Kvalita: UNC
+- Balenie: Blister
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16246-1.jpg

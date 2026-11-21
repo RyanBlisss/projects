@@ -1,0 +1,21 @@
+product_id: 7142
+url: https://www.euromince.sk/sk/rakusko/7142-25-euro-rakusko-2003-radnica-tyrol-niob.html
+status: ok
+name: 25 Euro Rakúsko 2003 - Radnica Tyrol (Niob)
+reference: AT2003AG51
+categories: 25 Euro pamätné, Rakúsko
+price_eur: 550
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 Euro
+- Krajina: Rakúsko
+- Rok: 2003
+- Náklad: 50.000
+- Prevedenie: Niob + Ag 900
+- Balenie: Etui
+- Mincovňa: Münze Österreich
+- Poznámka: 9g Ø 34mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7142-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7142-2.jpg

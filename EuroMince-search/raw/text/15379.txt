@@ -1,0 +1,20 @@
+product_id: 15379
+url: https://www.euromince.sk/sk/oficialne-sady/15379-holandsko-2022-sada-8-minci-unc.html
+status: ok
+name: Holandsko 2022 sada 8 mincí (UNC)
+reference: NL2022ST05
+categories: Oficiálne sady
+price_eur: 14.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Holandsko
+- Rok: 2022
+- Náklad: 15.000
+- Kvalita: UNC
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15379-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15379-2.jpg

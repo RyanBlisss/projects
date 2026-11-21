@@ -1,0 +1,21 @@
+product_id: 16874
+url: https://www.euromince.sk/sk/50-cent-karty/16874-50-cent-vatikan-2023-karta-so-znamkou-no-46-bu.html
+status: ok
+name: 50 cent Vatikán 2023 karta so známkou No. 46 (BU)
+reference: VT2023OCZ10
+categories: 50 cent karty
+price_eur: 7.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Vatikan
+- Rok: 2023
+- Náklad: 15.000
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Karta
+- Iné: 86 x 54 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16874-1.jpg

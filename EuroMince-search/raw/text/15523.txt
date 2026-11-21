@@ -1,0 +1,21 @@
+product_id: 15523
+url: https://www.euromince.sk/sk/oficialne-sady/15523-rakusko-2023-sada-8-minci-bu.html
+status: ok
+name: Rakúsko 2023 sada 8 mincí (BU)
+reference: AT2023ST03
+categories: Oficiálne sady
+price_eur: 32.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Rakúsko
+- Rok: 2023
+- Náklad: 50.000
+- Kvalita: BU
+- Balenie: Karta
+- Dátum emisie: 30.11.2022
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15523-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15523-2.jpg

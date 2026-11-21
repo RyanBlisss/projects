@@ -1,0 +1,3 @@
+product_id: 15666
+url: https://www.euromince.sk/sk/nemecko/15666-2-euro-nemecko-2023-adfgj-hamburg-unc.html
+status: 404, the sitemap lists this URL but the page is gone

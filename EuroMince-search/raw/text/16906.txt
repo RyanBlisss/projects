@@ -1,0 +1,22 @@
+product_id: 16906
+url: https://www.euromince.sk/sk/katalog/16906-10-euro-francuzsko-2021-charles-de-gaulle-a-winston-churchill-proof.html
+status: ok
+name: 10 Euro Francúzsko 2021 - Charles de Gaulle a Winston Churchill (Proof)
+reference: FR2021XC03
+categories: none
+price_eur: 85
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Francúzsko
+- Rok: 2021
+- Náklad: 3000
+- Kvalita: Proof
+- Prevedenie: Ag 999
+- Hmotnosť: 22,2 g
+- Balenie: Etui
+- Iné: 37 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16906-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16906-2.jpg

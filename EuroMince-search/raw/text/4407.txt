@@ -1,0 +1,19 @@
+product_id: 4407
+url: https://www.euromince.sk/sk/50-cent-karty/4407-50-cent-vatikan-2017-oficialna-karta-no-8-bu.html
+status: ok
+name: 50 cent Vatikán 2017 oficiálna karta No. 8 (BU)
+reference: VT2017OCK71
+categories: 50 cent karty
+price_eur: 5.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Vatikan
+- Rok: 2017
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4407-1.jpg

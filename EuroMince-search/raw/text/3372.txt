@@ -1,0 +1,23 @@
+product_id: 3372
+url: https://www.euromince.sk/sk/slovensko/3372-10-euro-slovensko-2012-anton-bernolak-bu.html
+status: ok
+name: 10 Euro Slovensko 2012 - Anton Bernolák (BU)
+reference: SK2012AG05
+categories: 10 Euro pamätné, Slovensko
+price_eur: 28
+availability: Vypredané
+description_on_page: Anton Bernolák (3. 10. 1762 - 15. 1. 1813) je jednou z najvýznamnejších osobností slovenskej histórie. Patrí k vedúcim postavám slovenského národného života druhej polovice 18. storočia a začiatku 19. storočia. Bol významným jazykovedcom, prvým kodifikátorom slovenského spisovného jazyka, katolíckym kňazom a aktívnym propagátorom slovenského národného života a vzdelanosti. Vo svojich jazykovedných prácach opísal všetky stránky slovenského jazyka a prácou Filologicko-kritická rozprava o slovenských písmenách (Dissertatio philologico-critica de literis Slavorum) z roku 1787 zdôvodnil potrebu uzákoniť jednotnú podobu spisovného slovenského jazyka. V jej prílohe pod názvom Orthographia uverejnil prvé jednotné pravopisné zásady slovenčiny. V knihe Grammatica Slavica (1790), opísal jej gramatickú stavbu. Vedecký opis slovenského jazyka dovŕšil spisom Etymologia vocum Slavicarum (1791), v ktorom sa zaoberal spôsobmi tvorenia slov. Lícna strana: Na líci mince sú zobrazené historické reálie spojené so životom a dielom Antona Bernoláka – titulná strana zo spisu Etymologia vocum Slavicarum, ktorú dopĺňa faksimile jeho podpisu a brko na písanie. Pri pravom okraji mince je umiestnený štátny znak Slovenskej republiky, nad ktorým je letopočet 2012. Názov štátu SLOVENSKO je v opise v spodnej časti mincového poľa. Rubová strana: Na rube mince je zobrazený portrét Antona Bernoláka vkomponovaný do písmovej štruktúry, ktorú prevažne tvoria názvy jeho jazykovedných diel. Pri ľavom okraji mince je označenie nominálnej hodnoty mince 10 EURO. V spodnej časti mincového poľa je v opise meno a priezvisko ANTON BERNOLÁK a nad ním letopočty jeho narodenia a úmrtia 1762 – 1813. Značka Mincovne Kremnica MK je vľavo od portrétu a štylizované iniciálky mena a priezviska autora výtvarného návrhu mince Pavla Károlyho PK sú vpravo od neho.
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Slovensko
+- Rok: 2012
+- Náklad: 5.200
+- Kvalita: BU
+- Prevedenie: Ag 900/1000
+- Hmotnosť: 18 g
+- Balenie: Kapsula
+- Iné: 34 mm
+- Dátum emisie: 18. 9. 2012
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3372-1.jpg

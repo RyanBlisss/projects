@@ -1,0 +1,23 @@
+product_id: 12241
+url: https://www.euromince.sk/sk/2021/12241-2-euro-taliansko-2021-hlavne-mesto-rim-proof.html
+status: ok
+name: 2 Euro Taliansko 2021 - Hlavné mesto Rím (Proof)
+reference: IT2021CP01
+categories: 2 Euro proof, 2021
+price_eur: 32.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2021
+- Náklad: 7.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Dátum emisie: 26.1.2021
+- Emisná cena: 20 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12241-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12241-2.jpg

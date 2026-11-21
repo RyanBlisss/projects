@@ -1,0 +1,21 @@
+product_id: 1664
+url: https://www.euromince.sk/sk/5-cent-obehove/1664-5-cent-nemecko-d-2004-unc.html
+status: ok
+name: 5 cent Nemecko "D" 2004 (UNC)
+reference: GE2004OC26
+categories: 5 cent obehové
+price_eur: 0.5
+availability: Posledné kusy na sklade
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Nemecko
+- Rok: 2004
+- Náklad: 117.600.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "D" - Mníchov
+- Emisná cena: 5 cent
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1664-1.jpg

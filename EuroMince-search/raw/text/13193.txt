@@ -1,0 +1,20 @@
+product_id: 13193
+url: https://www.euromince.sk/sk/2021/13193-2-euro-taliansko-2021-dakujeme-grazie-bu.html
+status: ok
+name: 2 Euro Taliansko 2021 - Ďakujeme / Grazie (BU)
+reference: IT2021CK02
+categories: 2 Euro BU karty, 2021
+price_eur: 15.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2021
+- Náklad: 7.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13193-1.jpg

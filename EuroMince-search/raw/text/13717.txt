@@ -1,0 +1,19 @@
+product_id: 13717
+url: https://www.euromince.sk/sk/oficialne-sady/13717-slovinsko-2021-sada-10-eurominci-bu.html
+status: ok
+name: Slovinsko 2021 sada 10 euromincí (BU)
+reference: SL2021ST01
+categories: Oficiálne sady
+price_eur: 49
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 8,88 Euro
+- Krajina: Slovinsko
+- Rok: 2021
+- Náklad: 6.000
+- Kvalita: BU
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13717-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13717-2.jpg

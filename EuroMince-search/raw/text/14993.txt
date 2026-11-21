@@ -1,0 +1,19 @@
+product_id: 14993
+url: https://www.euromince.sk/sk/grecko/14993-grecko-2022-sada-minci-chios-bu.html
+status: ok
+name: Grécko 2022 sada mincí - Chios (BU)
+reference: GR2022ST01
+categories: Oficiálne sady, Grécko
+price_eur: 29.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Grécko
+- Rok: 2022
+- Náklad: 7.500
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14993-1.jpg

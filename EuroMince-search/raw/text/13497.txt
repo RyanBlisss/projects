@@ -1,0 +1,24 @@
+product_id: 13497
+url: https://www.euromince.sk/sk/rakusko/13497-20-euro-rakusko-2021-mliecna-cesta-proof.html
+status: ok
+name: 20 Euro Rakúsko 2021 - Mliečna cesta (Proof)
+reference: AT2021XC02
+categories: 20 Euro pamätné, Rakúsko
+price_eur: 259
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Rakúsko
+- Rok: 2021
+- Náklad: 30.000
+- Kvalita: Proof
+- Prevedenie: Ag 925 / 0,66 OZ
+- Hmotnosť: 22,42 g
+- Balenie: Etui
+- Iné: 34 mm
+- Dátum emisie: 12.5.2021
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13497-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13497-2.jpg

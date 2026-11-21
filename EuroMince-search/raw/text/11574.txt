@@ -1,0 +1,19 @@
+product_id: 11574
+url: https://www.euromince.sk/sk/5-cent-obehove/11574-5-cent-nemecko-f-2010-unc.html
+status: ok
+name: 5 cent Nemecko "F" 2010 (UNC)
+reference: GE2010OC36
+categories: 5 cent obehové
+price_eur: 0.5
+availability: Posledné kusy na sklade
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Nemecko
+- Rok: 2010
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "F" - Stuttgart
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11574-1.jpg

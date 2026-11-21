@@ -1,0 +1,21 @@
+product_id: 7938
+url: https://www.euromince.sk/sk/luxembursko/7938-25-euro-luxembursko-2019-unesco-proof.html
+status: ok
+name: 2,5 Euro Luxembursko 2019 Unesco (Proof)
+reference: LX2019VC55
+categories: 2,50 Euro pamätné, Luxembursko
+price_eur: 225
+availability: Vypredané
+description_on_page: UNESCO World Heritage in Luxembourg Photographic exhibition « The Family of Man » - Edition 2018 - Luxemburg city : old quarters and fortifications - Edition 2019 - Dancing procession of Echternach - Edition 2020
+facts:
+- Nominálna hodnota: 3 x 2,50 Euro
+- Krajina: Luxemb.
+- Rok: 2019
+- Náklad: 2.000
+- Kvalita: Proof
+- Prevedenie: Ag 925 / Copper - Rose Gold plated / Nordic Gold (Cu89AI5Zn5Sn1) - Gold plated
+- Balenie: Etui
+- Dátum emisie: 24.1.2019
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7938-1.jpg

@@ -1,0 +1,22 @@
+product_id: 7908
+url: https://www.euromince.sk/sk/30-euro-pamatne/7908-30-euro-slovinsko-2018-koniec-svetovej-vojny-proof.html
+status: ok
+name: 30 Euro Slovinsko 2018 Koniec svetovej vojny (Proof)
+reference: SL2018XC71
+categories: 30 Euro pamätné
+price_eur: 55
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 30 Euro
+- Krajina: Slovinsko
+- Rok: 2018
+- Náklad: 1.500
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 15 g
+- Balenie: Etui
+- Iné: 32 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7908-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7908-2.jpg

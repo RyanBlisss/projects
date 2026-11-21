@@ -1,0 +1,20 @@
+product_id: 2099
+url: https://www.euromince.sk/sk/1-euro-obehove/2099-1-euro-spanielsko-2006-unc.html
+status: ok
+name: 1 Euro Španielsko 2006 (UNC)
+reference: SP2006OC02
+categories: 1 Euro obehové
+price_eur: 3
+availability: Posledné kusy na sklade
+description_on_page: Juan Carlos I - kráľ Španielska bol vyobrazený na mincianch 1999-2014, pričom design mince sa menil v roku 2010.
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Španielsko
+- Rok: 2006
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Emisná cena: 2 Euro
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2099-1.jpg

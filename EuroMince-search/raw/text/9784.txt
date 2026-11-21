@@ -1,0 +1,21 @@
+product_id: 9784
+url: https://www.euromince.sk/sk/2019/9784-2-euro-andorra-2019-600-rokov-andorrskeho-parlamentu-bu.html
+status: ok
+name: 2 Euro Andorra 2019 - 600 rokov Andorrského parlamentu (BU)
+reference: AN2019CK32
+categories: 2 Euro BU karty, 2019
+price_eur: 52.9
+availability: Vypredané
+description_on_page: Prvý parlament v Andorre bol založený v roku 1419 pod názvom Consell de la Terra. Radcovia boli volení obyvateľstvom a rada menovala riadenie správy kniežatstva. Tento formát zostal v platnosti niekoľko sto rokov. Postupne sa riadenie stalo vymoženosťou niekoľkých veľkých rodín, čo toto spôsobilo nespokojnosť obyvateľstva. V roku 1866 boli pod vedením Guillem d'Areny-Plandolit predstavené nové reformy, ktoré Consell de la Terra nahradili generálnym Consell de las Valls s dvojročnými voľbami.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Andorra
+- Rok: 2019
+- Náklad: 60.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 11.11.2019
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9784-1.jpg

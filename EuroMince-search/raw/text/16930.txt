@@ -1,0 +1,22 @@
+product_id: 16930
+url: https://www.euromince.sk/sk/katalog/16930-vatikan-2003-medaila-pocta-leonardovi-unc.html
+status: ok
+name: Vatikán 2003 medaila - Pocta Leonardovi (UNC)
+reference: VT2003ZE90
+categories: none
+price_eur: 49
+availability: Vypredané
+description_on_page: none
+facts:
+- Krajina: Vatikan
+- Rok: 2003
+- Náklad: 13.000
+- Kvalita: UNC
+- Prevedenie: Ag 925
+- Hmotnosť: 45 g
+- Balenie: Zap. sáčok
+- Mincovňa: E. Senesi - Italy
+- Poznámka: 40 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16930-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16930-2.jpg

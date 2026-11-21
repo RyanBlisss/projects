@@ -1,0 +1,19 @@
+product_id: 16101
+url: https://www.euromince.sk/sk/1-euro-obehove/16101-1-euro-spanielsko-2024-unc.html
+status: ok
+name: 1 Euro Španielsko 2024 (UNC)
+reference: SP2024OC02
+categories: 1 Euro obehové
+price_eur: 2.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Španielsko
+- Rok: 2024
+- Kvalita: UNC
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16101-1.jpg

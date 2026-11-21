@@ -1,0 +1,20 @@
+product_id: 17556
+url: https://www.euromince.sk/sk/4-euro-pamaetne/17556-4-euro-chorvatsko-2024-ivane-brlic-mazuranic-proof.html
+status: ok
+name: 4 Euro Chorvátsko 2024 - Ivane Brlić-Mažuranić (Proof)
+reference: HO2024XC02
+categories: 4 Euro pamätné
+price_eur: 64.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 4 Euro
+- Krajina: Chorvátsko
+- Rok: 2024
+- Náklad: 1.500
+- Prevedenie: Ag 9999
+- Hmotnosť: 1 oz /  38.61 mm
+- Balenie: Etui
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17556-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17556-2.jpg

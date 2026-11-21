@@ -1,0 +1,22 @@
+product_id: 3005
+url: https://www.euromince.sk/sk/san-marino/3005-10-euro-san-marino-2011-10-rokov-meny-euro-proof.html
+status: ok
+name: 10 Euro San Marino 2011 - 10 rokov meny Euro (Proof)
+reference: SM2011AG02
+categories: 10 Euro pamätné, San Marino
+price_eur: 65
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: San Marino
+- Rok: 2011
+- Kvalita: Proof
+- Prevedenie: Ag 925/1000
+- Hmotnosť: 22 g
+- Balenie: Etui
+- Iné: Diameter 34 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3005-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3005-2.jpg

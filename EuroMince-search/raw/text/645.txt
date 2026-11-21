@@ -1,0 +1,20 @@
+product_id: 645
+url: https://www.euromince.sk/sk/2-cent-obehove/645-2-cent-irsko-2006-unc.html
+status: ok
+name: 2 cent Írsko 2006 (UNC)
+reference: IR2006OC07
+categories: 2 cent obehové
+price_eur: 0.6
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Írsko
+- Rok: 2006
+- Náklad: 26.550.000 
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Emisná cena: 2 cent
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/645-1.jpg

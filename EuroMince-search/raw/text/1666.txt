@@ -1,0 +1,20 @@
+product_id: 1666
+url: https://www.euromince.sk/sk/5-cent-obehove/1666-5-cent-nemecko-g-2002-unc.html
+status: ok
+name: 5 cent Nemecko "G" 2002 (UNC)
+reference: GE2002OC46
+categories: 5 cent obehové
+price_eur: 0.5
+availability: Na sklade
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Nemecko
+- Rok: 2002
+- Náklad: 336.000.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "G" - Karlsruhe
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1666-1.jpg

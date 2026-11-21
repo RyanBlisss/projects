@@ -1,0 +1,25 @@
+product_id: 13780
+url: https://www.euromince.sk/sk/vatikan/13780-10-euro-vatikan-2021-unesco-proof.html
+status: ok
+name: 10 Euro Vatikán 2021 - Unesco (Proof)
+reference: VT2021VC12
+categories: 10 Euro pamätné, Vatikán
+price_eur: 95
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Vatikan
+- Rok: 2021
+- Náklad: 3.300
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 22 g
+- Balenie: Etui
+- Iné: 34 mm
+- Emisná cena: 69 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13780-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13780-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13780-3.jpg

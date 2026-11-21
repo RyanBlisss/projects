@@ -1,0 +1,20 @@
+product_id: 1111
+url: https://www.euromince.sk/sk/50-cent-obehove/1111-50-cent-malta-2015-unc.html
+status: ok
+name: 50 cent Malta 2015 (UNC)
+reference: MT2015OC03
+categories: 50 cent obehové
+price_eur: 1.9
+availability: Vypredané
+description_on_page: Malta prijala Euro 1.1.2008. 50 centová minca je prácou dizájnera Noel Galea Bason. Vyobrazuje štít, národný symbol, ktorý sa nachádza aj na vlajke Malty. Nad štítom je zlatá koruna s ôsmimi vežami (vidíme len 5), ktoré predstavujú opevnenia ostrova. Okolo štítu je veniec - symbol odvahy, víťažstva. Na stuhe je nadpis Repubblika ta' Malta. Do roku 2011 boli mince razené v Paríži, o čom svedčí aj značka F v najspodnejšej hviezde. Od roku 2011 sú mince dodané z Holandska.
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Malta
+- Rok: 2015
+- Náklad: 30.000
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1111-1.jpg

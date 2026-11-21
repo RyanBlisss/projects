@@ -1,0 +1,19 @@
+product_id: 13463
+url: https://www.euromince.sk/sk/san-marino/13463-5-euro-san-marino-2021-zodiac-kozorozec-unc.html
+status: ok
+name: 5 Euro San Marino 2021 Zodiac: Kozorožec (UNC)
+reference: SM2021VC72
+categories: 5 Euro pamätné, San Marino
+price_eur: 7.9
+availability: Na sklade
+description_on_page: Monometalická bronzová minca 5 € z novej série "Zodiac" venovaná znaku "Kozorožec".
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: San Marino
+- Rok: 2021
+- Náklad: 16.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13463-1.jpg

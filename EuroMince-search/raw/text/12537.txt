@@ -1,0 +1,18 @@
+product_id: 12537
+url: https://www.euromince.sk/sk/katalog/12537-india-10-rupii-2015-unc.html
+status: ok
+name: India 10 rupií 2015 (UNC)
+reference: WC09AZ2010
+categories: none
+price_eur: 4.5
+availability: Posledné kusy na sklade
+description_on_page: Rupia sa delí na 100 paisov. India je jedna z najstarších krajín z pohľadu razenia mincí, rupia sa spomína už 600 rokov pred Kristom. Súčasná generácia mincí v desatinnej sústave existujú od 1957. Prvé mince boli 1 (bronz), 2 (CuNi), 5 (CuNi), 10 (CuNi), 25 (Ni), 50 naye paise (Ni), a 1 rupia (Ni). V roku 1964 premenovali naye paise na paise. Medzi 1957 a 1967 predstavili hliníkove 1, 2, 3, 5, 10 paise mince, v roku 1968 20 paise (Nikel-mosadz). Medzi 1972 a 1975 zmenili materiál 25, 50 paise a 1 rupie na CuNi. Nová 2 rupia v roku 1982 bola tiež CuNi. Od 1988 zmenili 10, 25 a 50 paise na oceľ, v 1992 nasledovali 1 a 5 rupia (mosadz). Medzi 2005 a 2008 razili nové, ľahšie 50 paise, 1, 2 a 5 rupiove mince z ocele. 25 paise (nazývaná tiež ako chawanni) bola demonetizovaná. V roku 2011 predstavili nové mince: 50 paise (athanni), 1, 2, 5 a 10 rupii už s novým symbolom meny. V obehu sú len rupie, paise sú skôr raritou.
+facts:
+- Nominálna hodnota: 10
+- Mena: Rupia (INR) / paisa
+- Krajina: India
+- Rok: 2015
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12537-1.jpg

@@ -1,0 +1,18 @@
+product_id: 4060
+url: https://www.euromince.sk/sk/1-cent-obehove/4060-1-cent-lotyssko-2015-unc.html
+status: ok
+name: 1 cent Lotyšsko 2015 (UNC)
+reference: LT2015OC08
+categories: 1 cent obehové
+price_eur: 3
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Lotyšsko
+- Rok: 2015
+- Náklad: 25.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4060-1.jpg

@@ -1,0 +1,18 @@
+product_id: 12142
+url: https://www.euromince.sk/sk/oficialne-sady/12142-holandsko-2015-sada-8-minci-viliam-alexander-unc.html
+status: ok
+name: Holandsko 2015 sada 8 mincí Viliam Alexander (UNC)
+reference: NL2015ST54
+categories: Oficiálne sady
+price_eur: 11.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Holandsko
+- Rok: 2015
+- Kvalita: UNC
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12142-1.jpg

@@ -1,0 +1,3 @@
+product_id: 16122
+url: https://www.euromince.sk/sk/investicne-striebro/16122-20-frankov-kongo-2023-dunkleosteus-1-oz-ag.html
+status: 404, the sitemap lists this URL but the page is gone

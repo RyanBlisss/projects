@@ -1,0 +1,22 @@
+product_id: 15832
+url: https://www.euromince.sk/sk/2023/15832-2-euro-slovensko-2023-prva-transfuzia-krvi-na-slovensku-bu.html
+status: ok
+name: 2 Euro Slovensko 2023 - Prvá transfúzia krvi na Slovensku (BU)
+reference: SK2023CK01
+categories: 2 Euro BU karty, 2023
+price_eur: 29.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Slovensko
+- Rok: 2023
+- Náklad: 4.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 2.3.2023
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15832-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15832-2.jpg

@@ -1,0 +1,18 @@
+product_id: 15749
+url: https://www.euromince.sk/sk/2-euro-bu-karty/15749-2-euro-holandsko-2023-holland-coin-fair-vermeer-bu.html
+status: ok
+name: 2 Euro Holandsko 2023 - Holland coin fair - Vermeer (BU)
+reference: NL2023CK51
+categories: 2 Euro BU karty
+price_eur: 25
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Holandsko
+- Rok: 2023
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15749-1.jpg

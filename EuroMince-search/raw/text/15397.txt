@@ -1,0 +1,21 @@
+product_id: 15397
+url: https://www.euromince.sk/sk/2022/15397-2-euro-francuzsko-2022-olympijske-hry-pariz-2024-proof.html
+status: ok
+name: 2 Euro Francúzsko 2022 - Olympijské hry Paríž 2024 (Proof)
+reference: FR2022CP12
+categories: 2 Euro proof, 2022
+price_eur: 59.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Francúzsko
+- Rok: 2022
+- Náklad: 10.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15397-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15397-2.jpg

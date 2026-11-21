@@ -1,0 +1,20 @@
+product_id: 6691
+url: https://www.euromince.sk/sk/1-cent-obehove/6691-1-5-cent-san-marino-2018-novy-design-unc.html
+status: ok
+name: 1+5 cent San Marino 2018 - Nový design (UNC)
+reference: SM2018OC50
+categories: 1 cent obehové
+price_eur: 10
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 6 cent
+- Krajina: San Marino
+- Rok: 2018
+- Náklad: 10.000 kariet
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6691-1.jpg

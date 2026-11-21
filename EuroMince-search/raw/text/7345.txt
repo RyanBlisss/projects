@@ -1,0 +1,24 @@
+product_id: 7345
+url: https://www.euromince.sk/sk/taliansko/7345-10-euro-taliansko-2007-trattati-di-roma-proof.html
+status: ok
+name: 10 Euro Taliansko 2007 - Trattati di Roma (Proof)
+reference: IT2007XC21
+categories: 10 Euro pamätné, Taliansko
+price_eur: 37.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Taliansko
+- Rok: 2007
+- Náklad: 20.504
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 22 g
+- Balenie: Etui
+- Iné: 34 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7345-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7345-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7345-3.jpg

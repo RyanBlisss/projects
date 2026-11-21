@@ -1,0 +1,13 @@
+product_id: 1576
+url: https://www.euromince.sk/sk/vatikan/1576-krabica-od-oficialnej-bu-sady-vatikan-2015.html
+status: ok
+name: Krabica od oficiálnej BU sady Vatikán 2015
+reference: ZV2015KR02
+categories: Zbieram iné, Originálne púzdra, Vatikán - 2 Euro
+price_eur: 2
+availability: Vypredané
+description_on_page: none
+facts:
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1576-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1576-2.jpg

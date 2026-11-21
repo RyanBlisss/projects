@@ -1,0 +1,19 @@
+product_id: 8442
+url: https://www.euromince.sk/sk/2014/8442-2-euro-belgicko-2014-100-vyrocie-prvej-svetovej-vojny-proof.html
+status: ok
+name: 2 Euro Belgicko 2014 - 100. výročie prvej svetovej vojny (Proof)
+reference: BE2014CP02
+categories: 2 Euro proof, 2014
+price_eur: 23
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Belgicko
+- Rok: 2014
+- Náklad: 6000
+- Kvalita: Proof
+- Balenie: Etui
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8442-1.jpg

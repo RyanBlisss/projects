@@ -1,0 +1,17 @@
+product_id: 15376
+url: https://www.euromince.sk/sk/vatikan/15376-obal-na-2-euro-vatikan-2022-matka-tereza.html
+status: ok
+name: Obal na 2 Euro Vatikán 2022 - Matka Tereza
+reference: VT2022PB01
+categories: Zbieram iné, Originálne púzdra, Vatikán - 2 Euro
+price_eur: 1
+availability: Vypredané
+description_on_page: none
+facts:
+- Krajina: Vatikan
+- Rok: 2022
+- Náklad: 68.000
+- Balenie: Folder
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15376-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15376-2.jpg

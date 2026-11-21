@@ -1,0 +1,23 @@
+product_id: 15101
+url: https://www.euromince.sk/sk/slovensko/15101-10-euro-slovensko-2013-narodna-banka-slovenska-bu-bez-letaku.html
+status: ok
+name: 10 Euro Slovensko 2013 - Národná banka Slovenska (BU bez letáku)
+reference: SK2013AG51
+categories: 10 Euro pamätné, Slovensko
+price_eur: 26.9
+availability: Vypredané
+description_on_page: Národná banka Slovenska vznikla 1. januára 1993 po rozdelení Česko-Slovenska ako centrálna banka Slovenskej republiky. Počas svojej 20-ročnej histórie zohrávala významnú úlohu vo všetkých zásadných menových a hospodárskych udalostiach našej krajiny a podieľala sa na formovaní jej dnešného postavenia v spoločnom európskom dome. V prvých rokoch svojej existencie sa Národná banka Slovenska usilovala o zabezpečenie stability novej slovenskej meny. Rýchla menová odluka znamenala, že výmena peňazí kolkovaním prebehla za rekordne krátky čas štyroch dní a príprava a tlač nových slovenských bankoviek a razba mincí trvala len niekoľko mesiacov. Dôležitú úlohu zohrávala NBS pri zavedení eura. Už niekoľko rokov pred jeho zavedením sa podieľala na plnení ekonomických a právnych kritérií potrebných na jeho prijatie. Od roku 2009, keď bolo na Slovensku prijaté euro je NBS súčasťou Eurosystému. Spolu s ostatnými centrálnymi bankami krajín eurozóny, sa spolupodieľa na príprave menovopolitických rozhodnutí Európskej centrálnej banky a zodpovedá za výkon menovej politiky na Slovensku. Lícna strana: Na líci mince je zobrazený štylizovaný symbol eura € doplnený v hornej časti mincového poľa časťou glóbusu a časťou mapy Európy, ktoré vyjadrujú začlenenie NBS do Eurosystému. Symbol eura je v spodnej časti doplnený grafom. Napravo od neho je sedem hviezd a vľavo od nich je štátny znak Slovenskej republiky. Názov štátu SLOVENSKO je v opise pri pravom okraji mince a vľavo od neho je letopočet 2013. Štylizované iniciálky mena a priezviska autora lícnej strany mince PhDr. Klimenta Mituru KM s umiestnené pod grafom. Rubová strana: Na rube mince je zobrazené logo Národnej banky Slovenska doplnené dvojkrížom a dekoratívnymi prvkami na pozadí. V hornej časti mincového poľa je v opise nápis NÁRODNÁ BANKA SLOVENSKA. Pri spodnom okraji mince je označenie jej nominálnej hodnoty 10 EURO. Letopočty 1993 a 2013 sú po oboch stranách nominálnej hodnoty. Značka Mincovne Kremnica MK je umiestnená medzi dvoma razidlami a štylizované iniciálky mena a priezviska autora výtvarného návrhu rubovej strany mince Mgr. art. Romana Lugára RL sú v spodnej časti mincového poľa.
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Slovensko
+- Rok: 2013
+- Náklad: 4.100
+- Kvalita: BU
+- Prevedenie: Ag 900/1000
+- Hmotnosť: 18 g
+- Balenie: Kapsula
+- Iné: 34 mm
+- Dátum emisie: 11. 1. 2013
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15101-1.jpg

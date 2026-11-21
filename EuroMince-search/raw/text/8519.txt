@@ -1,0 +1,19 @@
+product_id: 8519
+url: https://www.euromince.sk/sk/1-euro-obehove/8519-1-euro-nemecko-g-2018-unc.html
+status: ok
+name: 1 Euro Nemecko "G" 2018 (UNC)
+reference: GE2018OC42
+categories: 1 Euro obehové
+price_eur: 8
+availability: Vypredané
+description_on_page: V štátnom znaku Nemecka je orol . S poločne s rakúskym erbom je najstarším štátnym symbolom v Európe a patrí k najstarším odznakom na svete . Na minci je t radičný symbol nemeckej zvrchovanosti obklopený hviezdami, ktoré symbolizujú Európu .
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Nemecko
+- Rok: 2018
+- Kvalita: UNC
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Iné: "G" - Karlsruhe
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8519-1.jpg

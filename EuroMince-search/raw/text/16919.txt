@@ -1,0 +1,18 @@
+product_id: 16919
+url: https://www.euromince.sk/sk/katalog/16919-2-euro-stastny-novy-rok-2024-farebna-unc.html
+status: ok
+name: 2 Euro Šťastný nový rok 2024 (farebná UNC)
+reference: XX2023FCT03
+categories: none
+price_eur: 9.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Portugalsko
+- Rok: 2023
+- Kvalita: UNC
+- Prevedenie: Farebné (vnútorná časť národnej strany farebne zvýraznená)
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16919-1.jpg

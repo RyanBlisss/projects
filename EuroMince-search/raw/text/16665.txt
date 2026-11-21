@@ -1,0 +1,18 @@
+product_id: 16665
+url: https://www.euromince.sk/sk/nemecko/16665-5-euro-nemecko-2023-vcela-osmia-bicornis-unc.html
+status: ok
+name: 5 Euro Nemecko 2023 Včela - Osmia Bicornis (UNC)
+reference: GE2023VC73
+categories: 5 Euro pamätné, Nemecko
+price_eur: 8.25
+availability: Vypredané
+description_on_page: Nová séria 5 Euro mincí / 4. minca
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Nemecko
+- Rok: 2023
+- Náklad: 100.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16665-1.jpg

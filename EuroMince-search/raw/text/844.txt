@@ -1,0 +1,22 @@
+product_id: 844
+url: https://www.euromince.sk/sk/slovinsko/844-pamatne-minca-3-euro-slovinsko-2013-unc.html
+status: ok
+name: 3 Euro Slovinsko 2013 (UNC)
+reference: SL2013OC51
+categories: 3 Euro pamätné, Slovinsko
+price_eur: 4.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3 Euro
+- Krajina: Slovinsko
+- Rok: 2013
+- Náklad: 178.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Dátum emisie: 25 Febr 2013
+- Emisná cena: 3 Euro
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/844-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/844-2.jpg

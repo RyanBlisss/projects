@@ -1,0 +1,20 @@
+product_id: 2807
+url: https://www.euromince.sk/sk/katalog/2807-2-euro-finsko-2003-unc.html
+status: ok
+name: 2 Euro Fínsko 2003 (UNC)
+reference: FI2003OC01
+categories: none
+price_eur: 5.9
+availability: Vypredané
+description_on_page: Na minci je ostružina morušková alebo moruška. Ide o krík, ktorý dorastá do výšky 20 až 30 centimetrov. Na každej rastline vyrastie len jeden biely kvet a vytvorí sa jeden plod. Tento plod je v severských krajinách veľmi populárny. Design: Raimo Heino
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Fínsko
+- Rok: 2003
+- Náklad: 9.080.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2807-1.jpg

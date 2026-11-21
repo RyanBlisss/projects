@@ -1,0 +1,20 @@
+product_id: 13843
+url: https://www.euromince.sk/sk/2021/13843-2-euro-andorra-2021-100-vyrocie-korunovacie-panny-marie-meritxell-unc.html
+status: ok
+name: 2 Euro Andorra 2021 - 100. výročie korunovácie Panny Márie Meritxell (UNC)
+reference: AN2021CC01
+categories: 2 Euro pamätné, 2021
+price_eur: 22.5
+availability: Posledné kusy na sklade
+description_on_page: Posledná minca v roku 2021 patrí Panne Márii z Meritxellu, patrónky Andorry. Minca vyobrazuje rímskokatolícku sochu z konca 12. storočia, nájdenú medzi divokými ružami. Sošku umiestnili v kaplnke v Canillo, ktorá ale zhorela v roku 1972. Od roku 1976 je replika dostupná v novej bazilike Meritxell. Minca bola vydaná ako BU karta (70000 mincí) a ako proof karta (3750 mincí).
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Andorra
+- Rok: 2021
+- Náklad: 70.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13843-1.jpg

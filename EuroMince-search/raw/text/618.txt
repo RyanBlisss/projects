@@ -1,0 +1,20 @@
+product_id: 618
+url: https://www.euromince.sk/sk/oficialne-sady/618-lotyssko-2015-sada-9-minci-bu.html
+status: ok
+name: Lotyšsko 2015 sada 9 mincí (BU)
+reference: LT2015ST01
+categories: Oficiálne sady
+price_eur: 29
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Lotyšsko
+- Náklad: 15.000
+- Kvalita: BU
+- Balenie: Karta
+- Dátum emisie: 10.2.2015
+- Emisná cena: 20 Euro
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/618-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/618-2.jpg

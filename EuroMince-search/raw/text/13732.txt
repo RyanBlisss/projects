@@ -1,0 +1,21 @@
+product_id: 13732
+url: https://www.euromince.sk/sk/2021/13732-2-euro-vatikan-2021-dante-alighieri-proof.html
+status: ok
+name: 2 Euro Vatikán 2021 - Dante Alighieri (Proof)
+reference: VT2021CP02
+categories: 2 Euro proof, 2021
+price_eur: 59
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Vatikan
+- Rok: 2021
+- Náklad: 9.200
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13732-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13732-2.jpg

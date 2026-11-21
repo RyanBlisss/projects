@@ -1,0 +1,19 @@
+product_id: 10556
+url: https://www.euromince.sk/sk/2009/10556-grecko-2009-sada-minci-s-pamatnou-2-euro-mincou-emu-bu.html
+status: ok
+name: Grécko 2009 sada mincí s pamätnou 2 Euro mincou EMU (BU)
+reference: GR2009ST08
+categories: Oficiálne sady, 2009
+price_eur: 34
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Grécko
+- Rok: 2009
+- Náklad: 7.500
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10556-1.jpg

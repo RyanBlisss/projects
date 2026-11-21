@@ -1,0 +1,19 @@
+product_id: 16862
+url: https://www.euromince.sk/sk/2-euro-pamatne/16862-2-euro-portugalsko-2023-mier-medzi-narodmi-unc.html
+status: ok
+name: 2 Euro Portugalsko 2023 - Mier medzi národmi (UNC)
+reference: PT2023CC02
+categories: 2 Euro pamätné
+price_eur: 3
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Portugalsko
+- Rok: 2023
+- Náklad: 500.000
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16862-1.jpg

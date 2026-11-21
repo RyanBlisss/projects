@@ -1,0 +1,21 @@
+product_id: 1696
+url: https://www.euromince.sk/sk/10-cent-obehove/1696-10-cent-taliansko-2002-unc.html
+status: ok
+name: 10 cent Taliansko 2002 (UNC)
+reference: IT2002OC05
+categories: 10 cent obehové
+price_eur: 0.6
+availability: Na sklade
+description_on_page: Minca vyobrazuje hlavu bohyne Venuša podľa maľby slávneho maliara Sandra Botticelliho, ako sa vynorila z mora ako dospelá žena.
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Taliansko
+- Rok: 2002
+- Náklad: 1.142.233.000 
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Emisná cena: 10 cent
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1696-1.jpg

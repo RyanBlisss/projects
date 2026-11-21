@@ -1,0 +1,20 @@
+product_id: 11654
+url: https://www.euromince.sk/sk/grecko/11654-poskodena-2-euro-grecko-2020-100-vyrocie-zjednotenia-tracie-s-greckom-unc.html
+status: ok
+name: Poškodená 2 Euro Grécko 2020 - 100. výročie zjednotenia Trácie s Gréckom (UNC)
+reference: GR2020DC02
+categories: Poškodené mince, Grécko
+price_eur: 3.49
+availability: Posledné kusy na sklade
+description_on_page: Trácia bola historickým územím na juhovýchodnom Balkáne medzi Egejským, Marmarským a Čiernym morom. V období 1. – 6. storočia bolo toto územie rímskou a byzantskou provinciou. V súčasnosti pod Tráciou myslíme severovýchodný región Grécka, ktoré bolo v roku 1920 obsadené gréckymi vojskami a stalo sa súčasťou Grécka. Hlavným mestom je Komotini.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Grécko
+- Rok: 2020
+- Náklad: 750.000
+- Kvalita: Poškodená
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11654-1.jpg

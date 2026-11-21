@@ -1,0 +1,3 @@
+product_id: 1289
+url: https://www.euromince.sk/sk/2-euro-farebne/1289-2-euro-slovensko-2013-prichod-byzantskej-misie-sv-cyrila-a-sv-metoda-na-velku-moravu-1150-vyrocie-iii-farebna-unc.html
+status: 404, the sitemap lists this URL but the page is gone

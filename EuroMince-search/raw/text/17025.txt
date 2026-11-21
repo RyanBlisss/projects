@@ -1,0 +1,23 @@
+product_id: 17025
+url: https://www.euromince.sk/sk/katalog/17025-10-euro-spanielsko-2023-picasso-sediaca-jacqueline-proof.html
+status: ok
+name: 10 Euro Španielsko 2023 - Picasso: Sediaca Jacqueline (Proof)
+reference: SP2023XC95
+categories: none
+price_eur: 99.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Španielsko
+- Rok: 2023
+- Náklad: 10.000
+- Kvalita: Proof
+- Prevedenie: Ag 999
+- Hmotnosť: 31,41 g (1 oz)
+- Balenie: Etui
+- Iné: 36 x 36 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17025-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17025-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17025-3.jpg

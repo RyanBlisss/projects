@@ -1,0 +1,22 @@
+product_id: 13422
+url: https://www.euromince.sk/sk/10-euro-pamatne/13422-10-euro-litva-2020-vcelarstvo-proof.html
+status: ok
+name: 10 Euro Litva 2020 - Včelárstvo (Proof)
+reference: LI2020XC52
+categories: 10 Euro pamätné
+price_eur: 79
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Litva
+- Rok: 2020
+- Náklad: 2.500
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 23,3 g
+- Balenie: Etui
+- Iné: Ø 34 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13422-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13422-2.jpg

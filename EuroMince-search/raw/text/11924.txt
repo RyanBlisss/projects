@@ -1,0 +1,21 @@
+product_id: 11924
+url: https://www.euromince.sk/sk/andorra/11924-2-euro-andorra-2020-volebne-pravo-zien-bu.html
+status: ok
+name: 2 Euro Andorra 2020 - Volebné právo žien (BU)
+reference: AN2020CK02
+categories: 2 Euro BU karty, Andorra
+price_eur: 43.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Andorra
+- Rok: 2020
+- Náklad: 60.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 26.11.2020
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11924-1.jpg

@@ -1,0 +1,24 @@
+product_id: 11625
+url: https://www.euromince.sk/sk/rakusko/11625-10-euro-rakusko-2020-pribehy-rytierov-iv-bu.html
+status: ok
+name: 10 Euro Rakúsko 2020 - Príbehy rytierov IV. (BU)
+reference: AT2020XC18
+categories: 10 Euro pamätné, Rakúsko
+price_eur: 34.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Rakúsko
+- Rok: 2020
+- Náklad: 30.000
+- Kvalita: BU
+- Prevedenie: Ag 925
+- Hmotnosť: 0,5 OZ
+- Balenie: Karta
+- Iné: 32 mm
+- Dátum emisie: 14.10.2020
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11625-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11625-2.jpg

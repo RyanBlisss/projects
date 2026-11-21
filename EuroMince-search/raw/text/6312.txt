@@ -1,0 +1,22 @@
+product_id: 6312
+url: https://www.euromince.sk/sk/strieborne-a-zlate/6312-10-euro-nemecko-g-2011-franz-liszt-unc.html
+status: ok
+name: 10 Euro Nemecko "G" 2011 Franz Liszt (UNC)
+reference: GE2011XC01
+categories: none
+price_eur: 17
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Nemecko
+- Rok: 2011
+- Náklad:  2.187.000
+- Kvalita: UNC
+- Prevedenie: 625 Ag
+- Hmotnosť: 16 g
+- Balenie: Zap. sáčok
+- Iné: 32,5 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6312-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6312-2.jpg

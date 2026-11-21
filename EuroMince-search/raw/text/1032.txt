@@ -1,0 +1,20 @@
+product_id: 1032
+url: https://www.euromince.sk/sk/1-cent-obehove/1032-1-cent-vatikan-2015-bu.html
+status: ok
+name: 1 cent Vatikán 2015 František (BU)
+reference: VT2015OC08
+categories: 1 cent obehové
+price_eur: 8.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Vatikan
+- Rok: 2015
+- Náklad: 88.000
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Kapsula
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1032-1.jpg

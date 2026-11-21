@@ -1,0 +1,19 @@
+product_id: 3497
+url: https://www.euromince.sk/sk/slovensko/3497-subor-slovenskych-minci-2014-soci.html
+status: ok
+name: Súbor Slovenských mincí 2014 "Soči"
+reference: SK2014ST47
+categories: Oficiálne sady, Slovensko
+price_eur: 25
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Slovensko
+- Rok: 2014
+- Náklad: 10.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3497-1.jpg

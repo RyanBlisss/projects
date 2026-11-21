@@ -1,0 +1,22 @@
+product_id: 788
+url: https://www.euromince.sk/sk/1-euro-obehove/788-1-euro-spanielsko-2013-unc.html
+status: ok
+name: 1 Euro Španielsko 2013 (UNC)
+reference: SP2013OC02
+categories: 1 Euro obehové
+price_eur: 3
+availability: Vypredané
+description_on_page: Na 1 eurovej minci ročníkov 1999-2014 je portrét kráľa Juana Carlosa I. z dielne Luisa José Diaza. Na obvode všetkých eurových mincí je vyobrazených 12 hviezd európskej vlajky a slovo España, čo znamená v španielčine Španielsko. Minca sa menila v roku 2010, keď sa zosúladila s predpismi Európskej komisie. Odvtedy je rok, značka mincovne a názov krajiny vo vnútornej časti mince.
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Španielsko
+- Rok: 2013
+- Náklad: 4.000.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Dátum emisie: 02/2015
+- Emisná cena: 1 Euro
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/788-1.jpg

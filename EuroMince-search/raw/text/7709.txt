@@ -1,0 +1,24 @@
+product_id: 7709
+url: https://www.euromince.sk/sk/slovensko/7709-10-euro-slovensko-2018-100-vyrocie-vzniku-ceskoslovenskej-republiky-proof.html
+status: ok
+name: 10 Euro Slovensko 2018 - 100. výročie vzniku Československej republiky (Proof)
+reference: SK2018AG60
+categories: 10 Euro pamätné, Slovensko
+price_eur: 79
+availability: Vypredané
+description_on_page: Strieborná zberateľská minca v hodnote 10 eur k 100. výročiu vzniku Československej republiky Československá republika bola vyhlásená v Prahe 28. októbra 1918. Slováci sa k nej prihlásili o dva dni neskôr, 30. októbra 1918 na ustanovujúcom zhromaždení novoutvorenej Slovenskej národnej rady v Martine. O vznik Československej republiky sa svojimi aktivitami počas 1. svetovej vojny zaslúžili predstavitelia zahraničného i domáceho odboja v českých krajinách i na Slovensku. Zásluhy patria najmä Tomášovi Garriguovi Masarykovi, ktorý sa stal jej prvým prezidentom, a jeho dvom hlavným spolupracovníkom Milanovi Rastislavovi Štefánikovi a Edvardovi Benešovi. Vznik Československej republiky je jedným z najvýznamnejších medzníkov v historickom vývoji Slovenska. Po desaťročiach obmedzení v Uhorsku získali Slováci priestor pre plnohodnotný a všestranný národný vývoj, ktorý im umožnil definitívne sa doformovať na moderný európsky národ. Lícna strana: Na líci mince je zobrazený stredný štátny znak Československej republiky. V popredí vľavo od neho je štátny znak Slovenskej republiky a vpravo označenie nominálnej hodnoty mince 10 EURO. V hornej časti mincového poľa je názov štátu SLOVENSKO. Nad ním je letopočet 2018. Značka Mincovne Kremnica, ktorú tvorí skratka MK umiestnená medzi dvoma razidlami a štylizované iniciálky autora výtvarného návrhu mince akad. soch. Zbyňka Fojtů ZF sú v spodnej časti mincového poľa. Rubová strana: Na rube mince je zobrazená mapa Československej republiky. Pod ňou je legionársky znak používaný československými légiami počas prvej svetovej vojny, ktorý je po oboch stranách doplnený lipovými vetvičkami. Nad mapou je v dvoch riadkoch uvedený dátum 28. OKTÓBER 1918. Pri okraji mince je v opise nápis VZNIK ČESKOSLOVENSKEJ REPUBLIKY. Zdroj: www.nbs.sk
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Slovensko
+- Rok: 2018
+- Náklad: 7.550 Proof
+- Kvalita: Proof
+- Prevedenie: Ag 900/1000
+- Hmotnosť: 18 g
+- Balenie: Etui
+- Iné: 34 mm
+- Dátum emisie: 23.10.2018
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7709-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7709-2.jpg

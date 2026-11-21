@@ -1,0 +1,20 @@
+product_id: 15234
+url: https://www.euromince.sk/sk/nemecko/15234-20-euro-nemecko-2017-500-rokov-reformacie-unc.html
+status: ok
+name: 20 Euro Nemecko 2017 - 500 rokov reformácie (UNC)
+reference: GE2017XC38
+categories: 20 Euro pamätné, Nemecko
+price_eur: 29.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Nemecko
+- Rok: 2017
+- Prevedenie: Ag 925
+- Hmotnosť: 18 g
+- Balenie: Zap. sáčok
+- Iné: "A" - Berlin
+- Dátum emisie: 6.4.2017
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15234-1.jpg

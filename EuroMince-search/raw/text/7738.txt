@@ -1,0 +1,15 @@
+product_id: 7738
+url: https://www.euromince.sk/sk/slovensko/7738-obal-na-subor-8-slovenskych-minci-2015.html
+status: ok
+name: Obal na súbor 8 Slovenských mincí 2015
+reference: SK2015PB19
+categories: Zbieram iné, Originálne púzdra, Slovensko
+price_eur: 0.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Krajina: Slovensko
+- Rok: 2015
+- Náklad: 10.000
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7738-1.jpg

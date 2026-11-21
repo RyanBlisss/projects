@@ -1,0 +1,20 @@
+product_id: 7820
+url: https://www.euromince.sk/sk/slovensko/7820-sada-slovenskych-minci-2009-orava-bu.html
+status: ok
+name: Sada Slovenských mincí 2009 - Orava (BU)
+reference: SK2009ST07
+categories: Oficiálne sady, Slovensko
+price_eur: 29
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovensko
+- Rok: 2009
+- Náklad: 5000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7820-1.jpg

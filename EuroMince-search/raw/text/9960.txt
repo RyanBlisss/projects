@@ -1,0 +1,19 @@
+product_id: 9960
+url: https://www.euromince.sk/sk/2-euro-pamatne/9960-2-euro-monaco-2011-svadba-princa-alberta-a-charlene-wittstock-bu.html
+status: ok
+name: 2 Euro Monaco 2011 - Svadba Princa Alberta a Charlene Wittstock (BU)
+reference: MC2011CC71
+categories: 2 Euro pamätné
+price_eur: 119
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Monaco
+- Rok: 2011
+- Náklad: 60.000
+- Kvalita: BU
+- Balenie: Etui
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9960-1.jpg

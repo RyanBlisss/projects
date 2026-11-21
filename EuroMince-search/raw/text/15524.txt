@@ -1,0 +1,22 @@
+product_id: 15524
+url: https://www.euromince.sk/sk/rakusko/15524-5-euro-rakusko-2023-stastne-prasiatko-unc.html
+status: ok
+name: 5 Euro Rakúsko 2023 - Šťastné prasiatko (UNC)
+reference: AT2023VC01
+categories: 5 Euro pamätné, Rakúsko
+price_eur: 6.25
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Rakúsko
+- Rok: 2023
+- Kvalita: UNC
+- Prevedenie: 999/1000 Cu
+- Hmotnosť: 8,9 g
+- Balenie: Zap. sáčok
+- Iné: 28,5 mm
+- Dátum emisie: 30.11.2022
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15524-1.jpg

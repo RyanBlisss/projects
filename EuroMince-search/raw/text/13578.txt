@@ -1,0 +1,19 @@
+product_id: 13578
+url: https://www.euromince.sk/sk/2-euro-pamatne/13578-2-euro-francuzsko-2021-olympijske-hry-pariz-2024-unc.html
+status: ok
+name: 2 Euro Francúzsko 2021 - Olympijské hry Paríž 2024 (UNC)
+reference: FR2021CC12
+categories: 2 Euro pamätné
+price_eur: 13.5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Francúzsko
+- Rok: 2021
+- Náklad: 500.000
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13578-1.jpg

@@ -1,0 +1,20 @@
+product_id: 4858
+url: https://www.euromince.sk/sk/5-cent-obehove/4858-5-cent-irsko-2012-unc.html
+status: ok
+name: 5 cent Írsko 2012 (UNC)
+reference: IR2012OC06
+categories: 5 cent obehové
+price_eur: 2
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Írsko
+- Rok: 2012
+- Náklad: 1.020.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Írska mincovňa Dublin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4858-1.jpg

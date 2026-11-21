@@ -1,0 +1,23 @@
+product_id: 5373
+url: https://www.euromince.sk/sk/holandsko/5373-5-euro-holandsko-2011-mincovna-bu-karta.html
+status: ok
+name: 5 Euro Holandsko 2011 - Mincovňa (BU karta)
+reference: NL2011VC03
+categories: 5 Euro pamätné, Holandsko
+price_eur: 14.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Holandsko
+- Rok: 2011
+- Náklad: 71.618 UNC, 19.541 kariet
+- Kvalita: UNC
+- Prevedenie: Cu (postriebná)
+- Hmotnosť: 10,5 g
+- Balenie: Karta
+- Iné: 29 mm
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5373-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5373-2.jpg

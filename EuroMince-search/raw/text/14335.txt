@@ -1,0 +1,23 @@
+product_id: 14335
+url: https://www.euromince.sk/sk/holandsko/14335-5-euro-holandsko-2006-200-rokov-dane-proof-karta.html
+status: ok
+name: 5 Euro Holandsko 2006 - 200 rokov dane (Proof karta)
+reference: NL2006VC71
+categories: 5 Euro pamätné, Holandsko
+price_eur: 30
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Holandsko
+- Rok: 2006
+- Náklad: 15.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 11,9 g
+- Balenie: Karta
+- Iné: 29 mm
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14335-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14335-2.jpg

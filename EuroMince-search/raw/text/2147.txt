@@ -1,0 +1,21 @@
+product_id: 2147
+url: https://www.euromince.sk/sk/2-cent-obehove/2147-2-cent-nemecko-j-2002-unc.html
+status: ok
+name: 2 cent Nemecko "J" 2002 (UNC)
+reference: GE2002OC57
+categories: 2 cent obehové
+price_eur: 0.5
+availability: Na sklade
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Nemecko
+- Rok: 2002
+- Náklad: 419.400.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "J" - Hamburg
+- Emisná cena: 2 cent
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2147-1.jpg

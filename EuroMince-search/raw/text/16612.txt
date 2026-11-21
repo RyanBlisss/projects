@@ -1,0 +1,19 @@
+product_id: 16612
+url: https://www.euromince.sk/sk/50-cent-obehove/16612-50-cent-vatikan-2014-unc.html
+status: ok
+name: 50 cent Vatikán 2014 (UNC)
+reference: VT2014OC16
+categories: 50 cent obehové
+price_eur: 2
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Vatikan
+- Rok: 2014
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16612-1.jpg

@@ -1,0 +1,19 @@
+product_id: 8813
+url: https://www.euromince.sk/sk/2-euro-bu-karty/8813-2-euro-luxembursko-2010-erb-velkovojvodu-henriho-bu.html
+status: ok
+name: 2 Euro Luxembursko 2010 - Erb veľkovojvodu Henriho (BU)
+reference: LX2010CK01
+categories: 2 Euro BU karty
+price_eur: 55
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Luxemb.
+- Rok: 2010
+- Náklad: 7.500
+- Kvalita: BU
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8813-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8813-2.jpg

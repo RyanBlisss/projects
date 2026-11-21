@@ -1,0 +1,19 @@
+product_id: 8546
+url: https://www.euromince.sk/sk/2-cent-obehove/8546-2-cent-nemecko-g-2018-unc.html
+status: ok
+name: 2 cent Nemecko "G" 2018 (UNC)
+reference: GE2018OC47
+categories: 2 cent obehové
+price_eur: 0.5
+availability: Na sklade
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Nemecko
+- Rok: 2018
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "G" - Karlsruhe
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8546-1.jpg

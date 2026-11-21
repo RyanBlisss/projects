@@ -1,0 +1,22 @@
+product_id: 6396
+url: https://www.euromince.sk/sk/rakusko/6396-3-euro-rakusko-2018-papagaj-unc.html
+status: ok
+name: 3 Euro Rakúsko 2018 - Papagáj (UNC)
+reference: AT2018XC16
+categories: 3 Euro pamätné, Rakúsko
+price_eur: 39
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3 Euro
+- Krajina: Rakúsko
+- Rok: 2018
+- Náklad: 50.000
+- Kvalita: BU
+- Prevedenie: CuNi 25
+- Hmotnosť: 16 g
+- Iné: 34 mm
+- Emisná cena: 9,90 Euro
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6396-1.jpg

@@ -1,0 +1,17 @@
+product_id: 14627
+url: https://www.euromince.sk/sk/2005/14627-2-euro-rakusko-2005-50-vyrocie-rakuskej-statnej-zmluvy-bu.html
+status: ok
+name: 2 Euro Rakúsko 2005 - 50. výročie rakúskej štátnej zmluvy (BU)
+reference: AT2005CK01
+categories: 2 Euro BU karty, 2005
+price_eur: 15.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Rakúsko
+- Rok: 2005
+- Kvalita: BU
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14627-1.jpg

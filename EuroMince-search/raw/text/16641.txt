@@ -1,0 +1,20 @@
+product_id: 16641
+url: https://www.euromince.sk/sk/2023/16641-2-euro-san-marino-2023-luca-signorelli-unc.html
+status: ok
+name: 2 Euro San Marino 2023 - Luca Signorelli (UNC)
+reference: SM2023CC03
+categories: 2 Euro pamätné, 2023
+price_eur: 36.9
+availability: Posledné kusy na sklade
+description_on_page: Luca Signorelli (cca. 1445–1523) bol taliansky renesančný maliar z Cortony v Toskánsku. Dlho študoval v Arezze v dielni Piera Della Francesca, potom bol Peruginov asistent. Známy je svojimi kresliarskymi schopnosťami a používaním skracovania. Za jeho majstrovské dielo sa považujú masívne fresky Posledného súdu (1499 – 1503) v katedrále v Orviete. Maľoval (dnes už stratenú) časť Sixtínskej kaplnky. Anjel reprodukovaný na minci pochádza z fresky z katedrály v Orviete. Ide o dielo "Požehnaní v raji" z cyklu fresiek Posledný súd.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: San Marino
+- Rok: 2023
+- Náklad: 55.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Kapsula
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16641-1.jpg

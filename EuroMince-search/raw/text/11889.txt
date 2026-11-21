@@ -1,0 +1,20 @@
+product_id: 11889
+url: https://www.euromince.sk/sk/2020/11889-2-euro-finsko-2020-vaino-linna-unc.html
+status: ok
+name: 2 Euro Fínsko 2020 - Väinö Linna (UNC)
+reference: FI2020CC02
+categories: 2 Euro pamätné, 2020
+price_eur: 6.75
+availability: Na sklade
+description_on_page: Väinö Valtteri Linna bol jeden z najväčších povojnových spisovateľov Fínska. Narodil sa v roku 1920 a nová minca bola vydaná na počesť stého výročia. Napriek tomu, že mal vychodil len šesť tried základnej školy, vypracoval sa robotníka na poddôstojníka vo vojenskej službe. Svoju prvú knihu napísal ako 22 ročný s vojnovou tematikou. Jeho hlavným dielom je jeho tretí román Neznámy vojak.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Fínsko
+- Rok: 2020
+- Náklad: 800.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11889-1.jpg

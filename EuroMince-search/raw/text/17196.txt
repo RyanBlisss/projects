@@ -1,0 +1,18 @@
+product_id: 17196
+url: https://www.euromince.sk/sk/2007/17196-holandsko-2007-sada-8-minci-bu.html
+status: ok
+name: Holandsko 2007 sada 8 mincí (BU)
+reference: NL2007ST21
+categories: Oficiálne sady, 2007
+price_eur: 14.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Holandsko
+- Rok: 2007
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17196-1.jpg

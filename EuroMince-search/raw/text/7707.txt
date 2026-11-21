@@ -1,0 +1,3 @@
+product_id: 7707
+url: https://www.euromince.sk/sk/strieborne-a-zlate/7707-10-euro-slovensko-2011-memorandum-naroda-slovenskeho-bu-bez-letaku.html
+status: 404, the sitemap lists this URL but the page is gone

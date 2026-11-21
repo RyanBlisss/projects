@@ -1,0 +1,20 @@
+product_id: 4201
+url: https://www.euromince.sk/sk/1-euro-obehove/4201-1-euro-san-marino-2008-unc.html
+status: ok
+name: 1 Euro San Marino 2008 (UNC)
+reference: SM2008OC02
+categories: 1 Euro obehové
+price_eur: 8
+availability: Vypredané
+description_on_page: Na minci 1 Euro je vyobrazený erb San Marína. Ten pravdepodobne vznikol v štrnástom storočí a symbolizuje slobodu a nezávislosti najstaršej republiky . Designer: Frantisek Chochola Rytec: Ettore Lorenzo Frapiccini (ELF INC) Značka: R (Rím)
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: San Marino
+- Rok: 2008
+- Náklad: 63.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4201-1.jpg

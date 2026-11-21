@@ -1,0 +1,19 @@
+product_id: 6968
+url: https://www.euromince.sk/sk/2-cent-obehove/6968-2-cent-vatikan-2010-bu.html
+status: ok
+name: 2 cent Vatikán 2010 (BU)
+reference: VT2010OC07
+categories: 2 cent obehové
+price_eur: 7.5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Vatikan
+- Rok: 2010
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6968-1.jpg

@@ -1,0 +1,20 @@
+product_id: 14702
+url: https://www.euromince.sk/sk/2022/14702-2-euro-belgicko-2022-zdravotna-starostlivost-unc.html
+status: ok
+name: 2 Euro Belgicko 2022 - Zdravotná starostlivosť (UNC)
+reference: BE2022CC01
+categories: 2 Euro pamätné, 2022
+price_eur: 9.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Belgicko
+- Rok: 2022
+- Náklad: 150.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14702-1.jpg

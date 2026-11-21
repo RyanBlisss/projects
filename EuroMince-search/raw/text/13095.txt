@@ -1,0 +1,22 @@
+product_id: 13095
+url: https://www.euromince.sk/sk/rakusko/13095-20-euro-rakusko-2017-175-rokov-wiener-philharmoniker-proof.html
+status: ok
+name: 20 Euro Rakúsko 2017 - 175. rokov Wiener Philharmoniker (Proof)
+reference: AT2017XC62
+categories: 20 Euro pamätné, Rakúsko
+price_eur: 59
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Rakúsko
+- Rok: 2017
+- Kvalita: Proof
+- Prevedenie: Ag 900
+- Hmotnosť: 18 g
+- Balenie: Etui
+- Iné: 34 mm
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13095-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13095-2.jpg

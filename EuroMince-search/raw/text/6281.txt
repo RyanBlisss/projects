@@ -1,0 +1,22 @@
+product_id: 6281
+url: https://www.euromince.sk/sk/portugalsko/6281-25-euro-portugalsko-2008-unesco-vinice-alto-douro-unc.html
+status: ok
+name: 2,5 Euro Portugalsko 2008 - UNESCO: Vinice Alto Douro (UNC)
+reference: PT2008VC01
+categories: 2,50 Euro pamätné, Portugalsko
+price_eur: 4.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2,50 Euro
+- Krajina: Portugalsko
+- Rok: 2008
+- Kvalita: UNC
+- Prevedenie: Cu/Ni 
+- Hmotnosť: 12 g
+- Balenie: Zap. sáčok
+- Iné: Diameter 28 mm
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6281-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6281-2.jpg

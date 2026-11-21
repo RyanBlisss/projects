@@ -1,0 +1,3 @@
+product_id: 7653
+url: https://www.euromince.sk/sk/slovensko/7653-obal-na-sadu-slovenskych-minci-2011-historicke-regiony-slovenska-ponitrie-trnavsko.html
+status: 404, the sitemap lists this URL but the page is gone

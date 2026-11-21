@@ -1,0 +1,20 @@
+product_id: 4004
+url: https://www.euromince.sk/sk/1-cent-obehove/4004-1-cent-holandsko-2007-unc.html
+status: ok
+name: 1 cent Holandsko 2007 (UNC)
+reference: NL2007OC08
+categories: 1 cent obehové
+price_eur: 1
+availability: Posledné kusy na sklade
+description_on_page: Euromince s holandským národným motívom sú v obehu od 1. januára 2002. Na všetkých minciach až do roku 2014 je portrét kráľovnej Beatrix od autora Bruno Ninaber van Eyben. Portrét je uprostred mince a na obvode mince je nápis „Beatrix Konigin der Nederlanden“ (holandská kráľovna Beatrix). Na minciach je zobrazený aj rok emisie mince a 12 hviezd Európskej únie. Holandsko 1 a 2 centové mince nepoužíva, ceny zaokrúhlujú na 5 centy.
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Holandsko
+- Rok: 2007
+- Náklad: 200.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4004-1.jpg

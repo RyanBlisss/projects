@@ -1,0 +1,21 @@
+product_id: 7677
+url: https://www.euromince.sk/sk/50-cent-obehove/7677-50-cent-belgicko-2010-unc.html
+status: ok
+name: 50 cent Belgicko 2010 (UNC)
+reference: BE2010OC03
+categories: 50 cent obehové
+price_eur: 7
+availability: Vypredané
+description_on_page: Národná strana mince vyobrazuje portrét jeho výsosti Alberta II., kráľa Belgicka
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Belgicko
+- Rok: 2010
+- Náklad: 42.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Belgická kráľovská mincovňa
+- Poznámka: dostupnosť len v sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7677-1.jpg

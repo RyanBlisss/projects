@@ -1,0 +1,20 @@
+product_id: 4387
+url: https://www.euromince.sk/sk/1-euro-obehove/4387-1-euro-belgicko-2011-unc.html
+status: ok
+name: 1 Euro Belgicko 2011 (UNC)
+reference: BE2011OC02
+categories: 1 Euro obehové
+price_eur: 2.5
+availability: Vypredané
+description_on_page: Národná strana mince vyobrazuje portrét jeho výsosti Alberta II., kráľa Belgicka
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Belgicko
+- Rok: 2011
+- Náklad: 15.000.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4387-1.jpg

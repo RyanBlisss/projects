@@ -1,0 +1,22 @@
+product_id: 1317
+url: https://www.euromince.sk/sk/2-euro-pamatne/1317-2-euro-belgicko-2015-europsky-rok-rozvoja-unc.html
+status: ok
+name: 2 Euro Belgicko 2015 - Európsky rok rozvoja (UNC)
+reference: BE2015CC04
+categories: 2 Euro pamätné
+price_eur: 11.5
+availability: Posledné kusy na sklade
+description_on_page: Európsky rok pre rozvoj je predmetom prvej Belgickej 2 euro p amätnej mince , ktorá nahrádza kontroverzný plán vydania mince " 200 rokov po bitke pri Waterloo ". Európsky rok vývoja (EYD2015) je prvý európsky rok venovaný vonkajšej spolupráce EÚ na odstránení chudoby v krajinách sveta . Mottom tohto cieľa je " Náš svet , naša dôstojnosť , naša budúcnosť ". Európsky rok rozvoja je prvá udalosť , ktorá sa zameriava na vonkajšie vzťahy Európskej únie , združujúca mladých ľudí, politikov , občiansku spoločnosť, súkromný sektor, akademickú obec at ď. okolo spoločných cieľov v oblasti rozvoja . Minca sa bude predávať len ako BU karta resp. proof - nebudú k dispozícii rolky .
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Belgicko
+- Rok: 2015
+- Náklad: 235.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 15.09.2015
+- Emisná cena: 8 Euro
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1317-1.jpg

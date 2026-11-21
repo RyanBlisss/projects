@@ -1,0 +1,20 @@
+product_id: 15475
+url: https://www.euromince.sk/sk/2-euro-obehove/15475-2-euro-irsko-2022-unc.html
+status: ok
+name: 2 Euro Írsko 2022 (UNC)
+reference: IR2022OC01
+categories: 2 Euro obehové
+price_eur: 32.5
+availability: Vypredané
+description_on_page: Všetky írske euromince sú rovnaké, vyobrazujú harfu - národný symbol Írska. Na minci je text EIRE (Írsko) tradičným gaelským písmom. Designer: Jarlath Hayes
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Írsko
+- Rok: 2022
+- Náklad: 5.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Írska mincovňa Dublin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15475-1.jpg

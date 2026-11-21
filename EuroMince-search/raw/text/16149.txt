@@ -1,0 +1,21 @@
+product_id: 16149
+url: https://www.euromince.sk/sk/1-cent-obehove/16149-1-cent-san-marino-2023-novy-design-unc.html
+status: ok
+name: 1 cent San Marino 2023 (UNC)
+reference: SM2023OC08
+categories: 1 cent obehové
+price_eur: 8.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: San Marino
+- Rok: 2023
+- Náklad: 21.000
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+- Poznámka: dostupnosť len v sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16149-1.jpg

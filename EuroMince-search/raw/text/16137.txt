@@ -1,0 +1,17 @@
+product_id: 16137
+url: https://www.euromince.sk/sk/2000/16137-holandsko-2000-sada-8-minci-proof.html
+status: ok
+name: Holandsko 2000 - sada 8 mincí (Proof)
+reference: NL2000ST23
+categories: Oficiálne sady, 2000
+price_eur: 19.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Holandsko
+- Rok: 2000
+- Kvalita: Proof
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16137-1.jpg

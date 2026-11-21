@@ -1,0 +1,19 @@
+product_id: 303
+url: https://www.euromince.sk/sk/oficialne-sady/303-subor-8-irskych-minci-2009-bu.html
+status: ok
+name: Írsko 2009 sada 8 mincí (BU)
+reference: IR2009ST01
+categories: Oficiálne sady
+price_eur: 27
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Írsko
+- Rok: 2009
+- Náklad: 25.000
+- Kvalita: BU
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/303-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/303-2.jpg

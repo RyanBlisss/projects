@@ -1,0 +1,18 @@
+product_id: 1853
+url: https://www.euromince.sk/sk/sypane-sady/1853-sada-8-minci-spanielsko-2004-unc.html
+status: ok
+name: Sada 8 mincí Španielsko 2004 (UNC)
+reference: SP2004SS01
+categories: Sypané sady
+price_eur: 9.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Španielsko
+- Rok: 2004
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1853-1.jpg

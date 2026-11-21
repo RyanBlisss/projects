@@ -1,0 +1,22 @@
+product_id: 8074
+url: https://www.euromince.sk/sk/belgicko/8074-2-euro-belgicko-2019-pieter-bruegel-proof.html
+status: ok
+name: 2 Euro Belgicko 2019 - Pieter Bruegel (Proof)
+reference: BE2019CP01
+categories: 2 Euro proof, Belgicko
+price_eur: 31
+availability: Vypredané
+description_on_page: Pieter Bruegel (1525 – 1569) bol holandský maliar, zakladateľ dynastie umelcov, ktorá mala značný vplyv až do 17. storočia. Často maľoval rozľahlé, do ďaleka sa tiahnuce krajiny s biblickými alebo mytologickými príbehmi. Medzi najznámejšie diela patrí séria rytín Sedem smrteľných hriechov, Sedem cností, Stavba babylonskej veže (práve toto dielo je vyobrazené na BU karte). Do dnešnej doby sa zachovalo 45 autentických malieb, jedna tretina v Kunsthistorisches Museum vo Viedni, ďalšie sa stratili.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Belgicko
+- Rok: 2019
+- Náklad: 5.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Dátum emisie: 26.1.2019
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8074-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8074-2.jpg

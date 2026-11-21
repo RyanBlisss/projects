@@ -1,0 +1,20 @@
+product_id: 12184
+url: https://www.euromince.sk/sk/10-cent-obehove/12184-10-cent-litva-2021-unc.html
+status: ok
+name: 10 cent Litva 2021 (UNC)
+reference: LI2021OC05
+categories: 10 cent obehové
+price_eur: 7
+availability: Posledné kusy na sklade
+description_on_page: Litva (oficiálne Litovská republika), je 3 miliónová krajina na pobreží Baltského mora. Od 1. mája 2004 sú členmi Európskej únie. Podľa pôvodneho plánu chceli prijať euro namiesto litas od 1. januára 2007, ale komisii uznala len štyri z piatich kritérií prijatia eura (miera inflácie bola príliš vysoká) a žiadosť zamietli. V histórii eura sa stalo prvý krát, že žiadosť niektorého členského štátu EÚ bola zamietnutá. Po voľbách, litovský parlament označil za jeden z hlavných cieľov, aby bola nová mena úspešne zavedená. V roku 2013 stanovili nový dátum zavedenia na 1. januára 2015 a tento dátum bol odsúhlasený zo všetkých strán. Litva sa stala 19. členom eurozóny. Euro má zhruba 50%-nú podporu obyvateľstva. Týmto krokom všetky tri pobaltské krajiny úspešne prešli na novú menu (2011 Estónsko, 2014 Lotyšsko). Kurz bol stanovený na 1 EUR = 3,45280 litas. O nové mince sa postará litovská národná mincovňa. Národná strana mincí bola navrhnutá sochárom Antanasom Žukauskasom. Mince zobrazuju symbol Litvy - Vytis. Okolo je text LIETUVA (Litva), rok emisie 2015 a 12 hviezd. Na 1 a 2 Euro minciach je pozadie zvýraznené vertikálnymi čiarami, na 10, 20, 50 centových horizontálnymi čiarami. 1, 2 a 5 centové mince sú bez zvýraznenia. Na okraji mincí sú tri slová: LAISVĖ, VIENYBĖ, GEROVĖ ( Sloboda, Jednota, Blahobyt ).
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Litva
+- Rok: 2021
+- Náklad: 6.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Poznámka: dostupnosť len v sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12184-1.jpg

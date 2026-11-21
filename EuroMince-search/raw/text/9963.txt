@@ -1,0 +1,3 @@
+product_id: 9963
+url: https://www.euromince.sk/sk/portugalsko/9963-poskodena-2-euro-portugalsko-2019-ferdinand-magellan-unc.html
+status: 404, the sitemap lists this URL but the page is gone

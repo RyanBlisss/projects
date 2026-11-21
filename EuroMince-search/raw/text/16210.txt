@@ -1,0 +1,21 @@
+product_id: 16210
+url: https://www.euromince.sk/sk/10-euro-pamatne/16210-10-euro-nemecko-2023-f-hasici-unc.html
+status: ok
+name: 10 Euro Nemecko 2023 "F" - Hasiči (UNC)
+reference: GE2023XC12
+categories: 10 Euro pamätné
+price_eur: 13.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Nemecko
+- Rok: 2023
+- Náklad: 5 x 300.000
+- Kvalita: UNC
+- Prevedenie: CuNi + polymer
+- Hmotnosť: 9.8g Ø
+- Balenie: Zap. sáčok
+- Iné: "F" - Stuttgart
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16210-1.jpg

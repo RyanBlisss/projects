@@ -1,0 +1,22 @@
+product_id: 10728
+url: https://www.euromince.sk/sk/usa-stvrtaky/10728-25-cent-usa-2016-theodore-roosevelt-s-unc.html
+status: ok
+name: 25 cent USA 2016 Theodore Roosevelt "S" (UNC)
+reference: US2016QD004
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 1.45
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 2016
+- Náklad: 1.057.060
+- Kvalita: UNC
+- Prevedenie: 91,67% Copper - 8,33% Nickel
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm
+- Mincovňa: San Francisco
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10728-1.jpg

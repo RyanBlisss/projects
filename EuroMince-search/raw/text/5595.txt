@@ -1,0 +1,22 @@
+product_id: 5595
+url: https://www.euromince.sk/sk/portugalsko/5595-25-euro-portugalsko-2013-joao-villaret-unc.html
+status: ok
+name: 2,5 Euro Portugalsko 2013 - Joao Villaret (UNC)
+reference: PT2013VC01
+categories: 2,50 Euro pamätné, Portugalsko
+price_eur: 4.5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2,50 Euro
+- Krajina: Portugalsko
+- Rok: 2013
+- Kvalita: UNC
+- Prevedenie: Cu/Ni 
+- Hmotnosť: 10 g
+- Balenie: Zap. sáčok
+- Iné: Diameter 28 mm
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5595-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5595-2.jpg

@@ -1,0 +1,21 @@
+product_id: 11926
+url: https://www.euromince.sk/sk/oficialne-sady/11926-sada-8-minci-andorra-2020-bu.html
+status: ok
+name: Andorra 2020 sada 8 mincí (BU)
+reference: AN2020ST01
+categories: Oficiálne sady
+price_eur: 36.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Andorra
+- Rok: 2020
+- Náklad: 12.000
+- Kvalita: BU
+- Balenie: Folder
+- Dátum emisie: 26.11.2020
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11926-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11926-2.jpg

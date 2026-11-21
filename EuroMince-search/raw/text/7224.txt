@@ -1,0 +1,20 @@
+product_id: 7224
+url: https://www.euromince.sk/sk/5-euro-pamatne/7224-5-euro-san-marino-2018-zodiac-byk-unc.html
+status: ok
+name: 5 Euro San Marino 2018 Zodiac: Býk (UNC)
+reference: SM2018VC01
+categories: 5 Euro pamätné
+price_eur: 13.9
+availability: Na sklade
+description_on_page: Monometalická bronzová minca 5 € z novej série "Zodiac" venovaná znaku Býka. Spoločná strana mince vyobrazuje slnko ohraničené lunárnymi fázami. Tematická strana postupne vyobrazí symboly zverokruhu. Na druhej minci "Taurus" je býk v strede, znak zeme a druhá konštelácia zverokruhu.
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: San Marino
+- Rok: 2018
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Dátum emisie: 20.9.2018
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7224-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7224-2.jpg

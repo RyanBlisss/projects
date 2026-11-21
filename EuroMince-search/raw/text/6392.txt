@@ -1,0 +1,20 @@
+product_id: 6392
+url: https://www.euromince.sk/sk/2010/6392-grecko-2010-sada-minci-maraton-bu.html
+status: ok
+name: Grécko 2010 sada mincí - Maraton (BU)
+reference: GR2010ST01
+categories: Oficiálne sady, 2010
+price_eur: 37.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Grécko
+- Rok: 2010
+- Náklad: 7.500
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6392-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6392-2.jpg

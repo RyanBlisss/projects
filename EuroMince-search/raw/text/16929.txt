@@ -1,0 +1,23 @@
+product_id: 16929
+url: https://www.euromince.sk/sk/belgicko/16929-10-euro-belgicko-2008-modry-vtak-proof.html
+status: ok
+name: 10 Euro Belgicko 2008 - Modrý vták (Proof)
+reference: BE2008XC01
+categories: 10 Euro pamätné, Belgicko
+price_eur: 29
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Belgicko
+- Rok: 2008
+- Náklad: 20.000
+- Kvalita: Proof
+- Prevedenie: Ag 900/1000
+- Hmotnosť: 18,75 g
+- Balenie: Zap. sáčok
+- Iné: 33 mm
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16929-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16929-2.jpg

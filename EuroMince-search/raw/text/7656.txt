@@ -1,0 +1,14 @@
+product_id: 7656
+url: https://www.euromince.sk/sk/vatikan/7656-obal-na-2-euro-vatikan-2007-80-narodeniny-papeza-benedicta-xvi.html
+status: ok
+name: Obal na 2 Euro Vatikan 2007 - 80. narodeniny pápeža Benedicta XVI.
+reference: VT2007PB01
+categories: Zbieram iné, Originálne púzdra, Vatikán - 2 Euro
+price_eur: 5
+availability: Vypredané
+description_on_page: none
+facts:
+- Krajina: Vatikan
+- Rok: 2007
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7656-1.jpg

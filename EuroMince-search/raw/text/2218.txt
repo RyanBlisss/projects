@@ -1,0 +1,20 @@
+product_id: 2218
+url: https://www.euromince.sk/sk/2-euro-pamatne/2218-2-euro-slovinsko-2016-25-vyrocie-nezavislosti-slovinskej-republiky-unc.html
+status: ok
+name: 2 Euro Slovinsko 2016 - 25. výročie nezávislosti Slovinskej republiky  (UNC)
+reference: SL2016CC01
+categories: 2 Euro pamätné
+price_eur: 3.5
+availability: Na sklade
+description_on_page: Pozdĺž ľavej strany vnútorného kruhu je šikmá čiara. Na pravo od čiary je v hornej časti mince umiestnený nápis „25 LET" a pod ním je umiestnený nápis „REPUBLIKA SLOVENIJA". Pod týmito nápismi sa nachádza pôvodný záznam časti slovinskej hymny Zdravljica „dočákat‘ dan", ktorú zložil Prešeren. V spodnej časti vnútorného kruhu je uvedený rok „2016". Vo vonkajšom prstenci mince je vyobrazených dvanásť hviezd vlajky Európskej únie.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Slovinsko
+- Rok: 2016
+- Náklad: 1.000.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 06 / 2016
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2218-1.jpg

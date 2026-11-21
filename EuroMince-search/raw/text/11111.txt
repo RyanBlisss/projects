@@ -1,0 +1,21 @@
+product_id: 11111
+url: https://www.euromince.sk/sk/50-cent-karty/11111-50-cent-vatikan-2020-oficialna-karta-no-11-bu.html
+status: ok
+name: 50 cent Vatikán 2020 oficiálna karta No. 11 (BU)
+reference: VT2020OCK71
+categories: 50 cent karty
+price_eur: 6.25
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Vatikan
+- Rok: 2020
+- Náklad: 60.000
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Karta
+- Emisná cena: 4 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11111-1.jpg

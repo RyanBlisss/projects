@@ -1,0 +1,19 @@
+product_id: 13475
+url: https://www.euromince.sk/sk/2011/13475-2-euro-holandsko-2011-500-vyrocie-erasmovej-slavnej-knihy-proof-bez-etue.html
+status: ok
+name: 2 Euro Holandsko 2011 - 500. výročie Erasmovej slávnej knihy (Proof bez etue)
+reference: NL2011CP01
+categories: 2 Euro proof, 2011
+price_eur: 105
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Holandsko
+- Rok: 2011
+- Náklad: 2.000
+- Kvalita: Proof
+- Balenie: Kapsula
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13475-1.jpg

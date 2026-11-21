@@ -1,0 +1,19 @@
+product_id: 565
+url: https://www.euromince.sk/sk/1-cent-obehove/565-1-cent-monaco-2014-bu.html
+status: ok
+name: 1 cent Monaco 2014 (BU)
+reference: MC2014OC19
+categories: 1 cent obehové
+price_eur: 39
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Monaco
+- Rok: 2014
+- Náklad: 8.000
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/565-1.jpg

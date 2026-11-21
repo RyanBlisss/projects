@@ -1,0 +1,20 @@
+product_id: 1660
+url: https://www.euromince.sk/sk/1-cent-obehove/1660-1-cent-nemecko-d-2004-unc.html
+status: ok
+name: 1 cent Nemecko 2004 "D" (UNC)
+reference: GE2004OC28
+categories: 1 cent obehové
+price_eur: 0.5
+availability: Posledné kusy na sklade
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Nemecko
+- Rok: 2004
+- Náklad: 294.000.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "D" - Mníchov
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1660-1.jpg

@@ -1,0 +1,18 @@
+product_id: 12923
+url: https://www.euromince.sk/sk/katalog/12923-venezuela-5-mince-1989-1990-unc.html
+status: ok
+name: Venezuela 5 mince 1989-1990 (UNC)
+reference: WC01AM2031
+categories: none
+price_eur: 4.9
+availability: Posledné kusy na sklade
+description_on_page: Venezula používa bolívar od 1879. 1 bolivar = 100 centimo. V roku 2008 bola predstavená nová sada mincí bolívar fuerte kvôli vysokej inflácii. Ide o mince s nominálnou hodnotou 1, 5, 10, ​ 12 1 ⁄ 2 , 25, 50 céntimos a 1 bolívar. V decembri 2016 pribudli mince 10, 50, 100 bolívares. Od roku 2018 mince 50 céntimos a 1 bolívar soberano, nahradili staré mince (za 50.000 bolívares fuertes resp. 100.000 bolívares fuertes).
+facts:
+- Mena: Bolivar (VEF)
+- Krajina: Venezuela
+- Rok: 1989-1990
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: KM: 50a, 41a, 52a.2, 43a.1, 53a.2
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12923-1.jpg

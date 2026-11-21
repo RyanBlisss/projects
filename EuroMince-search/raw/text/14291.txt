@@ -1,0 +1,23 @@
+product_id: 14291
+url: https://www.euromince.sk/sk/rakusko/14291-20-euro-rakusko-2006-viribus-unitis-proof.html
+status: ok
+name: 20 Euro Rakúsko 2006 Viribus unitis (Proof)
+reference: AT2006XC07
+categories: 20 Euro pamätné, Rakúsko
+price_eur: 29.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Rakúsko
+- Rok: 2006
+- Náklad: 50.000
+- Kvalita: Proof
+- Prevedenie: 900 Ag
+- Hmotnosť: 18 g 
+- Balenie: Kapsula
+- Iné: 34 mm
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14291-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14291-2.jpg

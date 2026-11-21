@@ -1,0 +1,3 @@
+product_id: 13511
+url: https://www.euromince.sk/sk/2015/13511-2-euro-portugalsko-2015-30-rokov-europskej-vlajky-iii-farebna-unc.html
+status: 404, the sitemap lists this URL but the page is gone

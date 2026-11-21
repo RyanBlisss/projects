@@ -1,0 +1,20 @@
+product_id: 12128
+url: https://www.euromince.sk/sk/2-euro-pamatne/12128-2-euro-cyprus-2020-cypersky-neurologicky-a-geneticky-ustav-unc.html
+status: ok
+name: 2 Euro Cyprus 2020 - Cyperský neurologický a genetický ústav (UNC)
+reference: CY2020CC01
+categories: 2 Euro pamätné
+price_eur: 3.3
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Cyprus
+- Rok: 2020
+- Náklad: 400.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12128-1.jpg

@@ -1,0 +1,20 @@
+product_id: 14467
+url: https://www.euromince.sk/sk/peru/14467-peru-2-nuevos-soles-1995-unc.html
+status: ok
+name: Peru 2 Nuevos Soles 1995 (UNC)
+reference: WC09AM2039
+categories: Mince z Ameriky, Peru
+price_eur: 5.5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2
+- Mena: Nuovos Soles
+- Krajina: Peru
+- Rok: 1995
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.313
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14467-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14467-2.jpg

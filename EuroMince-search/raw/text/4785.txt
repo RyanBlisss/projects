@@ -1,0 +1,21 @@
+product_id: 4785
+url: https://www.euromince.sk/sk/50-cent-obehove/4785-50-cent-belgicko-2005-unc.html
+status: ok
+name: 50 cent Belgicko 2005 (UNC)
+reference: BE2005OC03
+categories: 50 cent obehové
+price_eur: 8.9
+availability: Posledné kusy na sklade
+description_on_page: Národná strana mince vyobrazuje portrét jeho výsosti Alberta II., kráľa Belgicka
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Belgicko
+- Rok: 2005
+- Náklad: 53.100
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Belgická kráľovská mincovňa
+- Poznámka: dostupná len v oficiálnych sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4785-1.jpg

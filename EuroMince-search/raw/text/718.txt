@@ -1,0 +1,21 @@
+product_id: 718
+url: https://www.euromince.sk/sk/5-cent-obehove/718-5-cent-belgicko-2009-bu.html
+status: ok
+name: 5 cent Belgicko 2009 (BU)
+reference: BE2009OC06
+categories: 5 cent obehové
+price_eur: 15
+availability: Vypredané
+description_on_page: Národná strana mince vyobrazuje portrét jeho výsosti Alberta II., kráľa Belgicka
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Belgicko
+- Rok: 2009
+- Náklad: 25.000
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Belgická kráľovská mincovňa
+- Poznámka: Dostupná len v ofic.sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/718-1.jpg

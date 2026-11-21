@@ -1,0 +1,21 @@
+product_id: 16604
+url: https://www.euromince.sk/sk/2-euro-bu-karty/16604-2-euro-belgicko-2014-150-vyrocie-belgickeho-cerveneho-kriza-bu-s-holandskym-textom.html
+status: ok
+name: 2 Euro Belgicko 2014 - 150. výročie belgického Červeného kríža (BU s holandským textom)
+reference: BE2014CK13
+categories: 2 Euro BU karty
+price_eur: 21.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Belgicko
+- Rok: 2014
+- Náklad: 225.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 18.09.2014
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16604-1.jpg

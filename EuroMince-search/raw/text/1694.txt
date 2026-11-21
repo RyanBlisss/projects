@@ -1,0 +1,21 @@
+product_id: 1694
+url: https://www.euromince.sk/sk/1-cent-obehove/1694-1-cent-taliansko-2002-unc.html
+status: ok
+name: 1 cent Taliansko 2002 (UNC)
+reference: IT2002OC08
+categories: 1 cent obehové
+price_eur: 0.5
+availability: Vypredané
+description_on_page: Castel del Monte je citadela zo 13. storočia. N achádza sa v Andria v regióne Apúlia v juhovýchodnom Taliansku . Budova s tojí na ostrohu , postavený bol cisárom Fridrichom II . okolo roku 1240. Veľká Talianska e nciklopédia označuje Castel del Monte ako " najviac fascinujúci hrad postavený Frederickom II ," a je súčasťou svetového kultúrneho dedičstva UNESCO .
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Taliansko
+- Rok: 2002
+- Náklad: 1.348.749.500
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Emisná cena: 1 cent
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1694-1.jpg

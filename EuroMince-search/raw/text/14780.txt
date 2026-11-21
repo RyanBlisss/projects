@@ -1,0 +1,20 @@
+product_id: 14780
+url: https://www.euromince.sk/sk/1-cent-obehove/14780-1-cent-vatikan-2022-bu.html
+status: ok
+name: 1 cent Vatikán 2022 (BU)
+reference: VT2022OC08
+categories: 1 cent obehové
+price_eur: 5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Vatikan
+- Rok: 2022
+- Náklad: 45.000 BU + 4.000 Proof
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14780-1.jpg

@@ -1,0 +1,20 @@
+product_id: 17249
+url: https://www.euromince.sk/sk/taliansko/17249-taliansko-2024-sada-9-minci-bu.html
+status: ok
+name: Taliansko 2024 sada 9 mincí (BU)
+reference: IT2024ST01
+categories: Oficiálne sady, Taliansko
+price_eur: 69.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 8,88 Euro
+- Krajina: Taliansko
+- Rok: 2024
+- Náklad: 7.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17249-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17249-2.jpg

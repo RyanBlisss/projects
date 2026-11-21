@@ -1,0 +1,22 @@
+product_id: 14310
+url: https://www.euromince.sk/sk/10-euro-pamatne/14310-10-euro-francuzsko-2010-nord-pas-de-calais-unc.html
+status: ok
+name: 10 Euro Francúzsko 2010 - Nord-pas de Calais (UNC)
+reference: FR2010XC46
+categories: 10 Euro pamätné
+price_eur: 11
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Francúzsko
+- Rok: 2012
+- Náklad: 50.000
+- Kvalita: UNC
+- Prevedenie: Ag
+- Hmotnosť: 10 g
+- Balenie: Zap. sáčok
+- Iné: 29 mm
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14310-1.jpg

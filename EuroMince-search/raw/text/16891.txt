@@ -1,0 +1,17 @@
+product_id: 16891
+url: https://www.euromince.sk/sk/katalog/16891-5-euro-nemecko-2023-motylica-leskla-proof.html
+status: ok
+name: 5 Euro Nemecko 2023 - Motýlica lesklá (Proof)
+reference: GE2023VC88
+categories: none
+price_eur: 21.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Nemecko
+- Rok: 2023
+- Kvalita: Proof
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16891-1.jpg

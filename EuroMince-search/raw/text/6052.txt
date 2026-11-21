@@ -1,0 +1,20 @@
+product_id: 6052
+url: https://www.euromince.sk/sk/2-euro-obehove/6052-2-euro-belgicko-2005-albert-ii-unc.html
+status: ok
+name: 2 Euro Belgicko 2005 - Albert II.  (UNC)
+reference: BE2005OC01
+categories: 2 Euro obehové
+price_eur: 6
+availability: Vypredané
+description_on_page: Belgické euromince od roku 1999 do 2008 boli bez zmien. Národná strana vyobrazuje portrét jeho výsosti Alberta II., kráľa Belgicka. Na minci sú znaky: A - monogram kráľa alberta Váhy - Romain Coenen (riaditeľ mincovne)
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Belgicko
+- Rok: 2005
+- Náklad: 10.500.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6052-1.jpg

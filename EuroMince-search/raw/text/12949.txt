@@ -1,0 +1,3 @@
+product_id: 12949
+url: https://www.euromince.sk/sk/azia/12949-izrael-6-minci-1960-1985-unc.html
+status: 404, the sitemap lists this URL but the page is gone

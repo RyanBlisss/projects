@@ -1,0 +1,18 @@
+product_id: 554
+url: https://www.euromince.sk/sk/sypane-sady/554-san-marino-2012-sada-8-eurominci-unc.html
+status: ok
+name: San Marino 2012 sada 8 euromincí (UNC)
+reference: SM2012SS01
+categories: Sypané sady
+price_eur: 39
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: San Marino
+- Rok: 2012
+- Kvalita: UNC
+- Balenie: Blister
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/554-1.jpg

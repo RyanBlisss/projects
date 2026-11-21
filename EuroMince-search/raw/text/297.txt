@@ -1,0 +1,19 @@
+product_id: 297
+url: https://www.euromince.sk/sk/2-euro-pamatne/297-2-euro-spanielsko-2014-novy-kral-spanielska-filip-vi-unc.html
+status: ok
+name: 2 Euro Španielsko 2014 - Nový kráľ Španielska, Filip VI. (UNC)
+reference: SP2014CC02
+categories: 2 Euro pamätné
+price_eur: 3.5
+availability: Na sklade
+description_on_page: Po abdikácii Juana Carlosa I., 2. 6. 2014 sa stal novým kráľom jeho syn, Felipe Juan Pablo ako Filip VI. Od 19. 6. 2014 je 46 ročný princ pochádzajúci z rodu Bourbon-Anjou novou hlavou Španielska. Na minci je zobrazený Juan Carlos spolu s Filipom z profilu.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Španielsko
+- Rok: 2014
+- Náklad: 12.000.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Dátum emisie: 10.12.2014
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/297-1.jpg

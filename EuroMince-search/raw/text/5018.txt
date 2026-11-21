@@ -1,0 +1,3 @@
+product_id: 5018
+url: https://www.euromince.sk/sk/rakusko/5018-poskodena-2-euro-rakusko-2016-200-rokov-rakuskej-narodnej-banky-unc.html
+status: 404, the sitemap lists this URL but the page is gone

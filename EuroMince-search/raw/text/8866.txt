@@ -1,0 +1,19 @@
+product_id: 8866
+url: https://www.euromince.sk/sk/1-cent-obehove/8866-1-cent-san-marino-2002-unc.html
+status: ok
+name: 1 cent San Marino 2002 (UNC)
+reference: SM2002OC08
+categories: 1 cent obehové
+price_eur: 15
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: San Marino
+- Rok: 2002
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8866-1.jpg

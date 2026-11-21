@@ -1,0 +1,23 @@
+product_id: 3378
+url: https://www.euromince.sk/sk/slovensko/3378-20-euro-slovensko-2014-chraneny-areal-dubnicke-bane-bu.html
+status: ok
+name: 20 Euro Slovensko 2014 - Chránený areál Dubnícke bane (BU)
+reference: SK2014AG10
+categories: 20 Euro pamätné, Slovensko
+price_eur: 69
+availability: Vypredané
+description_on_page: V oblasti Dubníka, v severnej časti Slanských vrchov na východnom Slovensku, sa nachádzajú staré opálové bane, ktoré sú svetoznámym ložiskom najkrajšieho európskeho drahokamu – drahého opálu. Až do objavenia nálezísk opálu v Mexiku a Austrálii v 19. storočí bol Dubník jedinou lokalitou jeho ťažby na svete. Banská činnosť sa rozvinula najmä v rokoch 1845 až 1880, v ktorých mala nálezisko v nájme rodina Goldschmidtovcov z Viedne. Najväčší doteraz známy drahý opál bol však nájdený v roku 1771 na povrchu. Vážil 607 gramov a dostal meno Harlekýn. Ťažba opálu skončila v roku 1922 a neskoršia snaha o jej obnovenie nebola úspešná. Pokusy o obnovenie ťažby sa realizujú aj v súčasnosti. Rozsiahle banské diela sa stali zimoviskom 16 druhov netopierov a predstavujú najvýznamnejšie známe zimovisko netopiera brvitého na Slovensku. Dubnícke bane boli v roku 1964 vyhlásené za chránené nálezisko, ktoré bolo v roku 1996 prekategorizované na chránený areál. Od roku 2004 sú Dubnícke bane územím európskeho významu. Lícna strana: Na líci mince je zobrazený historický Izabelin náhrdelník osadený dubníckymi opálmi. Na pozadí je doplnený siluetou netopiera, pre ktorého sú Dubnícke bane významným zimoviskom. V spodnej časti mincového poľa je štátny znak Slovenskej republiky a nad ním je letopočet 2014. V ľavej časti mincového poľa je v opise názov štátu SLOVENSKO. Rubová strana: Na rube mince je zobrazená silueta netopiera vo vnútornom prostredí bane. V spodnej časti je vchod do štôlne Jozef, ktorý je charakteristický pre Dubnícke bane. V hornej časti mincového poľa sú v opise nápisy NÁLEZISKO OPÁLOV a DUBNÍCKE BANE. Štylizované iniciálky mena a priezviska autorky výtvarného návrhu mince Márie Poldaufovej „MP“ a značka Mincovne Kremnica sú umiestnené pri spodnom okraji mince.
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Slovensko
+- Rok: 2014
+- Náklad: 2.750
+- Kvalita: BU
+- Prevedenie: Ag 925
+- Hmotnosť: 33,63 g
+- Balenie: Kapsula
+- Iné: 40 mm
+- Dátum emisie:  18. 6. 2014 
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3378-1.jpg

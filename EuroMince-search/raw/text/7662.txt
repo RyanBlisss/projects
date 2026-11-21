@@ -1,0 +1,14 @@
+product_id: 7662
+url: https://www.euromince.sk/sk/vatikan/7662-obal-na-2-euro-vatikan-2017-svaty-peter-a-pavol.html
+status: ok
+name: Obal na 2 Euro Vatikán 2017 - Svätý Peter a Pavol
+reference: VT2017PB01
+categories: Zbieram iné, Originálne púzdra, Vatikán - 2 Euro
+price_eur: 2
+availability: Vypredané
+description_on_page: none
+facts:
+- Krajina: Vatikan
+- Rok: 2017
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7662-1.jpg

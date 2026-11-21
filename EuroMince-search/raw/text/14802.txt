@@ -1,0 +1,22 @@
+product_id: 14802
+url: https://www.euromince.sk/sk/rakusko/14802-5-euro-rakusko-2011-pummerin-bu.html
+status: ok
+name: 5 Euro Rakúsko 2011 Pummerin (BU)
+reference: AT2011XC87
+categories: 5 Euro pamätné, Rakúsko
+price_eur: 45
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Rakúsko
+- Rok: 2011
+- Náklad: 50.000
+- Kvalita: BU
+- Prevedenie: Ag 800
+- Hmotnosť: 8 g
+- Balenie: Karta
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14802-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14802-2.jpg

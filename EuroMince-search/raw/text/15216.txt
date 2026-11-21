@@ -1,0 +1,22 @@
+product_id: 15216
+url: https://www.euromince.sk/sk/taliansko/15216-5-euro-taliansko-2022-monza-autodromo-bu.html
+status: ok
+name: 5 Euro Taliansko 2022 - Monza autodromo (BU)
+reference: IT2022VXC29
+categories: 5 Euro pamätné, Taliansko
+price_eur: 59
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Taliansko
+- Rok: 2022
+- Náklad: 8.000
+- Kvalita: BU
+- Prevedenie: Striebro 925
+- Balenie: Etui
+- Iné: 32 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15216-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15216-2.jpg

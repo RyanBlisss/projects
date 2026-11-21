@@ -1,0 +1,19 @@
+product_id: 4313
+url: https://www.euromince.sk/sk/5-cent-obehove/4313-5-cent-nemecko-f-2017-unc.html
+status: ok
+name: 5 cent Nemecko "F" 2017 (UNC)
+reference: GE2017OC36
+categories: 5 cent obehové
+price_eur: 1
+availability: Vypredané
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Nemecko
+- Rok: 2017
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "F" - Stuttgart
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4313-1.jpg

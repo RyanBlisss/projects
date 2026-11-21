@@ -1,0 +1,19 @@
+product_id: 1868
+url: https://www.euromince.sk/sk/1-cent-obehove/1868-1-cent-irsko-2003-unc.html
+status: ok
+name: 1 cent Írsko 2003 (UNC)
+reference: IR2003OC08
+categories: 1 cent obehové
+price_eur: 0.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Írsko
+- Rok: 2003
+- Náklad: 77.900.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1868-1.jpg

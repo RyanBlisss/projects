@@ -1,0 +1,22 @@
+product_id: 14324
+url: https://www.euromince.sk/sk/5-euro-pamatne/14324-5-euro-rakusko-2011-lesy-bu.html
+status: ok
+name: 5 Euro Rakúsko 2011 - Lesy (BU)
+reference: AT2011VC52
+categories: 5 Euro pamätné
+price_eur: 17.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Rakúsko
+- Rok: 2011
+- Náklad: 50.000
+- Kvalita: BU
+- Prevedenie: Ag 800
+- Hmotnosť: 10 g / 8 g Ag
+- Balenie: Karta
+- Iné: 28,5 mm
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14324-1.jpg

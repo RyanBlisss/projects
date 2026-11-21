@@ -1,0 +1,24 @@
+product_id: 13162
+url: https://www.euromince.sk/sk/125-euro/13162-12-euro-spanielsko-2002-predsednictvo-bu.html
+status: ok
+name: 12 Euro Španielsko 2002 - Predsednictvo (BU)
+reference: SP2002XC02
+categories: 12,5 Euro pamätné
+price_eur: 15.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 12 Euro
+- Krajina: Španielsko
+- Rok: 2002
+- Náklad: 1 558 400
+- Kvalita: BU
+- Prevedenie: Ag 925
+- Hmotnosť: 18 g
+- Balenie: Zap. sáčok
+- Iné: 43 mm
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+- Poznámka: KM# 1049
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13162-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13162-2.jpg

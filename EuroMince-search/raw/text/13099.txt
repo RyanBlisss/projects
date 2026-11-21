@@ -1,0 +1,23 @@
+product_id: 13099
+url: https://www.euromince.sk/sk/san-marino/13099-5-euro-san-marino-2010-caravaggio-bu.html
+status: ok
+name: 5 Euro San Marino 2010 - Caravaggio (BU)
+reference: SM2010AG81
+categories: San Marino
+price_eur: 22.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: San Marino
+- Rok: 2010
+- Náklad: 48,000
+- Kvalita: BU
+- Prevedenie: Ag 925/1000
+- Hmotnosť: 18 g
+- Balenie: Zap. sáčok
+- Iné: Diameter 32 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13099-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13099-2.jpg

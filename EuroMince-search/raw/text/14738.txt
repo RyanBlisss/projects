@@ -1,0 +1,23 @@
+product_id: 14738
+url: https://www.euromince.sk/sk/vatikan/14738-20-euro-vatikan-2022-umenie-a-viera-bazilika-sv-petra-unc.html
+status: ok
+name: 20 Euro Vatikán 2022 - Umenie a viera: Bazilika Sv. Petra (UNC)
+reference: VT2022XC01
+categories: 20 Euro pamätné, Vatikán
+price_eur: 27.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Vatikan
+- Rok: 2022
+- Náklad: 15.000
+- Kvalita: UNC
+- Prevedenie: Cu
+- Hmotnosť: 15 g
+- Balenie: Zap. sáčok
+- Iné: Diameter 32 mm
+- Emisná cena: 20 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14738-1.jpg

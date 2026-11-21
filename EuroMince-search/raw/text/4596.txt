@@ -1,0 +1,20 @@
+product_id: 4596
+url: https://www.euromince.sk/sk/holandsko/4596-5-euro-holandsko-2007-de-ruyter-bu-karta.html
+status: ok
+name: 5 Euro Holandsko 2007 - de Ruyter (BU karta)
+reference: NL2007VC01
+categories: 5 Euro pamätné, Holandsko
+price_eur: 12.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Holandsko
+- Rok: 2007
+- Kvalita: UNC
+- Prevedenie: medená, postriebrená
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4596-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4596-2.jpg

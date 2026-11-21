@@ -1,0 +1,20 @@
+product_id: 11514
+url: https://www.euromince.sk/sk/oficialne-sady/11514-nemecko-2006-f-sada-9-eurominci-bu.html
+status: ok
+name: Nemecko 2006 "F" sada 9 euromincí (BU)
+reference: GE2006ST03
+categories: Oficiálne sady
+price_eur: 20
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Nemecko
+- Rok: 2006
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Iné: "F" - Stuttgart
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11514-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11514-2.jpg

@@ -1,0 +1,23 @@
+product_id: 12369
+url: https://www.euromince.sk/sk/10-euro-pamatne/12369-10-euro-nemecko-d-2006-mozart-proof.html
+status: ok
+name: 10 Euro Nemecko "D" 2006 Mozart (Proof)
+reference: GE2006XC05
+categories: 10 Euro pamätné
+price_eur: 16.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Nemecko
+- Rok: 2006
+- Náklad: 265.000
+- Kvalita: Proof
+- Prevedenie: Ag 925/1000
+- Hmotnosť: 18 g
+- Balenie: Kapsula
+- Iné: "D" - Mníchov
+- Poznámka: 32,5 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12369-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12369-2.jpg

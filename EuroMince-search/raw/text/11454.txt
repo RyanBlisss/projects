@@ -1,0 +1,3 @@
+product_id: 11454
+url: https://www.euromince.sk/sk/na-viac-minci/11454-leuchtturm-volterra-trio-na-3x12-minci-az-do-66-mm.html
+status: 404, the sitemap lists this URL but the page is gone

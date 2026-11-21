@@ -1,0 +1,19 @@
+product_id: 12670
+url: https://www.euromince.sk/sk/nemecko/12670-nemecko-2021-a-sada-9-minci-bu.html
+status: ok
+name: Nemecko 2021 "A" sada 9 mincí (BU)
+reference: GE2021ST01
+categories: Oficiálne sady, Nemecko
+price_eur: 19.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Nemecko
+- Rok: 2021
+- Kvalita: BU
+- Balenie: Karta
+- Iné: "A" - Berlin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12670-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12670-2.jpg

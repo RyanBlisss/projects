@@ -1,0 +1,22 @@
+product_id: 13138
+url: https://www.euromince.sk/sk/slovensko/13138-10-euro-slovensko-2009-aurel-stodola-150-vyrocie-narodenia-proof-bez-letaku.html
+status: ok
+name: 10 Euro Slovensko 2009 - Aurel Stodola - 150. výročie narodenia (Proof bez letáku)
+reference: SK2009AG41
+categories: 10 Euro pamätné, Slovensko
+price_eur: 27.9
+availability: Vypredané
+description_on_page: Aurel Stodola (10. 5. 1859 – 25. 12. 1942) – univerzitný profesor, matematik, fyzik, konštruktér a vynálezca, patrí k svetovým osobnostiam v oblasti teórie automatickej regulácie a vedeckých základov navrhovania a konštrukcie parných a spaľovacích turbín. Je považovaný za otca parných turbín. Stal sa uznávaným odborníkom a získal si povesť vynikajúceho konštruktéra strojov, matematika a fyzika. Od roku 1892 bol docentom, neskôr profesorom na Vysokej škole technickej v Zürichu, kde viedol katedru stavby strojov. Na škole pôsobil takmer 40 rokov. V roku 1903 vydal v nemčine svoje základné dielo Parné turbíny a výhľady spaľovacích motorov (Die Dampfturbinen und die Aussichten der Wärmekraftmaschinen). Kniha vyšla v šiestich vydaniach a bola preložená do viacerých jazykov. Zaoberal sa aj oblasťou teórie automatickej regulácie strojov a predvídal vek automatizácie. Mnohé svetové vedecké spoločnosti a univerzity mu udelili najvyššie vyznamenania a vedecké hodnosti. Lícna strana: Na líci mince je uprostred mincového poľa zobrazený dobový turbogenerátor, nad ktorým je štátny znak Slovenskej republiky. Názov štátu SLOVENSKO je umiestnený šikmo v ľavej spodnej časti mincového poľa. Pod ním je letopočet 2009. Označenie nominálnej hodnoty 10 EURO je uvedené pod turbogenerátorom tak, že číslovka 10 je vodorovne a vpravo od nej je šikmo slovo EURO. Značka Mincovne Kremnica MK medzi dvoma razidlami je pri ľavom okraji mince. Rubová strana: Na rube mince je uprostred mincového poľa zobrazený portrét Aurela Stodolu. Vpravo od portrétu je dobové odpichovadlo s roztvorenými ramenami, ktoré sa používalo pri rysovaní technických výkresov. Rovnobežne s ramenami odpichovadla je uvedené meno a priezvisko AUREL STODOLA. V ľavej spodnej časti sú v dvoch riadkoch šikmo umiestnené roky jeho narodenia a úmrtia 1859 a 1942. Pri spodnom okraji mince sú štylizované iniciálky autora výtvarného návrhu Miroslava Ronaia MR.
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Slovensko
+- Rok: 2009
+- Kvalita: Proof
+- Prevedenie: Ag 900/1000
+- Hmotnosť: 18 g
+- Balenie: Kapsula
+- Iné: 34 mm
+- Dátum emisie: 27.4.2009
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13138-1.jpg

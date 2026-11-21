@@ -1,0 +1,3 @@
+product_id: 17009
+url: https://www.euromince.sk/sk/katalog/17009-2-euro-chorvatsko-2023-chorvatsko-v-eurozone-ii-farebna-unc.html
+status: 404, the sitemap lists this URL but the page is gone

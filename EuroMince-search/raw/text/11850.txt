@@ -1,0 +1,20 @@
+product_id: 11850
+url: https://www.euromince.sk/sk/2-euro-pamatne/11850-2-euro-vatikan-2020-raffaello-sanzio-unc-v-bubline.html
+status: ok
+name: 2 Euro Vatikán 2020 - Raffaello Sanzio (UNC v bubline)
+reference: VT2020CC02
+categories: 2 Euro pamätné
+price_eur: 37
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Vatikan
+- Rok: 2020
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Kapsula
+- Emisná cena: 18 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11850-1.jpg

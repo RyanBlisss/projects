@@ -1,0 +1,21 @@
+product_id: 2201
+url: https://www.euromince.sk/sk/oficialne-sady/2201-belgicko-2016-sada-s-pamatnou-2-euro-mincou-rio-bu.html
+status: ok
+name: Belgicko 2016 sada s pamätnou 2 Euro mincou Rio (BU)
+reference: BE2016ST01
+categories: Oficiálne sady
+price_eur: 31.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 x 5,88 Euro
+- Krajina: Belgicko
+- Rok: 2016
+- Náklad: 35.000
+- Kvalita: BU
+- Balenie: Karta
+- Dátum emisie: 03 / 2016
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2201-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2201-2.jpg

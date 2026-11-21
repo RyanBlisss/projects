@@ -1,0 +1,24 @@
+product_id: 16580
+url: https://www.euromince.sk/sk/slovensko/16580-20-euro-slovensko-2023-chranena-krajinna-oblast-vihorlat-bu.html
+status: ok
+name: 20 Euro Slovensko 2023 - Chránená krajinná oblasť Vihorlat (BU)
+reference: SK2023AG08
+categories: 20 Euro pamätné, Slovensko
+price_eur: 45.9
+availability: Vypredané
+description_on_page: Strieborná zberateľská eurominca v nominálnej hodnote 20 eur Chránená krajinná oblasť Vihorlat Termín emisie: 5. septembra 2023 Náklad: 3 200 euromincí v bežnom vyhotovení 6 900 euromincí v proof vyhotovení Autor výtvarného návrhu: Mgr. art. Roman Lugár Zdroj: NBS
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Slovensko
+- Rok: 2023
+- Náklad: 6.900 Proof + 3.200 BU
+- Kvalita: BU
+- Prevedenie: Ag 925 / Cu 75
+- Hmotnosť: 33,63 g
+- Balenie: Kapsula
+- Iné: 40 mm
+- Dátum emisie: 5.9.2023
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16580-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16580-2.jpg

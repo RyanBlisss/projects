@@ -1,0 +1,21 @@
+product_id: 11323
+url: https://www.euromince.sk/sk/vatikan/11323-5-euro-vatikan-2020-ludwig-van-beethoven-proof.html
+status: ok
+name: 5 Euro Vatikán 2020 - Ludwig van Beethoven (Proof)
+reference: VT2020XC75
+categories: 5 Euro pamätné, Vatikán
+price_eur: 72
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Vatikan
+- Rok: 2020
+- Náklad: 4.999
+- Kvalita: Proof
+- Hmotnosť: 9,5 g
+- Balenie: Etui
+- Iné: Diameter 27,5 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11323-1.jpg

@@ -1,0 +1,19 @@
+product_id: 4158
+url: https://www.euromince.sk/sk/2-euro-obehove/4158-2-euro-luxembursko-2017-unc.html
+status: ok
+name: 2 Euro Luxembursko 2017 (UNC)
+reference: LX2017OC01
+categories: 2 Euro obehové
+price_eur: 4.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Luxemb.
+- Rok: 2017
+- Náklad: 50.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4158-1.jpg

@@ -1,0 +1,18 @@
+product_id: 12235
+url: https://www.euromince.sk/sk/sypane-sady/12235-francuzsko-2021-startovacia-sada-unc.html
+status: ok
+name: Francúzsko 2021 štartovacia sada (UNC)
+reference: FR2021SS02
+categories: Sypané sady
+price_eur: 32.9
+availability: Vypredané
+description_on_page: 6 x 1 Cent 7 x 2 Cent 5 x 5 Cent 4 x 10 Cent 7 x 20 Cent 4 x 50 Cent 3 x 1 Euro 4 x 2 Euro
+facts:
+- Nominálna hodnota: 15,24 Euro
+- Krajina: Francúzsko
+- Rok: 2021
+- Náklad: 20.000
+- Kvalita: UNC
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12235-1.jpg

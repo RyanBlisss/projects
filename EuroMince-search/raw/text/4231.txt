@@ -1,0 +1,21 @@
+product_id: 4231
+url: https://www.euromince.sk/sk/1-euro-obehove/4231-1-euro-belgicko-2007-unc.html
+status: ok
+name: 1 Euro Belgicko 2007 (UNC)
+reference: BE2007OC02
+categories: 1 Euro obehové
+price_eur: 11
+availability: Vypredané
+description_on_page: Národná strana mince vyobrazuje portrét jeho výsosti Alberta II., kráľa Belgicka
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Belgicko
+- Rok: 2007
+- Náklad: 53.500
+- Kvalita: UNC
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Mincovňa: Belgická kráľovská mincovňa
+- Poznámka: Dostupná len v ofic.sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4231-1.jpg

@@ -1,0 +1,19 @@
+product_id: 7634
+url: https://www.euromince.sk/sk/oficialne-sady/7634-grecko-2016-sada-minci-peloponese-bu.html
+status: ok
+name: Grécko 2016 sada mincí - Peloponese (BU)
+reference: GR2016ST01
+categories: Oficiálne sady
+price_eur: 26
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Grécko
+- Rok: 2016
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7634-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7634-2.jpg

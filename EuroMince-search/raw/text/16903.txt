@@ -1,0 +1,22 @@
+product_id: 16903
+url: https://www.euromince.sk/sk/katalog/16903-10-euro-francuzsko-2022-moliere-proof.html
+status: ok
+name: 10 Euro Francúzsko 2022 - Moliere (Proof)
+reference: FR2022XC01
+categories: none
+price_eur: 75
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Francúzsko
+- Rok: 2022
+- Náklad: 3000
+- Kvalita: Proof
+- Prevedenie: Ag 999
+- Hmotnosť: 22,2 g
+- Balenie: Etui
+- Iné: 37 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16903-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16903-2.jpg

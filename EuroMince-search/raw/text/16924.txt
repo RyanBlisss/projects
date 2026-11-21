@@ -1,0 +1,20 @@
+product_id: 16924
+url: https://www.euromince.sk/sk/malta/16924-25-euro-malta-2022-pan-prstenov-bu.html
+status: ok
+name: 2,5 Euro Malta 2022 - Pán prsteňov (BU)
+reference: MT2022TC02
+categories: 2,50 Euro pamätné, Malta
+price_eur: 11.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2,5 Euro
+- Krajina: Malta
+- Rok: 2022
+- Náklad: 15.000
+- Kvalita: BU
+- Prevedenie: CuNi
+- Balenie: Karta
+- Iné: Ø 33 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16924-1.jpg

@@ -1,0 +1,21 @@
+product_id: 16999
+url: https://www.euromince.sk/sk/katalog/16999-5-libier-velka-britania-2020-elton-john-bu.html
+status: ok
+name: 5 libier Veľká Británia 2020 - Elton John (BU)
+reference: UK2020P5N3
+categories: none
+price_eur: 19.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: £5
+- Krajina: Veľká Británia
+- Rok: 2020
+- Kvalita: BU
+- Prevedenie: CuNi
+- Hmotnosť: 28.28 g
+- Balenie: Karta
+- Iné: 38.61 mm
+- Mincovňa: The Royal Mint
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16999-1.jpg

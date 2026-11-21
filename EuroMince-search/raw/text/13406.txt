@@ -1,0 +1,20 @@
+product_id: 13406
+url: https://www.euromince.sk/sk/2-euro-pamatne/13406-2-euro-finsko-2021-aland-unc.html
+status: ok
+name: 2 Euro Fínsko 2021 - Åland (UNC)
+reference: FI2021CC02
+categories: 2 Euro pamätné
+price_eur: 6.5
+availability: Posledné kusy na sklade
+description_on_page: Alandské ostrovy sa skladajú z viac ako 6 500 ostrovov a útesov, z nich je obývaných 65. Žije tu približne 30 tisíc obyvateľov. Kvôli strategickej polohe sa o ostrovy zaujímalo Švédsko, Fínsko, ale aj Rusko a Veľká Británia. 92% obyvateľstva je švédskej národnosti. V roku 1921 pomocou Spoločnosti národov vznikla dohoda, že ostrovy budú patriť Fínsku, Fínsko ale museli poskytnúť pre Alandy mimoriadnu autonómiu, ktorá je v EU doteraz vzorom. 100. výročie autonómie je predmetom nových 2 a 20 Euro mincí. Mince vyobrazujú Alandské ostrovy. V spodnej časti je lodná trasa s námornými značkami, prednú časť lode a ruku držiacu kompas. Vodorovná stredová čiara predstavuje horizont. V hornej časti motívu sú oblaky. Text výročia je vo fínčine „AHVENANMAAN ITSEHALLINTO 100 VUOTTA“ aj v švédčine „ÅLANDS SJÄLVSTYRELSE 100 ÅR“. Náklad 2 Euro mince je 800.000, z toho 7.000 v Proof kvalite. 20 Euro minca je strieborná Ag925, náklad 1.500 mincí.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Fínsko
+- Rok: 2021
+- Náklad: 793.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13406-1.jpg

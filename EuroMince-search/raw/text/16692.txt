@@ -1,0 +1,18 @@
+product_id: 16692
+url: https://www.euromince.sk/sk/2023/16692-2-euro-finsko-2023-socialne-a-zdravotne-sluzby-ii-farebna-unc.html
+status: ok
+name: 2 Euro Fínsko 2023 - Sociálne a zdravotné služby II. (farebná UNC)
+reference: FI2023FCT13
+categories: 2 Euro farebné, 2023
+price_eur: 12.9
+availability: Na sklade
+description_on_page: Vo Fínsku sú sociálne a zdravotné služby zárukou blahobytu občanov. Od začiatku roku 2023 sa zodpovednosť za organizáciu sociálnej, zdravotnej starostlivosti a záchranných operácií presunula na nové sociálne oblasti. Cieľom tejto unikátnej inovácie je zabezpečiť a ďalej zlepšovať blaho Fínov. Na minci vidíme niť do tvaru Fínska, čo ilustruje dosah siete sociálnych a zdravotných služieb v celej krajine.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Fínsko
+- Rok: 2023
+- Kvalita: UNC
+- Prevedenie: Farebné (vnútorná časť národnej strany farebne zvýraznená)
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16692-1.jpg

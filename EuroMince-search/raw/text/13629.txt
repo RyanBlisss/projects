@@ -1,0 +1,23 @@
+product_id: 13629
+url: https://www.euromince.sk/sk/rakusko/13629-100-euro-rakusko-2021-zlato-inkov-proof.html
+status: ok
+name: 100 Euro Rakúsko 2021 Zlato Inkov (Proof)
+reference: AT2021AU01
+categories: 100 Euro pamätné, Rakúsko
+price_eur: 999
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 100 Euro
+- Krajina: Rakúsko
+- Rok: 2021
+- Kvalita: Proof
+- Prevedenie: Au 986
+- Hmotnosť: 15,56 gr / 0.5 Oz
+- Balenie: Etui
+- Dátum emisie: 13.10.2021
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13629-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13629-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13629-3.jpg

@@ -1,0 +1,23 @@
+product_id: 12376
+url: https://www.euromince.sk/sk/rakusko/12376-5-euro-rakusko-2021-velkonocna-minca-bu.html
+status: ok
+name: 5 Euro Rakúsko 2021 - Veľkonočná minca (BU)
+reference: AT2021VC08
+categories: 5 Euro pamätné, Rakúsko
+price_eur: 19
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Rakúsko
+- Rok: 2021
+- Náklad: 50.000
+- Kvalita: BU
+- Prevedenie: Ag .925
+- Hmotnosť: 0,25 Oz / 7,78 g
+- Balenie: Karta
+- Iné: 28,5 mm
+- Dátum emisie: 10.3.2021
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12376-1.jpg

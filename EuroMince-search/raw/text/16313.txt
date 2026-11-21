@@ -1,0 +1,17 @@
+product_id: 16313
+url: https://www.euromince.sk/sk/sypane-sady/16313-sada-9-minci-malta-2008-unc.html
+status: ok
+name: Sada 9 mincí Malta 2008 (UNC)
+reference: MT2008SS88
+categories: Sypané sady
+price_eur: 19.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Malta
+- Rok: 2008
+- Kvalita: UNC
+- Balenie: Etui
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16313-1.jpg

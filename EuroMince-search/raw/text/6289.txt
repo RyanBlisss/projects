@@ -1,0 +1,22 @@
+product_id: 6289
+url: https://www.euromince.sk/sk/portugalsko/6289-25-euro-portugalsko-2010-torres-lines-unc.html
+status: ok
+name: 2,5 Euro Portugalsko 2010 - Torres Lines (UNC)
+reference: PT2010VC57
+categories: 2,50 Euro pamätné, Portugalsko
+price_eur: 4.25
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2,50 Euro
+- Krajina: Portugalsko
+- Rok: 2010
+- Náklad: 75.000
+- Kvalita: UNC
+- Hmotnosť: 12 g
+- Balenie: Zap. sáčok
+- Iné: Diameter 28 mm
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6289-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6289-2.jpg

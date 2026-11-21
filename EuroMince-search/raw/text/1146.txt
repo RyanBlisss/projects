@@ -1,0 +1,18 @@
+product_id: 1146
+url: https://www.euromince.sk/sk/sypane-sady/1146-holandsko-2000-sada-8-minci-unc.html
+status: ok
+name: Holandsko 2000 sada 8 mincí (UNC)
+reference: NL2000SS01
+categories: Sypané sady
+price_eur: 10
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Holandsko
+- Rok: 2000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1146-1.jpg

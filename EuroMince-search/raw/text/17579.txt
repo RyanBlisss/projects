@@ -1,0 +1,19 @@
+product_id: 17579
+url: https://www.euromince.sk/sk/luxembursko/17579-luxembursko-2024-sada-s-pamaetnou-mincou-guillaume-ii-bu.html
+status: ok
+name: Luxembursko 2024 sada s pamätnou mincou Guillaume II. (BU)
+reference: LX2024ST02
+categories: Oficiálne sady, Luxembursko
+price_eur: 189
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Luxemb.
+- Rok: 2024
+- Náklad: 2.500
+- Kvalita: BU
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17579-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17579-2.jpg

@@ -1,0 +1,20 @@
+product_id: 1173
+url: https://www.euromince.sk/sk/2-euro-pamatne/1173-2-euro-malta-2015-republika-1974-unc.html
+status: ok
+name: 2 Euro Malta 2015 - Republika 1974 (UNC)
+reference: MT2015CC06
+categories: 2 Euro pamätné
+price_eur: 4.5
+availability: Posledné kusy na sklade
+description_on_page: Pamätná 2 Euro minca na počesť roku 1974, roku vyhlásenia republiky. Túto mincu navrhol Ġanni Bonnici a je posledná zo série piatich mincí na tému histórie Malty.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Malta
+- Rok: 2015
+- Náklad: 300.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Kapsula
+- Dátum emisie: 23.6.2015
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1173-1.jpg

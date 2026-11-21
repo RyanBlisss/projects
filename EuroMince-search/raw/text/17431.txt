@@ -1,0 +1,19 @@
+product_id: 17431
+url: https://www.euromince.sk/sk/katalog/17431-50-cent-chorvatsko-2024-unc.html
+status: ok
+name: 50 cent Chorvátsko 2024 (UNC)
+reference: HO2024OC03
+categories: none
+price_eur: 2.9
+availability: Posledné kusy na sklade
+description_on_page: Chorvátsko má oficiálne euro od 1.1.2023. 10, 20 a 50 centové mince majú rovnaký motív - Nikolu Teslu. Tento najslávnejší fyzik, vynálezca a inžinier bol konštruktér mnohých elektrických strojov a prístrojov. Jeho vynálezy umožnili začiatok Druhej priemyselnej revolúcie.
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Chorvátsko
+- Rok: 2024
+- Náklad: 7.500
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17431-1.jpg

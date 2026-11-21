@@ -1,0 +1,23 @@
+product_id: 16452
+url: https://www.euromince.sk/sk/10-euro-pamatne/16452-10-euro-francuzsko-2023-unesco-palais-national-de-pena-proof.html
+status: ok
+name: 10 Euro Francúzsko 2023 - UNESCO: Palais National de Pena (Proof)
+reference: FR2023XC33
+categories: 10 Euro pamätné
+price_eur: 99.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Francúzsko
+- Rok: 2023
+- Náklad: 5.000
+- Kvalita: Proof
+- Prevedenie: Ag 999
+- Hmotnosť: 22,2 g
+- Balenie: Etui
+- Iné: Ø 37 mm
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16452-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16452-2.jpg

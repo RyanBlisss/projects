@@ -1,0 +1,21 @@
+product_id: 4268
+url: https://www.euromince.sk/sk/1-euro-obehove/4268-1-euro-belgicko-2012-unc.html
+status: ok
+name: 1 Euro Belgicko 2012 (UNC)
+reference: BE2012OC02
+categories: 1 Euro obehové
+price_eur: 2.5
+availability: Posledné kusy na sklade
+description_on_page: Národná strana mince vyobrazuje portrét jeho výsosti Alberta II., kráľa Belgicka
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Belgicko
+- Rok: 2012
+- Náklad: 10.000.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Mincovňa: Belgická kráľovská mincovňa
+- Poznámka: Dostupná len v ofic.sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4268-1.jpg

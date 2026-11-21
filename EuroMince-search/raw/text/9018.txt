@@ -1,0 +1,17 @@
+product_id: 9018
+url: https://www.euromince.sk/sk/katalog/9018-chorvatsko-9-minci-1993-unc.html
+status: ok
+name: Chorvátsko 9 mincí 1993 (UNC)
+reference: WC30UST059
+categories: none
+price_eur: 7.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Mena: Kuna (HRK)
+- Krajina: Chorvátsko
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km 3-11
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9018-1.jpg

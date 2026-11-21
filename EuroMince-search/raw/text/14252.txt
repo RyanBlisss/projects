@@ -1,0 +1,21 @@
+product_id: 14252
+url: https://www.euromince.sk/sk/2-euro-obehove/14252-2-euro-belgicko-2009-albert-ii-bu.html
+status: ok
+name: 2 Euro Belgicko 2009 - Albert II. (UNC)
+reference: BE2009OC01
+categories: 2 Euro obehové
+price_eur: 4.9
+availability: Vypredané
+description_on_page: V roku 2008 bola 2 Euro minca mierne modifikovaná, aby bola v súlade s odporúčaniami Európskej komisie. Nová národná strana vyobrazuje naďalej portrét jeho výsosti Alberta II., kráľa Belgicka. Oproti minciam 1999-2007 je kráľovský monogram a rok emisie vo vnútornej strane mince a objavili sa dva nové prvky - značka mincovne a skratka BE. V roku 2009 sa minca opäť zmenila - ide však ale o kozmetické zmeny.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Belgicko
+- Rok: 2009
+- Náklad: 10.000.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Emisná cena: 2 Euro
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14252-1.jpg

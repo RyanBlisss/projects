@@ -1,0 +1,22 @@
+product_id: 13094
+url: https://www.euromince.sk/sk/rakusko/13094-20-euro-rakusko-2016-mozart-genius-proof.html
+status: ok
+name: 20 Euro Rakúsko 2016 - Mozart, genius (Proof)
+reference: AT2016XC62
+categories: 20 Euro pamätné, Rakúsko
+price_eur: 54
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Rakúsko
+- Rok: 2016
+- Kvalita: Proof
+- Prevedenie: Ag 900
+- Hmotnosť: 18 g
+- Balenie: Etui
+- Iné: 34 mm
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13094-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13094-2.jpg

@@ -1,0 +1,18 @@
+product_id: 11718
+url: https://www.euromince.sk/sk/2-euro-bu-karty/11718-2-euro-lotyssko-2014-riga-europske-mesto-kultury-bu-karta.html
+status: ok
+name: 2 Euro Lotyšsko 2014 - Riga Európske mesto kultúry (BU karta)
+reference: LT2014CK01
+categories: 2 Euro BU karty
+price_eur: 29
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Lotyšsko
+- Rok: 2014
+- Náklad: 5.000
+- Kvalita: BU
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11718-1.jpg

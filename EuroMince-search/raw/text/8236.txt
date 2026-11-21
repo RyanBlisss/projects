@@ -1,0 +1,19 @@
+product_id: 8236
+url: https://www.euromince.sk/sk/2-euro-bu-karty/8236-2-euro-belgicko-2005-belgicko-luxemburska-hospodarska-unia-bu-karta.html
+status: ok
+name: 2 Euro Belgicko 2005 - Belgicko-Luxemburská hospodárska únia (BU karta)
+reference: BE2005CK01
+categories: 2 Euro BU karty
+price_eur: 19
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Belgicko
+- Rok: 2005
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8236-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8236-2.jpg

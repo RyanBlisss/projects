@@ -1,0 +1,21 @@
+product_id: 2983
+url: https://www.euromince.sk/sk/2016/2983-2-euro-taliansko-2016-2200-vyrocie-umrtia-plautusa-proof.html
+status: ok
+name: 2 Euro Taliansko 2016 - 2200. výročie úmrtia Plautusa (Proof)
+reference: IT2016CP02
+categories: 2 Euro proof, 2016
+price_eur: 28
+availability: Vypredané
+description_on_page: Titus Maccius Plautus (254 – 184 pred Kr.) nazývaný bežne Plautus bol rímsky autor komédii. Jeho diela sú jednými z najstarších vcelku zachovaných literárnych pamiatok latinskej literatúry.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2016
+- Náklad: 7.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2983-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2983-2.jpg

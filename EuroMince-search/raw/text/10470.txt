@@ -1,0 +1,20 @@
+product_id: 10470
+url: https://www.euromince.sk/sk/2-cent-obehove/10470-2-cent-taliansko-2020-unc.html
+status: ok
+name: 2 cent Taliansko 2020 (UNC)
+reference: IT2020OC07
+categories: 2 cent obehové
+price_eur: 5
+availability: Posledné kusy na sklade
+description_on_page: Mole Antonelliana je hlavnou dominantou mesta Torino . Hlavným architektom bol Alessandro Antonelli, s tavba začala v roku 1863 po zjednotení Talianska a dokončená bola v roku 1889 , už po smrti svojho architekta . Pôvodne bola koncipovaná ako synagóga , dnes tu sídli Museo Nazionale del Cinema (múzeum kinematografie) , najvyššie múzeum na svete .
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Taliansko
+- Rok: 2020
+- Náklad: 20.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10470-1.jpg

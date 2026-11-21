@@ -1,0 +1,17 @@
+product_id: 8993
+url: https://www.euromince.sk/sk/katalog/8993-francuzska-polynezia-6-minci-mix-rocnikov-vf.html
+status: ok
+name: Francúzska Polynézia 6 mincí mix ročníkov (VF)
+reference: WC30UST032
+categories: none
+price_eur: 6.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Krajina: French Polynesia
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.7-13
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8993-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8993-2.jpg

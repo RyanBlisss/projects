@@ -1,0 +1,19 @@
+product_id: 6336
+url: https://www.euromince.sk/sk/oficialne-sady/6336-sada-8-minci-irsko-2007-bu.html
+status: ok
+name: Írsko 2007 sada 8 mincí (BU)
+reference: IR2007ST01
+categories: Oficiálne sady
+price_eur: 31
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Írsko
+- Rok: 2007
+- Náklad: 20.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Írska mincovňa Dublin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6336-1.jpg

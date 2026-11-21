@@ -1,0 +1,20 @@
+product_id: 17451
+url: https://www.euromince.sk/sk/vatikan/17451-vatikan-2024-sada-s-20-euro-ag-mincou-proof.html
+status: ok
+name: Vatikán 2024 sada s 20 Euro Ag mincou (Proof)
+reference: VT2024ST03
+categories: Oficiálne sady, Vatikán
+price_eur: 219
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 23,88 Euro
+- Krajina: Vatikan
+- Rok: 2024
+- Náklad: 4.000
+- Kvalita: Proof
+- Balenie: Etui
+- Emisná cena: 180 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17451-1.jpg

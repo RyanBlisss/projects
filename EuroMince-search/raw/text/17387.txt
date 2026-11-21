@@ -1,0 +1,14 @@
+product_id: 17387
+url: https://www.euromince.sk/sk/katalog/17387-obal-na-2-euro-vatikan-2023-alessandro-manzoni.html
+status: ok
+name: Obal na 2 Euro Vatikán 2023 - Alessandro Manzoni
+reference: VT2023PB03
+categories: none
+price_eur: 1
+availability: Vypredané
+description_on_page: none
+facts:
+- Krajina: Vatikan
+- Rok: 2023
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17387-1.jpg

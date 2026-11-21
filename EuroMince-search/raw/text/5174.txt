@@ -1,0 +1,20 @@
+product_id: 5174
+url: https://www.euromince.sk/sk/oficialne-sady/5174-10-dielna-sada-obehovych-minci-malta-2012-bu.html
+status: ok
+name: Malta 2012 - 10 dielna sada obehových mincí (BU)
+reference: MT2012ST01
+categories: Oficiálne sady
+price_eur: 49
+availability: Vypredané
+description_on_page: Sada Euro mincí Malty z roku 2012, ktorý sa skladá z 8 základných národných mincí 1 cent až 2 Euro. Autorom je Noel Galea Bason. Súčasťou sady je aj pamätná 2 Euro minca s motívom Väčšinové zastúpenie - 1887. Autorom mince je Ġanni Bonnici a je druhá zo série piatich mincí oslavujúce históriu Malty. Všetky mince boli razené v holandskej mincovni Royal Dutch Mint. Desiata minca je žeton - replika rímskej mince. Mince sú chránené kapsulami a sú uložené v krásnej krabici.
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Malta
+- Rok: 2012
+- Náklad: 50.000
+- Kvalita: BU
+- Balenie: Etui
+- Dátum emisie: 05/2013
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5174-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5174-2.jpg

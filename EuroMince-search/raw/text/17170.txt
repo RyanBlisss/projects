@@ -1,0 +1,17 @@
+product_id: 17170
+url: https://www.euromince.sk/sk/katalog/17170-2-euro-slovinsko-2023-josip-plemelj-vi-farebna-unc.html
+status: ok
+name: 2 Euro Slovinsko 2023 - Josip Plemelj VI. (farebná UNC)
+reference: SL2023FCT30
+categories: none
+price_eur: 9.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Krajina: Slovinsko
+- Rok: 2023
+- Kvalita: UNC
+- Prevedenie: Farebné (vnútorná časť národnej strany farebne zvýraznená)
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17170-1.jpg

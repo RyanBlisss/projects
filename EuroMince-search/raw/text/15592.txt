@@ -1,0 +1,21 @@
+product_id: 15592
+url: https://www.euromince.sk/sk/usa-stvrtaky/15592-25-cent-usa-2022-anna-may-wong-d-unc.html
+status: ok
+name: 25 cent USA 2022 Anna May Wong "D" (UNC)
+reference: US2022QD214
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 1.95
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 2022
+- Kvalita: UNC
+- Prevedenie: 91,67% Copper - 8,33% Nickel
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm
+- Mincovňa: Denver
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15592-1.jpg

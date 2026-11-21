@@ -1,0 +1,20 @@
+product_id: 3879
+url: https://www.euromince.sk/sk/oficialne-sady/3879-sada-8-holandskych-minci-2017-amsterdam-bu.html
+status: ok
+name: Holandsko 2017 - sada 8 mincí Amsterdam (BU)
+reference: NL2017ST01
+categories: Oficiálne sady
+price_eur: 27.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Holandsko
+- Rok: 2017
+- Náklad: 15.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3879-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3879-2.jpg

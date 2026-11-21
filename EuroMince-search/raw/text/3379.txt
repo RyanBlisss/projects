@@ -1,0 +1,23 @@
+product_id: 3379
+url: https://www.euromince.sk/sk/slovensko/3379-10-euro-slovensko-2016-jan-jessenius-450-vyrocie-narodenia-bu.html
+status: ok
+name: 10 Euro Slovensko 2016 - Ján Jessenius – 450. výročie narodenia (BU bez letáka)
+reference: SK2016AG10
+categories: 10 Euro pamätné, Slovensko
+price_eur: 32.5
+availability: Vypredané
+description_on_page: Ján Jessenius (27. 12. 1566 – 21. 6. 1621), lekár, vedec a rektor Karlovej univerzity v Prahe, patril k popredným vedcom na prelome 16. – 17. storočia. Zanechal na svoju dobu mimoriadne novátorské práce z medicíny a pokladá sa za jedného zo zakladateľov anatómie. V roku 1600 predviedol v Prahe prvú verejnú pitvu, ku ktorej vydal tlačou aj prednášku. Jeho hodiny anatómie boli preslávené a veľmi pokrokové. Je tiež autorom významných diel o kostiach, o krvi a o chirurgii. Publikoval a písal aj práce filozofické, historické a vieroučné. Politicky sa angažoval sa strane českých stavov, čo vyústilo do opozície s katolíckym cisárskym centralizmom. Stal sa jednou z vedúcich osobností stavovského povstania. V roku 1621 bolo povstanie českých stavov bitkou na Bielej hore potlačené, Jessenius bol obvinený z rebélie a urážky majestátu a odsúdený na trest smrti. Bol popravený spolu s ďalšími dvadsiatimi šiestimi českými pánmi na Staromestskom námestí v Prahe. Lícna strana: Na líci mince je zobrazený dobový výjav z prvej verejnej pitvy, ktorú uskutočnil Ján Jessenius v Prahe v roku 1600. V pozadí je silueta Kostola Matky Božej pred Týnom zo Staromestského námestia v Prahe. Pri hornom okraji mincového poľa je štátny znak Slovenskej republiky. Vpravo od neho je v opise názov štátu SLOVENSKO. Pod štátnym znakom je v dvoch riadkoch označenie nominálnej hodnoty mince 10 EURO. Letopočet 2016 je pri spodnom okraji mince. Značka Mincovne Kremnica MK a štylizované iniciálky mena a priezviska autorky výtvarného návrhu mince Márie Poldaufovej MP sú v ľavej spodnej časti mincového poľa. Rubová strana: Na rube mince je zobrazený portrét Jána Jessenia. Vpravo od portrétu je v opise meno a priezvisko JÁN JESSENIUS a vľavo sú v dvoch riadkoch letopočty jeho narodenia a úmrtia 1566 a 1621.
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Slovensko
+- Rok: 2016
+- Náklad: 3.050
+- Kvalita: BU
+- Prevedenie: Ag 900/1000
+- Hmotnosť: 18 g
+- Balenie: Kapsula
+- Dátum emisie: 15.11.2016
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3379-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3379-2.jpg

@@ -1,0 +1,20 @@
+product_id: 10854
+url: https://www.euromince.sk/sk/1-euro-obehove/10854-1-euro-vatikan-2020-bu.html
+status: ok
+name: 1 Euro Vatikán 2020 (BU)
+reference: VT2020OC02
+categories: 1 Euro obehové
+price_eur: 15
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Vatikan
+- Rok: 2020
+- Náklad: 43.000
+- Kvalita: BU
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10854-1.jpg

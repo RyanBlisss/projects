@@ -1,0 +1,22 @@
+product_id: 10657
+url: https://www.euromince.sk/sk/usa-stvrtaky/10657-25-cent-usa-2006-nevada-p-unc.html
+status: ok
+name: 25 cent USA 2006 Nevada "P" (UNC)
+reference: US2006QD117
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 1.45
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 2006
+- Náklad: 277.000.000
+- Kvalita: UNC
+- Prevedenie: 91,67% Copper - 8,33% Nickel
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm
+- Mincovňa: Philadelphia
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10657-1.jpg

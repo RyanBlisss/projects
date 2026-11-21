@@ -1,0 +1,20 @@
+product_id: 9846
+url: https://www.euromince.sk/sk/vatikan/9846-2-euro-vatikan-2012-7-svetove-stretnutie-rodin-numisbrief.html
+status: ok
+name: 2 Euro Vatikán 2012 - 7. svetové stretnutie rodín (Numisbrief)
+reference: VT2012CK21
+categories: 2 Euro BU karty, Vatikán
+price_eur: 48
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Vatikan
+- Rok: 2012
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9846-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9846-2.jpg

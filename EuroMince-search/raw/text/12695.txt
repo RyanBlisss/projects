@@ -1,0 +1,21 @@
+product_id: 12695
+url: https://www.euromince.sk/sk/2014/12695-2-euro-portugalsko-2014-rodinne-farmarstvo-proof.html
+status: ok
+name: 2 Euro Portugalsko 2014 - Rodinné farmárstvo (Proof)
+reference: PT2014CP02
+categories: 2 Euro proof, 2014
+price_eur: 45
+availability: Vypredané
+description_on_page: Organizácia spojených národov vyhlásila ro k 2014 za Medzinárodný rok rodinného poľnohospodárstva s cieľom zvýšiť povedomie spoločnosti a národov ohľadne dôležitosti rodinného farmárstva pre bezpečnosť potravinového priemyslu. Nová 2 Euro minca z Portugalska ( druhá pamätná minca v roku 2014 ), je dielom sochára Heldera Batistu a vyobrazuje sadu poľnohospodárskych nástrojov a rôzne produkty farmárstva usporiadaných okolo schematickej keramickej formy predstavujúcej sliepku .
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Portugalsko
+- Rok: 2014
+- Náklad: 10.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 30.10.2014
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12695-1.jpg

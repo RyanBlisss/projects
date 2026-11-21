@@ -1,0 +1,20 @@
+product_id: 9996
+url: https://www.euromince.sk/sk/5-cent-obehove/9996-5-cent-grecko-2015-unc.html
+status: ok
+name: 5 cent Grécko 2015 (UNC)
+reference: GR2015OC06
+categories: 5 cent obehové
+price_eur: 0.5
+availability: Na sklade
+description_on_page: Tanker zo súčasnosti j e symbolom historického dedičstva Grécka a inovatívneho prístupu k ľodnej doprave.
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Grécko
+- Rok: 2015
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Emisná cena: 5 cent
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9996-1.jpg

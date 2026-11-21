@@ -1,0 +1,23 @@
+product_id: 14748
+url: https://www.euromince.sk/sk/belgicko/14748-10-euro-belgicko-2002-jonction-nord-midi-proof.html
+status: ok
+name: 10 Euro Belgicko 2002 - Jonction Nord Midi (Proof)
+reference: BE2002XC03
+categories: 10 Euro pamätné, Belgicko
+price_eur: 14.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Belgicko
+- Rok: 2002
+- Náklad: 50.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 18,75 g
+- Balenie: Kapsula
+- Iné: 33 mm
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14748-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14748-2.jpg

@@ -1,0 +1,22 @@
+product_id: 10152
+url: https://www.euromince.sk/sk/spanielsko/10152-5-euro-spanielsko-2010-albacete-proof.html
+status: ok
+name: 5 Euro Španielsko 2010 Albacete (Proof)
+reference: SP2010VC59
+categories: 5 Euro pamätné, Španielsko
+price_eur: 19
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Španielsko
+- Rok: 2010
+- Náklad: 15.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 13,5 g
+- Balenie: Zap. sáčok
+- Iné: 33 mm
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10152-1.jpg

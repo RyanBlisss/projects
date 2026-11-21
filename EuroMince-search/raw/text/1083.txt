@@ -1,0 +1,18 @@
+product_id: 1083
+url: https://www.euromince.sk/sk/sypane-sady/1083-sada-8-minci-spanielsko-2011-unc.html
+status: ok
+name: Sada 8 mincí Španielsko 2011 (UNC)
+reference: SP2011SS01
+categories: Sypané sady
+price_eur: 7.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Španielsko
+- Rok: 2011
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1083-1.jpg

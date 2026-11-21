@@ -1,0 +1,23 @@
+product_id: 12843
+url: https://www.euromince.sk/sk/belgicko/12843-5-euro-belgicko-2021-tokyo-team-2000-color-bu-karta.html
+status: ok
+name: 5 Euro Belgicko 2021 Tokyo Team 2000 color (BU karta)
+reference: BE2021VC56
+categories: 5 Euro pamätné, Belgicko
+price_eur: 17.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Belgicko
+- Rok: 2021
+- Náklad: 6.250
+- Kvalita: BU
+- Prevedenie: CuNi
+- Hmotnosť: 12 g
+- Balenie: Karta
+- Iné: 30 mm
+- Dátum emisie: 20.4.2021
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12843-1.jpg

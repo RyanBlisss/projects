@@ -1,0 +1,20 @@
+product_id: 2116
+url: https://www.euromince.sk/sk/5-cent-obehove/2116-5-cent-vatikan-2012-bu.html
+status: ok
+name: 5 cent Vatikán 2012 (BU)
+reference: VT2012OC06
+categories: 5 cent obehové
+price_eur: 7.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Vatikan
+- Rok: 2012
+- Náklad: 88.000
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Kapsula
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2116-1.jpg

@@ -1,0 +1,22 @@
+product_id: 16904
+url: https://www.euromince.sk/sk/francuzsko/16904-20-euro-francuzsko-2020-jacques-chirac-proof.html
+status: ok
+name: 20 Euro Francúzsko 2020 - Jacques Chirac (Proof)
+reference: FR2020XC01
+categories: 20 Euro pamätné, Francúzsko
+price_eur: 59
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Francúzsko
+- Rok: 2022
+- Náklad: 10.000
+- Kvalita: Proof
+- Prevedenie: Ag 999
+- Hmotnosť: 22,2 g
+- Balenie: Etui
+- Iné: 37 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16904-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16904-2.jpg

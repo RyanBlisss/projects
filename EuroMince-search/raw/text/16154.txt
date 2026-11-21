@@ -1,0 +1,19 @@
+product_id: 16154
+url: https://www.euromince.sk/sk/50-cent-obehove/16154-50-cent-san-marino-2023-unc.html
+status: ok
+name: 50 cent San Marino 2023 (UNC)
+reference: SM2023OC03
+categories: 50 cent obehové
+price_eur: 1.2
+availability: Na sklade
+description_on_page: Pohľad na San Marino podľa obrazu Emilia Retrosi.
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: San Marino
+- Rok: 2023
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16154-1.jpg

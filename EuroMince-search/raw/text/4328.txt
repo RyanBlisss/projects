@@ -1,0 +1,21 @@
+product_id: 4328
+url: https://www.euromince.sk/sk/5-cent-obehove/4328-5-cent-nemecko-g-2003-unc.html
+status: ok
+name: 5 cent Nemecko "G" 2003 (UNC)
+reference: GE2003OC46
+categories: 5 cent obehové
+price_eur: 4.5
+availability: Vypredané
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Nemecko
+- Rok: 2003
+- Náklad: 180.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "G" - Karlsruhe
+- Poznámka: dostupná len v sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4328-1.jpg

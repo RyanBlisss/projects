@@ -1,0 +1,24 @@
+product_id: 7505
+url: https://www.euromince.sk/sk/rakusko/7505-20-euro-rakusko-2018-ticha-noc-proof.html
+status: ok
+name: 20 Euro Rakúsko 2018 Tichá noc (Proof)
+reference: AT2018XC85
+categories: 20 Euro pamätné, Rakúsko
+price_eur: 79
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Rakúsko
+- Rok: 2018
+- Náklad: 30.000
+- Kvalita: Proof
+- Prevedenie: 900 /1000 Ag
+- Hmotnosť: 22,42 g
+- Balenie: Etui
+- Iné: 34 mm
+- Dátum emisie: 7.11.2018
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7505-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7505-2.jpg

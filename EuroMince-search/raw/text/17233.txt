@@ -1,0 +1,17 @@
+product_id: 17233
+url: https://www.euromince.sk/sk/katalog/17233-cina-10-yuan-2019-70-rokov-unc.html
+status: ok
+name: Čína 10 yuan 2019 - 70 rokov (UNC)
+reference: WC34AZ0021
+categories: none
+price_eur: 5.25
+availability: Na sklade
+description_on_page: none
+facts:
+- Krajina: Čína
+- Rok: 2019
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Poznámka: # 185914
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17233-1.jpg

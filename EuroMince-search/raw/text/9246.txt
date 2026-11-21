@@ -1,0 +1,19 @@
+product_id: 9246
+url: https://www.euromince.sk/sk/katalog/9246-armensko-2x-100-dram-1996-1997-unc.html
+status: ok
+name: Arménsko 2x 100 dram 1996-1997 (UNC)
+reference: WC30UST131
+categories: none
+price_eur: 5.3
+availability: Na sklade
+description_on_page: Dram je oficiálnou menou Arménska aj Nagorno-Karabakh. 1 dram = 100 luma. Dram je historická mena, už v roku 1199 bola zmienka o tejto mene. Dnešná podoba platí od 1993. V roku 1994 boli predstavené prvé hliníkové mince a to 10, 20, 50 luma a 1, 3, 5 a 10 dramové mince. V druhej sérii v rokoch 2003 a 2004 pribudli 10, 20, 50, 100, 200 a 500 dramové mince a nahradili prvú sériu. Centrálna banka vydáva množstvo pamätných mincí pre zberateľov.
+facts:
+- Mena: Dram (AMD) / luma
+- Krajina: Arménsko
+- Rok: 1996-1997
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.69/76
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9246-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9246-2.jpg

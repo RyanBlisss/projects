@@ -1,0 +1,21 @@
+product_id: 10949
+url: https://www.euromince.sk/sk/vatikan/10949-vatikan-2020-sada-8-eurominci-bu.html
+status: ok
+name: Vatikán 2020 sada 8 euromincí (BU)
+reference: VT2020ST01
+categories: Oficiálne sady, Vatikán
+price_eur: 59.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Vatikan
+- Rok: 2020
+- Náklad: 35.000
+- Kvalita: BU
+- Balenie: Folder
+- Emisná cena: 37 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10949-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10949-2.jpg

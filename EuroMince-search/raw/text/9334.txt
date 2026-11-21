@@ -1,0 +1,17 @@
+product_id: 9334
+url: https://www.euromince.sk/sk/katalog/9334-podnestersko-8x-1-rubel-unc.html
+status: ok
+name: Podnestersko 8x 1 rubeľ  (UNC)
+reference: WC30UST183
+categories: none
+price_eur: 15.9
+availability: Vypredané
+description_on_page: Podnesterský rubeľ = 100 kopejok je mena neuznaného Podnesterska od mája 1997. Mince v nomináloch 1, 5, 10, 25 a 50 kopejok.
+facts:
+- Mena: Rubeľ (PMR) / kopejka
+- Krajina: Transnistria
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9334-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9334-2.jpg

@@ -1,0 +1,18 @@
+product_id: 12900
+url: https://www.euromince.sk/sk/katalog/12900-izrael-8-minci-1985-2014-unc.html
+status: ok
+name: Izrael 8 mincí 1985-2014 (UNC)
+reference: WC01AZ2022
+categories: none
+price_eur: 12.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Mena: New Sheqalim
+- Krajina: Izrael
+- Rok: 1985-2014
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km 156-159
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12900-1.jpg

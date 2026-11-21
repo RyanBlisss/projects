@@ -1,0 +1,23 @@
+product_id: 16514
+url: https://www.euromince.sk/sk/san-marino/16514-5-euro-san-marino-2004-borghesi-bu.html
+status: ok
+name: 5 Euro San Marino 2004 - Borghesi (BU)
+reference: SM2004AG05
+categories: 5 Euro pamätné, San Marino
+price_eur: 22.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: San Marino
+- Rok: 2004
+- Náklad: 70.000
+- Kvalita: BU
+- Prevedenie: Ag 925/1000
+- Hmotnosť: 18 g
+- Balenie: Kapsula
+- Iné: Diameter 32 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16514-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16514-2.jpg

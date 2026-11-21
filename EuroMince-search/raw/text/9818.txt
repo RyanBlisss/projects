@@ -1,0 +1,19 @@
+product_id: 9818
+url: https://www.euromince.sk/sk/slovensko/9818-subor-8-slovenskych-minci-2019-17112009-bu.html
+status: ok
+name: Súbor 8 Slovenských mincí 2019 17.11.2009  (BU)
+reference: SK2019ST05
+categories: Oficiálne sady, Slovensko
+price_eur: 31.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovensko
+- Rok: 2019
+- Náklad: 5.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9818-1.jpg

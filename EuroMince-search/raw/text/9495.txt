@@ -1,0 +1,21 @@
+product_id: 9495
+url: https://www.euromince.sk/sk/2019/9495-2-euro-lotyssko-2019-vychadajuce-slnko-bu.html
+status: ok
+name: 2 Euro Lotyšsko 2019 - Vychádajúce slnko (BU)
+reference: LT2019CK01
+categories: 2 Euro BU karty, 2019
+price_eur: 19.9
+availability: Vypredané
+description_on_page: Vychádzajúce slnko je symbolom samostatného Lotyšska.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Lotyšsko
+- Rok: 2019
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 17.9.2019
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9495-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9495-2.jpg

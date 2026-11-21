@@ -1,0 +1,3 @@
+product_id: 17299
+url: https://www.euromince.sk/sk/europa/17299-island-4-mince-1978-unc.html
+status: 404, the sitemap lists this URL but the page is gone

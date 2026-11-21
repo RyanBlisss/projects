@@ -1,0 +1,22 @@
+product_id: 3547
+url: https://www.euromince.sk/sk/750-euro-pamatne/3547-75-euro-portugalsko-2016-eusebio-unc.html
+status: ok
+name: 7,5 Euro Portugalsko 2016 - Eusebio (UNC)
+reference: PT2016VC66
+categories: 7,50 Euro pamätné
+price_eur: 10.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 7,50 Euro
+- Krajina: Portugalsko
+- Rok: 2016
+- Náklad: 100.000
+- Kvalita: UNC
+- Prevedenie: Ag 500
+- Balenie: Zap. sáčok
+- Iné: Diameter Ø 33mm
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3547-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3547-2.jpg

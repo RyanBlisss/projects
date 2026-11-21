@@ -1,0 +1,22 @@
+product_id: 9467
+url: https://www.euromince.sk/sk/usa-stvrtaky/9467-25-cent-usa-2013-great-basin-d-unc.html
+status: ok
+name: 25 cent USA 2013 Great Basin "D" (UNC)
+reference: US2013QD073
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 1.45
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 2013
+- Náklad: 141.400.000
+- Kvalita: UNC
+- Prevedenie: 91,67% Copper - 8,33% Nickel
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm
+- Mincovňa: Denver
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9467-1.jpg

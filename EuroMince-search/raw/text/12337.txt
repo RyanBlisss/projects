@@ -1,0 +1,19 @@
+product_id: 12337
+url: https://www.euromince.sk/sk/katalog/12337-rwanda-4-mince-2009-2011-unc.html
+status: ok
+name: Rwanda 4 mince 2009-2011 (UNC)
+reference: WC30UST529
+categories: none
+price_eur: 6.5
+availability: Na sklade
+description_on_page: Rwandský frank = 100 centimes mena od 1964. Najprv boli predstavené 1, 5 a 10 frankové mince. 5 franková bola bronzová, 1 a 10 CuNi. V roku 1969 zmenili 1 frank na hliníkový a o rok neskôr pribudli ½ a 2 frankové mince, tiež z hliníka. V 1974 sa zmenšil 10 frank. O 3 roky neskôr pribudli 20 a 50 frank z mosadze. Úplne nová séria mincí s letopočtom 2003 bola vydaná v roku 2004 s hodnotami 1, 5, 10, 20, 50 frankov a v roku 2008 bola doplnená o bimetálovu 100 frankovú mincu.
+facts:
+- Mena: Frank (RWF) / centime
+- Krajina: Rwanda
+- Rok: 2009-2011
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.33-36
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12337-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12337-2.jpg

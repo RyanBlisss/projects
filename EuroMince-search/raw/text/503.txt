@@ -1,0 +1,21 @@
+product_id: 503
+url: https://www.euromince.sk/sk/2-euro-pamatne/503-2-euro-nemecko-2015-g-hessen-kostol-sv-pavla-unc.html
+status: ok
+name: 2 Euro Nemecko 2015   "G" Hessen: kostoľ sv. Pavla (UNC)
+reference: GE2015CC07
+categories: 2 Euro pamätné
+price_eur: 3.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Nemecko
+- Rok: 2015
+- Náklad: 6.000.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Iné: "G" - Karlsruhe
+- Dátum emisie: 30.1.2015
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/503-1.jpg

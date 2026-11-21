@@ -1,0 +1,19 @@
+product_id: 11097
+url: https://www.euromince.sk/sk/1-euro-obehove/11097-1-euro-nemecko-f-2020-unc.html
+status: ok
+name: 1 Euro Nemecko "F" 2020 (UNC)
+reference: GE2020OC32
+categories: 1 Euro obehové
+price_eur: 7
+availability: Posledné kusy na sklade
+description_on_page: V štátnom znaku Nemecka je orol . S poločne s rakúskym erbom je najstarším štátnym symbolom v Európe a patrí k najstarším odznakom na svete . Na minci je t radičný symbol nemeckej zvrchovanosti obklopený hviezdami, ktoré symbolizujú Európu .
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Nemecko
+- Rok: 2020
+- Kvalita: UNC
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Iné: "F" - Stuttgart
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11097-1.jpg

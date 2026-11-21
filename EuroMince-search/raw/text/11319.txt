@@ -1,0 +1,21 @@
+product_id: 11319
+url: https://www.euromince.sk/sk/san-marino/11319-2-euro-san-marino-2020-giovanni-battista-tiepolo-bu.html
+status: ok
+name: 2 Euro San Marino 2020 - Giovanni Battista Tiepolo (BU)
+reference: SM2020CK02
+categories: 2 Euro BU karty, San Marino
+price_eur: 64
+availability: Posledné kusy na sklade
+description_on_page: San Marino pokračuje v sérii slávnych umelcov na svojich pamätných dvojkách. Giovanni Battista Tiepolo (1696-1770) bol taliansky neskorobarokový maliar, jeden z najväčších maliarov 18. storočia a významný predstaviteľ benátskej výtvarnej školy. Jeho diela zdobia interiér významných sakrálnych stavieb v Benátkach, Miláne, Udine, Bergame, Vicenze, Madride, Würzburgu. Minca bola vydaná pri príležitosti 250. výročia jeho smrti. Motív je prevzatý z maľby „Hagar a Izmael“, ktoré sa nachádza v benátkach v Scuola Grande di San Rocco. Vyobrazuje okamih, keď anjel zoslaný Bohom zachráni Hagara a Izmaela stratených v púšti a ukáže im smer k vode.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: San Marino
+- Rok: 2020
+- Náklad: 54.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11319-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11319-2.jpg

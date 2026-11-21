@@ -1,0 +1,3 @@
+product_id: 14198
+url: https://www.euromince.sk/sk/oficialne-sady/14198-francuzsko-2021-neoficialna-sada-8-eurominci-bu.html
+status: 404, the sitemap lists this URL but the page is gone

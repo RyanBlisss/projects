@@ -1,0 +1,3 @@
+product_id: 17458
+url: https://www.euromince.sk/sk/katalog/17458-2-dolare-niue-2023-slovensky-orol-ag-999-1-oz-unc.html
+status: 404, the sitemap lists this URL but the page is gone

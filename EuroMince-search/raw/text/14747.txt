@@ -1,0 +1,24 @@
+product_id: 14747
+url: https://www.euromince.sk/sk/125-euro/14747-12-euro-spanielsko-2006-cristobal-colon-bu.html
+status: ok
+name: 12 Euro Španielsko 2006 - Cristobal Colon (BU)
+reference: SP2006XC02
+categories: 12,5 Euro pamätné
+price_eur: 16.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 12 Euro
+- Krajina: Španielsko
+- Rok: 2006
+- Náklad: 1 399 600
+- Kvalita: BU
+- Prevedenie: Ag 925
+- Hmotnosť: 18 g
+- Balenie: Kapsula
+- Iné: 33 mm
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+- Poznámka: KM# 1113
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14747-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14747-2.jpg

@@ -1,0 +1,20 @@
+product_id: 3049
+url: https://www.euromince.sk/sk/finsko/3049-5-euro-finsko-2014-savonia-unc.html
+status: ok
+name: 5 Euro Fínsko 2014 - Savonia (UNC)
+reference: FI2014VC02
+categories: 5 Euro pamätné, Fínsko
+price_eur: 8.4
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Fínsko
+- Rok: 2014
+- Náklad: 35.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3049-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3049-2.jpg

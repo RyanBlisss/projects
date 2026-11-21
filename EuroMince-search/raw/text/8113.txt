@@ -1,0 +1,15 @@
+product_id: 8113
+url: https://www.euromince.sk/sk/spanielsko/8113-oficialny-album-na-15-euro-mince-spanielsko-historia-namornictva.html
+status: ok
+name: Oficiálny album na 1,5 Euro mince Španielsko - História námorníctva
+reference: SP2018VC99
+categories: 1,50 Euro pamätné, Španielsko
+price_eur: 10
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Krajina: Španielsko
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8113-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8113-2.jpg

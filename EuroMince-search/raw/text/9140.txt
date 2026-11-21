@@ -1,0 +1,19 @@
+product_id: 9140
+url: https://www.euromince.sk/sk/10-cent-obehove/9140-10-cent-holandsko-2019-kral-willem-alexander-unc.html
+status: ok
+name: 10 cent Holandsko 2019 - Kráľ Willem Alexander (UNC)
+reference: NL2019OC05
+categories: 10 cent obehové
+price_eur: 1.8
+availability: Na sklade
+description_on_page: Euromince s holandským národným motívom sú v obehu od 1. januára 2002 a až do roku 2014 sú bez zmeny. Na všetkých minciach je od roku 2014 portrét kráľa Willema Alexandra. Mincu dizajnoval Erwin Olaf, Ivan Gladkikh a Alexandr Kalachëv pod vedením Alexeya Maslova.
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Holandsko
+- Rok: 2019
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9140-1.jpg

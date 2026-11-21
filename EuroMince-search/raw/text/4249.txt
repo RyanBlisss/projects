@@ -1,0 +1,23 @@
+product_id: 4249
+url: https://www.euromince.sk/sk/rakusko/4249-3-euro-rakusko-2016-netopier-unc.html
+status: ok
+name: 3 Euro Rakúsko 2016 - Netopier (UNC)
+reference: AT2016XC95
+categories: 3 Euro pamätné, Rakúsko
+price_eur: 115
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3 Euro
+- Krajina: Rakúsko
+- Rok: 2016
+- Náklad: 50.000
+- Kvalita: BU
+- Prevedenie: CuNi 25
+- Hmotnosť: 16 g
+- Iné: 34 mm
+- Emisná cena: 9,90 Euro
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4249-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4249-2.jpg

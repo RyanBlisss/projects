@@ -1,0 +1,13 @@
+product_id: 12675
+url: https://www.euromince.sk/sk/na-viac-minci/12675-sedy-cerveny-leuchtturm-plastovy-prezentacny-box-pre-20-minci-48x48-mm.html
+status: ok
+name: Šedý / červený Leuchtturm plastový prezentačný box pre 20 mincí 48x48 mm
+reference: LM334398AC
+categories: Zbieram iné, Na viac mincí
+price_eur: 19.9
+availability: Vypredané
+description_on_page: Box z tvrdého plastu rozmerov 236 x 20 x 303 pre 20 štvorcových kapsúl (max. 48x48 mm, ideálne Leuchtturm). Jednotlivé boxy sa dajú na seba položiť a vznikne tak priestor na prezentovanie zbierky. Vrch boxu je priesvitný plast, spodná časť pripomínajúca zamat s mincami sa vysúva dopredu. Plát je červenej farby.
+facts:
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12675-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12675-2.jpg

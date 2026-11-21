@@ -1,0 +1,22 @@
+product_id: 16901
+url: https://www.euromince.sk/sk/katalog/16901-5-euro-rakusko-2024-stastny-skok-bu.html
+status: ok
+name: 5 Euro Rakúsko 2024 - Šťastný skok (BU)
+reference: AT2024VC02
+categories: none
+price_eur: 20.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Rakúsko
+- Rok: 2024
+- Náklad: 50.000
+- Kvalita: BU
+- Prevedenie: Ag 925
+- Hmotnosť: 0,25 oz
+- Balenie: Karta
+- Dátum emisie: 6.12.2023
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16901-1.jpg

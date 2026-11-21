@@ -1,0 +1,21 @@
+product_id: 15641
+url: https://www.euromince.sk/sk/2022/15641-spanielsko-2022-sada-narodny-park-garajonay-bu.html
+status: ok
+name: Španielsko 2022 sada Národný park Garajonay (BU)
+reference: SP2022ST01
+categories: Oficiálne sady, 2022
+price_eur: 32.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 9,88 Euro
+- Krajina: Španielsko
+- Rok: 2022
+- Náklad: 12.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15641-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15641-2.jpg

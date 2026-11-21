@@ -1,0 +1,17 @@
+product_id: 5691
+url: https://www.euromince.sk/sk/sypane-sady/5691-sada-8-minci-irsko-2017-unc.html
+status: ok
+name: Írsko 2017 sada 8 mincí (UNC)
+reference: IR2017SS01
+categories: Sypané sady
+price_eur: 19.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Írsko
+- Rok: 2017
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5691-1.jpg

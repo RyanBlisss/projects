@@ -1,0 +1,17 @@
+product_id: 15375
+url: https://www.euromince.sk/sk/vatikan/15375-obal-na-2-euro-vatikan-2022-papez-pavol-vi.html
+status: ok
+name: Obal na 2 Euro Vatikán 2022 - Pápež Pavol VI.
+reference: VT2022PB02
+categories: Zbieram iné, Originálne púzdra, Vatikán - 2 Euro
+price_eur: 2
+availability: Vypredané
+description_on_page: Giovanni Battista Montini - od 1963 známy ako Pavol VI.
+facts:
+- Krajina: Vatikan
+- Rok: 2022
+- Náklad: 68.000
+- Balenie: Folder
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15375-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15375-2.jpg

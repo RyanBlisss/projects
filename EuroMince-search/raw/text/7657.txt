@@ -1,0 +1,14 @@
+product_id: 7657
+url: https://www.euromince.sk/sk/vatikan/7657-obal-na-2-euro-vatikan-2010-rok-knazov.html
+status: ok
+name: Obal na 2 Euro Vatikán 2010 - Rok kňazov
+reference: VT2010PB01
+categories: Zbieram iné, Originálne púzdra, Vatikán - 2 Euro
+price_eur: 3
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Krajina: Vatikan
+- Rok: 2010
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7657-1.jpg

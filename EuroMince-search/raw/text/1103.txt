@@ -1,0 +1,20 @@
+product_id: 1103
+url: https://www.euromince.sk/sk/5-cent-obehove/1103-5-cent-malta-2008-unc.html
+status: ok
+name: 5 cent Malta 2008 (UNC)
+reference: MT2008OC06
+categories: 5 cent obehové
+price_eur: 0.5
+availability: Na sklade
+description_on_page: Malta prijala Euro 1.1.2008. 5 centová minca je prácou dizájnera Noel Galea Bason. Vyobrazuje oltár z chrámu Mnajdra, ktorý sa nachádza na južnej strane ostrova. Je súčasťou trojice neolityckých chrámov, z ktorých najstarší má 5500 rokov. Historici si myslia, že ide o najstaršiu samostatne stojacu budovu na svete. Do roku 2011 boli mince razené v Paríži, o čom svedčí aj značka F v najspodnejšej hviezde. Tieto majú aj značku dizajnera NGB na pravej strane. Od roku 2011 zmizli obe značky.
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Malta
+- Rok: 2008
+- Náklad: 34.000.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1103-1.jpg

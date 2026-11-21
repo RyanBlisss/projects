@@ -1,0 +1,3 @@
+product_id: 17107
+url: https://www.euromince.sk/sk/2020/17107-2-euro-slovensko-2020-20-vyrocie-vstupu-do-oecd-ii-farebna-unc.html
+status: 404, the sitemap lists this URL but the page is gone

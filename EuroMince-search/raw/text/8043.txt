@@ -1,0 +1,19 @@
+product_id: 8043
+url: https://www.euromince.sk/sk/1-euro-obehove/8043-1-euro-taliansko-2004-proof.html
+status: ok
+name: 1 Euro Taliansko 2004 (Proof)
+reference: IT2004OC52
+categories: 1 Euro obehové
+price_eur: 32
+availability: Posledné kusy na sklade
+description_on_page: Vitruviánsky muž je pravdepodobne najslávnejšia ilustrácia Leonarda da Vinci. V tejto práci použil obraz aj text na vyjadrenie myšlienky a teórie Vitruvia, rímskeho staviteľa prvého storočia a autora „De architectura libri X“. Vitruviove myšlienky, ktoré prezentoval Leonardo, formovali základ teórie renesančného umenia a architektúry - verili, že proporcie a miery ľudského tela, ktoré stvoril Boh, sú dokonalé a správne. Leonardova ilustrácia Vitruvia je perokresba tušom postavy muža, ktorého natiahnuté končatiny sa dotýkajú obvodu kruhu a okraja štvorca. Jeho pupok sa nachádza presne v strede kruhu. Tu je zmena perspektívy v práci. Je statická v štruktúre, ale dynamická v zobrazení pohybu živého človeka.
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Taliansko
+- Rok: 2004
+- Kvalita: Proof
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Kapsula
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8043-1.jpg

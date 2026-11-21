@@ -1,0 +1,19 @@
+product_id: 12826
+url: https://www.euromince.sk/sk/grecko/12826-poskodena-2-euro-grecko-2021-200-vyrocie-greckej-revolucie-unc.html
+status: ok
+name: Poškodená 2 Euro Grécko 2021 - 200. výročie Gréckej revolúcie (UNC)
+reference: GR2021DC01
+categories: Poškodené mince, Grécko
+price_eur: 2.99
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Grécko
+- Rok: 2021
+- Kvalita: Poškodená
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12826-1.jpg

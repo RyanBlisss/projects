@@ -1,0 +1,18 @@
+product_id: 9276
+url: https://www.euromince.sk/sk/katalog/9276-jamajka-11-minci-1990-2001-unc.html
+status: ok
+name: Jamajka 11 mincí 1990-2001 (UNC)
+reference: WC30UST125
+categories: none
+price_eur: 6.9
+availability: Vypredané
+description_on_page: 1 jamajský dolar = 100 centov. Platí od roku 1969. Prvá sada sa skladala z 1, 5, 10, 20, 25 centovej mince. V roku 1975 sa 1 cent zmenil na hliníkový dvanásťuholník. O rok neskôr pribudol desaťuholníkový 50 cent. V roku 1990 pribudol 1 dolár z alpaky. V roku 1991 bolo viacero zmien. 5, 10 a 25 zmenili z CuNi na niklovanú oceľ a rozmery sa zmenšili. 25 centová minca sa zmenila na sedemuholníkovú. V roku 1994 pribudol niklovaný 5 dolár, 1 dolár sa stal tiež sedemuholníkový a zrušili 5 centovú mincu. O rok neskôr prišli medené, menšie 10 a 25 centové mince. V roku 1997 zrušili všetky mince okrem dnes používaných. V roku 2000 pribudli niklovaná 10 dolárova a bimetálova 20 dolárova minca. Aktuálne teda zostali platné: 10 a 25 centová, 1, 5, 10 a 20 dolárová minca.
+facts:
+- Mena: Dolár (JMD) / cent
+- Krajina: Jamajka
+- Rok: 1990-2001
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9276-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9276-2.jpg

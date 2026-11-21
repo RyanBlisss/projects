@@ -1,0 +1,18 @@
+product_id: 15161
+url: https://www.euromince.sk/sk/2022/15161-2-euro-luxembursko-2022-vlajka-luxemburska-ii-farebna-unc.html
+status: ok
+name: 2 Euro Luxembursko 2022 - Vlajka Luxemburska II. (farebná UNC)
+reference: LX2022FCT43
+categories: 2 Euro farebné, 2022
+price_eur: 17.9
+availability: Posledné kusy na sklade
+description_on_page: Luxembursko bolo väčšinu 19. storočia súčasťou Holandska, svoju nezávislosť získalo až v roku 1890. Vlastnú vlajku tým pádom nemali až do roku 1830, keď skupina vlastencov začala používať národne farby. Finálna podoba bola zakotvená v roku 1848 ako vodorovné, červeno-bielo-modré pásy. Trikolóra bola oficiálne uznaná až v roku 1972, teda pred 50 rokmi. Nová 2 Euro minca je vydaná v náklade 250.000 mincí v UNC kvalite, z toho 7.500 BU kariet so značkou Monnaie de Paris.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Luxemb.
+- Rok: 2022
+- Kvalita: UNC
+- Prevedenie: Farebné (vnútorná časť národnej strany farebne zvýraznená)
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15161-1.jpg

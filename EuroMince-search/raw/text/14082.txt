@@ -1,0 +1,21 @@
+product_id: 14082
+url: https://www.euromince.sk/sk/2-euro-bu-karty/14082-2-euro-nemecko-2007-meklenbursko-predpomoransko-zamok-mecklenburg-vorpommern-bu-karta.html
+status: ok
+name: 2 Euro Nemecko 2007 - Meklenbursko-Predpomoransko: zámok Mecklenburg-Vorpommern (BU karta)
+reference: GE2007CK01
+categories: 2 Euro BU karty
+price_eur: 39
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Nemecko
+- Rok: 2007
+- Náklad: 60.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Iné: ADFGJ sada
+- Dátum emisie: 02.02.2007
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14082-1.jpg

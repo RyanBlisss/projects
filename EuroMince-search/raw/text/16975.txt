@@ -1,0 +1,23 @@
+product_id: 16975
+url: https://www.euromince.sk/sk/san-marino/16975-5-euro-san-marino-2017-svetovy-den-vody-bu.html
+status: ok
+name: 5 Euro San Marino 2017 - Svetový deň vody (BU)
+reference: SM2017AG11
+categories: 5 Euro pamätné, San Marino
+price_eur: 14.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: San Marino
+- Rok: 2017
+- Náklad: 13.000
+- Kvalita: BU
+- Prevedenie: Ag 925
+- Hmotnosť: 18 g
+- Balenie: Zap. sáčok
+- Iné: 32 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16975-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16975-2.jpg

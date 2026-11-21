@@ -1,0 +1,19 @@
+product_id: 11902
+url: https://www.euromince.sk/sk/oficialne-sady/11902-rakusko-2021-sada-minci-baby-bu.html
+status: ok
+name: Rakúsko 2021 sada mincí baby (BU)
+reference: AT2021ST02
+categories: Oficiálne sady
+price_eur: 37
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Rakúsko
+- Rok: 2021
+- Kvalita: BU
+- Balenie: Karta
+- Dátum emisie: 2.12.2020
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11902-1.jpg

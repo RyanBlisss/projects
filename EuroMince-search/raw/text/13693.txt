@@ -1,0 +1,24 @@
+product_id: 13693
+url: https://www.euromince.sk/sk/taliansko/13693-5-euro-taliansko-2021-dante-alighierie-bu.html
+status: ok
+name: 5 Euro Taliansko 2021 - Dante Alighierie (BU)
+reference: IT2021VXC10
+categories: 5 Euro pamätné, Taliansko
+price_eur: 125
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Taliansko
+- Rok: 2021
+- Náklad: 6.000
+- Kvalita: BU
+- Prevedenie: Ag 925
+- Hmotnosť: 18 g
+- Balenie: Karta
+- Iné: 32 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13693-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13693-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13693-3.jpg

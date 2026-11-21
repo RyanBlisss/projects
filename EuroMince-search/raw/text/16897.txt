@@ -1,0 +1,17 @@
+product_id: 16897
+url: https://www.euromince.sk/sk/katalog/16897-andorra-2023-sada-8-minci-bu.html
+status: ok
+name: Andorra 2023 sada 8 mincí (BU)
+reference: AN2023ST01
+categories: none
+price_eur: 39.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Andorra
+- Rok: 2023
+- Kvalita: BU
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16897-1.jpg

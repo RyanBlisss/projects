@@ -1,0 +1,23 @@
+product_id: 13097
+url: https://www.euromince.sk/sk/san-marino/13097-5-euro-san-marino-2009-astronomia-bu.html
+status: ok
+name: 5 Euro San Marino 2009 - Astronomia (BU)
+reference: SM2009AG18
+categories: San Marino
+price_eur: 14.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: San Marino
+- Rok: 2009
+- Náklad: 50.000
+- Kvalita: BU
+- Prevedenie: Ag 925/1000
+- Hmotnosť: 18 g
+- Balenie: Zap. sáčok
+- Iné: Diameter 32 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13097-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13097-2.jpg

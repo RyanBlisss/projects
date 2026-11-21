@@ -1,0 +1,19 @@
+product_id: 16104
+url: https://www.euromince.sk/sk/10-cent-obehove/16104-10-cent-spanielsko-2024-unc.html
+status: ok
+name: 10 cent Španielsko 2024 (UNC)
+reference: SP2024OC05
+categories: 10 cent obehové
+price_eur: 0.5
+availability: Na sklade
+description_on_page: Minca vo všetkých ročníkoch vyobrazuje španielskeho novelistu, poeta Miguel de Cervantes, autora slávneho Don Quijote.
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Španielsko
+- Rok: 2024
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16104-1.jpg

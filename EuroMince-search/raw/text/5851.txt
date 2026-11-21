@@ -1,0 +1,20 @@
+product_id: 5851
+url: https://www.euromince.sk/sk/5-cent-obehove/5851-5-cent-finsko-2008-unc.html
+status: ok
+name: 5 cent Fínsko 2008 (UNC)
+reference: FI2008OC06
+categories: 5 cent obehové
+price_eur: 1
+availability: Vypredané
+description_on_page: Výroba fínskych e uromincí začala na jeseň 1998 . Za design 1 centovej mince bola zodpovedná Heikki Haivaoja a v rokoch 1998- 2013 bola len jedna malá zmena , keď v roku 2006 sa značka mincovne zmenila z M ( podľa riaditeľa mincovne - Raimo Makkonen ) na Fi . Vo Fínsku sa táto (1 centová) minca nepoužíva , preto ich razia veľmi málo - hlavne pre zberateľov a kvôli tomu, že to stále vyžaduje EMU ( Európska menová únia ). Minca vyobrazuje heraldický lev Fínska .
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Fínsko
+- Rok: 2008
+- Náklad: 1.000.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5851-1.jpg

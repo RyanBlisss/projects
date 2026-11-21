@@ -1,0 +1,21 @@
+product_id: 17184
+url: https://www.euromince.sk/sk/rakusko/17184-3-euro-rakusko-2023-svietiaca-meduza-unc.html
+status: ok
+name: 3 Euro Rakúsko 2024 - Svietiaca medúza 6/12 (UNC)
+reference: AT2024XC88
+categories: 3 Euro pamätné, Rakúsko
+price_eur: 16.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3 Euro
+- Krajina: Rakúsko
+- Rok: 2024
+- Kvalita: BU
+- Kvalita: 65.000
+- Prevedenie: CuNi 25
+- Hmotnosť: 16 g / 34 mm
+- Mincovňa: Münze Österreich
+- Séria: Svietiace morské živočíchy
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17184-1.jpg

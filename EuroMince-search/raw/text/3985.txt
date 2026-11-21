@@ -1,0 +1,20 @@
+product_id: 3985
+url: https://www.euromince.sk/sk/2015/3985-2-euro-taliansko-2015-30-rokov-europskej-vlajky-proof.html
+status: ok
+name: 2 Euro Taliansko 2015 - 30 rokov Europskej vlajky  (Proof)
+reference: IT2015CP81
+categories: 2 Euro proof, 2015
+price_eur: 41.5
+availability: Vypredané
+description_on_page: Na národnej strane mince je zobrazená vlajka Európskej únie ako symbol, ktorý spája ľudí rovnakými víziami a ideálmi lepšej spoločnej budúcnosti. Dvanásť hviezd, ktoré sa zmenili na ľudské postavy, predstavuje zrodenie novej Európy. Vpravo hore sa v opise nachádza názov vydávajúcej krajiny a letopočty „1985 – 2015“. Štylizované iniciálky autora výtvarného návrhu národnej strany mince Georgea Stamatopoulosa „ΓΣ“ sú umiestnené v pravej spodnej časti mincového poľa. Pri okraji pamätnej euromince je dvanásť do kruhu umiestnených hviezd Európskej únie.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2015
+- Náklad: 5000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3985-1.jpg

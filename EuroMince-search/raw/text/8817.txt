@@ -1,0 +1,20 @@
+product_id: 8817
+url: https://www.euromince.sk/sk/2012/8817-2-euro-luxembursko-2012-10-vyrocia-vzniku-eura-bu-karta.html
+status: ok
+name: 2 Euro Luxembursko 2012 - 10. výročia vzniku Eura (BU karta)
+reference: LX2012CK01
+categories: 2 Euro BU karty, 2012
+price_eur: 17
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Luxemb.
+- Rok: 2012
+- Náklad: 10.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8817-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8817-2.jpg

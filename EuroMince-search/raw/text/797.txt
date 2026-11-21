@@ -1,0 +1,21 @@
+product_id: 797
+url: https://www.euromince.sk/sk/1-euro-obehove/797-1-euro-portugalsko-2002-unc.html
+status: ok
+name: 1 Euro Portugalsko 2002 (UNC)
+reference: PT2002OC02
+categories: 1 Euro obehové
+price_eur: 5
+availability: Vypredané
+description_on_page: Portugalské euromince majú tri rôzne návrhy, aj keď na prvý pohľad sa môžu zdať rovnaké; vyobrazujú staré portugalské kráľovské pečate. Ide o kruh so siedmymi hradmi a piatimi štátnymi znakmi (rovnako ako na vlajke Portugalska) a nápis PORTUGAL. Všetky dizajny navrhol Vítor Manuel Fernandes dos Santos. Na obvode je 12 hviezd Európskej únie a rok vyrazenia. Na 1 Eurovej minci je kráľovská pečať z roku 1144.
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Portugalsko
+- Rok: 2002
+- Náklad: 100.228.135
+- Kvalita: UNC
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Emisná cena: 1 Euro
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/797-1.jpg

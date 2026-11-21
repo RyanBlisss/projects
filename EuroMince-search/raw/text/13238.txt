@@ -1,0 +1,23 @@
+product_id: 13238
+url: https://www.euromince.sk/sk/5-euro-pamatne/13238-5-euro-lotyssko-2021-ano-alebo-ano-proof.html
+status: ok
+name: 5 Euro Lotyšsko 2021 - Ano alebo ano (Proof)
+reference: LT2021AG01
+categories: 5 Euro pamätné
+price_eur: 69
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Lotyšsko
+- Rok: 2021
+- Náklad: 3.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 15 g
+- Balenie: Etui
+- Iné: 28 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13238-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13238-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13238-3.jpg

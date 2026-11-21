@@ -1,0 +1,20 @@
+product_id: 1564
+url: https://www.euromince.sk/sk/50-cent-obehove/1564-50-cent-estonsko-2011-unc.html
+status: ok
+name: 50 cent Estónsko 2011 (UNC)
+reference: ET2011OC03
+categories: 50 cent obehové
+price_eur: 1.3
+availability: Vypredané
+description_on_page: Estónsko sa rozhodlo o prijatí eura už v roku 2004 s plánom prijatia novej meny od roku 2007. Kritéria ale neboli splnené, preto oficiálne až od 1.1.2011 mohli mať novú menu. Mince majú rovnaký dizájn, sú výsledkom verejnej súťaže. Autorom je Lembit Luhmus a vyobrazuje siluetu krajiny a názov EESTI (Estónsko). Mince sú razené vo Fínsku.
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Estónsko
+- Rok: 2011
+- Náklad: 20.000.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1564-1.jpg

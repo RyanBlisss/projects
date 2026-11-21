@@ -1,0 +1,19 @@
+product_id: 7896
+url: https://www.euromince.sk/sk/50-cent-obehove/7896-50-cent-vatikan-2005-sede-vacante-bu.html
+status: ok
+name: 50 cent Vatikán 2005 Sede Vacante (BU)
+reference: VT2005OC53
+categories: 50 cent obehové
+price_eur: 35
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Vatikan
+- Rok: 2005
+- Náklad: 60.000
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7896-1.jpg

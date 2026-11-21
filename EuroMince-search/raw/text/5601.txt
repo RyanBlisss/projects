@@ -1,0 +1,20 @@
+product_id: 5601
+url: https://www.euromince.sk/sk/oficialne-sady/5601-grecko-2008-sada-akropola-so-striebornou-10-euro-mincou-bu.html
+status: ok
+name: Grécko 2008 sada Akropola so striebornou 10 Euro mincou (BU)
+reference: GR2008ST01
+categories: Oficiálne sady
+price_eur: 55
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 13,88 Euro
+- Krajina: Grécko
+- Rok: 2008
+- Náklad: 10.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5601-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5601-2.jpg

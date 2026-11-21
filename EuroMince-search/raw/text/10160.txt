@@ -1,0 +1,19 @@
+product_id: 10160
+url: https://www.euromince.sk/sk/10-cent-obehove/10160-10-cent-rakusko-2013-unc.html
+status: ok
+name: 10 cent Rakúsko 2013 (UNC)
+reference: AT2013OC05
+categories: 10 cent obehové
+price_eur: 0.6
+availability: Vypredané
+description_on_page: Na 10 centovej minci je vyobrazený jeden z najväčších klenotov Viedne - Dóm svätého Štefana (Stephansdom). Z najstaršej stavby z 12. storočia sa nezachovali žiadne pamiatky. Vojvoda Rudolf IV. Habsburský položil v roku 1359 základný kameň k neskorogotickému rozšíreniu stavby. Južnú vežu s výškou 136,7 m Viedenčania volajú „Steffl“. Nedokončená gotická veža s výškou 68,3 m bola dostavaná v štýle renesancie až v rokoch 1556 – 1578. Zarážajúca asymetria veží dodáva dómu charakteristickú podobu. Designer: Josef Kaiser
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Rakúsko
+- Rok: 2013
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10160-1.jpg

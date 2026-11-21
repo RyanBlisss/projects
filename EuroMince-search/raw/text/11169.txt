@@ -1,0 +1,20 @@
+product_id: 11169
+url: https://www.euromince.sk/sk/2020/11169-2-euro-malta-2020-ta-skorba-znacka-f-unc.html
+status: ok
+name: 2 Euro Malta 2020 Ta’ Skorba - značka "F" (UNC)
+reference: MT2020CC06
+categories: 2 Euro pamätné, 2020
+price_eur: 29.9
+availability: Vypredané
+description_on_page: So značkou francúzskej mincovne, náklad len 20.000 ks.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Malta
+- Rok: 2020
+- Náklad: 10.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11169-1.jpg

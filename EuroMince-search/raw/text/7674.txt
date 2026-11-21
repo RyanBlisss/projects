@@ -1,0 +1,21 @@
+product_id: 7674
+url: https://www.euromince.sk/sk/50-cent-obehove/7674-50-cent-belgicko-2013-unc.html
+status: ok
+name: 50 cent Belgicko 2013 (UNC)
+reference: BE2013OC03
+categories: 50 cent obehové
+price_eur: 8.5
+availability: Posledné kusy na sklade
+description_on_page: Národná strana mince vyobrazuje portrét jeho výsosti Alberta II., kráľa Belgicka
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Belgicko
+- Rok: 2013
+- Náklad: 18.600
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Belgická kráľovská mincovňa
+- Poznámka: dostupnosť len v sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7674-1.jpg

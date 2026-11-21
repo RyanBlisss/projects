@@ -1,0 +1,21 @@
+product_id: 17323
+url: https://www.euromince.sk/sk/katalog/17323-10-euro-slovensko-2024-podanie-spravy-o-taboroch-auschwitz-a-birkenau-proof.html
+status: ok
+name: 10 Euro Slovensko 2024 - Podanie Správy o táboroch Auschwitz a Birkenau (Proof)
+reference: SK2024XC21
+categories: none
+price_eur: 51.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Slovensko
+- Rok: 2024
+- Náklad: 5 800 BU / 13 500 proof
+- Kvalita: Proof
+- Prevedenie: Ag 900/1000
+- Balenie: Etui
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17323-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17323-2.jpg

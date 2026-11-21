@@ -1,0 +1,20 @@
+product_id: 11848
+url: https://www.euromince.sk/sk/oficialne-sady/11848-sada-8-eurominci-monaco-2001-proof.html
+status: ok
+name: Sada 8 euromincí Monaco 2001 (Proof)
+reference: MC2001PS01
+categories: Oficiálne sady
+price_eur: 419
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Monaco
+- Rok: 2001
+- Náklad: 3.500
+- Kvalita: Proof
+- Balenie: Etui
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11848-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11848-2.jpg

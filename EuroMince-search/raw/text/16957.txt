@@ -1,0 +1,22 @@
+product_id: 16957
+url: https://www.euromince.sk/sk/malta/16957-10-euro-malta-2022-pan-prstenov-proof.html
+status: ok
+name: 10 Euro Malta 2022 - Pán prsteňov (Proof)
+reference: MT2022XC07
+categories: 10 Euro pamätné, Malta
+price_eur: 69
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Malta
+- Rok: 2022
+- Náklad: 1.500
+- Kvalita: Proof
+- Prevedenie: Ag
+- Hmotnosť: 28,28 g
+- Balenie: Etui
+- Poznámka: 38,61 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16957-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16957-2.jpg

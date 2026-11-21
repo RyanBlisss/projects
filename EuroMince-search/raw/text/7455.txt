@@ -1,0 +1,21 @@
+product_id: 7455
+url: https://www.euromince.sk/sk/slovinsko/7455-3-euro-slovinsko-2018-koniec-svetovej-vojny-unc.html
+status: ok
+name: 3 Euro Slovinsko 2018 Koniec svetovej vojny (UNC)
+reference: SL2018OC51
+categories: 3 Euro pamätné, Slovinsko
+price_eur: 4.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3 Euro
+- Krajina: Slovinsko
+- Rok: 2018
+- Náklad: 70.000
+- Kvalita: UNC
+- Hmotnosť: 15 g
+- Balenie: Zap. sáčok
+- Emisná cena: 3 Euro
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7455-1.jpg

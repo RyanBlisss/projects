@@ -1,0 +1,19 @@
+product_id: 10203
+url: https://www.euromince.sk/sk/10-cent-obehove/10203-10-cent-taliansko-2019-unc.html
+status: ok
+name: 10 cent Taliansko 2019 (UNC)
+reference: IT2019OC05
+categories: 10 cent obehové
+price_eur: 2.65
+availability: Vypredané
+description_on_page: Minca vyobrazuje hlavu bohyne Venuša podľa maľby slávneho maliara Sandra Botticelliho, ako sa vynorila z mora ako dospelá žena.
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Taliansko
+- Rok: 2019
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10203-1.jpg

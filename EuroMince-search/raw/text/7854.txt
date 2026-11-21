@@ -1,0 +1,19 @@
+product_id: 7854
+url: https://www.euromince.sk/sk/2007/7854-sada-8-minci-holandsko-2007-baby-set-dievca-unc.html
+status: ok
+name: Holandsko 2007 sada 8 mincí Baby set - Dievča (UNC)
+reference: NL2007ST02
+categories: Oficiálne sady, 2007
+price_eur: 21
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Holandsko
+- Rok: 2007
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7854-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7854-2.jpg

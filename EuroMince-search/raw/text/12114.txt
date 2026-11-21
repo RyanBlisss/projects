@@ -1,0 +1,19 @@
+product_id: 12114
+url: https://www.euromince.sk/sk/portugalsko/12114-portugalsko-2020-sada-8-minci-unc.html
+status: ok
+name: Portugalsko 2020 sada 8 mincí (UNC)
+reference: PT2020ST01
+categories: Oficiálne sady, Portugalsko
+price_eur: 28
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Portugalsko
+- Rok: 2020
+- Náklad: 5.000
+- Kvalita: UNC
+- Balenie: Karta
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12114-1.jpg

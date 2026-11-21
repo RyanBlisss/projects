@@ -1,0 +1,22 @@
+product_id: 9808
+url: https://www.euromince.sk/sk/2-euro-bu-karty/9808-2-euro-belgicko-2016-dieta-v-nudzi-bu-karta.html
+status: ok
+name: 2 Euro Belgicko 2016 - Dieťa v núdzi (BU karta)
+reference: BE2016CK10
+categories: 2 Euro BU karty
+price_eur: 21.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Belgicko
+- Rok: 2016
+- Náklad: 10.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 05 / 2016
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9808-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9808-2.jpg

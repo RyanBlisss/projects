@@ -1,0 +1,23 @@
+product_id: 15100
+url: https://www.euromince.sk/sk/slovensko/15100-10-euro-slovensko-2011-jan-cikker-bu-bez-letaku.html
+status: ok
+name: 10 Euro Slovensko 2011 - Ján Cikker (BU bez letáku)
+reference: SK2011AG03
+categories: 10 Euro pamätné, Slovensko
+price_eur: 34.9
+availability: Vypredané
+description_on_page: Ján Cikker (29. 7. 1911 – 21. 12. 1989) je jedným z najvýznamnejších slovenských skladateľov a predstaviteľov slovenskej hudby. Jeho talent a invencia boli základom pre dielo veľkej umeleckej hodnoty, inšpirujúce ďalšie skladateľské generácie. Patrí k tomu najlepšiemu, čo Slovensko v oblasti kultúry a umenia môže ponúknuť svetu. Jeho dielo zasahuje takmer do všetkých žánrov, základ však tvoria opery – Juro Jánošík, Beg Bajazid, Mister Scrooge, Vzkriesenie, Hra o láske a smrti, Coriolanus, Obliehanie Bystrice, Rozsudok, Zo života hmyzu, s ktorými dosiahol úspechy na doskách najvýznamnejších operných domov. Za humanizmus a etické princípy v tvorbe mu Viedenská univerzita udelila cenu Gottfrieda von Herdera (1966). Okrem titulu „národný umelec“ mu v roku 1979 bola udelená aj Cena UNESCO za hudbu. V roku 2011 mu bolo udelené štátne vyznamenanie Rad Ľudovíta Štúra I. triedy in memoriam. Lícna strana: Na líci mince je zobrazená štylizovaná silueta huslí v pravej časti doplnená harfou. V spodnej časti mincového poľa je kompozícia budov operných domov – Slovenského národného divadla v Bratislave, Viedenskej štátnej opery a Štátnej opery v Prahe. Štátny znak Slovenskej republiky je umiestnený v hornej časti mincového poľa. Pri ľavom okraji mince je názov štátu SLOVENSKO a pod ním letopočet 2011. Značka Mincovne Kremnica a iniciálky mena a priezviska autora výtvarného návrhu mince PhDr. Klimenta Mituru KM sú v spodnej časti mincového poľa. Rubová strana: Na rube mince je zobrazený portrét Jána Cikkera vpravo hore doplnený časťou klavírnej klávesnice. Pod ňou je označenie nominálnej hodnoty 10 EURO. V ľavej časti mincového poľa je meno a priezvisko JÁN CIKKER a letopočty jeho narodenia a úmrtia 1911 – 1989.
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Slovensko
+- Rok: 2011
+- Náklad: 7.900
+- Kvalita: BU
+- Prevedenie: Ag 900/1000
+- Hmotnosť: 18 g
+- Balenie: Kapsula
+- Iné: 34 mm
+- Dátum emisie: 20.7.2011
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15100-1.jpg

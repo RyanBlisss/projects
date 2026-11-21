@@ -1,0 +1,22 @@
+product_id: 13579
+url: https://www.euromince.sk/sk/portugalsko/13579-5-euro-portugalsko-2021-dinheirosaurus-lourinhanensis-unc.html
+status: ok
+name: 5 Euro Portugalsko 2021 - Dinheirosaurus Lourinhanensis (UNC)
+reference: PT2021VC45
+categories: 5 Euro pamätné, Portugalsko
+price_eur: 7.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Portugalsko
+- Rok: 2021
+- Kvalita: UNC
+- Prevedenie: Cu/Ni 10g Ø 30mm
+- Hmotnosť: 14 g
+- Balenie: Zap. sáčok
+- Iné: Diameter 30 mm
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13579-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13579-2.jpg

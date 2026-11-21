@@ -1,0 +1,21 @@
+product_id: 8457
+url: https://www.euromince.sk/sk/2-euro-pamatne/8457-2-euro-slovensko-2019-milan-rastislav-stefanik-25-x-unc.html
+status: ok
+name: 2 Euro Slovensko 2019 - Milan Rastislav Štefánik (25 x UNC)
+reference: SK2019CC02
+categories: 2 Euro pamätné
+price_eur: 55
+availability: Objednateľné
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 Euro
+- Krajina: Slovensko
+- Rok: 2019
+- Náklad: 1.000.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Rolka
+- Dátum emisie: 25.04.2019
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8457-1.jpg

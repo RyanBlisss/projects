@@ -1,0 +1,19 @@
+product_id: 4941
+url: https://www.euromince.sk/sk/10-cent-obehove/4941-10-cent-belgicko-2017-kral-filip-unc.html
+status: ok
+name: 10 cent Belgicko 2017 - Kráľ Filip (UNC)
+reference: BE2017OC05
+categories: 10 cent obehové
+price_eur: 1
+availability: Vypredané
+description_on_page: Národná strana mince vyobrazuje portrét jeho výsosti Filipa, 3. najmladšieho panovníka v Európe. Na trón nastúpil 21. júla 2013 vo veku 54 rokov. Druhá sada belgických euromincí má opäť spoločný dizajn. Kráľ Filip je zobrazený z profilu, otočený doprava.
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Belgicko
+- Rok: 2017
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4941-1.jpg

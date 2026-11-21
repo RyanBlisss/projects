@@ -1,0 +1,21 @@
+product_id: 4708
+url: https://www.euromince.sk/sk/2-euro-pamatne/4708-2-euro-finsko-2017-100-rokov-nezavislosti-finska-unc.html
+status: ok
+name: 2 Euro Fínsko 2017 - 100 rokov nezávislosti Fínska (UNC)
+reference: FI2017CC05
+categories: 2 Euro pamätné
+price_eur: 4.5
+availability: Posledné kusy na sklade
+description_on_page: Takmer sedemstoročná príslušnosť Fínska k Švédskemu kráľovstvu a následné veľkovojvodstvo v personálnej únii s cárskym Ruskom skončilo 6. decembra 1917, keď Fínsko vyhlásilo samostatnosť.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Fínsko
+- Rok: 2017
+- Náklad: 2.489.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 1.6.2017
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4708-1.jpg

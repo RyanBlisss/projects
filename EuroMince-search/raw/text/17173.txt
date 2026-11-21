@@ -1,0 +1,3 @@
+product_id: 17173
+url: https://www.euromince.sk/sk/katalog/17173-2-euro-luxembursko-2024-175-vyrocie-umrtia-velkovojvodu-guillauma-iii-farebna-unc.html
+status: 404, the sitemap lists this URL but the page is gone

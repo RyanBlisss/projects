@@ -1,0 +1,20 @@
+product_id: 11028
+url: https://www.euromince.sk/sk/2-euro-proof-/11028-2-euro-taliansko-2020-maria-montessori-proof.html
+status: ok
+name: 2 Euro Taliansko 2020 - Maria Montessori (Proof)
+reference: IT2020CP02
+categories: 2 Euro proof
+price_eur: 62.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2020
+- Náklad: 5.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11028-1.jpg

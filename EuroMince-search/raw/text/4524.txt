@@ -1,0 +1,18 @@
+product_id: 4524
+url: https://www.euromince.sk/sk/sypane-sady/4524-sada-8-nemeckych-minci-2005-f-unc.html
+status: ok
+name: Sada 8 nemeckých mincí 2005 "F" (UNC)
+reference: GE2005SS13
+categories: Sypané sady
+price_eur: 18.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Nemecko
+- Rok: 2005
+- Kvalita: UNC
+- Balenie: Blister
+- Iné: "F" - Stuttgart
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4524-1.jpg

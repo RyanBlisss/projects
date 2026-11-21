@@ -1,0 +1,18 @@
+product_id: 16854
+url: https://www.euromince.sk/sk/2023/16854-2-euro-cyprus-2023-60-vyrocie-centralnej-banky-iv-farebna-unc.html
+status: ok
+name: 2 Euro Cyprus 2023 - 60. výročie centrálnej banky IV. (farebná UNC)
+reference: CY2023FCT04
+categories: 2 Euro farebné, 2023
+price_eur: 8.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Cyprus
+- Rok: 2023
+- Kvalita: UNC
+- Prevedenie: Farebné (vnútorná časť národnej strany farebne zvýraznená)
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16854-1.jpg

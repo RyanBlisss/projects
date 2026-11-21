@@ -1,0 +1,12 @@
+product_id: 509
+url: https://www.euromince.sk/sk/na-1-mincu/509-26-mm-lindner-kapsule-na-2-euro-mince-10-ks.html
+status: ok
+name: 26 mm Lindner kapsule na 2 Euro mince (10 ks)
+reference: LO1000AC01
+categories: Zbieram 2 Euro, Na 1 mincu
+price_eur: 5
+availability: Vypredané
+description_on_page: Kapsule pre 2 Euro mince Najlepší výber pre Vašu zbierku - značkové kapsule od firmy Lindner Original (Nemecko). Špeciálny povrch odolný voči poškriabaniu zabezpečí kryštálovo čistý pohľad, aký si len Vy a Vaše mince zaslúžite. Vonkajší rozmer: 32 mm Vnútorný rozmer: 26 mm
+facts:
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/509-1.jpg

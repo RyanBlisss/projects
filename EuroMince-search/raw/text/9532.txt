@@ -1,0 +1,24 @@
+product_id: 9532
+url: https://www.euromince.sk/sk/5-euro-pamatne/9532-5-euro-belgicko-2019-briek-schotte-proof.html
+status: ok
+name: 5 Euro Belgicko 2019 - Briek Schotte (Proof)
+reference: BE2019VC71
+categories: 5 Euro pamätné
+price_eur: 49
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Belgicko
+- Rok: 2019
+- Náklad: 5.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 14,5 g
+- Balenie: Etui
+- Iné: 30 mm
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9532-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9532-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9532-3.jpg

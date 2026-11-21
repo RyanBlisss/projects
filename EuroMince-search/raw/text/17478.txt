@@ -1,0 +1,23 @@
+product_id: 17478
+url: https://www.euromince.sk/sk/francuzsko/17478-25-euro-francuzsko-2023-gustave-eiffel-s-nfc-chipom-proof.html
+status: ok
+name: 25 Euro Francúzsko 2023 Gustave Eiffel s NFC chipom (Proof)
+reference: FR2023XC099
+categories: 25 Euro pamätné, Francúzsko
+price_eur: 279
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 Euro
+- Krajina: Francúzsko
+- Rok: 2023
+- Náklad: 1.923
+- Kvalita: Proof
+- Prevedenie: Ag 999 ‰
+- Hmotnosť: 41 mm / 62.21 g
+- Balenie: Etui
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17478-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17478-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17478-3.jpg

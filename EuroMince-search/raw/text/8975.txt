@@ -1,0 +1,23 @@
+product_id: 8975
+url: https://www.euromince.sk/sk/grecko/8975-10-euro-ag-grecko-2007-nikos-kazantzakis-proof.html
+status: ok
+name: 10 Euro Ag Grécko 2007 Nikos Kazantzakis (Proof)
+reference: GR2007AG01
+categories: 10 Euro pamätné, Grécko
+price_eur: 62
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Grécko
+- Rok: 2007
+- Náklad: 5000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 9,75 g
+- Balenie: Kapsula
+- Iné: 28,25 mm / 1,92 mm
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8975-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8975-2.jpg

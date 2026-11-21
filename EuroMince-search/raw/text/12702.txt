@@ -1,0 +1,20 @@
+product_id: 12702
+url: https://www.euromince.sk/sk/2-euro-bu-karty/12702-2-euro-francuzsko-2014-svetovy-den-boja-proti-aids-bu-karta.html
+status: ok
+name: 2 Euro Francúzsko 2014 - Svetový deň boja proti AIDS (BU karta)
+reference: FR2014CK02
+categories: 2 Euro BU karty
+price_eur: 49
+availability: Vypredané
+description_on_page: Svetový deň boja proti AIDS je jednou z ôsmich oficiálnych svetových kampaní zdravotnej osvety označených Svetovou zdravotníckou organizáciou ( WHO). V roku 1995 prezident USA vyhlásil 1. december za oficiálny deň boja proti AIDS.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Francúzsko
+- Rok: 2014
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 24.11.2014
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12702-1.jpg

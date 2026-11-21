@@ -1,0 +1,24 @@
+product_id: 8186
+url: https://www.euromince.sk/sk/rakusko/8186-10-euro-rakusko-2019-pribehy-rytierov-unc.html
+status: ok
+name: 10 Euro Rakúsko 2019 - Príbehy rytierov (UNC)
+reference: AT2019XC04
+categories: 10 Euro pamätné, Rakúsko
+price_eur: 11.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Rakúsko
+- Rok: 2019
+- Náklad: 130.000
+- Kvalita: UNC
+- Prevedenie: CU
+- Hmotnosť: 15 g
+- Balenie: Zap. sáčok
+- Iné: 32 mm
+- Dátum emisie: 10.4.2019
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8186-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8186-2.jpg

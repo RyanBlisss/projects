@@ -1,0 +1,18 @@
+product_id: 17518
+url: https://www.euromince.sk/sk/katalog/17518-nemecko-2024-f-sada-9-minci-unc.html
+status: ok
+name: Nemecko 2024 "F" sada 8 mincí (UNC)
+reference: GE2024SS03
+categories: none
+price_eur: 22.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Nemecko
+- Rok: 2024
+- Kvalita: UNC
+- Balenie: Blister
+- Mincovňa: Stuttgart "F"
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17518-1.jpg

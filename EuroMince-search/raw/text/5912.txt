@@ -1,0 +1,20 @@
+product_id: 5912
+url: https://www.euromince.sk/sk/oficialne-sady/5912-belgicko-2012-sada-medaila-bu.html
+status: ok
+name: Belgicko 2012 sada + medaila (BU)
+reference: BE2012ST01
+categories: Oficiálne sady
+price_eur: 32.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Belgicko
+- Rok: 2012
+- Náklad: 25.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5912-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5912-2.jpg

@@ -1,0 +1,24 @@
+product_id: 16146
+url: https://www.euromince.sk/sk/taliansko/16146-5-euro-taliansko-2023-ochrana-zivotneho-prostredia-bu.html
+status: ok
+name: 5 Euro Taliansko 2023 - Ochrana životného prostredia (BU)
+reference: IT2023VXC32
+categories: 5 Euro pamätné, Taliansko
+price_eur: 119
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Taliansko
+- Rok: 2023
+- Náklad: 3.000
+- Kvalita: BU
+- Prevedenie: Cu
+- Hmotnosť: 15 g
+- Balenie: Etui
+- Iné: 24 x 24 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16146-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16146-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16146-3.jpg

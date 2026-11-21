@@ -1,0 +1,20 @@
+product_id: 8852
+url: https://www.euromince.sk/sk/2-euro-proof-/8852-2-euro-andorra-2014-europska-rada-proof.html
+status: ok
+name: 2 Euro Andorra 2014 - Európska rada  (Proof)
+reference: AN2014CP01
+categories: 2 Euro proof
+price_eur: 99
+availability: Posledné kusy na sklade
+description_on_page: Rada Európy je poradným orgánom na podporu medzinárodnej spolupráce medzi všetkými krajinami Európy v oblasti právnych noriem , ľudských práv, demokratického vývoja , právneho štátu a kultúrnej spolupráce . Založené bolo v roku 1949 , má 47 členských štátov s 820 miliónmi obyvateľov. Andorra je členom Rady Európy od 10. novembra 1994. Členské štáty vykonávajú predsedníctvo Výboru ministrov na základe rotácie každých šesť mesiacov. Andorrske predsedníctvo vo Výbore ministrov sa začalo 9. novembra 2012 a skončilo 16. mája 2013 . Prvá pamätná 2 Euro eurominca z Andorry má rok emisie 2014, ale reálne bola emisia oznámená 20.2.2016.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Andorra
+- Rok: 2014
+- Náklad: 5.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8852-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8852-2.jpg

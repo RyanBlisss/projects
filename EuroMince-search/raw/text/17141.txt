@@ -1,0 +1,16 @@
+product_id: 17141
+url: https://www.euromince.sk/sk/katalog/17141-2-euro-slovensko-2024-unc.html
+status: ok
+name: 2 Euro Slovensko 2024 (UNC)
+reference: SK2024OC01
+categories: none
+price_eur: 3.5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Krajina: Slovensko
+- Rok: 2024
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17141-1.jpg

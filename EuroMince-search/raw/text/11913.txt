@@ -1,0 +1,23 @@
+product_id: 11913
+url: https://www.euromince.sk/sk/portugalsko/11913-25-euro-portugalsko-2020-euro-2020-unc.html
+status: ok
+name: 2,5 Euro Portugalsko 2020 - EURO 2020 (UNC)
+reference: PT2020VC08
+categories: 2,50 Euro pamätné, Portugalsko
+price_eur: 9.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2,50 Euro
+- Krajina: Portugalsko
+- Rok: 2020
+- Náklad: 100.000
+- Kvalita: UNC
+- Prevedenie: Cu/Ni 
+- Hmotnosť: 10 g
+- Balenie: Zap. sáčok
+- Iné: Diameter 28 mm
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11913-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11913-2.jpg

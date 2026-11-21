@@ -1,0 +1,18 @@
+product_id: 12371
+url: https://www.euromince.sk/sk/2-euro-bu-karty/12371-2-euro-nemecko-2013-baden-wurttemberg-kloster-maulbronn-bu-karta.html
+status: ok
+name: 2 Euro Nemecko 2013 - Baden-Württemberg: Kloster Maulbronn (BU karta)
+reference: GE2013CK04
+categories: 2 Euro BU karty
+price_eur: 27.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 x 2 Euro
+- Krajina: Nemecko
+- Rok: 2013
+- Kvalita: BU
+- Balenie: Karta
+- Iné: ADFGJ sada
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12371-1.jpg

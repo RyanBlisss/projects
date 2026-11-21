@@ -1,0 +1,21 @@
+product_id: 1662
+url: https://www.euromince.sk/sk/2-cent-obehove/1662-2-cent-nemecko-a-2002-unc.html
+status: ok
+name: 2 cent Nemecko "A" 2002 (UNC)
+reference: GE2002OC17
+categories: 2 cent obehové
+price_eur: 0.5
+availability: Na sklade
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Nemecko
+- Rok: 2002
+- Náklad: 360.000.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "A" - Berlin
+- Emisná cena: 2 cent
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1662-1.jpg

@@ -1,0 +1,20 @@
+product_id: 310
+url: https://www.euromince.sk/sk/slovensko/310-subor-slovenskych-minci-2010-vancouver.html
+status: ok
+name: Súbor Slovenských mincí 2010 "Vancouver"
+reference: SK2010ST01
+categories: Oficiálne sady, Slovensko
+price_eur: 19.5
+availability: Vypredané
+description_on_page: Súbor slovenských euromincí 2010 "XXI. ZOH Vancouver 2010" doplnený o žetón so športovým motívom a logom Slovenského olympijského výboru.
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovensko
+- Rok: 2010
+- Náklad: 25.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/310-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/310-2.jpg

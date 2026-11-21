@@ -1,0 +1,20 @@
+product_id: 1585
+url: https://www.euromince.sk/sk/2-euro-obehove/1585-2-euro-luxembursko-2002-unc.html
+status: ok
+name: 2 Euro Luxembursko 2002 (UNC)
+reference: LX2002OC01
+categories: 2 Euro obehové
+price_eur: 5
+availability: Vypredané
+description_on_page: Na minci je vyobrazený Henri Albert Guillaume, hlava Luxemburska. Henri je synom veľkovojvodu Jeana Luxemburského a Charlotte.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Luxemb.
+- Rok: 2002
+- Náklad: 18.517.500
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1585-1.jpg

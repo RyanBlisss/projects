@@ -1,0 +1,20 @@
+product_id: 11853
+url: https://www.euromince.sk/sk/2-euro-proof-/11853-2-euro-vatikan-2020-raffaello-sanzio-proof.html
+status: ok
+name: 2 Euro Vatikán 2020 - Raffaello Sanzio (Proof)
+reference: VT2020CP02
+categories: 2 Euro proof
+price_eur: 56.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Vatikan
+- Rok: 2020
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11853-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11853-2.jpg

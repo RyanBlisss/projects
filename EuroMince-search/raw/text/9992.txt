@@ -1,0 +1,19 @@
+product_id: 9992
+url: https://www.euromince.sk/sk/10-cent-obehove/9992-10-cent-san-marino-2005-unc.html
+status: ok
+name: 10 cent San Marino 2005 (UNC)
+reference: SM2005OC05
+categories: 10 cent obehové
+price_eur: 24
+availability: Posledné kusy na sklade
+description_on_page: San Marino bolo založené 3. septembra 301 Svätým Marinom. Jeho pamiatke je venovaná bazilika San Marinus. Designer: Frantisek Chochola Rytec: Ettore Lorenzo Frapiccini (ELF INC) Značka: R (Rím)
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: San Marino
+- Rok: 2005
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9992-1.jpg

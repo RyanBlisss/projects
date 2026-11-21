@@ -1,0 +1,22 @@
+product_id: 9600
+url: https://www.euromince.sk/sk/spanielsko/9600-10-euro-spanielsko-2019-175-vyrocie-guarda-civil-proof.html
+status: ok
+name: 10 Euro Španielsko 2019 - 175. výročie "Guarda Civil" (Proof)
+reference: SP2019XC45
+categories: 10 Euro pamätné, Španielsko
+price_eur: 79
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Španielsko
+- Rok: 2019
+- Náklad: 7.500
+- Kvalita: Proof
+- Prevedenie: Ag
+- Hmotnosť: 31,41 g
+- Iné: 36 mm
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9600-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9600-2.jpg

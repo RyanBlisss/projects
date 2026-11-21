@@ -1,0 +1,19 @@
+product_id: 660
+url: https://www.euromince.sk/sk/oficialne-sady/660-8-dielna-sada-holandsko-2011-bu.html
+status: ok
+name: Holandsko 2011 sada 8 mincí (BU)
+reference: NL2011ST01
+categories: Oficiálne sady
+price_eur: 16.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Holandsko
+- Rok: 2011
+- Náklad: 25.000
+- Kvalita: BU
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/660-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/660-2.jpg

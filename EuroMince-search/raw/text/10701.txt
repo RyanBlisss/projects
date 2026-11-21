@@ -1,0 +1,22 @@
+product_id: 10701
+url: https://www.euromince.sk/sk/usa-stvrtaky/10701-25-cent-usa-2019-lowell-p-unc.html
+status: ok
+name: 25 cent USA 2019 Lowell "P" (UNC)
+reference: US2019QD020
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 1.8
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 2019
+- Náklad: 165.800.000
+- Kvalita: UNC
+- Prevedenie: 91,67% Copper - 8,33% Nickel
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm
+- Mincovňa: Philadelphia
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10701-1.jpg

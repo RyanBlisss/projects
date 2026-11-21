@@ -1,0 +1,19 @@
+product_id: 9837
+url: https://www.euromince.sk/sk/2-euro-pamatne/9837-2-euro-estonsko-2019-100-vyrocie-univerzity-v-tartu-unc.html
+status: ok
+name: 2 Euro Estónsko 2019 - 100. výročie univerzity v Tartu (UNC)
+reference: ET2019CC41
+categories: 2 Euro pamätné
+price_eur: 3.5
+availability: Vypredané
+description_on_page: Tartu je druhé najväčšie mesto Estónska a často považované za intelektuálne centrum krajiny. Univerzita v Tartu je jedinou klasickou univerzitou v krajine a zároveň najväčšou a najprestížnejšou univerzitou Estónska. Založil ju švédsky kráľ Gustavus Adolphus v roku 1632. Novodobé začiatky Estonskej univerzity rátajú od 1. decembra 1919, keď prvých 351 študentov, vačšinou Estóncov, začalo študium. Pamätná minca je vydaná na počesť 100. výročia tejto udalosti.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Estónsko
+- Rok: 2019
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 19.11.2019
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9837-1.jpg

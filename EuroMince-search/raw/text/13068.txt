@@ -1,0 +1,19 @@
+product_id: 13068
+url: https://www.euromince.sk/sk/sypane-sady/13068-luxembursko-2021-sada-so-znackou-most-unc.html
+status: ok
+name: Luxembursko 2021 sada so značkou "most" (UNC) 
+reference: LX2021SS02
+categories: Sypané sady
+price_eur: 26.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Luxemb.
+- Rok: 2021
+- Náklad: 5.000
+- Kvalita: UNC
+- Balenie: Blister
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13068-1.jpg

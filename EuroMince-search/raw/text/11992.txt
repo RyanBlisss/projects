@@ -1,0 +1,20 @@
+product_id: 11992
+url: https://www.euromince.sk/sk/oficialne-sady/11992-slovinsko-2020-sada-10-eurominci-bu.html
+status: ok
+name: Slovinsko 2020 sada 10 euromincí (BU)
+reference: SL2020ST01
+categories: Oficiálne sady
+price_eur: 39
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 8,88 Euro
+- Krajina: Slovinsko
+- Rok: 2020
+- Náklad: 7.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11992-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11992-2.jpg

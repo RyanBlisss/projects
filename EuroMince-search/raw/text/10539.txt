@@ -1,0 +1,17 @@
+product_id: 10539
+url: https://www.euromince.sk/sk/2011/10539-2-euro-grecko-2011-specialne-letne-olympijske-hry-v-athenach-num-obalka-unc.html
+status: ok
+name: 2 Euro Grécko 2011 - Špeciálne letné olympijské hry v Athénach num. obálka (UNC)
+reference: GR2011CK01
+categories: 2 Euro BU karty, 2011
+price_eur: 19.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Grécko
+- Rok: 2011
+- Kvalita: UNC
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10539-1.jpg

@@ -1,0 +1,21 @@
+product_id: 8871
+url: https://www.euromince.sk/sk/luxembursko/8871-5-euro-luxembursko-2019-bourglinster-proof.html
+status: ok
+name: 5 Euro Luxembursko 2019 - Bourglinster (Proof)
+reference: LX2019VC31
+categories: 5 Euro pamätné, Luxembursko
+price_eur: 98
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Luxemb.
+- Rok: 2019
+- Náklad: 3000
+- Kvalita: Proof
+- Prevedenie: Ag / Niob
+- Iné: 34 mm
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8871-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8871-2.jpg

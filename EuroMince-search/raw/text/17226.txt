@@ -1,0 +1,19 @@
+product_id: 17226
+url: https://www.euromince.sk/sk/katalog/17226-holandsko-2006-sada-8-minci-wmf-bu.html
+status: ok
+name: Holandsko 2006 sada 8 mincí WMF (BU)
+reference: NL2006ST53
+categories: none
+price_eur: 39.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Holandsko
+- Rok: 2006
+- Náklad: 500
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17226-1.jpg

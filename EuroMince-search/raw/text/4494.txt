@@ -1,0 +1,21 @@
+product_id: 4494
+url: https://www.euromince.sk/sk/1-euro-obehove/4494-1-euro-nemecko-d-2014-unc.html
+status: ok
+name: 1 Euro Nemecko "D" 2014 (UNC)
+reference: GE2014OC22
+categories: 1 Euro obehové
+price_eur: 6
+availability: Vypredané
+description_on_page: V štátnom znaku Nemecka je orol . S poločne s rakúskym erbom je najstarším štátnym symbolom v Európe a patrí k najstarším odznakom na svete . Na minci je t radičný symbol nemeckej zvrchovanosti obklopený hviezdami, ktoré symbolizujú Európu .
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Nemecko
+- Rok: 2014
+- Náklad: 34.000
+- Kvalita: BU
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Iné: "D" - Mníchov
+- Poznámka: dostupná len v sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4494-1.jpg

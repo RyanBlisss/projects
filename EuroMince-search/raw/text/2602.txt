@@ -1,0 +1,18 @@
+product_id: 2602
+url: https://www.euromince.sk/sk/sypane-sady/2602-sada-8-rakuskych-minci-2013-unc.html
+status: ok
+name: Sada 8 rakúskych mincí 2013 (UNC)
+reference: AT2013SS01
+categories: Sypané sady
+price_eur: 33
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Rakúsko
+- Rok: 2013
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2602-1.jpg

@@ -1,0 +1,23 @@
+product_id: 3780
+url: https://www.euromince.sk/sk/san-marino/3780-10-euro-san-marino-2010-robert-schumann-proof.html
+status: ok
+name: 10 Euro San Marino 2010 - Robert Schumann (Proof)
+reference: SM2010AG02
+categories: 10 Euro pamätné, San Marino
+price_eur: 49
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: San Marino
+- Rok: 2010
+- Náklad: 10.000
+- Kvalita: Proof
+- Prevedenie: Ag 925/1000
+- Hmotnosť: 22 g
+- Balenie: Kapsula
+- Iné: Diameter 34 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3780-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3780-2.jpg

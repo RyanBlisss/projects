@@ -1,0 +1,18 @@
+product_id: 2057
+url: https://www.euromince.sk/sk/sypane-sady/2057-sada-7-nemeckych-minci-2015-f-unc.html
+status: ok
+name: Sada 7 nemeckých mincí 2015 "F" (UNC)
+reference: GE2015SS03
+categories: Sypané sady
+price_eur: 13.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1,88 Euro
+- Krajina: Nemecko
+- Rok: 2015
+- Kvalita: UNC
+- Balenie: Blister
+- Iné: "F" - Stuttgart
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2057-1.jpg

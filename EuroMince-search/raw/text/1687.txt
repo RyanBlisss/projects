@@ -1,0 +1,20 @@
+product_id: 1687
+url: https://www.euromince.sk/sk/20-cent-obehove/1687-20-cent-portugalsko-2003-unc.html
+status: ok
+name: 20 cent Portugalsko 2003 (UNC)
+reference: PT2003OC04
+categories: 20 cent obehové
+price_eur: 1
+availability: Vypredané
+description_on_page: Portugalské euromince majú tri rôzne návrhy, aj keď na prvý pohľad sa môžu zdať rovnaké; vyobrazujú staré portugalské kráľovské pečate. Ide o kruh so siedmymi hradmi a piatimi štátnymi znakmi (rovnako ako na vlajke Portugalska) a nápis PORTUGAL. Všetky dizajny navrhol Vítor Manuel Fernandes dos Santos. Na obvode je 12 hviezd Európskej únie a rok vyrazenia. Na 20 centovej minci je kráľovská pečať z roku 1142.
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Portugalsko
+- Rok: 2003
+- Náklad: 9.493.600
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1687-1.jpg

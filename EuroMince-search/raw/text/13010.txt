@@ -1,0 +1,20 @@
+product_id: 13010
+url: https://www.euromince.sk/sk/oficialne-sady/13010-belgicko-2021-sada-10-minci-liege-bu.html
+status: ok
+name: Belgicko 2021 sada 10 mincí Liege (BU)
+reference: BE2021ST02
+categories: Oficiálne sady
+price_eur: 33.5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Belgicko
+- Rok: 2021
+- Náklad: 7.500
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13010-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13010-2.jpg

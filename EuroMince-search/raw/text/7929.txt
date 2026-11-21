@@ -1,0 +1,19 @@
+product_id: 7929
+url: https://www.euromince.sk/sk/sypane-sady/7929-portugalsko-2009-sada-8-minci-unc.html
+status: ok
+name: Portugalsko 2009 sada 8 mincí (UNC)
+reference: PT2009SS01
+categories: Sypané sady
+price_eur: 29
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Portugalsko
+- Rok: 2009
+- Náklad: 4.000
+- Kvalita: UNC
+- Balenie: Blister
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7929-1.jpg

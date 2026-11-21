@@ -1,0 +1,19 @@
+product_id: 14571
+url: https://www.euromince.sk/sk/katalog/14571-chile-6-minci-1988-2012-unc.html
+status: ok
+name: Chile 6 mincí 1988-2012 (UNC)
+reference: WC01AM2051
+categories: none
+price_eur: 6
+availability: Vypredané
+description_on_page: Chile mala peso v rokoch 1817 až 1960. Novodobé peso je v obehu od 1975. V medziobdobí bola oficiálna mena escudo = 100 centesimo. V roku 1960 boli vydané hliníkove 1 centésimo a hliník-bronzové 2, 5 a 10 centésimo. O dva roky neskôr pribudla ​ 1 ⁄ 2 centésimo z hliníka. V roku 1971 boli predstavené nové mince, hliník-bronzové 10, 20, 50 centesimo a CuNi 1, 2 a 5 escudo. O rok neskôr pribudla hliníkova 5 escudo minca. V rokoch 1974-75 razili aj 10 escudo z hliníka a nikel-mosadz 50 a 100 escudo.
+facts:
+- Mena: Escudo (CLP) / centésimo
+- Krajina: Chile
+- Rok: 1988-2012
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: KM: 231,232,228,219,236,235
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14571-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14571-2.jpg

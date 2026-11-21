@@ -1,0 +1,20 @@
+product_id: 13307
+url: https://www.euromince.sk/sk/2021/13307-2-euro-litva-2021-zuvintas-bu.html
+status: ok
+name: 2 Euro Litva 2021 - Žuvintas (BU)
+reference: LI2021CK01
+categories: 2 Euro BU karty, 2021
+price_eur: 69.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Litva
+- Rok: 2021
+- Náklad: 5.000
+- Kvalita: BU
+- Balenie: Karta
+- Dátum emisie: 19.5.2021
+- Mincovňa: Národná mincovňa Litva - Vilnius
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13307-1.jpg

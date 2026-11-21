@@ -1,0 +1,19 @@
+product_id: 2001
+url: https://www.euromince.sk/sk/5-euro-pamatne/2001-5-euro-belgicko-2015-mons-bu.html
+status: ok
+name: 5 Euro Belgicko 2015 Mons (BU)
+reference: BE2015VC70
+categories: 5 Euro pamätné
+price_eur: 8.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Belgicko
+- Rok: 2015
+- Kvalita: BU
+- Balenie: Zap. sáčok
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2001-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2001-2.jpg

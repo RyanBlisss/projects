@@ -1,0 +1,20 @@
+product_id: 3753
+url: https://www.euromince.sk/sk/10-cent-obehove/3753-10-cent-vatikan-2004-jan-pavol-ii-bu.html
+status: ok
+name: 10 cent Vatikán 2004 Ján Pavol II (BU)
+reference: VT2004OC05
+categories: 10 cent obehové
+price_eur: 19
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Vatikan
+- Rok: 2004
+- Náklad: 85.000
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3753-1.jpg

@@ -1,0 +1,20 @@
+product_id: 461
+url: https://www.euromince.sk/sk/1-cent-obehove/461-1-cent-lotyssko-2014-unc.html
+status: ok
+name: 1 cent Lotyšsko 2014 (UNC)
+reference: LT2014OC08
+categories: 1 cent obehové
+price_eur: 0.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Lotyšsko
+- Rok: 2014
+- Náklad: 120.000.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Dátum emisie: 10.12.2013
+- Emisná cena: 1 cent
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/461-1.jpg

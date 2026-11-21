@@ -1,0 +1,21 @@
+product_id: 14668
+url: https://www.euromince.sk/sk/nemecko/14668-20-euro-nemecko-2022-50-rokov-nemeckeho-detskeho-fondu-unc.html
+status: ok
+name: 20 Euro Nemecko 2022 - 50 rokov nemeckého detského fondu (UNC)
+reference: GE2022XC38
+categories: 20 Euro pamätné, Nemecko
+price_eur: 25.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Nemecko
+- Rok: 2022
+- Kvalita: UNC
+- Prevedenie: Ag 925
+- Hmotnosť: 18 g
+- Balenie: Zap. sáčok
+- Iné: Ø 32,5 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14668-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14668-2.jpg

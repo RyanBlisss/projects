@@ -1,0 +1,20 @@
+product_id: 12995
+url: https://www.euromince.sk/sk/2-cent-obehove/12995-2-cent-vatikan-2021-bu.html
+status: ok
+name: 2 cent Vatikán 2021 (BU)
+reference: VT2021OC07
+categories: 2 cent obehové
+price_eur: 4
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Vatikan
+- Rok: 2021
+- Náklad: 45.000
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12995-1.jpg

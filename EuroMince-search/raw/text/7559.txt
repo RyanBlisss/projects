@@ -1,0 +1,20 @@
+product_id: 7559
+url: https://www.euromince.sk/sk/2018/7559-2-euro-luxembursko-2018-175-vyrocie-umrtia-velkovojvodu-guillaumea-i-so-znackou-holandskej-mincovne-bu-karta.html
+status: ok
+name: 2 Euro Luxembursko 2018 - 175. výročie úmrtia veľkovojvodu Guillaumea I.  so značkou holandskej mincovne (BU karta)
+reference: LX2018CK66
+categories: 2 Euro BU karty, 2018
+price_eur: 59.9
+availability: Vypredané
+description_on_page: Na pravej strane vzoru mince je podobizeň jeho kráľovskej výsosti veľkovojvodu Henriho hľadiaceho doľava, a na ľavej strane je podobizeň jeho kráľovskej výsosti veľkovojvodu Guillaumea I. Medzi obomi podobizňami sú vertikálne znázornené roky „1772 – 1843“, a zároveň meno „Guillaume I“. V dolnej časti sa nachádza text „LUXEMBOURG“ a rok „2018“. Vo vonkajšom prstenci mince je vyobrazených dvanásť hviezd vlajky Európskej únie.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Luxemb.
+- Rok: 2018
+- Náklad: 7.500
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7559-1.jpg

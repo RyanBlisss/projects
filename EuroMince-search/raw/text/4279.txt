@@ -1,0 +1,18 @@
+product_id: 4279
+url: https://www.euromince.sk/sk/sypane-sady/4279-sada-7-nemeckych-minci-2007-d-unc.html
+status: ok
+name: Sada 7 nemeckých mincí 2007 "D" (UNC)
+reference: GE2007SS11
+categories: Sypané sady
+price_eur: 16.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1,88 Euro
+- Krajina: Nemecko
+- Rok: 2007
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: "D" - Mníchov
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4279-1.jpg

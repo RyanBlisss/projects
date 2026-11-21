@@ -1,0 +1,3 @@
+product_id: 13685
+url: https://www.euromince.sk/sk/investicne-striebro/13685-1-dolar-usa-2021-american-eagle-1-oz-ag.html
+status: 404, the sitemap lists this URL but the page is gone

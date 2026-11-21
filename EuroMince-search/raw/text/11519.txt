@@ -1,0 +1,19 @@
+product_id: 11519
+url: https://www.euromince.sk/sk/oficialne-sady/11519-nemecko-2005-f-sada-8-eurominci-bu.html
+status: ok
+name: Nemecko 2005 "F" sada 8 euromincí (BU)
+reference: GE2005ST03
+categories: Oficiálne sady
+price_eur: 19
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Nemecko
+- Rok: 2005
+- Náklad: 100.000
+- Kvalita: BU
+- Balenie: Karta
+- Iné: "F" - Stuttgart
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11519-1.jpg

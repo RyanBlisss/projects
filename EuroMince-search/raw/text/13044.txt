@@ -1,0 +1,20 @@
+product_id: 13044
+url: https://www.euromince.sk/sk/2021/13044-2-euro-portugalsko-2021-olympijske-hry-tokio-proof.html
+status: ok
+name: 2 Euro Portugalsko 2021 - Olympijské hry Tokio (Proof)
+reference: PT2021CP04
+categories: 2 Euro proof, 2021
+price_eur: 24.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Portugalsko
+- Rok: 2021
+- Náklad: 10.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13044-1.jpg

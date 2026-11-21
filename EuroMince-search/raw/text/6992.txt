@@ -1,0 +1,25 @@
+product_id: 6992
+url: https://www.euromince.sk/sk/finsko/6992-20-euro-finsko-2018-finska-sauna-proof.html
+status: ok
+name: 20 Euro Fínsko 2018 - Fínska sauna (Proof)
+reference: FI2018XC41
+categories: 20 Euro pamätné, Fínsko
+price_eur: 59
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Fínsko
+- Rok: 2018
+- Náklad: 4.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 25,5 g
+- Balenie: Kapsula
+- Iné: 38.6 mm
+- Dátum emisie: 9.7.2018
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6992-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6992-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6992-3.jpg

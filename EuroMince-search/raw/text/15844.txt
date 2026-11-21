@@ -1,0 +1,23 @@
+product_id: 15844
+url: https://www.euromince.sk/sk/10-euro-pamatne/15844-10-euro-francuzsko-2022-albert-i-de-monaco-proof.html
+status: ok
+name: 10 Euro Francúzsko 2022 - Albert I. de Monaco (Proof)
+reference: FR2022XC72
+categories: 10 Euro pamätné
+price_eur: 89
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Francúzsko
+- Rok: 2022
+- Náklad: 2.000
+- Kvalita: Proof
+- Prevedenie: Ag 999
+- Hmotnosť: 22,2 g
+- Balenie: Etui
+- Iné: 37 mm
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15844-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15844-2.jpg

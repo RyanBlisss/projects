@@ -1,0 +1,21 @@
+product_id: 16350
+url: https://www.euromince.sk/sk/14-euro-pamatne-/16350-1-4-euro-francuzsko-2023-rugby-skotsko-unc.html
+status: ok
+name: 1/4 Euro Francúzsko 2023 - Rugby Škótsko (UNC)
+reference: FR2023XC52
+categories: 1/4 Euro pamätné
+price_eur: 6.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 1/4 Euro
+- Krajina: Francúzsko
+- Rok: 2023
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Hmotnosť: 17  g
+- Balenie: Karta
+- Iné: 34 mm
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16350-1.jpg

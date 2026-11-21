@@ -1,0 +1,23 @@
+product_id: 4697
+url: https://www.euromince.sk/sk/2-euro-proof-/4697-2-euro-vatikan-2017-svaty-peter-a-pavol-proof.html
+status: ok
+name: 2 Euro Vatikán 2017 - Svätý Peter a Pavol (Proof)
+reference: VT2017CP01
+categories: 2 Euro proof
+price_eur: 65
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Vatikan
+- Rok: 2017
+- Náklad: 10.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Dátum emisie: 1.6.2017
+- Emisná cena: 37 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4697-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4697-2.jpg

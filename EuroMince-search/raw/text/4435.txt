@@ -1,0 +1,20 @@
+product_id: 4435
+url: https://www.euromince.sk/sk/1-cent-obehove/4435-1-cent-nemecko-a-2014-unc.html
+status: ok
+name: 1 cent Nemecko 2014 "A" (UNC)
+reference: GE2014OC18
+categories: 1 cent obehové
+price_eur: 0.5
+availability: Vypredané
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Nemecko
+- Rok: 2014
+- Náklad: 66.000.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "A" - Berlin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4435-1.jpg

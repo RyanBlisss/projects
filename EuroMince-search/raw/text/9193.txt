@@ -1,0 +1,18 @@
+product_id: 9193
+url: https://www.euromince.sk/sk/sady-zo-sveta/9193-tadzikistan-6-minci-2018-unc.html
+status: ok
+name: Tadžikistan 6 mincí 2018 (UNC)
+reference: WC30UST094
+categories: Mince z Ázie
+price_eur: 9.9
+availability: Vypredané
+description_on_page: Somoni = 100 diram. Mena platí od roku 2000, napriek tomu už existujú 3 série. 1. séria: 5, 10, 20, 25, 50 diram a 1, 3, 5 somoni, všetko z roku 2001. 2. séria: 1, 2, 5, 10, 20, 50 diram a 1 somoni, rok 2011. 3. séria: 1, 3, 5 somoni z 2018
+facts:
+- Mena: Somoni (TJS) / diram
+- Krajina: Tadžikistan
+- Rok: 2018
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9193-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9193-2.jpg

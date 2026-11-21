@@ -1,0 +1,19 @@
+product_id: 8038
+url: https://www.euromince.sk/sk/1-cent-obehove/8038-1-cent-taliansko-2004-proof.html
+status: ok
+name: 1 cent Taliansko 2004 (Proof)
+reference: IT2004OC58
+categories: 1 cent obehové
+price_eur: 3
+availability: Vypredané
+description_on_page: Castel del Monte je citadela zo 13. storočia. N achádza sa v Andria v regióne Apúlia v juhovýchodnom Taliansku . Budova s tojí na ostrohu , postavený bol cisárom Fridrichom II . okolo roku 1240. Veľká Talianska e nciklopédia označuje Castel del Monte ako " najviac fascinujúci hrad postavený Frederickom II ," a je súčasťou svetového kultúrneho dedičstva UNESCO .
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Taliansko
+- Rok: 2004
+- Kvalita: Proof
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Kapsula
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8038-1.jpg

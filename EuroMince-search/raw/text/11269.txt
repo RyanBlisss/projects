@@ -1,0 +1,22 @@
+product_id: 11269
+url: https://www.euromince.sk/sk/belgicko/11269-10-euro-belgicko-2018-jacques-brel-proof.html
+status: ok
+name: 10 Euro Belgicko 2018 - Jacques Brel (Proof)
+reference: BE2018AG05
+categories: 10 Euro pamätné, Belgicko
+price_eur: 59
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Belgicko
+- Rok: 2018
+- Náklad: 5.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 18,75 g
+- Balenie: Etui
+- Iné: Diameter 33 mm
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11269-1.jpg

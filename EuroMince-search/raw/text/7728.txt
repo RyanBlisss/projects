@@ -1,0 +1,19 @@
+product_id: 7728
+url: https://www.euromince.sk/sk/oficialne-sady/7728-10-dielna-sada-obehovych-minci-malta-2011-bu.html
+status: ok
+name: 10 dielna sada obehových mincí Malta 2011 (BU)
+reference: MT2011ST01
+categories: Oficiálne sady
+price_eur: 29.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Malta
+- Rok: 2011
+- Náklad: 50.000
+- Kvalita: BU
+- Balenie: Etui
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7728-1.jpg

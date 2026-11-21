@@ -1,0 +1,20 @@
+product_id: 770
+url: https://www.euromince.sk/sk/1-cent-obehove/770-1-cent-holandsko-2013-unc.html
+status: ok
+name: 1 cent Holandsko 2013 (UNC)
+reference: NL2013OC08
+categories: 1 cent obehové
+price_eur: 0.5
+availability: Vypredané
+description_on_page: Euromince s holandským národným motívom sú v obehu od 1. januára 2002. Na všetkých minciach až do roku 2013 je portrét kráľovnej Beatrix od autora Bruno Ninaber van Eyben. Portrét je uprostred mince a na obvode mince je nápis „Beatrix Konigin der Nederlanden“ (holandská kráľovna Beatrix). Na minciach je zobrazený aj rok emisie mince a 12 hviezd Európskej únie.
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Holandsko
+- Rok: 2013
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Emisná cena: 1 cent
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/770-1.jpg

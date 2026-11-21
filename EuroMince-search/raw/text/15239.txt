@@ -1,0 +1,21 @@
+product_id: 15239
+url: https://www.euromince.sk/sk/nemecko/15239-20-euro-nemecko-2019-alexander-von-humboldt-unc.html
+status: ok
+name: 20 Euro Nemecko 2019 - Alexander von Humboldt (UNC)
+reference: GE2019XC37
+categories: 20 Euro pamätné, Nemecko
+price_eur: 25.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Nemecko
+- Rok: 2019
+- Prevedenie: Ag 925
+- Hmotnosť: 18 g
+- Balenie: Zap. sáčok
+- Iné: "F" - Stuttgart
+- Dátum emisie: 5.9.2019
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15239-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15239-2.jpg

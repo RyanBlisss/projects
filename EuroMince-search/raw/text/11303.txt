@@ -1,0 +1,14 @@
+product_id: 11303
+url: https://www.euromince.sk/sk/vatikan/11303-obal-na-2-euro-vatikan-2012-7-svetove-stretnutie-rodin.html
+status: ok
+name: Obal na 2 Euro Vatikán 2012 - 7. svetové stretnutie rodín
+reference: VT2012PB01
+categories: Zbieram iné, Originálne púzdra, Vatikán - 2 Euro
+price_eur: 3
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Krajina: Vatikan
+- Rok: 2012
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11303-1.jpg

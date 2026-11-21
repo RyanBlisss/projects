@@ -1,0 +1,21 @@
+product_id: 9313
+url: https://www.euromince.sk/sk/2-euro-proof-/9313-2-euro-slovinsko-2018-svetovy-den-vciel-proof.html
+status: ok
+name: 2 Euro Slovinsko 2018 - Svetový deň včiel (Proof)
+reference: SL2018CP01
+categories: 2 Euro proof
+price_eur: 35
+availability: Vypredané
+description_on_page: V strede vnútorného prstenca mince je zobrazený včelí plást vo forme zemegule, na ktorej je znázornená východná hemisféra. Okolo uvedeného včelieho plástu je v ľavej hornej časti nápis „SVETOVNI DAN ČEBEL" a v pravej dolnej časti nápis „SLOVENIJA 2018". Vo vonkajšom prstenci mince je vyobrazených dvanásť hviezd vlajky Európskej únie.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Slovinsko
+- Rok: 2018
+- Náklad: 2.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Kapsula
+- Dátum emisie: 05 / 2018
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9313-1.jpg

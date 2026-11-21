@@ -1,0 +1,24 @@
+product_id: 7756
+url: https://www.euromince.sk/sk/slovensko/7756-10-euro-slovensko-2019-10-vyrocie-zavedenia-eura-v-slovenskej-republike-proof.html
+status: ok
+name: 10 Euro Slovensko 2019 - 10. výročie zavedenia eura v Slovenskej republike (Proof bez letáka)
+reference: SK2019AG02
+categories: 10 Euro pamätné, Slovensko
+price_eur: 44.9
+availability: Vypredané
+description_on_page: Strieborná zberateľská minca v hodnote 10 eur k 10. výročiu zavedenia eura v Slovenskej republike Slovenská republika prijala euro 1. 1. 2009 a stala sa šestnástou členskou krajinou eurozóny. Zavedením eura sa zavŕšila úplná integrácia krajiny, ktorá sa začala v roku 2004 vstupom do Európskej únie a následne v roku 2007 do Schengenského priestoru. Uvedené kroky v integrácii priniesli Slovensku a jeho obyvateľom množstvo výhod, najmä voľný pohyb osôb, tovaru, služieb a kapitálu. Euro je vnímané ako stabilná mena, jeho používanie uľahčuje a zlacňuje obchodný styk medzi krajinami, poskytuje okamžitý prehľad o cenách a priťahuje nových zahraničných investorov. Súčasne umožňuje cestovanie obyvateľov do krajín eurozóny i do viacerých ďalších krajín Európy bez potreby výmeny národných mien. Eurovú menu tvorí v súčasnosti sedem bankoviek a osem mincí. Eurové bankovky sú rovnaké vo všetkých krajinách. Eurové mince majú jednu stranu spoločnú a druhú národnú s vlastnými motívmi jednotlivých štátov eurozóny. Lícna strana: Na líci mince sú vyobrazené časti národných strán slovenských obehových euromincí so všetkými tromi používanými motívmi – dvojkrížom na trojvrší, Bratislavským hradom a tatranským štítom Kriváňom. Štátny znak Slovenskej republiky je v ľavej časti mincového poľa. Názov štátu SLOVENSKO je v opise pri pravom okraji mince. Označenie nominálnej hodnoty mince 10 EURO je v spodnej časti mincového poľa. Pod ním je letopočet 2019. Značka Mincovne Kremnica MK a štylizované iniciálky autora výtvarného návrhu mince akad. soch. Zbyňka Fojtů ZF sú nad štátnym znakom Slovenskej republiky. Rubová strana: Na rube mince je vyobrazená mapa Slovenskej republiky v kompozícii so znakom eura. V hornej časti mincového poľa je dátum zavedenia eura v Slovenskej republike 1. 1. 2009. V opise je nápis ZAVEDENIE EURA V SLOVENSKEJ REPUBLIKE. Údaje o minci Autor: akad. soch. Zbyněk Fojtů Materiál: Ag 900, Cu 100 Hmotnosť: 18 g Priemer: 34 mm Hrana: hviezdy Výrobca: Mincovňa Kremnica Rytec: Filip Čerťaský Náklad: v bežnom vyhotovení 3 300 ks v proof vyhotovení 7 300 ks Emisia: 8. 1. 2019 Zdroj: www.nbs.sk
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Slovensko
+- Rok: 2019
+- Náklad: 7.300
+- Kvalita: Proof
+- Prevedenie: Ag 900/1000
+- Hmotnosť: 18 g
+- Balenie: Etui
+- Iné: 34 mm
+- Dátum emisie: 8.1.2019
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7756-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7756-2.jpg

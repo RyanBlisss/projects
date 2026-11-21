@@ -1,0 +1,20 @@
+product_id: 13265
+url: https://www.euromince.sk/sk/2020/13265-2-euro-litva-2020-krizova-hora-bu.html
+status: ok
+name: 2 Euro Litva 2020 - Krížová hora (BU)
+reference: LI2020CK01
+categories: 2 Euro BU karty, 2020
+price_eur: 32.9
+availability: Vypredané
+description_on_page: Kryžių kalnas alebo Krížová hora je pútnické miesto, jedno z najznámejších pamiatok v severnej Litve. Nachádza sa 12 km severne od mesta Šiauliai. Od roku 1831 sem katolícki pútnici priniesli kríže, krucifixy, sochy Panny Márie, rezbárske práce litovských vlastencov, tisíce ružencov. Počet krížov neevidujú, podľa odhadov je to asi 100 000 v roku 2006. Presný pôvod zvyku ponechávania krížov na kopci je neistý. Predpokladá sa, že súvisí s faktom, že v roku 1795 sa Litva stala súčasťou Ruskej ríše, proti čomu sa Poliaci a Litovčania neúspešne vzbúrili v rokoch 1831 a 1863. Keďže rodiny nedokázali nájsť telá zahynutých povstalcov, začali namiesto bývalého hradiska stavať symbolické kríže.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Litva
+- Rok: 2020
+- Náklad: 5.000
+- Kvalita: BU
+- Balenie: Karta
+- Dátum emisie: 4.11.2020
+- Mincovňa: Národná mincovňa Litva - Vilnius
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13265-1.jpg

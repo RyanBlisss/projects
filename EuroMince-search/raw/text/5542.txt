@@ -1,0 +1,12 @@
+product_id: 5542
+url: https://www.euromince.sk/sk/na-1-sadu/5542-leuchtturm-samolepiace-papierove-puzdra-na-sadu-eurominci-8-ks.html
+status: ok
+name: Leuchtturm samolepiace papierové púzdra na sadu euromincí (8 ks)
+reference: LM309760AC
+categories: Zbieram sady, Na 1 sadu
+price_eur: 1.3
+availability: Vypredané
+description_on_page: Samolepiace papriervé púzdra na lepšiu ochranu Vašich mincí. Rozmer 50x50 mm, pre mince 1 cent ... 2 Euro
+facts:
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5542-1.jpg

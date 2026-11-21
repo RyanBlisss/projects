@@ -1,0 +1,21 @@
+product_id: 9146
+url: https://www.euromince.sk/sk/2-cent-obehove/9146-2-cent-san-marino-2019-novy-design-unc.html
+status: ok
+name: 2 cent San Marino 2019 - Nový design (UNC)
+reference: SM2019OC07
+categories: 2 cent obehové
+price_eur: 8
+availability: Vypredané
+description_on_page: Brána San Marino
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: San Marino
+- Rok: 2019
+- Náklad: 24.150
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+- Poznámka: dostupná len v sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9146-1.jpg

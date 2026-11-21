@@ -1,0 +1,20 @@
+product_id: 14360
+url: https://www.euromince.sk/sk/10-cent-obehove/14360-10-cent-taliansko-2022-unc.html
+status: ok
+name: 10 cent Taliansko 2022 (UNC)
+reference: IT2022OC05
+categories: 10 cent obehové
+price_eur: 2.5
+availability: Vypredané
+description_on_page: Minca vyobrazuje hlavu bohyne Venuša podľa maľby slávneho maliara Sandra Botticelliho, ako sa vynorila z mora ako dospelá žena.
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Taliansko
+- Rok: 2022
+- Náklad: 10.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14360-1.jpg

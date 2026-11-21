@@ -1,0 +1,20 @@
+product_id: 14491
+url: https://www.euromince.sk/sk/amerika/14491-chile-100-pesos-2001-2016-vf-xf.html
+status: ok
+name: Chile 100 Pesos 2001-2016 (VF-XF)
+reference: WC09AM2040
+categories: Mince z Ameriky
+price_eur: 2.35
+availability: Na sklade
+description_on_page: Chile mala peso v rokoch 1817 až 1960. Novodobé peso je v obehu od 1975. V medziobdobí bola oficiálna mena escudo = 100 centesimo. V roku 1960 boli vydané hliníkove 1 centésimo a hliník-bronzové 2, 5 a 10 centésimo. O dva roky neskôr pribudla ​ 1 ⁄ 2 centésimo z hliníka. V roku 1971 boli predstavené nové mince, hliník-bronzové 10, 20, 50 centesimo a CuNi 1, 2 a 5 escudo. O rok neskôr pribudla hliníkova 5 escudo minca. V rokoch 1974-75 razili aj 10 escudo z hliníka a nikel-mosadz 50 a 100 escudo.
+facts:
+- Nominálna hodnota: 100
+- Mena: Pesos
+- Krajina: Chile
+- Rok: 2001-2016
+- Kvalita: VF-XF
+- Balenie: Zap. sáčok
+- Iné: Km 236
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14491-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14491-2.jpg

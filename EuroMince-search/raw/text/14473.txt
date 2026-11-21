@@ -1,0 +1,20 @@
+product_id: 14473
+url: https://www.euromince.sk/sk/katalog/14473-cina-10-yuan-1997-unc.html
+status: ok
+name: Čína 10 yuan 1997 (UNC)
+reference: WC09AZ2018
+categories: none
+price_eur: 5.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10
+- Mena: Yuan
+- Krajina: China
+- Rok: 1997
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.983
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14473-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14473-2.jpg

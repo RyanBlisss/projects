@@ -1,0 +1,17 @@
+product_id: 17425
+url: https://www.euromince.sk/sk/katalog/17425-chorvatsko-2024-sada-8-minci-unc.html
+status: ok
+name: Chorvátsko 2024 sada 8 mincí (UNC)
+reference: HO2024SS01
+categories: none
+price_eur: 26.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Chorvátsko
+- Rok: 2024
+- Kvalita: UNC
+- Balenie: Blister
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17425-1.jpg

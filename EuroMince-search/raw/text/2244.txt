@@ -1,0 +1,21 @@
+product_id: 2244
+url: https://www.euromince.sk/sk/2-cent-obehove/2244-2-cent-nemecko-d-2006-unc.html
+status: ok
+name: 2 cent Nemecko "D" 2006 (UNC)
+reference: GE2006OC27
+categories: 2 cent obehové
+price_eur: 0.5
+availability: Posledné kusy na sklade
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Nemecko
+- Rok: 2006
+- Náklad: 113.400.000
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "D" - Mníchov
+- Emisná cena: 2 cent
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2244-1.jpg

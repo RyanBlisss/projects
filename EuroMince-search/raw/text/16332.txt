@@ -1,0 +1,22 @@
+product_id: 16332
+url: https://www.euromince.sk/sk/750-euro-pamatne/16332-75-euro-portugalsko-2023-vasco-da-gama-aquarium-unc.html
+status: ok
+name: 7,5 Euro Portugalsko 2023 - Vasco da Gama Aquarium (UNC)
+reference: PT2023VC05
+categories: 7,50 Euro pamätné
+price_eur: 9.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 7,5 Euro
+- Krajina: Portugalsko
+- Rok: 2023
+- Náklad: 30.000
+- Kvalita: UNC
+- Prevedenie: Cu/Ni
+- Balenie: Zap. sáčok
+- Iné: Diameter 33 mm
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16332-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16332-2.jpg

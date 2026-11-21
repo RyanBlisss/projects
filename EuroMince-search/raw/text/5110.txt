@@ -1,0 +1,23 @@
+product_id: 5110
+url: https://www.euromince.sk/sk/rakusko/5110-10-euro-rakusko-2007-lavanttal-unc.html
+status: ok
+name: 10 Euro Rakúsko 2007 Lavanttal (UNC)
+reference: AT2007XC02
+categories: 10 Euro pamätné, Rakúsko
+price_eur: 18
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Rakúsko
+- Rok: 2007
+- Náklad: 130.000
+- Kvalita: UNC
+- Prevedenie: 925 Ag
+- Hmotnosť: 17,3g 
+- Balenie: Zap. sáčok
+- Iné: 32 mm
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5110-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5110-2.jpg

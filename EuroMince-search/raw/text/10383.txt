@@ -1,0 +1,24 @@
+product_id: 10383
+url: https://www.euromince.sk/sk/slovensko/10383-10-euro-slovensko-2020-100-vyrocie-zalozenia-slovenskeho-narodneho-divadla-bu.html
+status: ok
+name: 10 Euro Slovensko 2020 -  100. výročie založenia Slovenského národného divadla (BU)
+reference: SK2020AG01
+categories: 10 Euro pamätné, Slovensko
+price_eur: 23.5
+availability: Vypredané
+description_on_page: Slovenské národné divadlo (SND) zohrávalo od svojho založenia v roku 1920 dôležitú úlohu, ktorá vyplývala z cieľov novovzniknutej prvej Československej republiky. Konštruovanie prvého stabilného profesionálneho divadla bolo náročným procesom, keďže bol znateľný jednak nedostatok slovenských profesionálnych umelcov, ako aj nejasný kultúrno-spoločenský zámer, ktorý malo SND naplniť. V priebehu prvých rokov sa predstavenia konali väčšinou po česky, s príchodom prvých slovenských hercov rástol počet činoherných predstavení v slovenskom jazyku. Predstavenia sa od začiatku existencie SND konali v budove Mestského divadla z roku 1886 (dnešná Historická budova SND), ktorú navrhli významní viedenskí architekti Ferdinand Fellner ml. a Hermann Helmer. Udomácnenie sa slovenského divadla na pôvodne nemecko-maďarskej scéne bolo dlhoročným procesom, ktorý odzrkadľoval zmeny režimov vplývajúcich na výmenu účinkujúcich a zloženie publika Lícna strana: Na líci zberateľskej euromince je vyobrazená historická budova Slovenského národného divadla. V spodnej časti mincového poľa je štátny znak Slovenskej republiky, ktorý je kompozične vsadený doprostred letopočtu „2020“. Názov štátu „SLOVENSKO“ je v opise pri hornom okraji zberateľskej euromince. Vľavo od letopočtu je značka Mincovne Kremnica, štátny podnik, ktorú tvorí skratka „MK“ umiestnená medzi dvoma razidlami, a vpravo od letopočtu sú štylizované iniciálky autora zberateľskej euromince Mgr. art. Petra Valacha „PV“. Rubová strana: Na rube zberateľskej euromince je vyobrazené logo Slovenského národného divadla, ktoré je od ostatnej plochy mincového poľa oddelené rámovaním a v spodnej časti doplnené dvomi divadelnými maskami. Nad logom je v dvoch riadkoch označenie nominálnej hodnoty „10 EURO“. Letopočet „1920“ je uprostred predelený logom. Pri okraji mince sú v opise nápisy „SLOVENSKÉ NÁRODNÉ DIVADLO“ a „100. VÝROČIE ZALOŽENIA“, ktoré sú od seba oddelené grafickou značkou. Údaje o minci Autor: Mgr. art. Peter Valach Materiál: Ag 900, Cu 100 Hmotnosť: 18 g Priemer: 34 mm Hrana: • SLOVENSKÉ NÁRODNÉ DIVADLO 1920 – 2020 Výrobca: Mincovňa Kremnica Rytec: Dalibor Schmidt Náklad: v bežnom vyhotovení 3 100 kusov euromincí v proof vyhotovení 8 200 ks Emisia: 28. 02. 2020 Zdroj: www.nbs.sk
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Slovensko
+- Rok: 2020
+- Náklad: 3.100
+- Kvalita: BU
+- Prevedenie: Ag 900/1000
+- Hmotnosť: 18 g
+- Balenie: Kapsula
+- Iné: 34 mm
+- Dátum emisie: 28.02.2020
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10383-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10383-2.jpg

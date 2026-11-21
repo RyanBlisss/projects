@@ -1,0 +1,20 @@
+product_id: 13966
+url: https://www.euromince.sk/sk/1-euro-obehove/13966-1-euro-slovensko-2022-unc.html
+status: ok
+name: 1 Euro Slovensko 2022 (UNC)
+reference: SK2022OC02
+categories: 1 Euro obehové
+price_eur: 12
+availability: Vypredané
+description_on_page: Slovenská národná 1 Euro minca vyobrazuje symbol Slovenskej Republiky - dvojitý kríž, vztýčený na strednom vyvýšenom vŕšku trojvršia. Autorom je Ivan Rehák.
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Slovensko
+- Rok: 2022
+- Náklad: 15.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13966-1.jpg

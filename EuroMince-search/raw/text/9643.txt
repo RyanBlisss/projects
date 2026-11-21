@@ -1,0 +1,20 @@
+product_id: 9643
+url: https://www.euromince.sk/sk/2-euro-pamatne/9643-2-euro-malta-2019-priroda-a-zivotne-prostredie-znacka-francuzskej-mincovne-unc.html
+status: ok
+name: 2 Euro Malta 2019 Príroda a životné prostredie - značka francúzskej mincovne (UNC)
+reference: MT2019CC13
+categories: 2 Euro pamätné
+price_eur: 13.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Malta
+- Rok: 2019
+- Náklad: 20.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9643-1.jpg

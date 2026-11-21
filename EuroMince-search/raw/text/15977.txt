@@ -1,0 +1,19 @@
+product_id: 15977
+url: https://www.euromince.sk/sk/2023/15977-2-euro-finsko-2023-prvy-zakon-ochrany-prirody-proof.html
+status: ok
+name: 2 Euro Fínsko 2023 - Prvý zákon ochrany prírody (Proof)
+reference: FI2023CP01
+categories: 2 Euro proof, 2023
+price_eur: 28.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Fínsko
+- Rok: 2023
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15977-1.jpg

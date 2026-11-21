@@ -1,0 +1,20 @@
+product_id: 5046
+url: https://www.euromince.sk/sk/2-euro-pamatne/5046-2-euro-estonsko-2017-cesta-k-nezavislosti-unc.html
+status: ok
+name: 2 Euro Estónsko 2017 - Cesta k nezávislosti  (UNC)
+reference: ET2017CC01
+categories: 2 Euro pamätné
+price_eur: 3.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Estónsko
+- Rok: 2017
+- Náklad: 1.500.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 6/2017
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5046-1.jpg

@@ -1,0 +1,17 @@
+product_id: 7790
+url: https://www.euromince.sk/sk/rakusko/7790-2-euro-rakusko-2018-100-rokov-rakuskej-republiky-pozlatena-unc.html
+status: ok
+name: 2 Euro Rakúsko 2018 - 100 rokov Rakúskej republiky (pozlátená UNC)
+reference: AT2018GC01
+categories: none
+price_eur: 7.5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Rakúsko
+- Rok: 2018
+- Kvalita: UNC
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7790-1.jpg

@@ -1,0 +1,19 @@
+product_id: 5758
+url: https://www.euromince.sk/sk/2-cent-obehove/5758-2-cent-holandsko-2012-unc.html
+status: ok
+name: 2 cent Holandsko 2012 (UNC)
+reference: NL2012OC07
+categories: 2 cent obehové
+price_eur: 0.5
+availability: Na sklade
+description_on_page: Euromince s holandským národným motívom sú v obehu od 1. januára 2002. Na všetkých minciach až do roku 2014 je portrét kráľovnej Beatrix od autora Bruno Ninaber van Eyben. Portrét je uprostred mince a na obvode mince je nápis „Beatrix Konigin der Nederlanden“ (holandská kráľovna Beatrix). Na minciach je zobrazený aj rok emisie mince a 12 hviezd Európskej únie. Holandsko 1 a 2 centové mince nepoužíva, ceny zaokrúhlujú na 5 centy.
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Holandsko
+- Rok: 2012
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5758-1.jpg

@@ -1,0 +1,3 @@
+product_id: 12568
+url: https://www.euromince.sk/sk/amerika/12568-mexiko-20-pesos-2017-unc.html
+status: 404, the sitemap lists this URL but the page is gone

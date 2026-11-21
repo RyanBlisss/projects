@@ -1,0 +1,22 @@
+product_id: 6285
+url: https://www.euromince.sk/sk/portugalsko/6285-25-euro-portugalsko-2009-unesco-klastor-jeronimos-unc.html
+status: ok
+name: 2,5 Euro Portugalsko 2009 - UNESCO: Kláštor Jerónimos (UNC)
+reference: PT2009VC51
+categories: 2,50 Euro pamätné, Portugalsko
+price_eur: 4.25
+availability: Vypredané
+description_on_page: The Jerónimos Monastery is commonly held up as the "jewel" of the Manueline style. This exclusively Portuguese style combines architectural elements of the late Gothic and the Renaissance, associated with a Christological and naturalist regal symbolism, that make it unique and worthy of admiration. Construction was initiated in 1501 and work went on for almost a century. It was declared a National Monument in 1907 and in 1983 it was recognised by UNESCO as a World Cultural Heritage Site. The coin was designed by sculptors Isabel Carriço and Fernando Branco and shows in its obverse the face value, the date and the national shield, with the caption - Portugal - on a field where the ogival veins of the ribbed vault of the church are represented with its keystones. The reverse shows the elongated shape and the sequence of arches on the facade of the monastery, its most characteristic feature, and, in the foreground, the south gate of the church. The composition is completed by the World Heritage logo and the word UNESCO.
+facts:
+- Nominálna hodnota: 2,50 Euro
+- Krajina: Portugalsko
+- Rok: 2009
+- Náklad: 100.000
+- Kvalita: UNC
+- Hmotnosť: 12 g
+- Balenie: Zap. sáčok
+- Iné: Diameter 28 mm
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6285-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6285-2.jpg

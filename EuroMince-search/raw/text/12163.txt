@@ -1,0 +1,21 @@
+product_id: 12163
+url: https://www.euromince.sk/sk/2-euro-obehove/12163-2-euro-finsko-2006-nova-mapa-xf.html
+status: ok
+name: 2 Euro Fínsko 2006 nová mapa (XF)
+reference: FI2006OC51
+categories: 2 Euro obehové
+price_eur: 99
+availability: Vypredané
+description_on_page: Na minci je ostružina morušková alebo moruška. Ide o krík, ktorý dorastá do výšky 20 až 30 centimetrov. Na každej rastline vyrastie len jeden biely kvet a vytvorí sa jeden plod. Tento plod je v severských krajinách veľmi populárny. Design: Raimo Heino
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Fínsko
+- Rok: 2006
+- Náklad: 55.000
+- Kvalita: XF
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Kapsula
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12163-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12163-2.jpg

@@ -1,0 +1,20 @@
+product_id: 4885
+url: https://www.euromince.sk/sk/2-euro-proof-/4885-2-euro-monaco-2013-20-vyrocie-clenstva-v-osn-proof.html
+status: ok
+name: 2 Euro Monaco 2013 - 20. výročie členstva v OSN (Proof)
+reference: MC2013CP01
+categories: 2 Euro proof
+price_eur: 469
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Monaco
+- Rok: 2013
+- Náklad: 10.000
+- Kvalita: Proof
+- Balenie: Etui
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4885-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4885-2.jpg

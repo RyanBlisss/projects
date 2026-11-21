@@ -1,0 +1,25 @@
+product_id: 11797
+url: https://www.euromince.sk/sk/finsko/11797-20-euro-finsko-2020-storocie-deti-proof.html
+status: ok
+name: 20 Euro Fínsko 2020 - Storočie detí (Proof)
+reference: FI2020XC01
+categories: 20 Euro pamätné, Fínsko
+price_eur: 83
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Fínsko
+- Rok: 2020
+- Náklad: 2.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 25,5 g
+- Balenie: Etui
+- Iné: 38,6 mm
+- Dátum emisie: 4.10.2020
+- Emisná cena: 79 Euro
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11797-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11797-2.jpg

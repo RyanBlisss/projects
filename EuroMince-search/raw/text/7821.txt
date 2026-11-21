@@ -1,0 +1,19 @@
+product_id: 7821
+url: https://www.euromince.sk/sk/slovensko/7821-subor-9-slovenskych-minci-2017-istropolitana-bu.html
+status: ok
+name: Súbor 9 Slovenských mincí 2017 Istropolitana  (BU)
+reference: SK2017ST01
+categories: Oficiálne sady, Slovensko
+price_eur: 29.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Slovensko
+- Rok: 2017
+- Náklad: 4000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7821-1.jpg

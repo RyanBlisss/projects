@@ -1,0 +1,20 @@
+product_id: 9954
+url: https://www.euromince.sk/sk/10-cent-obehove/9954-10-cent-slovinsko-2019-unc.html
+status: ok
+name: 10 cent Slovinsko 2019 (UNC)
+reference: SL2019OC05
+categories: 10 cent obehové
+price_eur: 0.6
+availability: Na sklade
+description_on_page: Slovinské euromince boli prvé s novou spoločnou stranou mince - vyobrazená modifikovaná, nová mapa Európy. Na 10 centovej minci je návrh slovinskej parlamentnej budovy s nápisom „Katedrala svobode“ („Katedrála slobody“). Autorom nerealizovaného návrhu je slávny slovinský architekt Jože Plečnik.
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Slovinsko
+- Rok: 2019
+- Náklad: 8000
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9954-1.jpg

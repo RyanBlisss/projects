@@ -1,0 +1,3 @@
+product_id: 11147
+url: https://www.euromince.sk/sk/europa/11147-belgicko-1974-sada-5-frank-minci-unc.html
+status: 404, the sitemap lists this URL but the page is gone

@@ -1,0 +1,17 @@
+product_id: 1992
+url: https://www.euromince.sk/sk/sypane-sady/1992-sada-8-minci-spanielsko-2013-unc.html
+status: ok
+name: Sada 8 mincí Španielsko 2013 (UNC)
+reference: SP2013SS01
+categories: Sypané sady
+price_eur: 7.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Španielsko
+- Rok: 2013
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1992-1.jpg

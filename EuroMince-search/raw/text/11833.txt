@@ -1,0 +1,19 @@
+product_id: 11833
+url: https://www.euromince.sk/sk/2-euro-bu-karty/11833-2-euro-nemecko-2009-sarsko-kostol-ludwigskirche-bu-karta.html
+status: ok
+name: 2 Euro Nemecko 2009 - Sársko: Kostol Ludwigskirche (BU karta)
+reference: GE2009CK01
+categories: 2 Euro BU karty
+price_eur: 27.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5x 2 Euro
+- Krajina: Nemecko
+- Rok: 2009
+- Náklad: 50.000
+- Kvalita: BU
+- Balenie: Karta
+- Iné: ADFGJ sada
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11833-1.jpg

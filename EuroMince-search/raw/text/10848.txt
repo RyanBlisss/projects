@@ -1,0 +1,20 @@
+product_id: 10848
+url: https://www.euromince.sk/sk/1-cent-obehove/10848-1-cent-vatikan-2020-bu.html
+status: ok
+name: 1 cent Vatikán 2020 (BU)
+reference: VT2020OC08
+categories: 1 cent obehové
+price_eur: 5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Vatikan
+- Rok: 2020
+- Náklad: 43.000
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10848-1.jpg

@@ -1,0 +1,22 @@
+product_id: 17247
+url: https://www.euromince.sk/sk/katalog/17247-5-euro-taliansko-2024-pesaro-bu.html
+status: ok
+name: 5 Euro Taliansko 2024 Pesaro (BU)
+reference: IT2024VC01
+categories: none
+price_eur: 55
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Taliansko
+- Rok: 2024
+- Náklad: 4.500
+- Kvalita: BU
+- Prevedenie: Cu
+- Hmotnosť: 15 g / 32 mm
+- Balenie: Etui
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17247-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17247-2.jpg

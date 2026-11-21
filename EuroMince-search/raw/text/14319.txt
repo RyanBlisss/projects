@@ -1,0 +1,23 @@
+product_id: 14319
+url: https://www.euromince.sk/sk/rakusko/14319-5-euro-rakusko-2014-abenteuer-arktis-bu.html
+status: ok
+name: 5 Euro Rakúsko 2014 Abenteuer Arktis (BU)
+reference: AT2014VC53
+categories: 5 Euro pamätné, Rakúsko
+price_eur: 17.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Rakúsko
+- Rok: 2014
+- Náklad: 50.000
+- Kvalita: BU
+- Prevedenie: Ag 800
+- Hmotnosť: 8 g Ag
+- Balenie: Karta
+- Iné: 28,5 mm
+- Dátum emisie: 09.04.2014
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14319-1.jpg

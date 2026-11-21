@@ -1,0 +1,20 @@
+product_id: 444
+url: https://www.euromince.sk/sk/2-euro-proof-/444-2-euro-finsko-2014-100-vyrocie-narodenia-dizajnerky-ilmari-tapiovaara-proof.html
+status: ok
+name: 2 Euro Fínsko 2014 - 100. výročie narodenia dizajnerky Ilmari Tapiovaara (Proof)
+reference: FI2014CP02
+categories: 2 Euro proof
+price_eur: 23
+availability: Vypredané
+description_on_page: The designer and interior decorator Ilmari Tapiovaara (1914–1999) ranks amongst the most influential figures in Finnish design. He is remembered for work such as the Domus and Mademoiselle chairs. The Ilmari Tapiovaara special coin is designed by Pro Finlandia medal winning designer Harri Koskinen, one of the most distinguished contemporary Finnish designers. ”Finnish coin design is set apart by its clean lines. This commemorative two-euro coin designed by Harri Koskinen ranks amongst the brightest stars in Finnish special coins. With the release of this coin, every Finnish citizen can obtain a piece of the most valued Finnish art produced in 2014,” says Mint of Finland CEO Paul Gustafsson. ”Designing circulation coins is industrial design at its best, so I was overjoyed to be given this assignment. The challenges involved in designing a commemorative two-euro coin include the small amount of space available and achieving that iconic quality,” says designer Harri Koskinen. The special euro coin designed by Koskinen makes impressive use of the three-dimensional nature of metal coins. The commemorative special coin depicts a joint between wooden bars – a characteristic feature of Tapiovaara's designs. ”The whole is built of carefully considered details. In his diversity and skill, Ilmari Tapiovaara is one of Finland's all-time industrial designers,” Koskinen concludes.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Fínsko
+- Rok: 2014
+- Náklad: 11.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Dátum emisie: 10.11.2014
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/444-1.jpg

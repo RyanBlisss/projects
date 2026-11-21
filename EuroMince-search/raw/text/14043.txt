@@ -1,0 +1,18 @@
+product_id: 14043
+url: https://www.euromince.sk/sk/2021/14043-2-euro-portugalsko-2021-portugalske-predsednictvo-eu-ii-farebna-unc.html
+status: ok
+name: 2 Euro Portugalsko 2021 - Portugalské predsedníctvo EÚ II. (farebná UNC)
+reference: PT2021FCT13
+categories: 2 Euro farebné, 2021
+price_eur: 9.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Portugalsko
+- Rok: 2021
+- Kvalita: UNC
+- Prevedenie: Farebné (vnútorná časť národnej strany farebne zvýraznená)
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14043-1.jpg

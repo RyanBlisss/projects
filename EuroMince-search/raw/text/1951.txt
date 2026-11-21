@@ -1,0 +1,19 @@
+product_id: 1951
+url: https://www.euromince.sk/sk/sypane-sady/1951-sada-8-belgickych-minci-1999-unc.html
+status: ok
+name: Belgicko 1999 sada 8 mincí (UNC)
+reference: BE1999SS01
+categories: Sypané sady
+price_eur: 169
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Belgicko
+- Rok: 1999
+- Náklad: max. 40.000
+- Kvalita: BU
+- Balenie: Zap. sáčok
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1951-1.jpg

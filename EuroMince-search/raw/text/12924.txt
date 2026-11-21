@@ -1,0 +1,3 @@
+product_id: 12924
+url: https://www.euromince.sk/sk/europa/12924-portugalsko-3-mince-1983-unc.html
+status: 404, the sitemap lists this URL but the page is gone

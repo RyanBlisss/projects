@@ -1,0 +1,18 @@
+product_id: 607
+url: https://www.euromince.sk/sk/sypane-sady/607-sada-8-rakuskych-minci-2002-unc.html
+status: ok
+name: Sada 8 rakúskych mincí 2002 (UNC)
+reference: AT2002SS01
+categories: Sypané sady
+price_eur: 9.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Rakúsko
+- Rok: 2002
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/607-1.jpg

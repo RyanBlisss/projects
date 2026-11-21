@@ -1,0 +1,23 @@
+product_id: 15980
+url: https://www.euromince.sk/sk/taliansko/15980-5-euro-taliansko-2023-veneto-prosecco-e-granseola-bu.html
+status: ok
+name: 5 Euro Taliansko 2023 - Veneto Prosecco E Granseola (BU)
+reference: IT2023VXC27
+categories: 5 Euro pamätné, Taliansko
+price_eur: 34.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Taliansko
+- Rok: 2023
+- Náklad: 10.000
+- Kvalita: BU
+- Prevedenie: CuNi
+- Hmotnosť: 10,25 g
+- Balenie: Karta
+- Iné: 26,95 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15980-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15980-2.jpg

@@ -1,0 +1,21 @@
+product_id: 5375
+url: https://www.euromince.sk/sk/2-euro-bu-karty/5375-2-euro-litva-2017-vilnius-bu-karta.html
+status: ok
+name: 2 Euro Litva 2017 - Vilnius (BU karta)
+reference: LI2017CK01
+categories: 2 Euro BU karty
+price_eur: 29.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Litva
+- Rok: 2017
+- Náklad: 1.000.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 31.08.2017
+- Mincovňa: Národná mincovňa Litva - Vilnius
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5375-1.jpg

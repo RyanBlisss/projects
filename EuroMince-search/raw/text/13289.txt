@@ -1,0 +1,21 @@
+product_id: 13289
+url: https://www.euromince.sk/sk/5-euro-pamatne/13289-5-euro-lotyssko-2014-balticka-cesta-proof.html
+status: ok
+name: 5 Euro Lotyšsko 2014 Baltická cesta (Proof)
+reference: LT2014AG01
+categories: 5 Euro pamätné
+price_eur: 45
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Lotyšsko
+- Rok: 2014
+- Náklad: 7.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 22 g
+- Balenie: Etui
+- Iné: 35 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13289-1.jpg

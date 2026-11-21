@@ -1,0 +1,20 @@
+product_id: 13059
+url: https://www.euromince.sk/sk/2-euro-pamatne/13059-2-euro-luxembursko-2021-40-vyrocie-sobasa-marie-terezie-a-henri-verzia-foto-most-bu.html
+status: ok
+name: 2 Euro Luxembursko 2021 - 40. výročie sobáša Márie Terézie a Henri verzia foto/most (BU)
+reference: LX2021CC11
+categories: 2 Euro pamätné
+price_eur: 149
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Luxemb.
+- Rok: 2021
+- Náklad: 2.500
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13059-1.jpg

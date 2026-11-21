@@ -1,0 +1,20 @@
+product_id: 6822
+url: https://www.euromince.sk/sk/2-euro-bu-karty/6822-2-euro-grecko-2004-olympijske-hry-v-atenach-v-roku-2004-bu.html
+status: ok
+name: 2 Euro Grécko 2004 - Olympijské hry v Aténach v roku 2004 (BU)
+reference: GR2004CK01
+categories: 2 Euro BU karty
+price_eur: 12.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Grécko
+- Rok: 2004
+- Náklad: 500.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6822-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6822-2.jpg

@@ -1,0 +1,22 @@
+product_id: 13071
+url: https://www.euromince.sk/sk/slovinsko/13071-3-euro-slovinsko-2021-skofja-loka-unc.html
+status: ok
+name: 3 Euro Slovinsko 2021 Škofja Loka (UNC)
+reference: SL2021OC51
+categories: 3 Euro pamätné, Slovinsko
+price_eur: 5.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3 Euro
+- Krajina: Slovinsko
+- Rok: 2021
+- Náklad: 40.000
+- Kvalita: UNC
+- Hmotnosť: 15 g
+- Balenie: Zap. sáčok
+- Emisná cena: 3 Euro
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13071-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13071-2.jpg

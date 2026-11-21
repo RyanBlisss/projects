@@ -1,0 +1,18 @@
+product_id: 16561
+url: https://www.euromince.sk/sk/2012/16561-nemecko-2012-sada-9-minci-g-proof.html
+status: ok
+name: Nemecko 2012 - sada 9 mincí "G" (Proof)
+reference: GE2012ST54
+categories: Oficiálne sady, 2012
+price_eur: 19.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Nemecko
+- Rok: 2012
+- Kvalita: Proof
+- Balenie: Blister
+- Iné: "G" - Karlsruhe
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16561-1.jpg

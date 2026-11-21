@@ -1,0 +1,20 @@
+product_id: 1738
+url: https://www.euromince.sk/sk/50-cent-obehove/1738-50-cent-portugalsko-2010-unc.html
+status: ok
+name: 50 cent Portugalsko 2010 (UNC)
+reference: PT2010OC03
+categories: 50 cent obehové
+price_eur: 1.5
+availability: Posledné kusy na sklade
+description_on_page: Portugalské euromince majú tri rôzne návrhy, aj keď na prvý pohľad sa môžu zdať rovnaké; vyobrazujú staré portugalské kráľovské pečate. Ide o kruh so siedmymi hradmi a piatimi štátnymi znakmi (rovnako ako na vlajke Portugalska) a nápis PORTUGAL. Všetky dizajny navrhol Vítor Manuel Fernandes dos Santos. Na obvode je 12 hviezd Európskej únie a rok vyrazenia. Na 50 centovej minci je kráľovská pečať z roku 1142.
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Portugalsko
+- Rok: 2010
+- Náklad: 20.000.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1738-1.jpg

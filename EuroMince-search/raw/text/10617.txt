@@ -1,0 +1,20 @@
+product_id: 10617
+url: https://www.euromince.sk/sk/20-cent-obehove/10617-20-cent-monaco-2006-proof.html
+status: ok
+name: 20 cent Monaco 2006 (Proof)
+reference: MC2006OC04
+categories: 20 cent obehové
+price_eur: 29
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Monaco
+- Rok: 2006
+- Náklad: 11.180
+- Kvalita: Proof
+- Prevedenie: Severské zlato
+- Balenie: Kapsula
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10617-1.jpg

@@ -1,0 +1,20 @@
+product_id: 5913
+url: https://www.euromince.sk/sk/oficialne-sady/5913-belgicko-2011-sada-s-medailou-bu.html
+status: ok
+name: Belgicko 2011 sada s medailou (BU)
+reference: BE2011ST01
+categories: Oficiálne sady
+price_eur: 23
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Belgicko
+- Rok: 2011
+- Náklad: 30.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5913-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5913-2.jpg

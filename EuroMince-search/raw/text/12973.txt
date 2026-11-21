@@ -1,0 +1,19 @@
+product_id: 12973
+url: https://www.euromince.sk/sk/2014/12973-lotyssko-2014-limitovna-sada-bu.html
+status: ok
+name: Lotyšsko 2014 limitovná sada (BU)
+reference: LT2014ST02
+categories: Oficiálne sady, 2014
+price_eur: 21
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Lotyšsko
+- Rok: 2014
+- Náklad: 1.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12973-1.jpg

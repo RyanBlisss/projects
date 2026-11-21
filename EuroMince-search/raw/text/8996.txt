@@ -1,0 +1,17 @@
+product_id: 8996
+url: https://www.euromince.sk/sk/katalog/8996-vychodokaribske-staty-6-minci-2004-2008-unc.html
+status: ok
+name: Východokaribské štáty 6 mincí 2004-2008 (UNC)
+reference: WC30UST035
+categories: none
+price_eur: 4.6
+availability: Vypredané
+description_on_page: none
+facts:
+- Krajina: Východokaribské štáty
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.34-39
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8996-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8996-2.jpg

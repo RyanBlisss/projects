@@ -1,0 +1,19 @@
+product_id: 4087
+url: https://www.euromince.sk/sk/2-cent-obehove/4087-2-cent-cyprus-2011-unc.html
+status: ok
+name: 2 cent Cyprus 2011 (UNC)
+reference: CY2011OC07
+categories: 2 cent obehové
+price_eur: 1
+availability: Vypredané
+description_on_page: Cyprus patrí do menovej únie od 1.1.2008. Cyperská libra bola nahradená pri fixnom kurze 1€ = 0,585274 CYP. Autormi sú americký umelec Erik Maell a grécka umelkyňa Tatiana Soteropoulos. Na minci sa nachádza symbol muflóna, typického predstaviteľa cyperskej fauny, ktorá reprezentuje prírodu na ostrove. Názov Cyprus je na minci gréckymi aj latinskými písmenami, čo reprezentuje zastúpenie grékov aj turkov na Cypre.
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Cyprus
+- Rok: 2011
+- Náklad: 210.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4087-1.jpg

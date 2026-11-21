@@ -1,0 +1,19 @@
+product_id: 3993
+url: https://www.euromince.sk/sk/oficialne-sady/3993-subor-8-slovenskych-minci-2015-proof.html
+status: ok
+name: Súbor 8 Slovenských mincí 2015 (Proof)
+reference: SK2015PS02
+categories: Oficiálne sady
+price_eur: 40
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovensko
+- Rok: 2015
+- Náklad: 2.200
+- Kvalita: Proof
+- Balenie: Karta
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3993-1.jpg

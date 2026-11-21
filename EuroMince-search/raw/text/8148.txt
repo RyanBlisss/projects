@@ -1,0 +1,18 @@
+product_id: 8148
+url: https://www.euromince.sk/sk/2-cent-obehove/8148-2-cent-lotyssko-2019-unc.html
+status: ok
+name: 2 cent Lotyšsko 2019 (UNC)
+reference: LT2019OC07
+categories: 2 cent obehové
+price_eur: 3
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Lotyšsko
+- Rok: 2019
+- Náklad: 7.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8148-1.jpg

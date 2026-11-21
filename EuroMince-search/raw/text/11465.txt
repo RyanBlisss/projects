@@ -1,0 +1,19 @@
+product_id: 11465
+url: https://www.euromince.sk/sk/2005/11465-2-euro-luxembursko-2005-50-vyrocie-narodenia-velkovojvodu-henriho-bu-karta.html
+status: ok
+name: 2 Euro Luxembursko 2005 - 50. výročie narodenia veľkovojvodu Henriho... (BU karta)
+reference: LX2005CK01
+categories: 2 Euro BU karty, 2005
+price_eur: 85
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Luxemb.
+- Rok: 2005
+- Náklad: 10.000
+- Kvalita: BU
+- Balenie: Karta
+- Dátum emisie: 15.2.2005
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11465-1.jpg

@@ -1,0 +1,22 @@
+product_id: 16318
+url: https://www.euromince.sk/sk/nemecko/16318-5-euro-nemecko-2023-starosvetsky-lastovicnik-proof.html
+status: ok
+name: 5 Euro Nemecko 2023 Starosvetský lastovičník (Proof)
+reference: GE2023VC79
+categories: 5 Euro pamätné, Nemecko
+price_eur: 24.9
+availability: Vypredané
+description_on_page: Nová séria 5 Euro mincí / 3. minca
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Nemecko
+- Rok: 2023
+- Náklad: 100.000
+- Kvalita: Proof
+- Prevedenie: Cu Ni 25 / Cu Ni 19
+- Hmotnosť: 9,68 g
+- Balenie: Kapsula
+- Iné: "A" - Berlin
+- Poznámka: Ø 27,25 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16318-1.jpg

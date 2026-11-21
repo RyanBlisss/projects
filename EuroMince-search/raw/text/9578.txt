@@ -1,0 +1,21 @@
+product_id: 9578
+url: https://www.euromince.sk/sk/2-euro-pamatne/9578-2-euro-lotyssko-2019-vychadajuce-slnko-unc.html
+status: ok
+name: 2 Euro Lotyšsko 2019 - Vychádajúce slnko (UNC)
+reference: LT2019CC01
+categories: 2 Euro pamätné
+price_eur: 6.5
+availability: Posledné kusy na sklade
+description_on_page: Vychádzajúce slnko je symbolom samostatného Lotyšska.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Lotyšsko
+- Rok: 2019
+- Náklad: 300.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 17.9.2019
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9578-1.jpg

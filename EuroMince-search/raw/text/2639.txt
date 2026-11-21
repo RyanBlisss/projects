@@ -1,0 +1,19 @@
+product_id: 2639
+url: https://www.euromince.sk/sk/sypane-sady/2639-sada-8-belgickych-minci-2008-unc.html
+status: ok
+name: Belgicko 2008 sada 8 mincí (UNC)
+reference: BE2008SS01
+categories: Sypané sady
+price_eur: 70
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Belgicko
+- Rok: 2008
+- Náklad: 39.500
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2639-1.jpg

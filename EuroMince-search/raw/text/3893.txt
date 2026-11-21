@@ -1,0 +1,18 @@
+product_id: 3893
+url: https://www.euromince.sk/sk/sypane-sady/3893-sada-slovenskych-minci-2017-unc.html
+status: ok
+name: Sada Slovenských mincí 2017 (UNC)
+reference: SK2017SS01
+categories: Sypané sady
+price_eur: 18.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovensko
+- Rok: 2017
+- Kvalita: BU
+- Balenie: Blister
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3893-1.jpg

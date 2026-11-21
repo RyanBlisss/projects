@@ -1,0 +1,21 @@
+product_id: 769
+url: https://www.euromince.sk/sk/50-cent-obehove/769-50-cent-holandsko-2013-unc.html
+status: ok
+name: 50 cent Holandsko 2013 (UNC)
+reference: NL2013OC03
+categories: 50 cent obehové
+price_eur: 1.25
+availability: Posledné kusy na sklade
+description_on_page: Euromince s holandským národným motívom sú v obehu od 1. januára 2002. Na všetkých minciach až do roku 2013 je portrét kráľovnej Beatrix od autora Bruno Ninaber van Eyben. Portrét je uprostred mince a na obvode mince je nápis „Beatrix Konigin der Nederlanden“ (holandská kráľovna Beatrix). Na minciach je zobrazený aj rok emisie mince a 12 hviezd Európskej únie.
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Holandsko
+- Rok: 2013
+- Náklad: 200.000 ?
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Emisná cena: 50 cent
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/769-1.jpg

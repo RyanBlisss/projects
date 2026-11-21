@@ -1,0 +1,20 @@
+product_id: 14703
+url: https://www.euromince.sk/sk/belgicko/14703-2-euro-belgicko-2022-zdravotna-starostlivost-bu-holandska-strana.html
+status: ok
+name: 2 Euro Belgicko 2022 - Zdravotná starostlivosť (BU - Holandská strana)
+reference: BE2022CK01
+categories: 2 Euro BU karty, Belgicko
+price_eur: 9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Belgicko
+- Rok: 2022
+- Náklad: 150.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14703-1.jpg

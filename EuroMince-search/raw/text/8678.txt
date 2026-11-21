@@ -1,0 +1,23 @@
+product_id: 8678
+url: https://www.euromince.sk/sk/vatikan/8678-5-euro-vatikan-2019-giornata-mondiale-gioventu-panama-proof.html
+status: ok
+name: 5 Euro Vatikán 2019 Giornata Mondiale Gioventù Panama (Proof)
+reference: VT2019AG01
+categories: 5 Euro pamätné, Vatikán
+price_eur: 75
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Vatikan
+- Rok: 2019
+- Náklad: 4.999
+- Kvalita: Proof
+- Prevedenie: Bimetal
+- Hmotnosť: 9,5 g
+- Balenie: Etui
+- Iné: 27,5 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8678-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8678-2.jpg

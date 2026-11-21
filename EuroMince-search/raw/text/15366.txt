@@ -1,0 +1,13 @@
+product_id: 15366
+url: https://www.euromince.sk/sk/na-viac-minci/15366-leuchtturm-volterra-drevena-kazeta-na-nemecke-10-euro-mince-2022.html
+status: ok
+name: Leuchtturm Volterra drevená kazeta na nemecké 10 euro mince 2022-
+reference: LM366765AC
+categories: Zbieram iné, Na viac mincí
+price_eur: 45
+availability: Posledné kusy na sklade
+description_on_page: Celková rozmer: 305 x 245 x 30 mm Kapsule nie sú súčasťou balenia.
+facts:
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15366-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15366-2.jpg

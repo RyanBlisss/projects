@@ -1,0 +1,24 @@
+product_id: 6255
+url: https://www.euromince.sk/sk/slovensko/6255-10-euro-slovensko-2018-adam-frantisek-kollar-300-vyrocie-narodenia-proof.html
+status: ok
+name: 10 Euro Slovensko 2018 - Adam František Kollár – 300. výročie narodenia (Proof bez letáku)
+reference: SK2018AG17
+categories: 10 Euro pamätné, Slovensko
+price_eur: 49.9
+availability: Vypredané
+description_on_page: Adam František Kollár – 300. výročie narodenia Termín emisie: 13. marec 2018 Náklad: v bežnom vyhotovení: 2 550 mincí v proof vyhotovení: 4 950 mincí Autor výtvarného návrhu: akad. soch. Zbyňek Fojtů zdroj: nbs.sk
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Slovensko
+- Rok: 2018
+- Náklad: 4.950
+- Kvalita: Proof
+- Prevedenie: Ag 900/1000
+- Hmotnosť: 18 g
+- Balenie: Etui
+- Iné: 34 mm
+- Dátum emisie: 13.3.2018
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6255-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6255-2.jpg

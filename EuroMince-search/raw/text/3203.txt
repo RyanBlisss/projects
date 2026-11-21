@@ -1,0 +1,19 @@
+product_id: 3203
+url: https://www.euromince.sk/sk/20-cent-obehove/3203-20-cent-malta-2008-unc.html
+status: ok
+name: 20 cent Malta 2008 (UNC)
+reference: MT2008OC04
+categories: 20 cent obehové
+price_eur: 1
+availability: Vypredané
+description_on_page: Malta prijala Euro 1.1.2008. 20 centová minca je prácou dizájnera Noel Galea Bason. Vyobrazuje štít, národný symbol, ktorý sa nachádza aj na vlajke Malty. Nad štítom je zlatá koruna s ôsmimi vežami (vidíme len 5), ktoré predstavujú opevnenia ostrova. Okolo štítu je veniec - symbol odvahy, víťažstva. Na stuhe je nadpis Repubblika ta' Malta. Do roku 2011 boli mince razené v Paríži, o čom svedčí aj značka F v najspodnejšej hviezde. Od roku 2011 sú mince dodané z Holandska.
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Malta
+- Rok: 2008
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3203-1.jpg

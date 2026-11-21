@@ -1,0 +1,22 @@
+product_id: 13028
+url: https://www.euromince.sk/sk/oceania/13028-50-cent-niue-2008-beh-cez-prekazky-proof.html
+status: ok
+name: 50 cent Niue 2008 - Beh cez prekážky (Proof)
+reference: WC31OE0008
+categories: Mince z Oceánie
+price_eur: 19
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Mena: NZD
+- Krajina: Niue
+- Rok: 2008
+- Kvalita: BU
+- Prevedenie: Postriebrene CuNi
+- Hmotnosť: 42 g
+
+- Balenie: Zap. sáčok
+- Iné: 45 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13028-1.jpg

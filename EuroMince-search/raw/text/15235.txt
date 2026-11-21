@@ -1,0 +1,20 @@
+product_id: 15235
+url: https://www.euromince.sk/sk/nemecko/15235-20-euro-nemecko-2018-rostock-unc.html
+status: ok
+name: 20 Euro Nemecko 2018 - Rostock (UNC)
+reference: GE2018XC30
+categories: 20 Euro pamätné, Nemecko
+price_eur: 26.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Nemecko
+- Rok: 2018
+- Prevedenie: Ag 925
+- Hmotnosť: 18 g
+- Balenie: Zap. sáčok
+- Iné: "J" - Hamburg
+- Dátum emisie: 17.5.2018
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15235-1.jpg

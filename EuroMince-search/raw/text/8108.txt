@@ -1,0 +1,21 @@
+product_id: 8108
+url: https://www.euromince.sk/sk/2019/8108-2-euro-andorra-2019-finale-alpskeho-lyzovania-v-andorre-bu.html
+status: ok
+name: 2 Euro Andorra 2019 - Finále alpského lyžovania v Andorre (BU)
+reference: AN2019CK01
+categories: 2 Euro BU karty, 2019
+price_eur: 179.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Andorra
+- Rok: 2019
+- Náklad: 60.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 11.3.2019
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8108-1.jpg

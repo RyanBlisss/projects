@@ -1,0 +1,19 @@
+product_id: 9312
+url: https://www.euromince.sk/sk/1-euro-obehove/9312-1-euro-belgicko-2003-unc.html
+status: ok
+name: 1 Euro Belgicko 2003 (UNC)
+reference: BE2003OC02
+categories: 1 Euro obehové
+price_eur: 4.5
+availability: Vypredané
+description_on_page: Národná strana mince vyobrazuje portrét jeho výsosti Alberta II., kráľa Belgicka
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Belgicko
+- Rok: 2003
+- Kvalita: UNC
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9312-1.jpg

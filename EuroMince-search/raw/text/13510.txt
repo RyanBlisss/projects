@@ -1,0 +1,24 @@
+product_id: 13510
+url: https://www.euromince.sk/sk/rakusko/13510-5-euro-rakusko-2010-grossglockner-bu.html
+status: ok
+name: 5 Euro Rakúsko 2010 Grossglockner (BU)
+reference: AT2010VC77
+categories: 5 Euro pamätné, Rakúsko
+price_eur: 12.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Rakúsko
+- Rok: 2010
+- Náklad: 50.000
+- Kvalita: BU
+- Prevedenie: Striebro
+- Hmotnosť: 10 g
+- Balenie: Karta
+- Iné: 28,5 mm
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13510-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13510-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13510-3.jpg

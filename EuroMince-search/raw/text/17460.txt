@@ -1,0 +1,24 @@
+product_id: 17460
+url: https://www.euromince.sk/sk/katalog/17460-20-euro-rakusko-2024-supernova-proof.html
+status: ok
+name: 20 Euro Rakúsko 2024 - Supernova (Proof)
+reference: AT2024XC90
+categories: none
+price_eur: 119
+availability: Vypredané
+description_on_page: 2024: Supernova 2025: Einstein Ring 2026: Cat's Eye Nebula 2027: Gravitational Wave 2028: Protostar
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Rakúsko
+- Rok: 2024
+- Náklad: 30.000
+- Kvalita: Proof
+- Prevedenie: Striebro Ag 925
+- Hmotnosť: 34 mm / 22.42 g
+- Balenie: Etui
+- Dátum emisie: 15.5.2024
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17460-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17460-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17460-3.jpg

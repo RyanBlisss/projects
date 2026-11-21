@@ -1,0 +1,21 @@
+product_id: 16804
+url: https://www.euromince.sk/sk/2023/16804-2-euro-slovensko-2023-expresna-posta-vieden-bratislava-bu-karta.html
+status: ok
+name: 2 Euro Slovensko 2023 - Expresná pošta Viedeň – Bratislava (BU karta)
+reference: SK2023CK02
+categories: 2 Euro BU karty, 2023
+price_eur: 34.9
+availability: Vypredané
+description_on_page: Pamätná eurominca v nominálnej hodnote 2 € Začiatok pravidelnej expresnej pošty ťahanej koňmi na trase Viedeň – Bratislava – 200. výročie Termín emisie: 11. októbra 2023 Náklad: 995 000 euromincí v obehovom vyhotovení 5 000 euromincí v proof-like vyhotovení Autor výtvarného návrhu: Mária Poldaufová Zdroj: NBS
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Slovensko
+- Rok: 2023
+- Náklad: 4.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16804-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16804-2.jpg

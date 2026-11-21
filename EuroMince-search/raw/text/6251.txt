@@ -1,0 +1,21 @@
+product_id: 6251
+url: https://www.euromince.sk/sk/2-euro-pamatne/6251-2-euro-francuzsko-2018-bleuet-de-france-francuzska-nevadza-unc.html
+status: ok
+name: 2 Euro Francúzsko 2018 - Bleuet de France (francúzska nevädza) (UNC)
+reference: FR2018CC01
+categories: 2 Euro pamätné
+price_eur: 4.5
+availability: Vypredané
+description_on_page: Už 100 rokov je nevädza poľná vo Francúzsku kvetom pamiatky a solidarity. Jej symbolika sa zrodila spolu so snahou pomôcť vojakom zmrzačeným počas prvej svetovej vojny (1914 – 1918). Tento kvietok sa rýchlo stal symbolom celého francúzskeho národa, ktorý si takto ctil obetavosť svojich vojakov pri obrane vlastnej kra- jiny a jej ideálov. Dnes je tzv. francúzska nevädza naďalej tradičnou ikonou morálnej a finančnej podpory pre vojnových veteránov a obete minulých aj v súčasnosti prebiehajúcich vojen, ako aj pre obete terorizmu. Francúzska nevädza takisto uchováva odkaz pre najmladšiu generáciu symbolizujúc tradičné vzory a hodnoty, akými sú rešpekt, mier a tolerancia. Akt úctyvzdania tým, ktorí bojovali a ktorí dnes bojujú za našu slobodu. Ústredným motívom vzoru je kvet nevädze. Obkolesuje ho nápis: „Le Bleuet de France, fleur de mémoire et de solida- rité“ (Francúzska nevädza, kvet pamiatky a solidarity). V spodnej časti vzoru sú uvedené dátumy „1918 – 2018“, iniciály „RF“ a značka mincovne a minciara. Vo vonkajšom prstenci mince je vyobrazených dvanásť hviezd vlajky Európskej únie.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Francúzsko
+- Rok: 2018
+- Náklad: 10.000.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6251-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6251-2.jpg

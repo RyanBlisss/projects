@@ -1,0 +1,19 @@
+product_id: 15969
+url: https://www.euromince.sk/sk/10-cent-obehove/15969-10-cent-spanielsko-2023-unc.html
+status: ok
+name: 10 cent Španielsko 2023 (UNC)
+reference: SP2023OC05
+categories: 10 cent obehové
+price_eur: 0.5
+availability: Na sklade
+description_on_page: Minca vo všetkých ročníkoch vyobrazuje španielskeho novelistu, poeta Miguel de Cervantes, autora slávneho Don Quijote.
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Španielsko
+- Rok: 2023
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15969-1.jpg

@@ -1,0 +1,20 @@
+product_id: 14477
+url: https://www.euromince.sk/sk/katalog/14477-mauritania-20-ouguiya-2009-unc.html
+status: ok
+name: Mauritánia 20 Ouguiya 2009 (UNC)
+reference: WC09AF2037
+categories: none
+price_eur: 3.9
+availability: Na sklade
+description_on_page: Ukíjá (ouguiya) je mena severoafrickej republiky Mauritánia. Platí od 1973, keď nahradila CFA frank. 1 Ukíjá = 5 chum (khoums). Mince razí Mincovňa Kremnica. Prvé mince boli predstavené v roku 1973 a to ⅕ (1 chum), 1, 2, 5, 10 a 20 ukija. Následne už chum mince neboli razené. Najčastejšie sú mince s letopočtom 2003 a 2004. V roku 2009 sa zmenšila minca 1 ukija a 20 ukija sa zmenila na bimetalovú. V roku 2010 pribudla bimetalová 50 ukija.
+facts:
+- Nominálna hodnota: 20
+- Mena: Ukíjá (MRU) / chum
+- Krajina: Mauritania
+- Rok: 2009
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km 8
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14477-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14477-2.jpg

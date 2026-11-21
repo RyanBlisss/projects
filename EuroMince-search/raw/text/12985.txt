@@ -1,0 +1,18 @@
+product_id: 12985
+url: https://www.euromince.sk/sk/oficialne-sady/12985-san-marino-2021-sada-s-novym-motivom-s-5-euro-ag-mincou-bu.html
+status: ok
+name: San Marino 2021 sada s novým motívom s 5 Euro Ag mincou (BU)
+reference: SM2021ST02
+categories: Oficiálne sady
+price_eur: 55
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 8,88 Euro
+- Krajina: San Marino
+- Rok: 2021
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12985-1.jpg

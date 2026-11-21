@@ -1,0 +1,19 @@
+product_id: 2236
+url: https://www.euromince.sk/sk/20-cent-obehove/2236-20-cent-irsko-2002-unc.html
+status: ok
+name: 20 cent Írsko 2002  (UNC)
+reference: IR2002OC04
+categories: 20 cent obehové
+price_eur: 1.2
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Írsko
+- Rok: 2002
+- Náklad: 234.580.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2236-1.jpg

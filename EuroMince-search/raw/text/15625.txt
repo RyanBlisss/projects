@@ -1,0 +1,20 @@
+product_id: 15625
+url: https://www.euromince.sk/sk/oficialne-sady/15625-rakusko-2023-sada-8-minci-posledna-sada-proof.html
+status: ok
+name: Rakúsko 2023 sada 8 mincí  - posledná sada (Proof)
+reference: AT2023ST05
+categories: Oficiálne sady
+price_eur: 96
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Rakúsko
+- Rok: 2023
+- Náklad: 10.000
+- Kvalita: Proof
+- Balenie: Etui
+- Dátum emisie: 18.01.2023
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15625-1.jpg

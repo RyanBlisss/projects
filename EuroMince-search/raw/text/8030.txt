@@ -1,0 +1,19 @@
+product_id: 8030
+url: https://www.euromince.sk/sk/1-euro-obehove/8030-1-euro-spanielsko-2019-unc.html
+status: ok
+name: 1 Euro Španielsko 2019 (UNC)
+reference: SP2019OC02
+categories: 1 Euro obehové
+price_eur: 2.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Španielsko
+- Rok: 2019
+- Kvalita: UNC
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8030-1.jpg

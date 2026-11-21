@@ -1,0 +1,21 @@
+product_id: 8237
+url: https://www.euromince.sk/sk/2-euro-bu-karty/8237-2-euro-belgicko-2009-200-vyrocie-narodenia-louisa-brailla-bu-karta.html
+status: ok
+name: 2 Euro Belgicko 2009 - 200. výročie narodenia Louisa Brailla (BU karta)
+reference: BE2009CK01
+categories: 2 Euro BU karty
+price_eur: 12.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Belgicko
+- Rok: 2009
+- Náklad: 6.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8237-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8237-2.jpg

@@ -1,0 +1,18 @@
+product_id: 14519
+url: https://www.euromince.sk/sk/sady-zo-sveta/14519-barbados-5-minci-1973-2012-unc.html
+status: ok
+name: Barbados 5 mincí 1973-2012 (UNC)
+reference: WC01AM2039
+categories: Mince z Ázie
+price_eur: 7.2
+availability: Vypredané
+description_on_page: none
+facts:
+- Krajina: Barbados
+- Rok: 1973-2012
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.10-14
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14519-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14519-2.jpg

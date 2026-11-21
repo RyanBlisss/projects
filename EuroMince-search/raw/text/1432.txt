@@ -1,0 +1,21 @@
+product_id: 1432
+url: https://www.euromince.sk/sk/oficialne-sady/1432-slovinsko-2015-sada-10-eurominci-bu.html
+status: ok
+name: Slovinsko 2015 sada 10 euromincí (BU)
+reference: SL2015ST01
+categories: Oficiálne sady
+price_eur: 36
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 8,88 Euro
+- Krajina: Slovinsko
+- Rok: 2015
+- Náklad: 15.000
+- Kvalita: BU
+- Balenie: Karta
+- Dátum emisie: 5.11.2015
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1432-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1432-2.jpg

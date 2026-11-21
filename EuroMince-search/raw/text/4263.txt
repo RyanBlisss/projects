@@ -1,0 +1,20 @@
+product_id: 4263
+url: https://www.euromince.sk/sk/1-euro-obehove/4263-1-euro-rakusko-2002-unc.html
+status: ok
+name: 1 Euro Rakúsko 2002 (UNC)
+reference: AT2002OC02
+categories: 1 Euro obehové
+price_eur: 2.4
+availability: Posledné kusy na sklade
+description_on_page: Na 1 Euro minci Rakúska je Wolfgang Amadeus Mozart , slávny rakúsky skladateľ. Minca sa od roku 2002 nezmenila. Na pravej strane mince je vyobrazená hodnota mince - 1 Euro, pod tým je rakúska vlajka. Na ľavej strane je rok razenia mince a Mozartov podpis. Dizájnerom mince je Josef Kaiser.
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Rakúsko
+- Rok: 2002
+- Náklad: 223.500.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4263-1.jpg

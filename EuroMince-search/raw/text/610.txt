@@ -1,0 +1,17 @@
+product_id: 610
+url: https://www.euromince.sk/sk/sypane-sady/610-francuzsko-2000-sada-8-eurominci-unc.html
+status: ok
+name: Francúzsko 2000 sada 8 euromincí (UNC)
+reference: FR2000SS01
+categories: Sypané sady
+price_eur: 16.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Francúzsko
+- Rok: 2000
+- Kvalita: UNC
+- Balenie: Blister
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/610-1.jpg

@@ -1,0 +1,21 @@
+product_id: 8644
+url: https://www.euromince.sk/sk/vatikan/8644-sada-8-minci-vatikan-2013-20-euro-ag-minca-proof.html
+status: ok
+name: Vatikán 2013 sada 8 mincí  + 20 Euro Ag minca (Proof)
+reference: VT2013ST51
+categories: Oficiálne sady, Vatikán
+price_eur: 185
+availability: Vypredané
+description_on_page: Proof Version Number of coins: 8 Nominal value: 2 and 1 Euro, 50, 20, 10, 5, 2, 1 Eurocent Sculptor: Daniela Longo Engravers: 1 and 2 Eurocent: Luciana De Simoni 20 and 50 Eurocent: Maria Angela Cassol 5 Eurocent and 1 Euro: Ettore Lorenzo Frapiccini 10 Eurocent and 2 Euro: Maria Carmela Colaneri Max. mintage: 13,000 series Mint: IPZS (Italy) 20 Euro Silver coin Nominal value: 20 Euro Title: Ag 925/1000 Diameter: 36 mm Weight: 26 g Outer rim: Milled Version: Proof Sculptor: Daniela Longo Engraver: Luciana De Simoni Max. mintage: 11,000 coins Mint: IPZS (Italy) Price of the serie: Euro 150.00
+facts:
+- Nominálna hodnota: 23,88 Euro
+- Krajina: Vatikan
+- Rok: 2013
+- Náklad: 11.000
+- Kvalita: Proof
+- Balenie: Etui
+- Dátum emisie: 15.4.2013
+- Emisná cena: 150 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8644-1.jpg

@@ -1,0 +1,20 @@
+product_id: 8144
+url: https://www.euromince.sk/sk/1-euro-obehove/8144-1-euro-vatikan-2019-bu.html
+status: ok
+name: 1 Euro Vatikán 2019 (BU)
+reference: VT2019OC02
+categories: 1 Euro obehové
+price_eur: 14
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Vatikan
+- Rok: 2019
+- Náklad: 52.000
+- Kvalita: BU
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8144-1.jpg

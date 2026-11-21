@@ -1,0 +1,20 @@
+product_id: 2140
+url: https://www.euromince.sk/sk/2-cent-obehove/2140-2-cent-luxembursko-2015-unc.html
+status: ok
+name: 2 cent Luxembursko 2015 (UNC)
+reference: LX2015OC07
+categories: 2 cent obehové
+price_eur: 0.5
+availability: Na sklade
+description_on_page: Na všetkých luxemburských minciach je portrét Jeho kráľovskej výsosti veľkovojvodu Henriho. Henri Albert Gabriel Felix Marie Guillaume je hlava stavu Luxemburska od 7. októbra 2000 . Je najstarším synom veľkovojvodu Jeana Luxemburska a veľkokňažnej Josephine-Charlotte. Designer: Yvette Gastauer-Claire
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Luxemb.
+- Rok: 2015
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Dátum emisie: 10.12.2013
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2140-1.jpg

@@ -1,0 +1,23 @@
+product_id: 14752
+url: https://www.euromince.sk/sk/10-euro-pamatne/14752-10-euro-francuzsko-2012-lhermione-proof.html
+status: ok
+name: 10 Euro Francúzsko 2012 - L'Hermione (Proof)
+reference: FR2012XC89
+categories: 10 Euro pamätné
+price_eur: 22
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Francúzsko
+- Rok: 2012
+- Náklad: 10.000
+- Kvalita: Proof
+- Prevedenie: Ag 900
+- Hmotnosť: 22,2 g
+- Balenie: Etui
+- Iné: 37 mm
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14752-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14752-2.jpg

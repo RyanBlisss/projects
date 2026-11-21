@@ -1,0 +1,19 @@
+product_id: 5350
+url: https://www.euromince.sk/sk/slovensko/5350-sada-slovenskych-minci-2011-historicke-regiony-slovenska-ponitrie-trnavsko-bu.html
+status: ok
+name: Sada Slovenských mincí 2011 - Historické regióny Slovenska – Ponitrie, Trnavsko (BU)
+reference: SK2011ST02
+categories: Oficiálne sady, Slovensko
+price_eur: 18
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovensko
+- Rok: 2011
+- Náklad: 9.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5350-1.jpg

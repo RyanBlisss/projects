@@ -1,0 +1,20 @@
+product_id: 260
+url: https://www.euromince.sk/sk/vatikan/260-2-euro-vatikan-2014-25-vyrocie-padu-berlinskeho-muru-bu.html
+status: ok
+name: 2 Euro Vatikán 2014 - 25. výročie pádu Berlinského múru  (BU)
+reference: VT2014CK01
+categories: 2 Euro BU karty, Vatikán
+price_eur: 44.9
+availability: Posledné kusy na sklade
+description_on_page: Jedna z najslávnejších udalostí v roku 1989 bola pád Berlínskeho múru , symbolu studenej vojny , v priebehu noci z 9. a 10. novembra . Berlínsky múr bola betónová bariéra postavená postupne od 13. augusta 1961 na úplné oddelenie NDR a NSR. 28 rokov bola táto hranica p rísne strážená vojenskými silami . V marci 1990 , Nemecká demokratická republika odstránila 45000 segmentov múru, následne Berlínčania začali demolačné práce . P riniesli si kladivá a dláta, zahájili úplné zničenie tejto nenávidenej barikády . Na jeseň roku 1990 sa rozhodli, že posledné pozostatky múru nechajú ako pamätník Berlínskeho múru, aby slúžilo ako memento na ulici Bernauer strasse.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Vatikan
+- Rok: 2014
+- Náklad: 94.000
+- Kvalita: BU
+- Balenie: Folder
+- Dátum emisie: 14.10.2014
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/260-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/260-2.jpg

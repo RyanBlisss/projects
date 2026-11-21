@@ -1,0 +1,23 @@
+product_id: 3421
+url: https://www.euromince.sk/sk/rakusko/3421-10-euro-rakusko-2010-erzberg-unc.html
+status: ok
+name: 10 Euro Rakúsko 2010 Erzberg (UNC)
+reference: AT2010XC02
+categories: 10 Euro pamätné, Rakúsko
+price_eur: 18
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Rakúsko
+- Rok: 2010
+- Náklad: 130.000
+- Kvalita: UNC
+- Prevedenie: 925 Ag
+- Hmotnosť: 17,3g 
+- Balenie: Zap. sáčok
+- Iné: 32 mm
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3421-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3421-2.jpg

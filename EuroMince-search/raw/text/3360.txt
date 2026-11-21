@@ -1,0 +1,17 @@
+product_id: 3360
+url: https://www.euromince.sk/sk/5-euro-pamatne/3360-5-euro-malta-2014-prva-svetova-vojna-unc.html
+status: ok
+name: 5 Euro Malta 2014 - Prvá svetová vojna (UNC)
+reference: MT2014VC01
+categories: 5 Euro pamätné
+price_eur: 8.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Malta
+- Rok: 2014
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3360-1.jpg

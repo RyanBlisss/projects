@@ -1,0 +1,24 @@
+product_id: 13364
+url: https://www.euromince.sk/sk/slovensko/13364-100-euro-slovensko-2013-maximilian-proof.html
+status: ok
+name: 100 Euro Slovensko 2013 Maximilian (Proof)
+reference: SK2013AU01
+categories: 100 Euro pamätné, Slovensko
+price_eur: 529
+availability: Vypredané
+description_on_page: Bratislavské korunovácie – 450. výročie korunovácie Maximiliána Korunovácia Maximiliána bola prvou korunovačnou slávnosťou v Prešporku (dnešná Bratislava), ktorý bol od roku 1536 hlavným mestom Uhorska. Konala sa 8. septembra 1563 vo farskom chráme zasvätenom svätému Martinovi (dnešný Dóm sv. Martina). Korunovácia bola výnimočnou udalosťou a sledovala ju celá Európa. Slávnosti sa zúčastnil Maximiliánov otec - cisár a kráľ Ferdinand, vysoký klérus a uhorská šľachta, ale aj poprední predstavitelia takmer všetkých európskych krajín. V nasledujúcich rokoch boli v Prešporku korunovaní aj ďalší desiati uhorskí panovníci. Maximilián (1527 - 1576) bol na svoje obdobie veľmi vzdelaný panovník a štedrý mecén umelcov a vedcov. Aj keď sa väčšinou zdržiaval mimo územia Uhorska, veľa síl sústredil na jeho obranu pred tureckým náporom. Výsledkom jeho vojenských úspechov bolo uzavretie mieru so sultánom Selimom II. v roku 1568. Lícna strana: Na líci mince je zobrazená uhorská kráľovská koruna, ktorá je po oboch stranách doplnená ozdobným ornamentom - perlovcom. V spodnej časti mincového poľa je dobové zobrazenie Bratislavského hradu. Pri pravom okraji mince je štátny znak Slovenskej republiky. Pri okraji mince v hornej časti je v opise uvedený názov štátu SLOVENSKO a označenie nominálnej hodnoty 100 EURO. Pod korunou je umiestnený letopočet 2013. Značka Mincovne Kremnica a štylizované iniciálky mena a priezviska autora výtvarného návrhu mince Karola Lička sú umiestnené v ľavej časti mincového poľa vedľa uhorskej kráľovskej koruny. Rubová strana: Na rube mince je zobrazený portrét kráľa Maximiliána, ktorý je kompozične doplnený dobovým zobrazením korunovačného Dómu svätého Martina, korunovačným jablkom a ozdobným ornamentom - perlovcom. Vedľa portrétu je umiestnený letopočet korunovácie 1563. Pri okraji mince sú v opise nápisy KORUNOVÁCIA MAXIMILIÁNA a BRATISLAVA. Autor: Karol Ličko Materiál: Au 900, Ag 75, Cu 25 Hmotnosť: 9,5 g Priemer: 26 mm Hrana: vrúbkovaná Výrobca: Mincovňa Kremnica Rytec: Dalibor Schmidt Náklad: 4 300 ks v proof vyhotovení Emisia: 18. 11. 2013 Zdroj: www.nbs.sk
+facts:
+- Nominálna hodnota: 100 Euro
+- Krajina: Slovensko
+- Rok: 2011
+- Náklad: 4.300
+- Kvalita: Proof
+- Prevedenie: Au 900, Ag 75, Cu 25
+- Hmotnosť: 9,5 g
+- Balenie: Etui
+- Dátum emisie: 18.11.2013
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+- Poznámka: Diameter 26 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13364-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13364-2.jpg

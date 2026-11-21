@@ -1,0 +1,20 @@
+product_id: 17147
+url: https://www.euromince.sk/sk/katalog/17147-2-euro-francuzsko-2024-olympijske-hry-pariz-2024-unc.html
+status: ok
+name: 2 Euro Francúzsko 2024 - Olympijské hry Paríž 2024 (UNC)
+reference: FR2024CC01
+categories: none
+price_eur: 12.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Krajina: Francúzsko
+- Rok: 2024
+- Náklad: 500.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Hmotnosť: 8,5 g
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17147-1.jpg

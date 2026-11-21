@@ -1,0 +1,19 @@
+product_id: 11086
+url: https://www.euromince.sk/sk/20-cent-obehove/11086-20-cent-nemecko-d-2020-unc.html
+status: ok
+name: 20 cent Nemecko "D" 2020 (UNC)
+reference: GE2020OC24
+categories: 20 cent obehové
+price_eur: 2
+availability: Vypredané
+description_on_page: Brandenburská brána je jedným z hlavných symbolov Berlína a Nemecka . N achádza sa na západ od centra mesta , na križovatke Unter den Linden a Ebertstrasse , bezprostredne na západ od Pariser Platz . Symbol rozdelenia Nemecka ako aj znovuzjednotenia . Perspektíva motívu zdôrazňuje otvorenie brány , s dôrazom na zjednotenie Nemecka a Európy.
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Nemecko
+- Rok: 2020
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Iné: "D" - Mníchov
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11086-1.jpg

@@ -1,0 +1,19 @@
+product_id: 517
+url: https://www.euromince.sk/sk/10-cent-obehove/517-10-cent-vatikan-2005-sede-vacante-bu.html
+status: ok
+name: 10 cent Vatikán 2005 Sede Vacante (BU)
+reference: VT2005OC55
+categories: 10 cent obehové
+price_eur: 35
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Vatikan
+- Rok: 2005
+- Náklad: 60.000
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/517-1.jpg

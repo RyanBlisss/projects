@@ -1,0 +1,20 @@
+product_id: 17513
+url: https://www.euromince.sk/sk/20-cent-obehove/17513-20-cent-vatikan-2024-bu.html
+status: ok
+name: 20 cent Vatikán 2024 (BU)
+reference: VT2024OC04
+categories: 20 cent obehové
+price_eur: 3
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Vatikan
+- Rok: 2024
+- Náklad: 37.000 BU + 4.000 Proof
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17513-1.jpg

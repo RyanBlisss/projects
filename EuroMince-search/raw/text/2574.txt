@@ -1,0 +1,18 @@
+product_id: 2574
+url: https://www.euromince.sk/sk/sypane-sady/2574-holandsko-2016-sada-8-minci-viliam-alexander-unc.html
+status: ok
+name: Holandsko 2016 sada 8 mincí Viliam Alexander (UNC)
+reference: NL2016SS02
+categories: Sypané sady
+price_eur: 8.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Holandsko
+- Rok: 2016
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2574-1.jpg

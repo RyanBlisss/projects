@@ -1,0 +1,18 @@
+product_id: 17321
+url: https://www.euromince.sk/sk/rakusko/17321-rakusko-2024-sada-minci-unc.html
+status: ok
+name: Rakúsko 2024 sada mincí (UNC)
+reference: AT2024SS01
+categories: Sypané sady, Rakúsko
+price_eur: 6.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Rakúsko
+- Rok: 2023
+- Kvalita: UNC
+- Balenie: Blister
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17321-1.jpg

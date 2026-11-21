@@ -1,0 +1,22 @@
+product_id: 10689
+url: https://www.euromince.sk/sk/usa-stvrtaky/10689-25-cent-usa-2013-mount-rushmore-s-unc.html
+status: ok
+name: 25 cent USA 2013 Mount Rushmore "S" (UNC)
+reference: US2013QD002
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 1.5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 2013
+- Náklad: 1.373.260
+- Kvalita: UNC
+- Prevedenie: 91,67% Copper - 8,33% Nickel
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm
+- Mincovňa: San Francisco
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10689-1.jpg

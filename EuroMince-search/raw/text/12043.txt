@@ -1,0 +1,22 @@
+product_id: 12043
+url: https://www.euromince.sk/sk/usa-stvrtaky/12043-25-cent-usa-2005-california-s-proof.html
+status: ok
+name: 25 cent USA 2005 California "S" (Proof)
+reference: US2005QD513
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 2.95
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 2005
+- Náklad: 3.262.960
+- Kvalita: Proof
+- Prevedenie: 91,67% Copper - 8,33% Nickel
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm
+- Mincovňa: San Francisco
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12043-1.jpg

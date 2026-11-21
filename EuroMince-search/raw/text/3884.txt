@@ -1,0 +1,20 @@
+product_id: 3884
+url: https://www.euromince.sk/sk/2-euro-pamatne/3884-2-euro-francuzsko-2017-auguste-rodin-unc.html
+status: ok
+name: 2 Euro Francúzsko 2017 - Auguste Rodin (UNC)
+reference: FR2017CC01
+categories: 2 Euro pamätné
+price_eur: 3.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Francúzsko
+- Rok: 2017
+- Náklad: 10.000.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3884-1.jpg

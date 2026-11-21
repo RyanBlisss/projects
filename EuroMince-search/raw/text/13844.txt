@@ -1,0 +1,20 @@
+product_id: 13844
+url: https://www.euromince.sk/sk/2021/13844-2-euro-andorra-2021-starostlivost-o-seniorov-unc.html
+status: ok
+name: 2 Euro Andorra 2021 - Starostlivosť o seniorov (UNC)
+reference: AN2021CC02
+categories: 2 Euro pamätné, 2021
+price_eur: 22.5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Andorra
+- Rok: 2021
+- Náklad: 70.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13844-1.jpg

@@ -1,0 +1,19 @@
+product_id: 10547
+url: https://www.euromince.sk/sk/sypane-sady/10547-holandsko-2015-sada-8-minci-viliam-alexander-znacka-keen-bruinsma-unc.html
+status: ok
+name: Holandsko 2015 sada 8 mincí Viliam Alexander značka Keen Bruinsma (UNC)
+reference: NL2015SS02
+categories: Sypané sady
+price_eur: 99
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Holandsko
+- Rok: 2015
+- Náklad: 7000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10547-1.jpg

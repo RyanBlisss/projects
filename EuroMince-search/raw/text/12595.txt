@@ -1,0 +1,19 @@
+product_id: 12595
+url: https://www.euromince.sk/sk/katalog/12595-turecko-1-nova-lira-2005-2008-unc.html
+status: ok
+name: Turecko 1 nová líra 2005-2008 (UNC)
+reference: WC09AZ2021
+categories: none
+price_eur: 3
+availability: Posledné kusy na sklade
+description_on_page: Turecká líra = 100 Kurus bola predstavená v roku 1923 po páde otománskej líry. Platila až do roku 2005, keď po denominácii odstránili šesť núl z nominálnej hodnoty. Mince sú 1, 5, 10, 25, 50 kurus a ₺1.
+facts:
+- Nominálna hodnota: 1
+- Mena: Lira (TRY) / kurus
+- Krajina: Turecko
+- Rok: 2005-2008
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.1169
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12595-1.jpg

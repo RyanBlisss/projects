@@ -1,0 +1,23 @@
+product_id: 14746
+url: https://www.euromince.sk/sk/rakusko/14746-20-euro-rakusko-2004-sms-ferdinand-max-proof.html
+status: ok
+name: 20 Euro Rakúsko 2004 S.M.S. Ferdinand Max (Proof)
+reference: AT2004XC88
+categories: 20 Euro pamätné, Rakúsko
+price_eur: 29
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Rakúsko
+- Rok: 2004
+- Náklad: 50.000
+- Kvalita: Proof
+- Prevedenie: 900 /1000 Ag
+- Hmotnosť: 20 g
+- Balenie: Kapsula
+- Iné: 34 mm
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14746-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14746-2.jpg

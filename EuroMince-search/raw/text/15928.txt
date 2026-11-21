@@ -1,0 +1,20 @@
+product_id: 15928
+url: https://www.euromince.sk/sk/2-euro-pamatne/15928-2-euro-litva-2023-spolocne-za-ukrajinu-unc.html
+status: ok
+name: 2 Euro Litva 2023 - Spoločne za Ukrajinu (UNC)
+reference: LI2023CC01
+categories: 2 Euro pamätné
+price_eur: 3.5
+availability: Na sklade
+description_on_page: Minca je venovaná regiónu Suvalkija (Sūduva). Na minci je vyobrazený býk z oboch strán zdobený dubovými ratolesťami so žaluďmi . V spodnej časti je stuha s nápisom VIENYBĖ TEŽYDI (JEDNOTA ROZKVIETNUTIE). Dubové konáre symbolizujú bohatú históriu regiónu, ktorá siaha až do pohanských čias litovského štátu. Býk bol v minulosti najrozšírenejším živočíchom v tomto regióne. Kompozícia je doplnená nápisom LIETUVA (Litva), rokom vydania 2022, nápisom SUVALKIJA a značkou litovskej mincovne.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Litva
+- Rok: 2023
+- Náklad: 500.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Dátum emisie: 21.3.2023
+- Mincovňa: Národná mincovňa Litva - Vilnius
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15928-1.jpg

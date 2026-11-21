@@ -1,0 +1,20 @@
+product_id: 4805
+url: https://www.euromince.sk/sk/2-cent-obehove/4805-2-cent-irsko-2011-unc.html
+status: ok
+name: 2 cent Írsko 2011 (UNC)
+reference: IR2011OC07
+categories: 2 cent obehové
+price_eur: 4
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Írsko
+- Rok: 2011
+- Náklad: 4.700.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Írska mincovňa Dublin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4805-1.jpg

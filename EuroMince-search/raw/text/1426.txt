@@ -1,0 +1,20 @@
+product_id: 1426
+url: https://www.euromince.sk/sk/2-euro-pamatne/1426-2-euro-litva-2015-aciu-litovsky-jazyk-unc.html
+status: ok
+name: 2 Euro Litva 2015 - Aciu: litovský jazyk (UNC)
+reference: LI2015CC02
+categories: 2 Euro pamätné
+price_eur: 3.5
+availability: Na sklade
+description_on_page: Na minci je vybrazené slovo „AČIŪ“ (ĎAKUJEM) – jedno z najkrajších slov v litovskom jazyku. Návrhu používa originálny litovský typ písma, ktorý bol špeciálne vytvorený na základe latinského typu písma pri príležitosti storočnice obrody litovskej tlače. Všetky písmená sú zobrazené na pozadí slova „AČIŪ“ a naaranžované do oblaku kľúčových slov. V spodnej časti sa nachádza názov vydávajúcej krajiny „LIETUVA“ a pod ním rok „2015“. Vpravo dole pod slovom „AČIŪ“ sa nachádza značka litovskej mincovne.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Litva
+- Rok: 2015
+- Náklad: 1.000.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Dátum emisie: 17.11.2015
+- Mincovňa: Národná mincovňa Litva - Vilnius
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1426-1.jpg

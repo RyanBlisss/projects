@@ -1,0 +1,19 @@
+product_id: 17496
+url: https://www.euromince.sk/sk/katalog/17496-predpredaj-2-euro-estonsko-2024-nevaedza-polna-unc.html
+status: ok
+name: 2 Euro Estónsko 2024 - Nevädza poľná (UNC)
+reference: ET2024CC01
+categories: none
+price_eur: 3
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Estónsko
+- Rok: 2024
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Národná mincovňa Litva - Vilnius
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17496-1.jpg

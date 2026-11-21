@@ -1,0 +1,3 @@
+product_id: 17571
+url: https://www.euromince.sk/sk/katalog/17571-2-euro-grecko-2016-klastor-arkadi-v-farebna-unc.html
+status: 404, the sitemap lists this URL but the page is gone

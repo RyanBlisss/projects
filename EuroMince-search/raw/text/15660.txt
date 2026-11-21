@@ -1,0 +1,18 @@
+product_id: 15660
+url: https://www.euromince.sk/sk/katalog/15660-chorvatsko-9-minci-2022-posledna-sada-kun-bu.html
+status: ok
+name: Chorvátsko 9 mincí 2022 posledná sada kún (BU)
+reference: WC31UST199
+categories: none
+price_eur: 24.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Mena: Kuna (HRK)
+- Krajina: Chorvátsko
+- Rok: 2022
+- Kvalita: BU
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15660-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15660-2.jpg

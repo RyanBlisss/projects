@@ -1,0 +1,19 @@
+product_id: 6825
+url: https://www.euromince.sk/sk/2013/6825-2-euro-grecko-2013-2400-rokov-platonovej-akademie-so-znamkou-bu.html
+status: ok
+name: 2 Euro Grécko 2013 - 2400 rokov Platónovej Akadémie so známkou (BU)
+reference: GR2013CK02
+categories: 2 Euro BU karty, 2013
+price_eur: 19
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Grécko
+- Rok: 2013
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6825-1.jpg

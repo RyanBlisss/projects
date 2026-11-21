@@ -1,0 +1,19 @@
+product_id: 1769
+url: https://www.euromince.sk/sk/1-cent-obehove/1769-1-cent-nemecko-2015-j-unc.html
+status: ok
+name: 1 cent Nemecko 2015 "J" (UNC)
+reference: GE2015OC58
+categories: 1 cent obehové
+price_eur: 2
+availability: Vypredané
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Nemecko
+- Rok: 2015
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "J" - Hamburg
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1769-1.jpg

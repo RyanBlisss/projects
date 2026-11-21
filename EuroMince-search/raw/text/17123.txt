@@ -1,0 +1,21 @@
+product_id: 17123
+url: https://www.euromince.sk/sk/katalog/17123-20-euro-finsko-2023-socialne-a-zdravotne-sluzby-proof.html
+status: ok
+name: 20 Euro Fínsko 2023 - Sociálne a zdravotné služby (Proof)
+reference: FI2023XC03
+categories: none
+price_eur: 139
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Fínsko
+- Rok: 2023
+- Náklad: 1.400
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 25,5 g / 38,6 mm
+- Mincovňa: Suomen Moneta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17123-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17123-2.jpg

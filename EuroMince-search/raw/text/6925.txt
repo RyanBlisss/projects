@@ -1,0 +1,19 @@
+product_id: 6925
+url: https://www.euromince.sk/sk/sypane-sady/6925-sada-8-eurominci-grecko-2018-unc.html
+status: ok
+name: Grécko 2018 sada 8 euromincí (UNC)
+reference: GR2018SS01
+categories: Sypané sady
+price_eur: 29
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Grécko
+- Rok: 2018
+- Náklad: 15.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6925-1.jpg

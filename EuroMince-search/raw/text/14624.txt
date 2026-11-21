@@ -1,0 +1,21 @@
+product_id: 14624
+url: https://www.euromince.sk/sk/malta/14624-25-euro-malta-2022-kralovna-alzbeta-bu.html
+status: ok
+name: 2,5 Euro Malta 2022 - Kráľovná Alžbeta (BU)
+reference: MT2022TC02
+categories: 2,50 Euro pamätné, Malta
+price_eur: 13.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2,50 Euro
+- Krajina: Malta
+- Rok: 2022
+- Náklad: 15.000
+- Kvalita: BU
+- Prevedenie: CuNi
+- Balenie: Karta
+- Iné: Ø 33 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14624-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14624-2.jpg

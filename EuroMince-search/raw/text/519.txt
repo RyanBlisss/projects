@@ -1,0 +1,19 @@
+product_id: 519
+url: https://www.euromince.sk/sk/1-euro-obehove/519-1-euro-vatikan-2005-sede-vacante-bu.html
+status: ok
+name: 1 Euro Vatikán 2005 Sede Vacante (BU)
+reference: VT2005OC52
+categories: 1 Euro obehové
+price_eur: 75
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Vatikan
+- Rok: 2005
+- Náklad: 60.000
+- Kvalita: BU
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/519-1.jpg

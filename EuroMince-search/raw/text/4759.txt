@@ -1,0 +1,20 @@
+product_id: 4759
+url: https://www.euromince.sk/sk/20-cent-obehove/4759-20-cent-vatikan-2004-jan-pavol-ii-bu.html
+status: ok
+name: 20 cent Vatikán 2004 Ján Pavol II (BU)
+reference: VT2004OC04
+categories: 20 cent obehové
+price_eur: 13
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Vatikan
+- Rok: 2004
+- Náklad: 85.000
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4759-1.jpg

@@ -1,0 +1,18 @@
+product_id: 10410
+url: https://www.euromince.sk/sk/nemecko/10410-nemecko-2020-f-sada-9-minci-bu.html
+status: ok
+name: Nemecko 2020 "F" sada 9 mincí (BU)
+reference: GE2020ST03
+categories: Oficiálne sady, Nemecko
+price_eur: 15.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Nemecko
+- Rok: 2020
+- Kvalita: BU
+- Balenie: Karta
+- Iné: "F" - Stuttgart
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10410-1.jpg

@@ -1,0 +1,22 @@
+product_id: 9422
+url: https://www.euromince.sk/sk/usa-stvrtaky/9422-25-cent-usa-2002-louisiana-d-unc.html
+status: ok
+name: 25 cent USA 2002 Louisiana "D" (UNC)
+reference: US2002QD028
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 1.55
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 2002
+- Náklad: 402.204.000
+- Kvalita: UNC
+- Prevedenie: 91,67% Copper - 8,33% Nickel
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm
+- Mincovňa: Denver
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9422-1.jpg

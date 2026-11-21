@@ -1,0 +1,3 @@
+product_id: 12716
+url: https://www.euromince.sk/sk/rusko/12716-rusko-10-rublov-2020-metallurgist-mmd-unc.html
+status: 404, the sitemap lists this URL but the page is gone

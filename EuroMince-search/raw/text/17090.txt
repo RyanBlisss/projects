@@ -1,0 +1,20 @@
+product_id: 17090
+url: https://www.euromince.sk/sk/katalog/17090-25-euro-malta-2023-malta-karnival-bu.html
+status: ok
+name: 2,5 Euro Malta 2023 - Malta Karnival (BU)
+reference: MT2024TC01
+categories: none
+price_eur: 14.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2.50 Euro
+- Krajina: Malta
+- Rok: 2024
+- Náklad: 15.000
+- Kvalita: BU
+- Balenie: Karta
+- Iné: Ø 33 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17090-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17090-2.jpg

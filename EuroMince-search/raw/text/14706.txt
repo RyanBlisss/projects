@@ -1,0 +1,20 @@
+product_id: 14706
+url: https://www.euromince.sk/sk/2022/14706-2-euro-belgicko-2022-zdravotna-starostlivost-proof.html
+status: ok
+name: 2 Euro Belgicko 2022 - Zdravotná starostlivosť (Proof)
+reference: BE2022CP02
+categories: 2 Euro proof, 2022
+price_eur: 32.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Belgicko
+- Rok: 2022
+- Náklad: 5.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14706-1.jpg

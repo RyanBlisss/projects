@@ -1,0 +1,23 @@
+product_id: 14117
+url: https://www.euromince.sk/sk/rakusko/14117-10-euro-rakusko-2010-untersberg-proof.html
+status: ok
+name: 10 Euro Rakúsko 2010 Untersberg (Proof)
+reference: AT2010XC05
+categories: 10 Euro pamätné, Rakúsko
+price_eur: 25
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Rakúsko
+- Rok: 2010
+- Náklad: max 40.000
+- Kvalita: Proof
+- Prevedenie: 925 Ag
+- Hmotnosť: 16 g Ag
+- Balenie: Kapsula
+- Iné: 32 mm
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14117-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14117-2.jpg

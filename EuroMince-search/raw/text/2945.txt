@@ -1,0 +1,20 @@
+product_id: 2945
+url: https://www.euromince.sk/sk/1-euro-obehove/2945-1-euro-slovinsko-2015-unc.html
+status: ok
+name: 1 Euro Slovinsko 2015 (UNC)
+reference: SL2015OC02
+categories: 1 Euro obehové
+price_eur: 5.5
+availability: Posledné kusy na sklade
+description_on_page: Slovinské euromince boli prvé s novou spoločnou stranou mince - vyobrazená modifikovaná, nová mapa Európy. Na 1 Eurovej minci je kresťanský reformátor Primož Trubar a nápis „Stati inu obstati“ (po slovensky „Stáť a obstáť“). Trubar je autorom prvej knihy vydanej v národnom jazyku.
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Slovinsko
+- Rok: 2015
+- Náklad: 13.500
+- Kvalita: BU
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2945-1.jpg

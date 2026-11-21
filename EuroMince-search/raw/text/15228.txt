@@ -1,0 +1,22 @@
+product_id: 15228
+url: https://www.euromince.sk/sk/nemecko/15228-20-euro-nemecko-2016-ernst-litfass-unc.html
+status: ok
+name: 20 Euro Nemecko 2016 - Ernst Litfass (UNC)
+reference: GE2016XC31
+categories: 20 Euro pamätné, Nemecko
+price_eur: 26.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Nemecko
+- Rok: 2016
+- Náklad: 943.000
+- Prevedenie: Ag 925
+- Hmotnosť: 18 g
+- Balenie: Zap. sáčok
+- Iné: "D" - Mníchov
+- Dátum emisie: 7.7.2016
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15228-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15228-2.jpg

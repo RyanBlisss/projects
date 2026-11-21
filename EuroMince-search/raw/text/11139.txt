@@ -1,0 +1,21 @@
+product_id: 11139
+url: https://www.euromince.sk/sk/1-cent-obehove/11139-1-cent-san-marino-2020-novy-design-unc.html
+status: ok
+name: 1 cent San Marino 2020 - Nový design (UNC)
+reference: SM2020OC08
+categories: 1 cent obehové
+price_eur: 8
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: San Marino
+- Rok: 2020
+- Náklad: 23.000
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+- Poznámka: dostupnosť len v sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11139-1.jpg

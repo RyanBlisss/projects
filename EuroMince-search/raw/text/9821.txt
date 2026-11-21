@@ -1,0 +1,20 @@
+product_id: 9821
+url: https://www.euromince.sk/sk/2018/9821-2-euro-nemecko-f-2018-berlin-scharlottenburg-bu.html
+status: ok
+name: 2 Euro Nemecko "F" 2018 - Berlin:  Scharlottenburg (BU)
+reference: GE2018CK03
+categories: 2 Euro BU karty, 2018
+price_eur: 55
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Nemecko
+- Rok: 2018
+- Náklad: 300
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Iné: "F" - Stuttgart
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9821-1.jpg

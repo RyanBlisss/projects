@@ -1,0 +1,22 @@
+product_id: 12819
+url: https://www.euromince.sk/sk/5-euro-pamatne/12819-5-euro-lotyssko-2015-poziarnici-proof.html
+status: ok
+name: 5 Euro Lotyšsko 2015 - Požiarníci (Proof)
+reference: LT2015AG13
+categories: 5 Euro pamätné
+price_eur: 36
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Lotyšsko
+- Rok: 2015
+- Náklad: 10.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 22 g
+- Balenie: Kapsula
+- Iné: 35 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12819-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12819-2.jpg

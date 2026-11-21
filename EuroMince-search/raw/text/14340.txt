@@ -1,0 +1,22 @@
+product_id: 14340
+url: https://www.euromince.sk/sk/holandsko/14340-10-euro-holandsko-2005-jubileum-proof.html
+status: ok
+name: 10 Euro Holandsko 2005 Jubileum (Proof)
+reference: NL2005XC81
+categories: 10 Euro pamätné, Holandsko
+price_eur: 20
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Holandsko
+- Rok: 2005
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 17,8 g
+- Balenie: Karta
+- Iné: 33 mm
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14340-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14340-2.jpg

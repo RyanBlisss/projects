@@ -1,0 +1,19 @@
+product_id: 12460
+url: https://www.euromince.sk/sk/2014/12460-nemecko-2014-j-sada-9-eurominci-bu.html
+status: ok
+name: Nemecko 2014 "J" sada 9 euromincí (BU)
+reference: GE2014ST05
+categories: Oficiálne sady, 2014
+price_eur: 16.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Nemecko
+- Rok: 2014
+- Kvalita: BU
+- Balenie: Karta
+- Iné: "J" - Hamburg
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12460-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12460-2.jpg

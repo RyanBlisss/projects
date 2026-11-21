@@ -1,0 +1,20 @@
+product_id: 13311
+url: https://www.euromince.sk/sk/1-cent-obehove/13311-1-cent-slovinsko-2020-unc.html
+status: ok
+name: 1 cent Slovinsko 2020 (UNC)
+reference: SL2020OC08
+categories: 1 cent obehové
+price_eur: 0.5
+availability: Na sklade
+description_on_page: Slovinské euromince boli prvé s novou spoločnou stranou mince - vyobrazená modifikovaná, nová mapa Európy. Na 1 centovej minci je bocian (prevzatý z 20 SIT), ktorý symbolizuje narodenie a dlhý život.
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Slovinsko
+- Rok: 2020
+- Náklad: 7.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13311-1.jpg

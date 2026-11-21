@@ -1,0 +1,23 @@
+product_id: 5278
+url: https://www.euromince.sk/sk/taliansko/5278-5-euro-taliansko-2010-100-rokov-alfa-romeo-bu.html
+status: ok
+name: 5 Euro Taliansko 2010 - 100 rokov Alfa Romeo (BU)
+reference: IT2010VC01
+categories: 5 Euro pamätné, Taliansko
+price_eur: 99
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Taliansko
+- Rok: 2010
+- Náklad: 17.000
+- Kvalita: BU
+- Prevedenie: Ag 925
+- Hmotnosť: 18 g
+- Balenie: Karta
+- Iné: 32 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5278-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5278-2.jpg

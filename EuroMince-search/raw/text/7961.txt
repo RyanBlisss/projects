@@ -1,0 +1,19 @@
+product_id: 7961
+url: https://www.euromince.sk/sk/2018/7961-sada-8-talianskych-minci-2018-unc.html
+status: ok
+name: Sada 8 talianskych mincí 2018 (UNC)
+reference: IT2018SS01
+categories: Sypané sady, 2018
+price_eur: 29
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Taliansko
+- Rok: 2018
+- Náklad: 20.000
+- Kvalita: BU
+- Balenie: Blister
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7961-1.jpg

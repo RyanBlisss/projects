@@ -1,0 +1,20 @@
+product_id: 3057
+url: https://www.euromince.sk/sk/finsko/3057-5-euro-finsko-2015-satakunta-bobor-unc.html
+status: ok
+name: 5 Euro Fínsko 2015 - Satakunta - Bobor (UNC)
+reference: FI2015VC04
+categories: 5 Euro pamätné, Fínsko
+price_eur: 8.4
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Fínsko
+- Rok: 2015
+- Náklad: 35.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3057-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3057-2.jpg

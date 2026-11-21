@@ -1,0 +1,21 @@
+product_id: 1749
+url: https://www.euromince.sk/sk/2-euro-pamatne/1749-2-euro-nemecko-2016-j-sasko-zwinger-v-drazdanoch-unc.html
+status: ok
+name: 2 Euro Nemecko 2016 "J" Sasko: Zwinger v Dražďanoch (UNC)
+reference: GE2016CC51
+categories: 2 Euro pamätné
+price_eur: 3.9
+availability: Vypredané
+description_on_page: Zwinger v Drážďanoch je jedna z popredných barokových pamiatok v Nemecku. Postavil ho August Silný v 17. storočí. V súčasnosti sa v paláci nachádza jedna z najväčších zbierok porcelánu, slávne obrazy maliarov Raffaela, Holneina a Cranacha, ďalej zbierka strelných a kostných zbraní a zbierka brnení. V roku 1945 bol palác Zwinger pri bombardovaní Drážďan značne poškodený, no po skončení vojny bol zrekonštruovaný. Názov paláca je odvodený z nemeckého slova Zwinger (čo znamená parkán); palác totiž leží v miestach pôvodných mestských hradieb.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Nemecko
+- Rok: 2016
+- Náklad: 30.000.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Iné: "J" - Hamburg
+- Dátum emisie: 02/2015
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1749-1.jpg

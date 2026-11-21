@@ -1,0 +1,23 @@
+product_id: 14733
+url: https://www.euromince.sk/sk/rakusko/14733-10-euro-rakusko-2012-styria-graz-proof.html
+status: ok
+name: 10 Euro Rakúsko 2012 Styria - Graz (Proof)
+reference: AT2012XC66
+categories: 10 Euro pamätné, Rakúsko
+price_eur: 19
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Rakúsko
+- Rok: 2012
+- Náklad: 30.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 16 g / 17,3 g
+- Balenie: Etui
+- Iné: 32 mm
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14733-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14733-2.jpg

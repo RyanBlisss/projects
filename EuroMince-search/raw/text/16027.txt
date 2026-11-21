@@ -1,0 +1,18 @@
+product_id: 16027
+url: https://www.euromince.sk/sk/2023/16027-2-euro-taliansko-2023-talianske-vzdusne-sily-iii-farebna-unc.html
+status: ok
+name: 2 Euro Taliansko 2023 - Talianske vzdušné sily III. (farebná UNC)
+reference: IT2023FCT03
+categories: 2 Euro farebné, 2023
+price_eur: 9.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2023
+- Kvalita: UNC
+- Prevedenie: Farebné (vnútorná časť národnej strany farebne zvýraznená)
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16027-1.jpg

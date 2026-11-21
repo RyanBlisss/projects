@@ -1,0 +1,17 @@
+product_id: 17171
+url: https://www.euromince.sk/sk/katalog/17171-2-euro-luxembursko-2024-175-vyrocie-umrtia-velkovojvodu-guillauma-farebna-unc.html
+status: ok
+name: 2 Euro Luxembursko 2024 - 175. výročie úmrtia veľkovojvodu Guillauma (farebná UNC)
+reference: LX2024FCT01
+categories: none
+price_eur: 17.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Krajina: Luxemb.
+- Rok: 2024
+- Kvalita: UNC
+- Prevedenie: Farebné (vnútorná časť národnej strany farebne zvýraznená)
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17171-1.jpg

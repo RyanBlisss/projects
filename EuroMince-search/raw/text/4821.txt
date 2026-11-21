@@ -1,0 +1,20 @@
+product_id: 4821
+url: https://www.euromince.sk/sk/2-euro-pamatne/4821-2-euro-malta-2017-hagar-qim-unc.html
+status: ok
+name: 2 Euro Malta 2017 Hagar Qim (UNC)
+reference: MT2017CC04
+categories: 2 Euro pamätné
+price_eur: 4.5
+availability: Na sklade
+description_on_page: Pamiatka Hagar Qim pochádza z neskoršieho neolitu, asi 3000 pred Kr., rozmeru 40 x 40 m. Skladá sa z troch chrámov, ktoré sa nachádzajú osamotené na južnom pobreží oproti ostrovčeku Filfla Island. Do múrov je zabudovaný najväčší monolit maltských chrámov (3 x 6 m, hmotnosť 60 ton). Minca je súčasťou série Historické pamiatky Malty.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Malta
+- Rok: 2017
+- Náklad: 350.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4821-1.jpg

@@ -1,0 +1,19 @@
+product_id: 11476
+url: https://www.euromince.sk/sk/2-euro-pamatne/11476-2-euro-san-marino-2011-500-rokov-od-narodenia-vasariho-unc.html
+status: ok
+name: 2 Euro San Marino 2011 - 500 rokov od narodenia Vasariho (UNC)
+reference: SM2011CC01
+categories: 2 Euro pamätné
+price_eur: 33
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: San Marino
+- Rok: 2011
+- Náklad: 130.000
+- Kvalita: BU
+- Balenie: Kapsula
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11476-1.jpg

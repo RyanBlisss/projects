@@ -1,0 +1,18 @@
+product_id: 4038
+url: https://www.euromince.sk/sk/sypane-sady/4038-sada-8-nemeckych-minci-d-2017-unc.html
+status: ok
+name: Sada 8 nemeckých mincí "D" 2017 (UNC)
+reference: GE2017SS12
+categories: Sypané sady
+price_eur: 14.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Nemecko
+- Rok: 2017
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: "D" - Mníchov
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4038-1.jpg

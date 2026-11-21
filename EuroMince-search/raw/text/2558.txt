@@ -1,0 +1,21 @@
+product_id: 2558
+url: https://www.euromince.sk/sk/2-euro-pamatne/2558-2-euro-belgicko-2016-dieta-v-nudzi-unc.html
+status: ok
+name: 2 Euro Belgicko 2016 - Dieťa v núdzi (UNC)
+reference: BE2016CC10
+categories: 2 Euro pamätné
+price_eur: 13.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Belgicko
+- Rok: 2016
+- Náklad: 2.000.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 05 / 2016
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2558-1.jpg

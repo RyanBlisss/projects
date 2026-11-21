@@ -1,0 +1,20 @@
+product_id: 12830
+url: https://www.euromince.sk/sk/2008/12830-2-euro-luxembursko-2008-henri-a-zamok-chateau-de-berg-proof.html
+status: ok
+name: 2 Euro Luxembursko 2008 - Henri a zámok „Château de Berg“  (Proof)
+reference: LX2008CP01
+categories: 2 Euro proof, 2008
+price_eur: 49
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Luxemb.
+- Rok: 2008
+- Náklad: 2500
+- Kvalita: Proof
+- Prevedenie: Severské zlato
+- Balenie: Kapsula
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12830-1.jpg

@@ -1,0 +1,23 @@
+product_id: 7713
+url: https://www.euromince.sk/sk/slovensko/7713-10-euro-slovensko-2015-karpatske-bukove-pralesy-proof.html
+status: ok
+name: 10 Euro Slovensko 2015 Karpatské bukové pralesy (Proof)
+reference: SK2015AG17
+categories: 10 Euro pamätné, Slovensko
+price_eur: 45
+availability: Vypredané
+description_on_page: Karpatské bukové pralesy sú cezhraničnou lokalitou svetového prírodného dedičstva, ktorá pozostáva z desiatich samostatných lokalít. Z nich sa štyri nachádzajú na území Slovenska a šesť na území Ukrajiny. Na Slovensku sú to prales Vihorlat, Havešová, Rožok a Stužica. Prvá z lokalít je súčasťou Chránenej krajinnej oblasti Vihorlat, ostatné sú súčasťou Národného parku Poloniny. Karpatské bukové pralesy vytvárajú reťaz ostrovov pôvodného prírodného lesa a ponúkajú široké zastúpenie ukážok pralesa. Predstavujú významnú celosvetovú genetickú banku buka. Pýšia sa stromami rekordných rozmerov, rastú tam jedince s mimoriadnou hrúbkou kmeňa a výškou až 58 m, čo je najväčšia nameraná výška u buka v celosvetovom meradle. Ich zápis do Zoznamu svetového kultúrneho a prírodného dedičstva UNESCO schválil Výbor svetového dedičstva 28. júna 2007 a v roku 2011 zápis rozšíril o päť lokalít v Nemecku pod názvom Karpatské bukové pralesy a staré bukové lesy Nemecka Lícna strana: Na líci mince je zobrazený rys ostrovid v prostredí bukového pralesa. Pri spodnom okraji mince je štátny znak Slovenskej republiky. Vľavo od neho je názov štátu SLOVENSKO, pod ktorým je letopočet 2015. Označenie nominálnej hodnoty 10 EURO je v hornej časti mincového poľa. Rubová strana: Na rube mince sú zobrazené odumreté kmene stromov – buka lesného a jedle bielej, ktoré sú kompozične doplnené mladým olisteným bukom s čiaškami plodov. V ľavej časti mincového poľa sú nápisy SVETOVÉ PRÍRODNÉ DEDIČSTVO a KARPATSKÉ BUKOVÉ PRALESY. Značka Mincovne Kremnica a štylizované iniciálky mena a priezviska autora výtvarného návrhu mince Karola Lička „KL“ sú umiestnené v pravej spodnej časti mincového poľa. Viac informácií
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Slovensko
+- Rok: 2015
+- Náklad: max 10.000
+- Kvalita: Proof
+- Prevedenie: Ag 900/1000
+- Hmotnosť: 18 g
+- Balenie: Etui
+- Dátum emisie: 23.3.2015
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7713-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7713-2.jpg

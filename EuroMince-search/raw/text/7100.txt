@@ -1,0 +1,20 @@
+product_id: 7100
+url: https://www.euromince.sk/sk/2-euro-obehove/7100-2-euro-vatikan-2010-benedikt-xvi-bu.html
+status: ok
+name: 2 Euro Vatikán 2010 Benedikt XVI. (BU)
+reference: VT2010OC01
+categories: 2 Euro obehové
+price_eur: 59
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Vatikan
+- Rok: 2010
+- Náklad: 94.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Kapsula
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7100-1.jpg

@@ -1,0 +1,19 @@
+product_id: 16251
+url: https://www.euromince.sk/sk/oficialne-sady/16251-belgicko-2023-sada-10-minci-eupen-bu.html
+status: ok
+name: Belgicko 2023 sada 10 mincí - Eupen (BU)
+reference: BE2023ST02
+categories: Oficiálne sady
+price_eur: 33.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 8,88 Euro
+- Krajina: Belgicko
+- Rok: 2023
+- Náklad: 7.500
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16251-1.jpg

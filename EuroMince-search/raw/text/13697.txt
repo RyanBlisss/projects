@@ -1,0 +1,22 @@
+product_id: 13697
+url: https://www.euromince.sk/sk/rakusko/13697-3-euro-rakusko-2021-argentinosaurus-unc.html
+status: ok
+name: 3 Euro Rakúsko 2021 - Argentinosaurus (UNC)
+reference: AT2021XC85
+categories: 3 Euro pamätné, Rakúsko
+price_eur: 17.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3 Euro
+- Krajina: Rakúsko
+- Rok: 2021
+- Náklad: 65.000
+- Kvalita: BU
+- Prevedenie: CuNi 25
+- Hmotnosť: 16 g
+- Iné: 34 mm
+- Dátum emisie: 15.9.2021
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13697-1.jpg

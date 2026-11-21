@@ -1,0 +1,21 @@
+product_id: 5280
+url: https://www.euromince.sk/sk/2014/5280-sada-8-minci-andorra-2014-proof.html
+status: ok
+name: Andorra 2014 sada 8 mincí (Proof)
+reference: AN2014ST51
+categories: Oficiálne sady, 2014
+price_eur: 200
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Andorra
+- Rok: 2014
+- Náklad: 3000
+- Kvalita: Proof
+- Balenie: Folder
+- Dátum emisie: 15.01.2015
+- Emisná cena: 3,88
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5280-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5280-2.jpg

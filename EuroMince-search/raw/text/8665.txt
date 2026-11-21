@@ -1,0 +1,21 @@
+product_id: 8665
+url: https://www.euromince.sk/sk/50-cent-karty/8665-50-cent-vatikan-2019-oficialna-karta-no-10-bu.html
+status: ok
+name: 50 cent Vatikán 2019 oficiálna karta No. 10 (BU)
+reference: VT2019OCK71
+categories: 50 cent karty
+price_eur: 6.25
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Vatikan
+- Rok: 2019
+- Náklad: 60.000
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Karta
+- Emisná cena: 4 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8665-1.jpg

@@ -1,0 +1,20 @@
+product_id: 11938
+url: https://www.euromince.sk/sk/5-cent-obehove/11938-5-cent-andorra-2020-unc.html
+status: ok
+name: 5 cent Andorra 2020 (UNC)
+reference: AN2020OC06
+categories: 5 cent obehové
+price_eur: 9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Andorra
+- Rok: 2020
+- Náklad: 12.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11938-1.jpg

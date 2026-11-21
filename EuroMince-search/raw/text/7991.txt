@@ -1,0 +1,21 @@
+product_id: 7991
+url: https://www.euromince.sk/sk/2019/7991-2-euro-irsko-2019-100-vyrocie-prveho-stretnutia-v-dail-eireann-unc.html
+status: ok
+name: 2 Euro Írsko 2019 - 100. výročie prvého stretnutia v Dáil Éireann (UNC)
+reference: IR2019CC01
+categories: 2 Euro pamätné, 2019
+price_eur: 5
+availability: Vypredané
+description_on_page: Dáil Éireann (Írske zhromaždenie) je hlavná komora írskej zákonodarnej moci Oireachtas. Dáil Éireann je volený priamo a najmenej raz za päť rokov. Jeho moc je obmedzená írskou ústavou - má možnosť prijímať zákony, menovať a odvolávať predsedu vlády. Od roku 1922 Dáil Éireann zasadá v Leinster House v Dubline.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Írsko
+- Rok: 2019
+- Náklad: 1.000.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Dátum emisie: 01/2019
+- Mincovňa: Írska mincovňa Dublin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7991-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7991-2.jpg

@@ -1,0 +1,20 @@
+product_id: 8155
+url: https://www.euromince.sk/sk/2018/8155-2-euro-vatikan-2018-numisbrief-pater-pio-bu.html
+status: ok
+name: 2 Euro Vatikán 2018 Numisbrief - Páter Pio (BU)
+reference: VT2018CK50
+categories: 2 Euro BU karty, 2018
+price_eur: 55
+availability: Vypredané
+description_on_page: Svätý Pio z Pietrelciny (niekedy aj Páter Pio či Otec Pio, rodným menom Francesco Forgione) bol taliansky kapucínsky kňaz a svätec. Do františkánskeho rádu kapucínov vstúpil v roku 1903. Od roku 1918 sa na jeho tele objavili stigmy, kvôli čomu ho začalo vyhľadávať stále viac ľudí. Kvôli rozruchu okolo neho mu bola obmedzovaná činnosť. Bol obľúbený ako spovedník a duchovný vodca. Pápež Ján Pavol II. ho v roku 2002 vyhlásil za svätého.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Vatikan
+- Rok: 2018
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8155-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8155-2.jpg

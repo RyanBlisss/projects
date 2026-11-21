@@ -1,0 +1,22 @@
+product_id: 12031
+url: https://www.euromince.sk/sk/usa-stvrtaky/12031-25-cent-usa-2003-alabama-s-proof.html
+status: ok
+name: 25 cent USA 2003 Alabama "S" (Proof)
+reference: US2003QD597
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 2.95
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 2003
+- Náklad: 3.408.516
+- Kvalita: Proof
+- Prevedenie: 91,67% Copper - 8,33% Nickel
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm
+- Mincovňa: San Francisco
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12031-1.jpg

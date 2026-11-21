@@ -1,0 +1,21 @@
+product_id: 14651
+url: https://www.euromince.sk/sk/2022/14651-2-euro-san-marino-2022-piero-della-francesca-bu.html
+status: ok
+name: 2 Euro San Marino 2022 - Piero Della Francesca (BU)
+reference: SM2022CK01
+categories: 2 Euro BU karty, 2022
+price_eur: 44.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: San Marino
+- Rok: 2022
+- Náklad: 54.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14651-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14651-2.jpg

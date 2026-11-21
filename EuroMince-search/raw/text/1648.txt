@@ -1,0 +1,21 @@
+product_id: 1648
+url: https://www.euromince.sk/sk/10-cent-obehove/1648-10-cent-luxembursko-2002-unc.html
+status: ok
+name: 10 cent Luxembursko 2002 (UNC)
+reference: LX2002OC05
+categories: 10 cent obehové
+price_eur: 0.6
+availability: Na sklade
+description_on_page: Na všetkých luxemburských minciach je portrét Jeho kráľovskej výsosti veľkovojvodu Henriho. Henri Albert Gabriel Felix Marie Guillaume je hlava stavu Luxemburska od 7. októbra 2000 . Je najstarším synom veľkovojvodu Jeana Luxemburska a veľkokňažnej Josephine-Charlotte. Designer: Yvette Gastauer-Claire
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Luxemb.
+- Rok: 2002
+- Náklad: 25.117.500
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Dátum emisie: 10.12.2013
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1648-1.jpg

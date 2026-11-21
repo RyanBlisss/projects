@@ -1,0 +1,19 @@
+product_id: 17219
+url: https://www.euromince.sk/sk/katalog/17219-holandsko-2019-sada-8-minci-den-mincovne-bu.html
+status: ok
+name: Holandsko 2019 sada 8 mincí Deň mincovne (BU)
+reference: NL2019ST53
+categories: none
+price_eur: 34.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Holandsko
+- Rok: 2019
+- Náklad: 2.019
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17219-1.jpg

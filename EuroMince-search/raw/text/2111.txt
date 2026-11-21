@@ -1,0 +1,20 @@
+product_id: 2111
+url: https://www.euromince.sk/sk/20-cent-obehove/2111-20-cent-vatikan-2012-bu.html
+status: ok
+name: 20 cent Vatikán 2012 (BU)
+reference: VT2012OC04
+categories: 20 cent obehové
+price_eur: 6
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Vatikan
+- Rok: 2012
+- Náklad: 88.000
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Kapsula
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2111-1.jpg

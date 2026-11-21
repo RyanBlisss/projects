@@ -1,0 +1,20 @@
+product_id: 11002
+url: https://www.euromince.sk/sk/oficialne-sady/11002-lotyssko-2020-sada-9-eurominci-bu.html
+status: ok
+name: Lotyšsko 2020 sada 9 euromincí (BU)
+reference: LT2020ST01
+categories: Oficiálne sady
+price_eur: 37.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Lotyšsko
+- Rok: 2020
+- Náklad: 7.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Staatliche Münzen Baden-Württemberg, Germany
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11002-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11002-2.jpg

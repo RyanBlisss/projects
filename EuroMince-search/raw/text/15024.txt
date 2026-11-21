@@ -1,0 +1,22 @@
+product_id: 15024
+url: https://www.euromince.sk/sk/spanielsko/15024-10-euro-spanielsko-2022-20-rokov-euromeny-proof.html
+status: ok
+name: 10 Euro Španielsko 2022 - 20 rokov euromeny (Proof)
+reference: SP2022XC03
+categories: 10 Euro pamätné, Španielsko
+price_eur: 69.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Španielsko
+- Rok: 2022
+- Náklad: 7.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 27 g
+- Balenie: Etui
+- Iné: 40 mm
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15024-1.jpg

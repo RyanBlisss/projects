@@ -1,0 +1,21 @@
+product_id: 7507
+url: https://www.euromince.sk/sk/san-marino/7507-sada-10-minci-san-marino-2018-proof.html
+status: ok
+name: Sada 10 mincí San Marino 2018  (Proof)
+reference: SM2018PS01
+categories: Oficiálne sady, San Marino
+price_eur: 259
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 7,88 Euro
+- Krajina: San Marino
+- Rok: 2018
+- Náklad: 2.600
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7507-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7507-2.jpg

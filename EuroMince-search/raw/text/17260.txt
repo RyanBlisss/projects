@@ -1,0 +1,19 @@
+product_id: 17260
+url: https://www.euromince.sk/sk/katalog/17260-spanielsko-2024-sada-8-eurominci-unc.html
+status: ok
+name: Španielsko 2024 sada 8 euromincí (UNC)
+reference: SP2024SS01
+categories: none
+price_eur: 6.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Španielsko
+- Rok: 2024
+- Kvalita: UNC
+- Hmotnosť: 43 g
+- Balenie: Blister
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17260-1.jpg

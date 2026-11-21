@@ -1,0 +1,20 @@
+product_id: 14968
+url: https://www.euromince.sk/sk/2007/14968-2-euro-nemecko-2007-meklenbursko-predpomoransko-zamok-mecklenburg-vorpommern-proof.html
+status: ok
+name: 2 Euro Nemecko 2007 - Meklenbursko-Predpomoransko: zámok Mecklenburg-Vorpommern (Proof)
+reference: GE2007CP01
+categories: 2 Euro proof, 2007
+price_eur: 42
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Nemecko
+- Rok: 2007
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Kapsula
+- Iné: ADFGJ sada
+- Dátum emisie: 02.02.2007
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14968-1.jpg

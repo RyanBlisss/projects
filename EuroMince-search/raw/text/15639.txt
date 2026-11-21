@@ -1,0 +1,20 @@
+product_id: 15639
+url: https://www.euromince.sk/sk/slovensko/15639-slovensko-2023-sada-minci-30-vyrocie-vzniku-sr-proof-like.html
+status: ok
+name: Slovensko 2023 sada mincí - 30. výročie vzniku SR (Proof like)
+reference: SK2023ST03
+categories: Oficiálne sady, Slovensko
+price_eur: 44.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovensko
+- Rok: 2023
+- Náklad: 1.400
+- Kvalita: Proof
+- Balenie: Etui
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15639-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15639-2.jpg

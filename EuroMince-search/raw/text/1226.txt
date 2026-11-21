@@ -1,0 +1,19 @@
+product_id: 1226
+url: https://www.euromince.sk/sk/1-euro-obehove/1226-1-euro-finsko-2015-unc.html
+status: ok
+name: 1 Euro Fínsko 2015 (UNC)
+reference: FI2015OC02
+categories: 1 Euro obehové
+price_eur: 4
+availability: Vypredané
+description_on_page: Výroba fínskych e uromincí začala na jeseň 1998 . Designerom 1 Eurove j mince bol Pertti Mäkinen, ktorý sa rozhodol pre vyobrazenie labute spevavej, národného vtáka Fínska.
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Fínsko
+- Rok: 2015
+- Kvalita: UNC
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1226-1.jpg

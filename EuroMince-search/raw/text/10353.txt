@@ -1,0 +1,3 @@
+product_id: 10353
+url: https://www.euromince.sk/sk/2-euro-farebne/10353-2-euro-slovensko-2009-den-boja-za-slobodu-a-demokraciu-rutenium-zlato-imitacia.html
+status: 404, the sitemap lists this URL but the page is gone

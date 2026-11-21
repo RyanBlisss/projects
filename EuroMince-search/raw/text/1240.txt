@@ -1,0 +1,21 @@
+product_id: 1240
+url: https://www.euromince.sk/sk/10-cent-obehove/1240-10-cent-finsko-2013-unc.html
+status: ok
+name: 10 cent Fínsko 2013 (UNC)
+reference: FI2013OC05
+categories: 10 cent obehové
+price_eur: 1.1
+availability: Vypredané
+description_on_page: Výroba fínskych e uromincí začala na jeseň 1998 . Za design 10 centovej mince bola zodpovedná Heikki Haivaoja. a v rokoch 1998- 2013 bola len jedna malá zmena , keď v roku 2006 sa značka mincovne zmenila z M ( podľa riaditeľa mincovne - Raimo Makkonen ) na Fi . Na minci je vyobrazaný heraldický lev Fínska, ktorý sa na fínskych minciach objavuje už od šestdesiatich rokov.
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Fínsko
+- Rok: 2013
+- Náklad: 400.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Emisná cena: 10 cent
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1240-1.jpg

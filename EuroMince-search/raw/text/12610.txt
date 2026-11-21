@@ -1,0 +1,3 @@
+product_id: 12610
+url: https://www.euromince.sk/sk/rusko/12610-rusko-10-rublov-2012-belozevsk-unc.html
+status: 404, the sitemap lists this URL but the page is gone

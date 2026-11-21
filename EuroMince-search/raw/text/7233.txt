@@ -1,0 +1,22 @@
+product_id: 7233
+url: https://www.euromince.sk/sk/san-marino/7233-2-euro-san-marino-2018-bernini-bu.html
+status: ok
+name: 2 Euro San Marino 2018 - Bernini (BU)
+reference: SM2018CK05
+categories: 2 Euro BU karty, San Marino
+price_eur: 44.9
+availability: Posledné kusy na sklade
+description_on_page: Gian Lorenzo Bernini (1598-1680) bol taliansky barokový sochár, architekt a maliar, jedna z popredných osobností európskeho umenia 17. storočia. So svojím širokým umeleckým záberom sa zaradil medzi popredné osobnosti svojej doby. Patril k tým umelcom, ktorým sláva a priazeň sveta bola dopriata ešte počas života: osem pápežov ho uznávalo a vzdávalo mu hold (niektorí ho dokonca považovali za svojho priateľa); v dvadsiatichtroch rokoch sa stal prezidentom rímskej Akadémie a čoskoro nato rytierom pápežského rádu.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: San Marino
+- Rok: 2018
+- Náklad: 60.500
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 22.9.2018
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7233-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7233-2.jpg

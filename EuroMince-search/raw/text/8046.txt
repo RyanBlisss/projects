@@ -1,0 +1,19 @@
+product_id: 8046
+url: https://www.euromince.sk/sk/1-cent-obehove/8046-1-cent-rakusko-2019-unc.html
+status: ok
+name: 1 cent Rakúsko 2019 (UNC)
+reference: AT2019OC08
+categories: 1 cent obehové
+price_eur: 0.5
+availability: Vypredané
+description_on_page: Horec (lat. Gentiana) je rod rastlín z čeľade horcovité s väčšinou modrými zvoncovitými kvetmi, vyskytujúci sa najmä v horách. Je rozšírený takmer po celom svete. Na Rakúskej 1 centovke reprezentuje pozitívny vzťah Rakúska k prírode.
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Rakúsko
+- Rok: 2019
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8046-1.jpg

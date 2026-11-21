@@ -1,0 +1,24 @@
+product_id: 7993
+url: https://www.euromince.sk/sk/6-euro-pamatne/7993-6-euro-grecko-2018-rok-matematiky-proof.html
+status: ok
+name: 6 Euro Grécko 2018 - Rok matematiky (Proof)
+reference: GR2018VC01
+categories: 6 Euro pamätné
+price_eur: 89
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 6 Euro
+- Krajina: Grécko
+- Rok: 2018
+- Náklad: 1.500
+- Kvalita: Proof
+- Prevedenie: 925 Ag
+- Hmotnosť: 10 g
+- Balenie: Etui
+- Iné: Ø 28.5 mm
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7993-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7993-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7993-3.jpg

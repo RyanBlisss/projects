@@ -1,0 +1,23 @@
+product_id: 10395
+url: https://www.euromince.sk/sk/rakusko/10395-5-euro-rakusko-2018-novorocna-minca-bu.html
+status: ok
+name: 5 Euro Rakúsko 2018 Novoročná minca (BU)
+reference: AT2018VC02 
+categories: 5 Euro pamätné, Rakúsko
+price_eur: 23.5
+availability: Vypredané
+description_on_page: Pri príležitosti 650. výročia založenia Rakúskej národnej knižnice bola vydaná táto novoročná minca 2018. Vyobrazuje hlavu leva, ktorá pripomína kryt jednej z najstarších kníh v zbierke knižnice.
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Rakúsko
+- Rok: 2018
+- Náklad: 50.000
+- Kvalita: BU
+- Prevedenie: 925 Ag 
+- Hmotnosť: 8,9 g / 0,25 oz
+- Balenie: Karta
+- Iné: 28,5 mm
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10395-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10395-2.jpg

@@ -1,0 +1,19 @@
+product_id: 3946
+url: https://www.euromince.sk/sk/finsko/3946-5-euro-finsko-2010-satakunta-unc.html
+status: ok
+name: 5 Euro Fínsko 2010 - Satakunta (UNC)
+reference: FI2010VC04
+categories: 5 Euro pamätné, Fínsko
+price_eur: 9.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Fínsko
+- Rok: 2010
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3946-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3946-2.jpg

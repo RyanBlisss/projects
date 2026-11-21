@@ -1,0 +1,16 @@
+product_id: 10230
+url: https://www.euromince.sk/sk/2020/10230-litva-2020-sada-8-eurominci-unc.html
+status: ok
+name: Litva 2020 sada 8 euromincí (UNC)
+reference: LI2020SS01
+categories: Sypané sady, 2020
+price_eur: 49
+availability: Vypredané
+description_on_page: none
+facts:
+- Krajina: Litva
+- Rok: 2020
+- Kvalita: UNC
+- Balenie: Blister
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10230-1.jpg

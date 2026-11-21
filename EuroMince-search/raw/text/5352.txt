@@ -1,0 +1,20 @@
+product_id: 5352
+url: https://www.euromince.sk/sk/slovensko/5352-subor-8-slovenskych-minci-2017-bu.html
+status: ok
+name: Súbor 8 Slovenských mincí 2017 (BU)
+reference: SK2017ST07
+categories: Oficiálne sady, Slovensko
+price_eur: 18.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovensko
+- Rok: 2017
+- Náklad: 7.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5352-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5352-2.jpg

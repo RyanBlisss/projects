@@ -1,0 +1,20 @@
+product_id: 3769
+url: https://www.euromince.sk/sk/20-cent-obehove/3769-20-cent-monaco-2004-proof.html
+status: ok
+name: 20 cent Monaco 2004 (Proof)
+reference: MC2004OC04
+categories: 20 cent obehové
+price_eur: 29
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Monaco
+- Rok: 2004
+- Náklad: 14.999
+- Kvalita: Proof
+- Prevedenie: Severské zlato
+- Balenie: Kapsula
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3769-1.jpg

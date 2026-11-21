@@ -1,0 +1,18 @@
+product_id: 17308
+url: https://www.euromince.sk/sk/katalog/17308-macedonsko-5-minci-1993-2008-unc.html
+status: ok
+name: Macedónsko 5 mincí 1993-2008 (UNC)
+reference: WC034EU2045
+categories: none
+price_eur: 6.9
+availability: Posledné kusy na sklade
+description_on_page: Macedónsky denár je platidlo Severného Macedónska. 1 denár = 100 deni. Mince: 50 deni, 1, 2, 5, 10, 50 denár
+facts:
+- Mena: Denar (MKD) / deni
+- Krajina: Macedónsko
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.1-2-3-4-5
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17308-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17308-2.jpg

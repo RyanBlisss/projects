@@ -1,0 +1,19 @@
+product_id: 2118
+url: https://www.euromince.sk/sk/50-cent-obehove/2118-50-cent-spanielsko-2005-unc.html
+status: ok
+name: 50 cent Španielsko 2005 (UNC)
+reference: SP2005OC03
+categories: 50 cent obehové
+price_eur: 2.7
+availability: Vypredané
+description_on_page: Minca vo všetkých ročníkoch vyobrazuje španielskeho novelistu, poeta Miguel de Cervantes, autora slávneho Don Quijote.
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Španielsko
+- Rok: 2005
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2118-1.jpg

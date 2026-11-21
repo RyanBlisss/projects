@@ -1,0 +1,20 @@
+product_id: 2087
+url: https://www.euromince.sk/sk/1-cent-obehove/2087-1-cent-grecko-2014-unc.html
+status: ok
+name: 1 cent Grécko 2014 (UNC)
+reference: GR2014OC08
+categories: 1 cent obehové
+price_eur: 0.5
+availability: Na sklade
+description_on_page: Aténska Triera bola najväčšia vojnová loď viac, než 200 rokov v období aténskej demokracie. Na lodi mali až 150 veslárov v troch radoch nad sebou, jedno veslo obsluhovali dvaja alebo traja. Triéra preto bola rýchlejšia, čo hralo vo vojnách veľkú rolu, lebo sa zvyšoval úder čeleňového bodca. V roku 430 pred naším letopočtom tristodesať gréckych triér pod vedením stratéga Termistokla v bitke pri Salamíne zničilo 1 207 veľkých a neobratných perzských lodí s vysokými bokmi.
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Grécko
+- Rok: 2014
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Emisná cena: 1 cent
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2087-1.jpg

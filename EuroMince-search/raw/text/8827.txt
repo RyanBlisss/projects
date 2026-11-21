@@ -1,0 +1,23 @@
+product_id: 8827
+url: https://www.euromince.sk/sk/2-euro-bu-karty/8827-2-euro-taliansko-2015-expo-milano-2015-bu.html
+status: ok
+name: 2 Euro Taliansko 2015 - EXPO Milano 2015 (BU)
+reference: IT2015CK03
+categories: 2 Euro BU karty
+price_eur: 18
+availability: Vypredané
+description_on_page: Expo 2015 je ďalšou svetovou výstavou po roku 2012. Svoje brány v Miláne (Rho) otvorí 1. mája a trvať bude až do 31. októbra 2015. EXPO sa vracia do Milána po 109 rokoch, prvý krát boli Taliani hostiteľmi v roku 1906. EXPO bude venované hlavne témam " Uživenie planéty" a "Energia pre život“. Minca symbolizuje plodnosť zeme - v polkruhu semeno polievajú vodou z výhonok , vínnej révy , olivovou ratolesťou a čapom. Vyobrazené je aj logo EXPA v Miláne .
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2015
+- Náklad: 20.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: April 2015
+- Emisná cena: 12 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8827-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8827-2.jpg

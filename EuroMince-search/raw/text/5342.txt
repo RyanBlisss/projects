@@ -1,0 +1,19 @@
+product_id: 5342
+url: https://www.euromince.sk/sk/1-euro-obehove/5342-1-euro-san-marino-2012-karta-so-znamkou.html
+status: ok
+name: 1 Euro San Marino 2012 (karta so známkou)
+reference: SM2012OC22
+categories: 1 Euro obehové
+price_eur: 8
+availability: Vypredané
+description_on_page: Na minci 1 Euro je vyobrazený erb San Marína. Ten pravdepodobne vznikol v štrnástom storočí a symbolizuje slobodu a nezávislosti najstaršej republiky . Designer: Frantisek Chochola Rytec: Ettore Lorenzo Frapiccini (ELF INC) Značka: R (Rím)
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: San Marino
+- Rok: 2012
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5342-1.jpg

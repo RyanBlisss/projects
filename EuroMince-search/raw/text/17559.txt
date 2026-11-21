@@ -1,0 +1,20 @@
+product_id: 17559
+url: https://www.euromince.sk/sk/katalog/17559-25-euro-belgicko-2024-vcela-bu-s-francuzskym-textom.html
+status: ok
+name: 2,5 Euro Belgicko 2024 -Včela (BU s francúzskym textom)
+reference: BE2024TC64
+categories: none
+price_eur: 9.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2,5 Euro
+- Krajina: Belgicko
+- Rok: 2024
+- Náklad: 5.000 BU + 5000 UNC
+- Kvalita: BU
+- Hmotnosť: 10,50 g  / 25,65 mm
+- Balenie: Karta
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17559-1.jpg

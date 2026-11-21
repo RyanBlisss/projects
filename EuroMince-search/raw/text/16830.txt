@@ -1,0 +1,20 @@
+product_id: 16830
+url: https://www.euromince.sk/sk/5-euro-pamatne/16830-5-euro-grecko-2023-fritillaria-davisii-bu.html
+status: ok
+name: 5 Euro Grécko 2023 - Fritillaria davisii (BU)
+reference: GR2023VC72
+categories: 5 Euro pamätné
+price_eur: 23.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Grécko
+- Rok: 2023
+- Náklad: 5.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16830-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16830-2.jpg

@@ -1,0 +1,19 @@
+product_id: 17213
+url: https://www.euromince.sk/sk/oficialne-sady/17213-holandsko-2009-vianocna-sada-8-minci-bu.html
+status: ok
+name: Holandsko 2009 Vianočná sada 8 mincí (BU)
+reference: NL2009ST04
+categories: Oficiálne sady
+price_eur: 15.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Holandsko
+- Rok: 2009
+- Náklad: 35.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17213-1.jpg

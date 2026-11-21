@@ -1,0 +1,16 @@
+product_id: 12888
+url: https://www.euromince.sk/sk/katalog/12888-grecko-5-minci-1982-2000-unc.html
+status: ok
+name: Grécko 5 mincí 1982-2000 (UNC)
+reference: WC01EU2014
+categories: none
+price_eur: 4.75
+availability: Vypredané
+description_on_page: none
+facts:
+- Krajina: Grécko
+- Rok: 1982-2000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12888-1.jpg

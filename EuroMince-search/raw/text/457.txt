@@ -1,0 +1,20 @@
+product_id: 457
+url: https://www.euromince.sk/sk/20-cent-obehove/457-20-cent-lotyssko-2014-unc.html
+status: ok
+name: 20 cent Lotyšsko 2014 (UNC)
+reference: LT2014OC04
+categories: 20 cent obehové
+price_eur: 0.7
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Lotyšsko
+- Rok: 2014
+- Náklad: 35.000.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Dátum emisie: 10.12.2013
+- Emisná cena: 20 cent
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/457-1.jpg

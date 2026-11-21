@@ -1,0 +1,3 @@
+product_id: 17018
+url: https://www.euromince.sk/sk/katalog/17018-3-euro-slovinsko-2023-dni-slovinskeho-sportu-farebna-unc.html
+status: 404, the sitemap lists this URL but the page is gone

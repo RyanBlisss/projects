@@ -1,0 +1,23 @@
+product_id: 11890
+url: https://www.euromince.sk/sk/belgicko/11890-10-euro-belgicko-2020-van-eyck-proof.html
+status: ok
+name: 10 Euro Belgicko 2020 - Van Eyck (Proof)
+reference: BE2020XC02
+categories: 10 Euro pamätné, Belgicko
+price_eur: 53.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Belgicko
+- Rok: 2020
+- Náklad: 3.000
+- Kvalita: Proof
+- Prevedenie: Ag
+- Hmotnosť: 18,75 g
+- Balenie: Etui
+- Iné: 33 mm
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11890-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11890-2.jpg

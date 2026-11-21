@@ -1,0 +1,21 @@
+product_id: 13190
+url: https://www.euromince.sk/sk/taliansko/13190-taliansko-2021-sada-9-minci-s-5-euro-ag-mincou-grazia-deledda-bu.html
+status: ok
+name: Taliansko 2021 sada 9 mincí s 5 Euro Ag mincou Grazia Deledda (BU)
+reference: IT2021ST02
+categories: Oficiálne sady, Taliansko
+price_eur: 59
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 8,88 Euro
+- Krajina: Taliansko
+- Rok: 2021
+- Náklad: 6.000
+- Kvalita: BU
+- Balenie: Karta
+- Dátum emisie: 10.6.2021
+- Emisná cena: 46 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13190-1.jpg

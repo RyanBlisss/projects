@@ -1,0 +1,18 @@
+product_id: 16553
+url: https://www.euromince.sk/sk/2011/16553-nemecko-2011-a-sada-9-eurominci-proof.html
+status: ok
+name: Nemecko 2011 "A" sada 9 euromincí (Proof)
+reference: GE2011ST51
+categories: Oficiálne sady, 2011
+price_eur: 24.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Nemecko
+- Rok: 2011
+- Kvalita: Proof
+- Balenie: Blister
+- Iné: "A" - Berlin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16553-1.jpg

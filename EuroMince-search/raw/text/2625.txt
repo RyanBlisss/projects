@@ -1,0 +1,20 @@
+product_id: 2625
+url: https://www.euromince.sk/sk/sypane-sady/2625-sada-8-minci-andorra-2015-unc.html
+status: ok
+name: Andorra 2015 sada 8 mincí (UNC)
+reference: AN2015SS01
+categories: Sypané sady
+price_eur: 36.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Andorra
+- Rok: 2015
+- Náklad: 40.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 18.07.2016
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2625-1.jpg

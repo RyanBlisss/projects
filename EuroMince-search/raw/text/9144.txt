@@ -1,0 +1,19 @@
+product_id: 9144
+url: https://www.euromince.sk/sk/sypane-sady/9144-san-marino-2019-sada-s-novym-motivom-unc.html
+status: ok
+name: San Marino 2019 sada s novým motívom (UNC)
+reference: SM2019SS01
+categories: Sypané sady
+price_eur: 44
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: San Marino
+- Rok: 2019
+- Náklad: 24.150
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9144-1.jpg

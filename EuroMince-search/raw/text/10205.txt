@@ -1,0 +1,19 @@
+product_id: 10205
+url: https://www.euromince.sk/sk/50-cent-obehove/10205-50-cent-taliansko-2019-unc.html
+status: ok
+name: 50 cent Taliansko 2019 (UNC)
+reference: IT2019OC03
+categories: 50 cent obehové
+price_eur: 2.9
+availability: Vypredané
+description_on_page: Marcus Aurelius Antoninus Augustus bol rímsky cisár, posledný z " piatich dobrých cisárov ". Je považovaný za jedného z najvýznamnejších filozofov svojej doby. Minca ho vyobrazuje na koni.
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Taliansko
+- Rok: 2019
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10205-1.jpg

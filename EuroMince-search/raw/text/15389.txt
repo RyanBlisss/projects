@@ -1,0 +1,3 @@
+product_id: 15389
+url: https://www.euromince.sk/sk/2-euro-obehove/15389-2-euro-malta-2008-numisbrief-unc.html
+status: 404, the sitemap lists this URL but the page is gone

@@ -1,0 +1,21 @@
+product_id: 2242
+url: https://www.euromince.sk/sk/2-cent-obehove/2242-2-cent-nemecko-j-2006-unc.html
+status: ok
+name: 2 cent Nemecko "J" 2006 (UNC)
+reference: GE2006OC57
+categories: 2 cent obehové
+price_eur: 0.5
+availability: Posledné kusy na sklade
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Nemecko
+- Rok: 2006
+- Náklad: 148.400.000
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "J" - Hamburg
+- Emisná cena: 2 cent
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2242-1.jpg

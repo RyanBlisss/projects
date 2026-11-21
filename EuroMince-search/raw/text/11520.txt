@@ -1,0 +1,19 @@
+product_id: 11520
+url: https://www.euromince.sk/sk/oficialne-sady/11520-nemecko-2005-j-sada-8-eurominci-bu.html
+status: ok
+name: Nemecko 2005 "J" sada 8 euromincí (BU)
+reference: GE2005ST05
+categories: Oficiálne sady
+price_eur: 19
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Nemecko
+- Rok: 2005
+- Náklad: 100.000
+- Kvalita: BU
+- Balenie: Karta
+- Iné: "J" - Hamburg
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11520-1.jpg

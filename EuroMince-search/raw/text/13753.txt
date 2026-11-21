@@ -1,0 +1,20 @@
+product_id: 13753
+url: https://www.euromince.sk/sk/oficialne-sady/13753-rakusko-2022-sada-minci-baby-bu.html
+status: ok
+name: Rakúsko 2022 sada mincí baby (BU)
+reference: AT2022ST02
+categories: Oficiálne sady
+price_eur: 38
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Rakúsko
+- Rok: 2022
+- Náklad: 50.000
+- Kvalita: BU
+- Balenie: Karta
+- Dátum emisie: 1.12.2021
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13753-1.jpg

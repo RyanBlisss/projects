@@ -1,0 +1,23 @@
+product_id: 15699
+url: https://www.euromince.sk/sk/holandsko/15699-5-euro-holandsko-2023-willemstad-unc.html
+status: ok
+name: 5 Euro Holandsko 2023 - Willemstad (UNC)
+reference: NL2023VC01
+categories: 5 Euro pamätné, Holandsko
+price_eur: 6.75
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Holandsko
+- Rok: 2023
+- Náklad: 50.000
+- Kvalita: UNC
+- Prevedenie: Ag
+- Hmotnosť: 10,50 g
+- Balenie: Karta
+- Iné: 29 mm
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15699-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15699-2.jpg

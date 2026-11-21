@@ -1,0 +1,20 @@
+product_id: 13785
+url: https://www.euromince.sk/sk/proof-sady/13785-luxembursko-2021-sada-10-minci-proof.html
+status: ok
+name: Luxembursko 2021 sada 10 mincí (Proof)
+reference: LX2021SP02
+categories: none
+price_eur: 1099
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 7,88 Euro
+- Krajina: Luxemb.
+- Rok: 2021
+- Náklad: 1.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13785-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13785-2.jpg

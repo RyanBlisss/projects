@@ -1,0 +1,23 @@
+product_id: 11619
+url: https://www.euromince.sk/sk/san-marino/11619-10-euro-san-marino-2020-covid-pro-iss-unc.html
+status: ok
+name: 10 Euro San Marino 2020 - Covid / Pro I.S.S. (UNC)
+reference: SM2020XC01
+categories: 10 Euro pamätné, San Marino
+price_eur: 13.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: San Marino
+- Rok: 2020
+- Náklad: 20.000
+- Kvalita: UNC
+- Prevedenie: CuNi
+- Balenie: Zap. sáčok
+- Dátum emisie: 17.9.2020
+- Emisná cena: 10 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11619-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11619-2.jpg

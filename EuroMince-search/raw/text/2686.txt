@@ -1,0 +1,21 @@
+product_id: 2686
+url: https://www.euromince.sk/sk/andorra/2686-2-euro-andorra-2015-25-vyrocie-colnej-dohody-s-eu-unc.html
+status: ok
+name: 2 Euro Andorra 2015 - 25. výročie colnej dohody s EU (UNC)
+reference: AN2015CC03
+categories: 2 Euro pamätné, Andorra
+price_eur: 39.9
+availability: Posledné kusy na sklade
+description_on_page: Motív : 25. výročie od podpisu dohody o colnej spolupráci s Európskou úniou Vecný opis vzoru : V hornej časti vzoru je znázornená mapa Andorry, vo vnútri ktorej je zvýraznený erb kniežatstva. V dolnej časti vzoru sa nachádzajú dve opačne orientované preložené šípky symbolizujúce dohodu o colnej spolupráci medzi Andorrou a EÚ, roky „1990" a „2015", ktoré sa oslavujú (pričom rok 2015 je aj rokom vydania mince), ako aj názov vydávajúcej krajiny „ANDORRA". V oblúku okolo mapy Andorry je vpísaný text „25è aniversari de la Signatura de l’Acord Duaner amb la Unió Europea" (25. výročie od podpisu dohody o colnej spolupráci s Európskou úniou). Vo vonkajšom prstenci mince je vyobrazených dvanásť hviezd vlajky Európskej únie. Náklad : 85 000
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Andorra
+- Rok: 2015
+- Náklad: 85.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 18.07.2016
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2686-1.jpg

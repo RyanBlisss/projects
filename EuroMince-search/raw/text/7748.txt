@@ -1,0 +1,3 @@
+product_id: 7748
+url: https://www.euromince.sk/sk/slovensko/7748-obal-na-subor-8-slovenskych-minci-2016-levoca-spissky-hrad.html
+status: 404, the sitemap lists this URL but the page is gone

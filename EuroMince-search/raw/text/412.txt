@@ -1,0 +1,22 @@
+product_id: 412
+url: https://www.euromince.sk/sk/vatikan/412-sada-8-eurominci-vatikan-2005-sede-vacante-bu.html
+status: ok
+name: Vatikan 2005 Sede Vacante sada 8 euromincí (BU)
+reference: VT2005ST01
+categories: Oficiálne sady, Vatikán
+price_eur: 409
+availability: Posledné kusy na sklade
+description_on_page: Oficiálna Vatikánska BU sada z roku 2005 "Sede Vacante" sa skladá z 8 národných euro mincí (1, 2, 5, 10, 20, 50 centy a 1, 2 euro). Po smrti Pápeža Jána Pavla II v apríli 2005, mesto Vatikán vydalo špeciálnu sadu mincí počas periódy Sede Vacante.
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Vatikan
+- Rok: 2005
+- Náklad: 60.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Folder
+- Emisná cena: 35 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/412-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/412-2.jpg

@@ -1,0 +1,19 @@
+product_id: 9912
+url: https://www.euromince.sk/sk/oceania/9912-fidzi-50-centov-2013-unc.html
+status: ok
+name: Fidži 50 centov 2013 (UNC)
+reference: WC09OE0001
+categories: Mince z Oceánie
+price_eur: 2.75
+availability: Na sklade
+description_on_page: Fidžijský dolar = 100 centov platí od roku 1969. Prvé mince boli v hodnotách 1c, 2c, 5c, 10c a 20c, v roku 1975 pribudla minca 50c. Mince kopirovali Austrálsky dolár aj v rozmeroch, aj v použitých materiáloch. V roku 1990 použili nové materiály, 1 a 2 dolár dostali Cu pokrytie na Zn, 5c, 10c, 20c a 50c z ocele dostali Ni pokrytie. V roku 1995 1$ bankovku nahradili Al bronzovou mincou. V roku 2009 prišli nové mince 5c a 50c razené v Kanade. V to, istom roku zanikli 1c a 2c mince. Od 2010 nová tenšia 1$ postupne nahradí staré verzie. V roku 2013 vydali úplne novú sadu mincu s tematikou fauna bez portrétu kráľovnej. Nová 2$ minca nahradila bankovku. Nakoľko dvojka bola veľmi podobná 1$ minci, v 2014 ju museli nahradiť novou mincou, ktorá zároveň bola aj odolnejšia voči korózii. Nový materiál použili aj pri 1$ minci od 2014.
+facts:
+- Mena: Dollar (FJD) / 100 cents
+- Krajina: Fidži
+- Rok: 2013
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km 515
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9912-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9912-2.jpg

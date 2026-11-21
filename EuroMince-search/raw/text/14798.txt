@@ -1,0 +1,23 @@
+product_id: 14798
+url: https://www.euromince.sk/sk/rakusko/14798-10-euro-rakusko-2005-60-rokov-republiky-unc.html
+status: ok
+name: 10 Euro Rakúsko 2005 - 60 rokov republiky (UNC)
+reference: AT2005XC05
+categories: 10 Euro pamätné, Rakúsko
+price_eur: 19
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Rakúsko
+- Rok: 2005
+- Náklad: 40.000
+- Kvalita: UNC
+- Prevedenie: 925 Ag
+- Hmotnosť: 17,3g 
+- Balenie: Zap. sáčok
+- Iné: 32 mm
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14798-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14798-2.jpg

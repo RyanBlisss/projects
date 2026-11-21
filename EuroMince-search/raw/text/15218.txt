@@ -1,0 +1,24 @@
+product_id: 15218
+url: https://www.euromince.sk/sk/slovensko/15218-10-euro-slovensko-2022-slovaci-v-kovacici-bu.html
+status: ok
+name: 10 Euro Slovensko 2022 - Slováci v Kovačici (BU)
+reference: SK2022AG12
+categories: 10 Euro pamätné, Slovensko
+price_eur: 26.9
+availability: Vypredané
+description_on_page: Termín emisie: 20. septembra 2022 Náklad: 2 700 euromincí v bežnom vyhotovení 6 750 euromincí v proof vyhotovení Autor výtvarného návrhu: Karol Ličko
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Slovensko
+- Rok: 2022
+- Náklad: 2.700
+- Kvalita: BU
+- Prevedenie: Ag 900/1000
+- Hmotnosť: 18 g
+- Balenie: Kapsula
+- Iné: 34 mm
+- Dátum emisie: 20.9.2022
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15218-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15218-2.jpg

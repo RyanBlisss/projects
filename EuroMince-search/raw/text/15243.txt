@@ -1,0 +1,21 @@
+product_id: 15243
+url: https://www.euromince.sk/sk/nemecko/15243-20-euro-nemecko-2020-ludwig-van-beethoven-unc.html
+status: ok
+name: 20 Euro Nemecko 2020 - Ludwig van Beethoven (UNC)
+reference: GE2020XC32
+categories: 20 Euro pamätné, Nemecko
+price_eur: 25.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Nemecko
+- Rok: 2020
+- Kvalita: UNC
+- Prevedenie: Ag 925
+- Hmotnosť: 18 g
+- Balenie: Zap. sáčok
+- Iné: "F" - Stuttgart
+- Dátum emisie: 20.2.2020
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15243-1.jpg

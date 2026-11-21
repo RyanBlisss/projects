@@ -1,0 +1,22 @@
+product_id: 16347
+url: https://www.euromince.sk/sk/vatikan/16347-25-euro-vatikan-2023-perugino-proof.html
+status: ok
+name: 25 Euro Vatikán 2023 - Perugino (Proof)
+reference: VT2023XC37
+categories: 25 Euro pamätné, Vatikán
+price_eur: 319
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 Euro
+- Krajina: Vatikan
+- Rok: 2023
+- Náklad: 1.500
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Balenie: Etui
+- Iné: 30 x 40 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16347-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16347-2.jpg

@@ -1,0 +1,22 @@
+product_id: 12008
+url: https://www.euromince.sk/sk/usa-stvrtaky/12008-25-cent-usa-1999-new-jersey-s-proof.html
+status: ok
+name: 25 cent USA 1999 New Jersey "S" (Proof)
+reference: US1999QD536
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 2.95
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 1999
+- Náklad: 3.713.359
+- Kvalita: Proof
+- Prevedenie: 91,67% Copper - 8,33% Nickel
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm
+- Mincovňa: San Francisco
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12008-1.jpg

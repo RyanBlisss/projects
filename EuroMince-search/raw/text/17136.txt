@@ -1,0 +1,19 @@
+product_id: 17136
+url: https://www.euromince.sk/sk/katalog/17136-fidzi-1-dollar-2010-unc.html
+status: ok
+name: Fidži 1 dollar 2010 (UNC)
+reference: WC34OE0002
+categories: none
+price_eur: 2.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Krajina: Fidži
+- Rok: 2010
+- Kvalita: UNC
+- Hmotnosť: 5 g / 23 mm
+- Balenie: Zap. sáčok
+- Iné: Numista N#33529
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17136-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17136-2.jpg

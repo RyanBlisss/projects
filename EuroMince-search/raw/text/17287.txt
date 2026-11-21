@@ -1,0 +1,16 @@
+product_id: 17287
+url: https://www.euromince.sk/sk/katalog/17287-2-euro-finsko-2013-150-vyrocie-parlamentu-1863-vi-farebna-unc.html
+status: ok
+name: 2 Euro Fínsko 2013 - 150. výročie Parlamentu 1863 VI. (farebná UNC)
+reference: FI2013FCX87
+categories: none
+price_eur: 8.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Krajina: Fínsko
+- Rok: 2013
+- Prevedenie: Farebné (vnútorná časť národnej strany farebne zvýraznená)
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17287-1.jpg

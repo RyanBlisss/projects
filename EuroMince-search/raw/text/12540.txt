@@ -1,0 +1,3 @@
+product_id: 12540
+url: https://www.euromince.sk/sk/europa/12540-monaco-10-frankov-1989-2000-unc.html
+status: 404, the sitemap lists this URL but the page is gone

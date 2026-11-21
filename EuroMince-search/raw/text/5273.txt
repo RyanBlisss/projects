@@ -1,0 +1,19 @@
+product_id: 5273
+url: https://www.euromince.sk/sk/1-euro-obehove/5273-1-euro-monaco-2017-unc.html
+status: ok
+name: 1 Euro Monaco 2017 (UNC)
+reference: MC2017OC02
+categories: 1 Euro obehové
+price_eur: 50
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Monaco
+- Rok: 2017
+- Náklad: 8.000
+- Kvalita: BU
+- Balenie: Kapsula
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5273-1.jpg

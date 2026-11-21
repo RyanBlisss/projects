@@ -1,0 +1,22 @@
+product_id: 15520
+url: https://www.euromince.sk/sk/5-euro-pamatne/15520-5-euro-lotyssko-2022-stupanie-proof.html
+status: ok
+name: 5 Euro Lotyšsko 2022 Stúpanie (Proof)
+reference: LT2022AG03
+categories: 5 Euro pamätné
+price_eur: 86.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Lotyšsko
+- Rok: 2022
+- Náklad: 5.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 36,7 g
+- Balenie: Etui
+- Iné: 35 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15520-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15520-2.jpg

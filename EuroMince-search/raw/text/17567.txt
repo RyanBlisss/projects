@@ -1,0 +1,22 @@
+product_id: 17567
+url: https://www.euromince.sk/sk/katalog/17567-predpredaj-10-euro-slovensko-2024-frater-cyprian-z-cerveneho-klastora-proof.html
+status: ok
+name: 10 Euro Slovensko 2024 - Fráter Cyprián z Červeného Kláštora (Proof)
+reference: SK2024AG11
+categories: none
+price_eur: 39.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Slovensko
+- Rok: 2024
+- Náklad: 4050 BU / 9150 proof
+- Kvalita: BU
+- Prevedenie: Ag 900/1000
+- Balenie: Kapsula
+- Dátum emisie: 10.6.2024
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17567-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17567-2.jpg

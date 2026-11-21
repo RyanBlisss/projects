@@ -1,0 +1,19 @@
+product_id: 3566
+url: https://www.euromince.sk/sk/20-cent-obehove/3566-20-cent-estonsko-2016-unc.html
+status: ok
+name: 20 cent Estónsko 2016 (UNC)
+reference: ET2016OC04
+categories: 20 cent obehové
+price_eur: 2.5
+availability: Vypredané
+description_on_page: Estónsko sa rozhodlo o prijatí eura už v roku 2004 s plánom prijatia novej meny od roku 2007. Kritéria ale neboli splnené, preto oficiálne až od 1.1.2011 mohli mať novú menu. Mince majú rovnaký dizájn, sú výsledkom verejnej súťaže. Autorom je Lembit Luhmus a vyobrazuje siluetu krajiny a názov EESTI (Estónsko). Mince sú razené vo Fínsku.
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Estónsko
+- Rok: 2016
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3566-1.jpg

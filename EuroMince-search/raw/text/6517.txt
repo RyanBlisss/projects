@@ -1,0 +1,3 @@
+product_id: 6517
+url: https://www.euromince.sk/sk/2-euro-farebne/6517-2-euro-slovensko-2012-10-vyrocia-vzniku-eura-farebna-unc.html
+status: 404, the sitemap lists this URL but the page is gone

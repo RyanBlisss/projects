@@ -1,0 +1,17 @@
+product_id: 10208
+url: https://www.euromince.sk/sk/katalog/10208-nigeria-3-mince-2006-unc.html
+status: ok
+name: Nigeria 3 mince 2006 (UNC)
+reference: WC30UST022
+categories: none
+price_eur: 5.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Krajina: Nigeria
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.13,3-18-19
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10208-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10208-2.jpg

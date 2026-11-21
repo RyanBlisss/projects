@@ -1,0 +1,18 @@
+product_id: 8863
+url: https://www.euromince.sk/sk/5-euro-pamatne/8863-5-euro-irsko-2003-specialne-olympijske-hry-unc.html
+status: ok
+name: 5 Euro Írsko 2003 - Špeciálne olympijské hry (UNC)
+reference: IR2003VC01
+categories: 5 Euro pamätné
+price_eur: 15
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Írsko
+- Rok: 2003
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8863-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8863-2.jpg

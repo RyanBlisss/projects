@@ -1,0 +1,3 @@
+product_id: 12580
+url: https://www.euromince.sk/sk/amerika/12580-mexiko-5-pesos-dominguez-2010-unc.html
+status: 404, the sitemap lists this URL but the page is gone

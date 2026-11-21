@@ -1,0 +1,20 @@
+product_id: 5093
+url: https://www.euromince.sk/sk/sypane-sady/5093-sada-8-eurominci-malta-2016-unc.html
+status: ok
+name: Sada 8 euromincí Malta 2016 (UNC)
+reference: MT2016SS01
+categories: Sypané sady
+price_eur: 12.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Malta
+- Rok: 2016
+- Náklad: 30.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5093-1.jpg

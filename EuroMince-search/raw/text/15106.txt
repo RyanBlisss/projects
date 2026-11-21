@@ -1,0 +1,19 @@
+product_id: 15106
+url: https://www.euromince.sk/sk/1-cent-obehove/15106-1-cent-malta-2013-unc.html
+status: ok
+name: 1 cent Malta 2013 (UNC)
+reference: MT2013OC08
+categories: 1 cent obehové
+price_eur: 1
+availability: Na sklade
+description_on_page: Malta prijala Euro 1.1.2008. 1 centová minca je prácou dizájnera Noel Galea Bason. Vyobrazuje oltár z chrámu Mnajdra, ktorý sa nachádza na južnej strane ostrova. Je súčasťou trojice neolityckých chrámov, z ktorých najstarší má 5500 rokov. Historici si myslia, že ide o najstaršiu samostatne stojacu budovu na svete. Do roku 2011 boli mince razené v Paríži, o čom svedčí aj značka F v najspodnejšej hviezde. Tieto majú aj značku dizajnera NGB na pravej strane. Od roku 2011 zmizli obe značky.
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Malta
+- Rok: 2013
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15106-1.jpg

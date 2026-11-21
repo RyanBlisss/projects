@@ -1,0 +1,23 @@
+product_id: 14119
+url: https://www.euromince.sk/sk/strieborne-a-zlate/14119-20-euro-rakusko-2003-nachkriegszeit-proof.html
+status: ok
+name: 20 Euro Rakúsko 2003 Nachkriegszeit (Proof)
+reference: AT2003XC14
+categories: none
+price_eur: 29
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Rakúsko
+- Rok: 2003
+- Náklad: 50.000
+- Kvalita: Proof
+- Prevedenie: 900 Ag
+- Hmotnosť: 18 g 
+- Balenie: Kapsula
+- Iné: 34 mm
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14119-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14119-2.jpg

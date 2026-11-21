@@ -1,0 +1,24 @@
+product_id: 17314
+url: https://www.euromince.sk/sk/katalog/17314-10-euro-rakusko-2024-pivonia-proof.html
+status: ok
+name: 10 Euro Rakúsko 2024 - Pivónia (Proof)
+reference: AT2024XC30
+categories: none
+price_eur: 52.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Rakúsko
+- Rok: 2024
+- Náklad: 30.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 15.56 g / 0.50 oz / 32 mm
+- Balenie: Etui
+- Dátum emisie: 17.4.2024
+- Emisná cena: 52,2 Euro
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17314-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17314-2.jpg

@@ -1,0 +1,17 @@
+product_id: 1077
+url: https://www.euromince.sk/sk/sypane-sady/1077-luxembursko-2009-sada-8-minci-unc.html
+status: ok
+name: Luxembursko 2009 sada 8 mincí (UNC)
+reference: LX2009SS01
+categories: Sypané sady
+price_eur: 9.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Luxemb.
+- Rok: 2009
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1077-1.jpg

@@ -1,0 +1,20 @@
+product_id: 5883
+url: https://www.euromince.sk/sk/50-cent-obehove/5883-50-cent-spanielsko-2011-unc.html
+status: ok
+name: 50 cent Španielsko 2011 (UNC)
+reference: SP2011OC03
+categories: 50 cent obehové
+price_eur: 1.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Španielsko
+- Rok: 2011
+- Náklad: 4.100.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5883-1.jpg

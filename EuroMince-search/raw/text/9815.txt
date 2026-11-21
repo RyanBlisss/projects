@@ -1,0 +1,20 @@
+product_id: 9815
+url: https://www.euromince.sk/sk/2009/9815-2-euro-slovensko-2009-den-boja-za-slobodu-a-demokraciu-bu-karta.html
+status: ok
+name: 2 Euro Slovensko 2009 - Deň boja za slobodu a demokraciu (BU karta)
+reference: SK2009CK01
+categories: 2 Euro BU karty, 2009
+price_eur: 16.9
+availability: Vypredané
+description_on_page: Na minci je znázornený zvon, ktorý má namiesto srdca zväzok kľúčov. Pripomína demonštráciu zo 17. novembra 1989, keď demonštranti zvonili kľúčmi na znak odomknutia dverí. Pod zvonom sa nachádza značka autora návrhu a značka slovenskej Mincovne Kremnica. Okolo zvona je uvedený nápis „17. NOVEMBER SLOBODA DEMOKRACIA“, letopočet „1989-2009“ a názov vydávajúcej krajiny „SLOVENSKO“. Vo vonkajšom prstenci mince sa nachádza dvanásť hviezd Európskej únie.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Slovensko
+- Rok: 2009
+- Náklad: 7.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9815-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9815-2.jpg

@@ -1,0 +1,24 @@
+product_id: 7710
+url: https://www.euromince.sk/sk/slovensko/7710-10-euro-slovensko-2017-jaskyne-slovenskeho-krasu-proof.html
+status: ok
+name: 10 Euro Slovensko 2017 - Jaskyne Slovenského krasu (Proof)
+reference: SK2017AG02
+categories: 10 Euro pamätné, Slovensko
+price_eur: 42
+availability: Vypredané
+description_on_page: Jaskyne Slovenského a Aggtelekského krasu boli zapísané do Zoznamu svetového kultúrneho a prírodného dedičstva UNESCO na základe bilaterálneho nominačného slovensko-maďarského projektu v roku 1995. V roku 2000 bola lokalita rozšírená o Dobšinskú ľadovú jaskyňu, ktorá sa nachádza v Slovenskom raji. Reprezentatívnosť a výnimočnosť podzemných foriem Slovenského krasu spočíva najmä v mimoriadnej genetickej a tvarovej rozmanitosti podzemných priestorov, v mnohorakosti ich sintrovej výplne a tiež v neopakovateľných biologických a archeologických hodnotách. Nachádza sa tu množstvo reprezentatívnych typov kvapľovej výzdoby. Unikátne sú brká v Gombaseckej jaskyni, ktoré dosahujú až trojmetrovú dĺžku a na celom svete sú známe štíty alebo bubny jaskyne Domica, ako aj aragonitové kryštály Ochtinskej aragonitovej jaskyne. V takejto komplexnosti sa jaskyne v miernom klimatickom pásme nevyskytujú nikde inde na svete. Lícna strana: Na líci mince sú zobrazené stalagmity z jaskyne Domica, zvislé stalaktity a brká z Gombaseckej jaskyne a vpravo dole aragonitový útvar z Ochtinskej aragonitovej jaskyne. Hodnotu a monumentálnosť jaskýň Slovenského krasu metaforicky charakterizuje prvok chrámovej architektúry – gotický oblúk. V pravej časti mincového poľa je štátny znak Slovenskej republiky. V spodnej časti je názov štátu SLOVENSKO a pod ním je letopočet 2017. Nad štátnym znakom je v dvoch riadkoch označenie nominálnej hodnoty mince „10 EURO“. Rubová strana: Na rube mince je zobrazený kvapľový útvar z Krásnohorskej jaskyne doplnený vzácnymi jaskynnými živočíchmi – šťúrovkou, krivákom jaskynným a netopierom. Pri hornom okraji mincového poľa je v opise text JASKYNE SLOVENSKÉHO KRASU a pod ním text SVETOVÉ PRÍRODNÉ DEDIČSTVO. Značka Mincovne Kremnica MK a štylizované iniciálky mena a priezviska autora výtvarného návrhu mince Branislava Ronaia BR sú v pravej spodnej časti mincového poľa. Autor: Branislav Ronai Materiál: Ag 900, Cu 100 Hmotnosť: 18 g Priemer: 34 mm Hrana: nápis: "– WORLD HERITAGE – PATRIMOINE MONDIAL" Výrobca: Mincovňa Kremnica Rytec: Filip Čerťaský Náklad: v bežnom vyhotovení 3 100 ks v proof vyhotovení 5 700 ks Emisia: 13. 2. 2017
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Slovensko
+- Rok: 2017
+- Náklad: 5.700
+- Kvalita: Proof
+- Prevedenie: Ag 900/1000
+- Hmotnosť: 18 g
+- Balenie: Etui
+- Iné: 34 mm
+- Dátum emisie: 13.2.2017
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7710-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7710-2.jpg

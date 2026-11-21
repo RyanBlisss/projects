@@ -1,0 +1,20 @@
+product_id: 10818
+url: https://www.euromince.sk/sk/vatikan/10818-vatikan-2020-sada-s-5-euro-mincou-bu.html
+status: ok
+name: Vatikán 2020 sada s 5 Euro mincou (BU)
+reference: VT2020ST02
+categories: Oficiálne sady, Vatikán
+price_eur: 81.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 8,88 Euro
+- Krajina: Vatikan
+- Rok: 2020
+- Náklad: 8.000
+- Kvalita: BU
+- Balenie: Folder
+- Emisná cena: 57 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10818-1.jpg

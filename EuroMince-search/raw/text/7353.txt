@@ -1,0 +1,24 @@
+product_id: 7353
+url: https://www.euromince.sk/sk/taliansko/7353-10-euro-taliansko-2006-60-rokov-unicefu-bu.html
+status: ok
+name: 10 Euro Taliansko 2006 - 60 rokov UNICEFu  (BU)
+reference: IT2006XC75
+categories: 10 Euro pamätné, Taliansko
+price_eur: 35
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Taliansko
+- Rok: 2006
+- Náklad: 11.000
+- Kvalita: BU
+- Prevedenie: Ag 925
+- Hmotnosť: 22 g
+- Balenie: Etui
+- Iné: 34 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7353-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7353-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7353-3.jpg

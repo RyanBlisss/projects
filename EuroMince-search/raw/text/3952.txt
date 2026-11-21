@@ -1,0 +1,20 @@
+product_id: 3952
+url: https://www.euromince.sk/sk/katalog/3952-5-euro-finsko-2011-laponsko-unc.html
+status: ok
+name: 5 Euro Fínsko 2011 - Laponsko (UNC)
+reference: FI2011VC83
+categories: none
+price_eur: 9.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Fínsko
+- Rok: 2011
+- Kvalita: UNC
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3952-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3952-2.jpg

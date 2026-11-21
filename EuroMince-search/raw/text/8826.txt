@@ -1,0 +1,20 @@
+product_id: 8826
+url: https://www.euromince.sk/sk/2-euro-bu-karty/8826-2-euro-lotyssko-2016-lotyssky-polnohospodarsky-priemysel-bu-karta.html
+status: ok
+name: 2 Euro Lotyšsko 2016 - Lotyšský poľnohospodársky priemysel (BU karta)
+reference: LT2016CK07
+categories: 2 Euro BU karty
+price_eur: 12.5
+availability: Vypredané
+description_on_page: Na minci je vyobrazená lotyšská hnedá krava, ktorá je jedným zo symbolov lotyšskej mliekarenskej výroby vo folklóre, ako aj v bežnom živote. Pod vzorom sa na ľavej strane nachádza nápis s rokom vydania „2016“ a v spodnej časti vnútorného kruhu sa nachádza názov vydávajúcej krajiny „LATVIJA“. Vo vonkajšom prstenci mince je vyobrazených dvanásť hviezd vlajky Európskej únie.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Lotyšsko
+- Rok: 2016
+- Náklad: 10.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8826-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8826-2.jpg

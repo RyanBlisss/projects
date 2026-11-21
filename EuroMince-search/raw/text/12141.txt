@@ -1,0 +1,20 @@
+product_id: 12141
+url: https://www.euromince.sk/sk/oficialne-sady/12141-sada-8-minci-holandsko-1999-bu.html
+status: ok
+name: Holandsko 1999 sada 8 mincí (BU)
+reference: NL1999ST01
+categories: Oficiálne sady
+price_eur: 19
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Holandsko
+- Rok: 1999
+- Náklad: 65.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12141-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12141-2.jpg

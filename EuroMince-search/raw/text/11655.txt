@@ -1,0 +1,3 @@
+product_id: 11655
+url: https://www.euromince.sk/sk/portugalsko/11655-poskodena-2-euro-portugalsko-2020-75-rokov-spojenych-narodov-unc.html
+status: 404, the sitemap lists this URL but the page is gone

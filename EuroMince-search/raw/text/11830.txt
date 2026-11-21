@@ -1,0 +1,21 @@
+product_id: 11830
+url: https://www.euromince.sk/sk/2019/11830-2-euro-nemecko-2019-70-vyrocie-zalozenia-bundesrat-bu-karta.html
+status: ok
+name: 2 Euro Nemecko 2019 - 70. výročie založenia Bundesrat (BU karta)
+reference: GE2019CK09
+categories: 2 Euro BU karty, 2019
+price_eur: 27.5
+availability: Vypredané
+description_on_page: Motív : 70. výročie založenia Spolkovej rady (Bundesrat) Vecný opis vzoru : Vzor veľmi detailne a filigránsky zobrazuje budovu Spolkovej rady. Vo vnútornej časti mince sa hore nachádza značka príslušnej mincovne („A", „D", „F", „G" alebo „J"), iniciály umelca a rok „2019". V spodnej časti vnútorného kruhu mince je uvedený nápis „BUNDESRAT" a kód vydávajúcej krajiny Nemecko „D". Vo vonkajšom prstenci mince je vyobrazených dvanásť hviezd vlajky Európskej únie.
+facts:
+- Nominálna hodnota: 5x 2 Euro
+- Krajina: Nemecko
+- Rok: 2019
+- Náklad: 30.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Iné: ADFGJ sada
+- Dátum emisie: 31.1.2019
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11830-1.jpg

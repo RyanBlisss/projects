@@ -1,0 +1,20 @@
+product_id: 16245
+url: https://www.euromince.sk/sk/2023/16245-2-euro-lotyssko-2023-slava-ukrainai-bu.html
+status: ok
+name: 2 Euro Lotyšsko 2023 - Slava Ukrainai! (BU)
+reference: LT2023CK01
+categories: 2 Euro BU karty, 2023
+price_eur: 19.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Lotyšsko
+- Rok: 2023
+- Náklad: 15.000
+- Kvalita: BU
+- Balenie: Karta
+- Iné: 90 x 90 mm
+- Dátum emisie: 30.5.2023
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16245-1.jpg

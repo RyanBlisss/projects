@@ -1,0 +1,21 @@
+product_id: 13197
+url: https://www.euromince.sk/sk/2-euro-proof-/13197-2-euro-vatikan-2017-fatima-proof.html
+status: ok
+name: 2 Euro Vatikán 2017 - Fatima (Proof)
+reference: VT2017CP02
+categories: 2 Euro proof
+price_eur: 65
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Vatikan
+- Rok: 2017
+- Náklad: 10.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13197-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13197-2.jpg

@@ -1,0 +1,21 @@
+product_id: 11933
+url: https://www.euromince.sk/sk/2-euro-proof-/11933-2-euro-andorra-2020-27-iberoamericky-samit-v-andorre-proof.html
+status: ok
+name: 2 Euro Andorra 2020 - 27. iberoamerický samit v Andorre (Proof)
+reference: AN2020CP01
+categories: 2 Euro proof
+price_eur: 69
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Andorra
+- Rok: 2020
+- Náklad: 3.500
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Dátum emisie: 26.11.2020
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11933-1.jpg

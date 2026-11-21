@@ -1,0 +1,22 @@
+product_id: 9416
+url: https://www.euromince.sk/sk/usa-stvrtaky/9416-25-cent-usa-2001-north-carolina-d-unc.html
+status: ok
+name: 25 cent USA 2001 North Carolina "D" (UNC)
+reference: US2001QD022
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 1.55
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 2001
+- Náklad: 427.876.000
+- Kvalita: UNC
+- Prevedenie: 91,67% Copper - 8,33% Nickel
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm
+- Mincovňa: Denver
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9416-1.jpg

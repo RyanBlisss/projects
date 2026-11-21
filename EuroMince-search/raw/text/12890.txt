@@ -1,0 +1,3 @@
+product_id: 12890
+url: https://www.euromince.sk/sk/amerika/12890-jamajka-6-minci-1994-2009-unc.html
+status: 404, the sitemap lists this URL but the page is gone

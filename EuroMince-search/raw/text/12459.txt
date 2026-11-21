@@ -1,0 +1,19 @@
+product_id: 12459
+url: https://www.euromince.sk/sk/2014/12459-nemecko-2014-g-sada-9-eurominci-bu.html
+status: ok
+name: Nemecko 2014 "G" sada 9 euromincí (BU)
+reference: GE2014ST04
+categories: Oficiálne sady, 2014
+price_eur: 16.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Nemecko
+- Rok: 2014
+- Kvalita: BU
+- Balenie: Karta
+- Iné: "G" - Karlsruhe
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12459-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12459-2.jpg

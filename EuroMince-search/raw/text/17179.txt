@@ -1,0 +1,17 @@
+product_id: 17179
+url: https://www.euromince.sk/sk/katalog/17179-20-euro-slovensko-2010-narodny-park-poloniny-proof-bez-letaku.html
+status: ok
+name: 20 Euro Slovensko 2010 - Národný park Poloniny (Proof bez letáku)
+reference: SK2010AG67
+categories: none
+price_eur: 79.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Slovensko
+- Rok: 2010
+- Prevedenie: Ag 925
+- Balenie: Etui
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17179-1.jpg

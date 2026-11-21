@@ -1,0 +1,3 @@
+product_id: 7727
+url: https://www.euromince.sk/sk/oficialne-sady/7727-10-dielna-sada-obehovych-minci-malta-2012-unc-2-euro-bez-znacky.html
+status: 404, the sitemap lists this URL but the page is gone

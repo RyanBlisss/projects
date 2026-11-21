@@ -1,0 +1,22 @@
+product_id: 17035
+url: https://www.euromince.sk/sk/slovensko/17035-10-euro-slovensko-2024-jan-chryzostom-korec-proof.html
+status: ok
+name: 10 Euro Slovensko 2024 - Ján Chryzostom Korec (Proof)
+reference: SK2024AG01
+categories: 10 Euro pamätné, Slovensko
+price_eur: 39.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Slovensko
+- Rok: 2024
+- Náklad: 9.150
+- Kvalita: Proof
+- Prevedenie: Ag / Silver / Striebro
+- Balenie: Etui
+- Dátum emisie: 22.1.2024
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17035-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17035-2.jpg

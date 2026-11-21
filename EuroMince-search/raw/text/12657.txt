@@ -1,0 +1,20 @@
+product_id: 12657
+url: https://www.euromince.sk/sk/2-euro-obehove/12657-2-euro-taliansko-2021-unc.html
+status: ok
+name: 2 Euro Taliansko 2021 (UNC)
+reference: IT2021OC01
+categories: 2 Euro obehové
+price_eur: 5.9
+availability: Na sklade
+description_on_page: Dante Alighieri
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2021
+- Náklad: 10.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12657-1.jpg

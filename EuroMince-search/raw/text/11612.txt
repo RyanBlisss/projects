@@ -1,0 +1,19 @@
+product_id: 11612
+url: https://www.euromince.sk/sk/sypane-sady/11612-holandsko-2017-so-znackou-most-viliam-alexander-unc.html
+status: ok
+name: Holandsko 2017 so značkou most Viliam Alexander (UNC)
+reference: NL2017SS04
+categories: Sypané sady
+price_eur: 85
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Holandsko
+- Rok: 2017
+- Náklad: 5.000
+- Kvalita: UNC
+- Balenie: Blister
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11612-1.jpg

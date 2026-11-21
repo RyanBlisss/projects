@@ -1,0 +1,22 @@
+product_id: 13030
+url: https://www.euromince.sk/sk/oceania/13030-50-cent-niue-2008-hod-diskom-proof.html
+status: ok
+name: 50 cent Niue 2008 - Hod diskom (Proof)
+reference: WC31OE0010
+categories: Mince z Oceánie
+price_eur: 19
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Mena: NZD
+- Krajina: Niue
+- Rok: 2008
+- Kvalita: BU
+- Prevedenie: Postriebrene CuNi
+- Hmotnosť: 42 g
+
+- Balenie: Zap. sáčok
+- Iné: 45 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13030-1.jpg

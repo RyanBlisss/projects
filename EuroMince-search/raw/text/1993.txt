@@ -1,0 +1,19 @@
+product_id: 1993
+url: https://www.euromince.sk/sk/2-euro-farebne/1993-2-euro-holandsko-2013-200-rokov-kralovstva-ii-farebna-unc.html
+status: ok
+name: 2 Euro Holandsko 2013 - 200 rokov kráľovstva II. (farebná UNC)
+reference: NL2013FCW22
+categories: 2 Euro farebné
+price_eur: 8.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Holandsko
+- Rok: 2013
+- Náklad: 3.500.000
+- Kvalita: UNC
+- Prevedenie: Farebné (vnútorná časť národnej strany farebne zvýraznená)
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1993-1.jpg

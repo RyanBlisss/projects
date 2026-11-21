@@ -1,0 +1,20 @@
+product_id: 10480
+url: https://www.euromince.sk/sk/1-cent-obehove/10480-1-cent-san-marino-2007-unc.html
+status: ok
+name: 1 cent San Marino 2007 (UNC)
+reference: SM2007OC08
+categories: 1 cent obehové
+price_eur: 4.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: San Marino
+- Rok: 2007
+- Náklad: 70.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10480-1.jpg

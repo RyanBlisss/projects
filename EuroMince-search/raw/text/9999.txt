@@ -1,0 +1,19 @@
+product_id: 9999
+url: https://www.euromince.sk/sk/vatikan/9999-vatikan-2018-sada-s-5-euro-mincou-bu.html
+status: ok
+name: Vatikán 2018 sada s 5 Euro mincou (BU)
+reference: VT2018ST02
+categories: Oficiálne sady, Vatikán
+price_eur: 95
+availability: Vypredané
+description_on_page: Druhá sada s novým motívom - znakom štátu Vatikán.
+facts:
+- Nominálna hodnota: 8,88 Euro
+- Krajina: Vatikan
+- Rok: 2018
+- Kvalita: BU
+- Balenie: Folder
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9999-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9999-2.jpg

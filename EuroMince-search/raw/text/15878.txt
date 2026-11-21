@@ -1,0 +1,19 @@
+product_id: 15878
+url: https://www.euromince.sk/sk/2023/15878-nemecko-2023-a-sada-8-minci-unc.html
+status: ok
+name: Nemecko 2023 "A" sada 8 mincí (UNC)
+reference: GE2023SS01
+categories: Sypané sady, 2023
+price_eur: 19.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Nemecko
+- Rok: 2023
+- Náklad: 63.000
+- Kvalita: BU
+- Balenie: Blister
+- Iné: "A" - Berlin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15878-1.jpg

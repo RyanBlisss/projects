@@ -1,0 +1,12 @@
+product_id: 12334
+url: https://www.euromince.sk/sk/na-1-mincu/12334-26-mm-leuchtturm-quadrum-mini-kapsula-na-2-euro-mincu-10-ks.html
+status: ok
+name: 26 mm Leuchtturm Quadrum mini kapsula na 2 euro mincu (10 ks)
+reference: LM360085AC
+categories: Zbieram 2 Euro, Na 1 mincu
+price_eur: 5.9
+availability: Vypredané
+description_on_page: none
+facts:
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12334-1.jpg

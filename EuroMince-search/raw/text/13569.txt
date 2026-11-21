@@ -1,0 +1,24 @@
+product_id: 13569
+url: https://www.euromince.sk/sk/vatikan/13569-5-euro-vatikan-2005-sede-vacante-proof.html
+status: ok
+name: 5 Euro Vatikán 2005 Sede vacante (Proof)
+reference: VT2005VC01
+categories: 5 Euro pamätné, Vatikán
+price_eur: 69
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Vatikan
+- Rok: 2005
+- Náklad: 13.440
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 18 g
+- Balenie: Etui
+- Iné: 32 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13569-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13569-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13569-3.jpg

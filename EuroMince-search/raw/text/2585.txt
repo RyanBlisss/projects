@@ -1,0 +1,20 @@
+product_id: 2585
+url: https://www.euromince.sk/sk/finsko/2585-5-euro-finsko-2016-futbal-unc.html
+status: ok
+name: 5 Euro Fínsko 2016 - Futbal (UNC)
+reference: FI2016VC71
+categories: 5 Euro pamätné, Fínsko
+price_eur: 8.4
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Fínsko
+- Rok: 2016
+- Náklad: 50.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2585-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2585-2.jpg

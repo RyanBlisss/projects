@@ -1,0 +1,20 @@
+product_id: 17393
+url: https://www.euromince.sk/sk/ukrajina/17393-5-hrivna-ukrajina-2023-krajina-superhrdinov-dobrovolnici-proof.html
+status: ok
+name: 5 hrivna Ukrajina 2023 - Krajina superhrdinov - Dobrovoľníci (Proof)
+reference: WC035EU006
+categories: Mince z Európy, Ukrajina
+price_eur: 21.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Krajina: Ukrajina
+- Rok: 2023
+- Náklad: 50.000
+- Kvalita: Proof
+- Prevedenie: nikel striebro
+- Hmotnosť: 16,5 g /  35 mm
+- Balenie: Kapsula
+- Mincovňa: National Bank of Ukraine
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17393-1.jpg

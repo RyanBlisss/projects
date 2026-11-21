@@ -1,0 +1,22 @@
+product_id: 10111
+url: https://www.euromince.sk/sk/usa-ostatne/10111-half-dollar-usa-2018-d-unc.html
+status: ok
+name: Half dollar USA 2018 "D" (UNC)
+reference: US2018HD101
+categories: Mince z Ameriky, USA ostatné
+price_eur: 2.3
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1/2 dollar
+- Krajina: USA
+- Rok: 2018
+- Náklad: 6.100.000
+- Kvalita: UNC
+- Prevedenie: 91.67% Cu - 8.33% Ni
+- Hmotnosť: 11,34 g
+- Balenie: Zap. sáčok
+- Iné: 30,6 mm
+- Mincovňa: Denver
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10111-1.jpg

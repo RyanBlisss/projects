@@ -1,0 +1,19 @@
+product_id: 8136
+url: https://www.euromince.sk/sk/2019/8136-nemecko-2019-j-sada-9-minci-bu.html
+status: ok
+name: Nemecko 2019 "J" sada 9 mincí (BU)
+reference: GE2019ST05
+categories: Oficiálne sady, 2019
+price_eur: 15.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Nemecko
+- Rok: 2019
+- Kvalita: BU
+- Balenie: Karta
+- Iné: "J" - Hamburg
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8136-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8136-2.jpg

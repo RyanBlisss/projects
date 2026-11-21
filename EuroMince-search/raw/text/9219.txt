@@ -1,0 +1,19 @@
+product_id: 9219
+url: https://www.euromince.sk/sk/katalog/9219-nikaragua-7-minci-1997-2007-unc.html
+status: ok
+name: Nikaragua 7 mincí 1997-2007 (UNC)
+reference: WC30UST120
+categories: none
+price_eur: 8.9
+availability: Posledné kusy na sklade
+description_on_page: 1 córdoba = 100 centavos je menou od 1912. Nová cordoba platí od 1988 (zámena 1:1000), tretia od 1991 (zámena 1:5 miliónov). Prvé mince boli v hodnotách ½, 1, 5, 10, 25 a 50 centavos a 1 córdoba. Mince ½ a 1 centavo boli bronzové, 5 centavos CuNi, ostatné strieborné. Mincu 1 cordoba razili len v roku 1912, ½ centavo ukončili v 1937. Od roku 1939 v centavos minciach nahradili striebro CuNi. V roku 1943 vydali jednorázovo z mosadze 1, 5, 10 a 25 centavos. Tieto 1 centavos boli posledné. V roku 1972 vydali CuNi 1 cordoba mincu, o 2 roky neskôr hliníkovu 5 a 10 centavos. Nová séria s portrétom Augusta Cesara Sandina platia od 1981. Sada sa skladá z hliníkovej 5 a 10 centavos, oceľovej 25 centavos a CuNi 50 centavos, 1 a 5 cordobas.
+facts:
+- Mena: Cordoba (NIO) / centavo
+- Krajina: Nikaragua
+- Rok: 1997-2007
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km. 87-102
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9219-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9219-2.jpg

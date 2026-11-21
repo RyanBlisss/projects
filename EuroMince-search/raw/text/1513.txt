@@ -1,0 +1,19 @@
+product_id: 1513
+url: https://www.euromince.sk/sk/2-euro-pamatne/1513-2-euro-irsko-2016-100-rokov-od-velkonocneho-povstania-unc.html
+status: ok
+name: 2 Euro Írsko 2016 - 100 rokov od Veľkonočného povstania (UNC)
+reference: IR2016CC01
+categories: 2 Euro pamätné
+price_eur: 5.9
+availability: Na sklade
+description_on_page: Veľkonočné povstanie (Éirí Amach na Cásca) alebo tiež Veľkonočná rebélia bolo ozbrojené povstanie v Írsku počas Veľkonočného týždňa v roku 1916. Povstanie bolo zahájené Írskymi republikánmi aby ukončili Britskú nadvládu v Írsku, vystúpili zo Spojeného kráľovstva Veľkej Británie a Írska a zriadili nezávislú Írsku republiku zatiaľ čo Spojené kráľovstvo bolo ťažko zapojené v prvej svetovej vojne. Bolo to najvýznamnejšie povstanie v Írsku od povstania v roku 1798.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Írsko
+- Rok: 2016
+- Náklad: 4.500.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Dátum emisie: 01/2016
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1513-1.jpg

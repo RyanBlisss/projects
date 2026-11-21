@@ -1,0 +1,3 @@
+product_id: 17574
+url: https://www.euromince.sk/sk/2-euro-farebne/17574-2-euro-slovensko-2018-25-vyrocie-vzniku-postriebrena-unc.html
+status: 404, the sitemap lists this URL but the page is gone

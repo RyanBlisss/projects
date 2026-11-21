@@ -1,0 +1,20 @@
+product_id: 2760
+url: https://www.euromince.sk/sk/2-euro-obehove/2760-2-euro-portugalsko-2009-unc.html
+status: ok
+name: 2 Euro Portugalsko 2009 (UNC)
+reference: PT2009OC01
+categories: 2 Euro obehové
+price_eur: 33
+availability: Vypredané
+description_on_page: Portugalské euromince majú tri rôzne návrhy, aj keď na prvý pohľad sa môžu zdať rovnaké; vyobrazujú staré portugalské kráľovské pečate. Ide o kruh so siedmymi hradmi a piatimi štátnymi znakmi (rovnako ako na vlajke Portugalska) a nápis PORTUGAL. Všetky dizajny navrhol Vítor Manuel Fernandes dos Santos. Na obvode je 12 hviezd Európskej únie a rok vyrazenia. Na 2 Eurovej minci je kráľovská pečať z roku 1144.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Portugalsko
+- Rok: 2009
+- Náklad: 34.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2760-1.jpg

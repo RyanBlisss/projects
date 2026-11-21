@@ -1,0 +1,21 @@
+product_id: 15275
+url: https://www.euromince.sk/sk/vatikan/15275-5-euro-vatikan-2022-100-rokov-od-umrtia-xv-benedikta-proof.html
+status: ok
+name: 5 Euro Vatikán 2022 - 100 rokov od úmrtia XV. Benedikta (Proof)
+reference: VT2022VC82
+categories: 5 Euro pamätné, Vatikán
+price_eur: 69.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Vatikan
+- Rok: 2022
+- Náklad: 4.300
+- Kvalita: Proof
+- Prevedenie: Bimetal
+- Balenie: Etui
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15275-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15275-2.jpg

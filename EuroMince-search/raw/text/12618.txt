@@ -1,0 +1,19 @@
+product_id: 12618
+url: https://www.euromince.sk/sk/san-marino/12618-san-marino-500-lira-1993-unc.html
+status: ok
+name: San Marino 500 lira 1993 (UNC)
+reference: WC09EU2018
+categories: Mince z Európy, San Marino
+price_eur: 2.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 500
+- Mena: Lira
+- Krajina: San Marino
+- Rok: 1993
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: KM 301
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12618-1.jpg

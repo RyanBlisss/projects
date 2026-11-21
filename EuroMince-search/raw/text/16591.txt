@@ -1,0 +1,24 @@
+product_id: 16591
+url: https://www.euromince.sk/sk/portugalsko/16591-5-euro-portugalsko-2023-jose-alfonso-unc.html
+status: ok
+name: 5 Euro Portugalsko 2023 - Jose Alfonso (UNC)
+reference: PT2023VC08
+categories: 5 Euro pamätné, Portugalsko
+price_eur: 7.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Portugalsko
+- Rok: 2023
+- Náklad: 30.000
+- Kvalita: UNC
+- Prevedenie: Cu/Ni 
+- Hmotnosť: 14 g
+- Balenie: Zap. sáčok
+- Iné: Diameter 30 mm
+- Dátum emisie: 01.08.2023
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16591-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16591-2.jpg

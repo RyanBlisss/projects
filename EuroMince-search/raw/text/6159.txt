@@ -1,0 +1,21 @@
+product_id: 6159
+url: https://www.euromince.sk/sk/taliansko/6159-2-euro-taliansko-2018-70-vyrocie-talianskej-ustavy-proof.html
+status: ok
+name: 2 Euro Taliansko 2018 - 70. výročie talianskej ústavy (Proof)
+reference: IT2018CP01
+categories: 2 Euro proof, Taliansko
+price_eur: 29
+availability: Vypredané
+description_on_page: Enrico De Nicola, dočasná hlava štátu, podpisuje 27. decembra 1947 vyhlásenie ústavy Talianskej republiky. Po jeho pravici stojí predseda vlády Alcide de Gasperi, po jeho ľavici Umberto Terracini, predseda ústavodarného zhromaždenia Talianska. Nad nimi je uvedený nápis „COSTITUZIONE" a monogram Talianskej republiky „RI". V dolnej časti sa nachádza nápis „CON SICURA COSCIENZA", „R", značka mincovne v Ríme, a dátumy „1948 • 2018", z ktorých prvý označuje rok nadobudnutia platnosti talianskej Ústavy a druhý znamená rok vydania mince. Vo vonkajšom prstenci mince je vyobrazených dvanásť hviezd vlajky Európskej únie.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2018
+- Náklad: 6.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6159-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6159-2.jpg

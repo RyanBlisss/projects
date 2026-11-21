@@ -1,0 +1,22 @@
+product_id: 2659
+url: https://www.euromince.sk/sk/2-euro-bu-karty/2659-2-euro-andorra-2015-30-vyrocie-stanovenia-veku-plnoletosti-bu.html
+status: ok
+name: 2 Euro Andorra 2015 - 30. výročie stanovenia veku plnoletosti (BU)
+reference: AN2015CK02
+categories: 2 Euro BU karty
+price_eur: 39.9
+availability: Posledné kusy na sklade
+description_on_page: Motív : 30. výročie od stanovenia veku plnoletosti a nadobudnutia občianskych práv pre mužov a ženy na 18 rokov. Vecný opis vzoru : Na vzore je zobrazená mladá osoba hlasujúca vo voľbách. Na hlasovacom lístku, ktorý drží, je napísané slovo „ANDORRA". Na ľavej strane vzoru sa nachádzajú pamätné roky „1985" a „2015" (pričom rok 2015 je aj rokom vydania mince). Okolo celého vzoru je vpísaný kratší nápis týkajúci sa pamätnej udalosti „30è ANIVERSARI MAJORIA D’EDAT ALS 18 ANYS" (30. výročie od stanovenia veku plnoletosti na 18 rokov). Vo vonkajšom prstenci mince je vyobrazených dvanásť hviezd vlajky Európskej únie. Náklad : 85 000
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Andorra
+- Rok: 2015
+- Náklad: 85.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Dátum emisie: 18.07.2016
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2659-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2659-2.jpg

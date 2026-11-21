@@ -1,0 +1,17 @@
+product_id: 15967
+url: https://www.euromince.sk/sk/sypane-sady/15967-spanielsko-2023-sada-8-eurominci-unc.html
+status: ok
+name: Španielsko 2023 sada 8 euromincí (UNC)
+reference: SP2023SS01
+categories: Sypané sady
+price_eur: 6.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Španielsko
+- Rok: 2023
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15967-1.jpg

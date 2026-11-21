@@ -1,0 +1,21 @@
+product_id: 15799
+url: https://www.euromince.sk/sk/2-euro-pamatne/15799-2-euro-slovensko-2023-prva-transfuzia-krvi-na-slovensku-unc.html
+status: ok
+name: 2 Euro Slovensko 2023 - Prvá transfúzia krvi na Slovensku (UNC)
+reference: SK2023CC01
+categories: 2 Euro pamätné
+price_eur: 2.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Slovensko
+- Rok: 2023
+- Náklad: 995.000 UNC + 5000 Proof
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 2.3.2023
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15799-1.jpg

@@ -1,0 +1,20 @@
+product_id: 12195
+url: https://www.euromince.sk/sk/oficialne-sady/12195-finsko-2020-sada-9-minci-stella-polaris-bu.html
+status: ok
+name: Fínsko 2020 sada 9 mincí Stella polaris (BU)
+reference: FI2020ST03
+categories: Oficiálne sady
+price_eur: 48.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Fínsko
+- Rok: 2020
+- Náklad: 2.500
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Suomen Moneta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12195-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12195-2.jpg

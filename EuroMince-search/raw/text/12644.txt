@@ -1,0 +1,20 @@
+product_id: 12644
+url: https://www.euromince.sk/sk/katalog/12644-bahrain-6-minci-1991-2001-unc.html
+status: ok
+name: Bahrain 6 mincí 1991-2001 (UNC)
+reference: WC01AM2018
+categories: none
+price_eur: 12.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 690 fils
+- Mena: Dinar (BHD) / fils
+- Krajina: Bahrain
+- Rok: 1991-2001
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: KM: 16, 17, 18, 19, 20, 22
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12644-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12644-2.jpg

@@ -1,0 +1,22 @@
+product_id: 10076
+url: https://www.euromince.sk/sk/usa-1-dolar/10076-1-dollar-usa-2014-warren-g-harding-p-unc.html
+status: ok
+name: 1 dollar USA 2014 Warren G. Harding "P" (UNC)
+reference: US2014OD104
+categories: Mince z Ameriky, USA 1 dolár
+price_eur: 5.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 dolár
+- Krajina: USA
+- Rok: 2014
+- Náklad: 6,160,000
+- Kvalita: UNC
+- Prevedenie: 88,5% Cu - 6% Zn - 3,5% Mn - 2% Ni
+- Hmotnosť: 8,100 g
+- Balenie: Zap. sáčok
+- Iné: 26,49 mm
+- Mincovňa: Philadelphia
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10076-1.jpg

@@ -1,0 +1,19 @@
+product_id: 9254
+url: https://www.euromince.sk/sk/katalog/9254-libya-2-mince-2004-2014-unc.html
+status: ok
+name: Líbya 2 mince 2004-2014 (UNC)
+reference: WC30UST151
+categories: none
+price_eur: 10.9
+availability: Posledné kusy na sklade
+description_on_page: Od 1971 je oficiálnou menou Líbie 1 dinár = 1000 dirham a nahradila menu libra. Do roku 1975 neboli ešte predstavené dirhamy, používali sa staré milliemes (1 libra = 1000 milliemes). Od roku 1975 existujú mince 1, 5, 10, 20, 50 a 100 dirham s erbom Federácie Arabských Republík. O 3 roky neskôr prišla druhá séria s rovnakými nominálnymi hodnotami, ale namiesto erbu bol vyobrazený jazdec na koni. V rokoch 2001 a 2004 pribudli mince ¼ a ½ dinar. Od roku 2009 sa zmenili mince 50, 100 dirham, ¼ a ½ dinar. Mince 1, 5, 10, 20 dirham sú skôr raritou, kvôli nízkej hodnote sa nepoužívajú. V rokoch 2013-2014 sa znova zmenili mince 50 a 100 dirham, ¼ a ½ dinar.
+facts:
+- Mena: Dinar (LYD) / dirham
+- Krajina: Libya
+- Rok: 2004-2014
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km 27-34
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9254-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9254-2.jpg

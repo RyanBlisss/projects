@@ -1,0 +1,20 @@
+product_id: 12745
+url: https://www.euromince.sk/sk/monako/12745-poskodena-2-euro-monaco-2006-proof.html
+status: ok
+name: Poškodená 2 Euro Monaco 2006 (Proof)
+reference: MC2006DC01
+categories: Poškodené mince, Monako
+price_eur: 270
+availability: Posledné kusy na sklade
+description_on_page: Cez tvar sú 2 viditelné škrabance, jedna slabšia, druhá hrubšia a pred nosom je tiež škrabanec v tvare otočeného paragrafu /osmičky. Okrem týchto 3 škrabancov je minca bez chyby, druhá strana je dokonalá.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Monaco
+- Rok: 2006
+- Náklad: 11.180
+- Kvalita: Poškodená
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Kapsula
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12745-1.jpg

@@ -1,0 +1,21 @@
+product_id: 1535
+url: https://www.euromince.sk/sk/2-euro-obehove/1535-2-euro-taliansko-2003-unc.html
+status: ok
+name: 2 Euro Taliansko 2003 (UNC)
+reference: IT2003OC01
+categories: 2 Euro obehové
+price_eur: 16
+availability: Posledné kusy na sklade
+description_on_page: Dante Alighieri
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2003
+- Náklad: 36.210.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Emisná cena: 1 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1535-1.jpg

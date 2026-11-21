@@ -1,0 +1,20 @@
+product_id: 14661
+url: https://www.euromince.sk/sk/2022/14661-2-euro-lotyssko-2022-financna-gramotnost-bu.html
+status: ok
+name: 2 Euro Lotyšsko 2022 - Finančná gramotnosť (BU)
+reference: LT2022CK01
+categories: 2 Euro BU karty, 2022
+price_eur: 17.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Lotyšsko
+- Rok: 2022
+- Náklad: 8.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Staatliche Münzen Baden-Württemberg
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14661-1.jpg

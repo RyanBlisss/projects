@@ -1,0 +1,22 @@
+product_id: 10652
+url: https://www.euromince.sk/sk/usa-stvrtaky/10652-25-cent-usa-1999-pennsylvania-p-unc.html
+status: ok
+name: 25 cent USA 1999 Pennsylvania "P" (UNC)
+reference: US1999QD009
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 1.95
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 1999
+- Náklad: 349.000.000
+- Kvalita: UNC
+- Prevedenie: 91,67% Copper - 8,33% Nickel
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm
+- Mincovňa: Philadelphia
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10652-1.jpg

@@ -1,0 +1,20 @@
+product_id: 12465
+url: https://www.euromince.sk/sk/2013/12465-2-euro-taliansko-2013-700-rokov-od-narodenia-giovanniho-boccaccia-bu.html
+status: ok
+name: 2 Euro Taliansko 2013 - 700. rokov od narodenia Giovanniho Boccaccia (BU)
+reference: IT2013CK01
+categories: 2 Euro BU karty, 2013
+price_eur: 24.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2013
+- Náklad: 12.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12465-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12465-2.jpg

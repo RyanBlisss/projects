@@ -1,0 +1,20 @@
+product_id: 13226
+url: https://www.euromince.sk/sk/2021/13226-2-euro-grecko-2021-200-vyrocie-greckej-revolucie-proof.html
+status: ok
+name: 2 Euro Grécko 2021 - 200. výročie Gréckej revolúcie (Proof)
+reference: GR2021CP01
+categories: 2 Euro proof, 2021
+price_eur: 29
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Grécko
+- Rok: 2021
+- Náklad: 10.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13226-1.jpg

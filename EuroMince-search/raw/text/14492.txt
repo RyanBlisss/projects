@@ -1,0 +1,20 @@
+product_id: 14492
+url: https://www.euromince.sk/sk/amerika/14492-brazilia-1-real-2015-unc.html
+status: ok
+name: Brazília 1 Real 2015 (UNC)
+reference: WC09AM2041
+categories: Mince z Ameriky
+price_eur: 4.8
+availability: Posledné kusy na sklade
+description_on_page: 1 real = 100 centavos je od 1.7.1994. 1. séria (1994-1997) Prvé moderné real mince boli 1, 5, 10 a 50 centavos a 1 real. Neskôr pribudla minca 25 centavos. Všetky boli z ocele. V roku 2003 demonetizovali mincu 1 real. 2. séria (1998 - ) Ide o medenú oceľovú 1 a 5 centavos, 10 a 25 centavos mosadz-oceľ, CuNi 50 centavos a dvojfarebnú CuNi 1 real mincu. Od 2002 sa zmenila kompozícia 50 centavos a 1 real, zmenili sa na oceľové. Od 2005 už oficiálne neexistuje 1 centavos, ale mince zostali v obehu.
+facts:
+- Nominálna hodnota: 1 Real
+- Mena: Real
+- Krajina: Brazília
+- Rok: 2015
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km 723
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14492-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14492-2.jpg

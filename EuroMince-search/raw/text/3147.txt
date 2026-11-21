@@ -1,0 +1,20 @@
+product_id: 3147
+url: https://www.euromince.sk/sk/2-cent-obehove/3147-2-cent-grecko-2016-unc.html
+status: ok
+name: 2 cent Grécko 2016 (UNC)
+reference: GR2016OC07
+categories: 2 cent obehové
+price_eur: 0.5
+availability: Vypredané
+description_on_page: Korveta je malá, obratná, ľahko vyzbrojená loď. Grécko ju používalo najmä v dobe gréckej vojny za nezávislosť (1821-1827).
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Grécko
+- Rok: 2016
+- Náklad: 15.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3147-1.jpg

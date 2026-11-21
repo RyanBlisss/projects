@@ -1,0 +1,21 @@
+product_id: 16151
+url: https://www.euromince.sk/sk/5-cent-obehove/16151-5-cent-san-marino-2023-unc.html
+status: ok
+name: 5 cent San Marino 2023 (UNC)
+reference: SM2023OC06
+categories: 5 cent obehové
+price_eur: 7.5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: San Marino
+- Rok: 2023
+- Náklad: 21.000
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+- Poznámka: dostupnosť len v sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16151-1.jpg

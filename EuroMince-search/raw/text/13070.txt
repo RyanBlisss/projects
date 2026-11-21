@@ -1,0 +1,20 @@
+product_id: 13070
+url: https://www.euromince.sk/sk/2021/13070-luxembursko-2021-sada-s-pamatnou-mincou-maria-terezia-a-henri-bu.html
+status: ok
+name: Luxembursko 2021 sada s pamätnou mincou Mária Terézia a Henri (BU) 
+reference: LX2021ST02
+categories: Oficiálne sady, 2021
+price_eur: 185
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Luxemb.
+- Rok: 2021
+- Náklad: 2.500
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13070-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13070-2.jpg

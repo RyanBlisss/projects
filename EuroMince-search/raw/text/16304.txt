@@ -1,0 +1,20 @@
+product_id: 16304
+url: https://www.euromince.sk/sk/spanielsko/16304-spanielsko-2023-sada-caceres-bu.html
+status: ok
+name: Španielsko 2023 sada Caceres (BU)
+reference: SP2023ST01
+categories: Oficiálne sady, Španielsko
+price_eur: 29.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Španielsko
+- Rok: 2023
+- Náklad: 12.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16304-1.jpg

@@ -1,0 +1,20 @@
+product_id: 13426
+url: https://www.euromince.sk/sk/oficialne-sady/13426-finsko-2017-i-sada-8-eurominci-bu.html
+status: ok
+name: Fínsko 2017 I. sada 8 euromincí (BU)
+reference: FI2017ST01
+categories: Oficiálne sady
+price_eur: 33.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Fínsko
+- Rok: 2017
+- Náklad: 10.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13426-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13426-2.jpg

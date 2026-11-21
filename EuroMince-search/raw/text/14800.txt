@@ -1,0 +1,23 @@
+product_id: 14800
+url: https://www.euromince.sk/sk/rakusko/14800-10-euro-rakusko-2011-liebe-augustin-bu.html
+status: ok
+name: 10 Euro Rakúsko 2011 Liebe Augustin (BU)
+reference: AT2011XC77
+categories: 10 Euro pamätné, Rakúsko
+price_eur: 17.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Rakúsko
+- Rok: 2011
+- Náklad: 30.000
+- Kvalita: BU
+- Prevedenie: 925 Ag
+- Hmotnosť: 17,3g
+- Balenie: Karta
+- Iné: 32 mm
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14800-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14800-2.jpg

@@ -1,0 +1,20 @@
+product_id: 14367
+url: https://www.euromince.sk/sk/2-euro-pamatne/14367-2-euro-spanielsko-2022-narodny-park-garajonay-unc.html
+status: ok
+name: 2 Euro Španielsko 2022 - Národný park Garajonay (UNC)
+reference: SP2022CC01
+categories: 2 Euro pamätné
+price_eur: 3.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Španielsko
+- Rok: 2022
+- Náklad: 500.000 ??
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14367-1.jpg

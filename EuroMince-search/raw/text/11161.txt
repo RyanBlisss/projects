@@ -1,0 +1,21 @@
+product_id: 11161
+url: https://www.euromince.sk/sk/oficialne-sady/11161-san-marino-2020-sada-s-novym-motivom-s-5-euro-ag-mincou-bu.html
+status: ok
+name: San Marino 2020 sada s novým motívom s 5 Euro Ag mincou (BU)
+reference: SM2020ST02
+categories: Oficiálne sady
+price_eur: 59
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 8,88 Euro
+- Krajina: San Marino
+- Rok: 2020
+- Náklad: 12.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11161-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11161-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11161-3.jpg

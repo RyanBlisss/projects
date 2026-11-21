@@ -1,0 +1,18 @@
+product_id: 2482
+url: https://www.euromince.sk/sk/sypane-sady/2482-francuzsko-2004-sada-8-eurominci-unc.html
+status: ok
+name: Francúzsko 2004 sada 8 euromincí (UNC)
+reference: FR2004SS01
+categories: Sypané sady
+price_eur: 37
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Francúzsko
+- Rok: 2004
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2482-1.jpg

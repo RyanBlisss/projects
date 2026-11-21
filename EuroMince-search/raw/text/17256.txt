@@ -1,0 +1,20 @@
+product_id: 17256
+url: https://www.euromince.sk/sk/katalog/17256-od-242024-2-euro-nemecko-2024-j-ustava-cirkvi-svaeteho-pavla-unc.html
+status: ok
+name: 2 Euro Nemecko 2024 "J" Ústava cirkvi svätého Pavla (UNC)
+reference: GE2024CC54
+categories: none
+price_eur: 3.5
+availability: Na sklade
+description_on_page: Frankfurtská ústava alebo Ústava cirkvi svätého Pavla, oficiálne nazvaná Ústava Nemeckej ríše z 28. marca 1849, bola neúspešným pokusom o vytvorenie zjednotenej nemeckej národný štát.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Nemecko
+- Rok: 2024
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Hmotnosť: 8,5 g
+- Balenie: Zap. sáčok
+- Mincovňa: Berlin "J"
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17256-1.jpg

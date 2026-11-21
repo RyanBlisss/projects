@@ -1,0 +1,23 @@
+product_id: 3960
+url: https://www.euromince.sk/sk/belgicko/3960-10-euro-belgicko-2017-antwerp-central-station-proof.html
+status: ok
+name: 10 Euro Belgicko 2017 Antwerp central station (Proof)
+reference: BE2017AG01
+categories: 10 Euro pamätné, Belgicko
+price_eur: 43.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Belgicko
+- Rok: 2017
+- Náklad: 5.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 18,75 g
+- Balenie: Etui
+- Iné: Diameter 33 mm
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3960-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3960-2.jpg

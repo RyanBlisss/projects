@@ -1,0 +1,21 @@
+product_id: 11675
+url: https://www.euromince.sk/sk/usa-stvrtaky/11675-25-cent-usa-2020-marsh-billings-rockefeller-national-historical-park-d-unc.html
+status: ok
+name: 25 cent USA 2020 Marsh-Billings-Rockefeller National Historical Park "D" (UNC)
+reference: US2020QD025
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 1.8
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 2020
+- Kvalita: UNC
+- Prevedenie: 91,67% Copper - 8,33% Nickel
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm
+- Mincovňa: Denver
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11675-1.jpg

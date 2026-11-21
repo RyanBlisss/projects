@@ -1,0 +1,24 @@
+product_id: 16582
+url: https://www.euromince.sk/sk/15-euro-pamatne/16582-15-euro-irsko-2023-zensky-futbalovy-tim-proof.html
+status: ok
+name: 15 Euro Írsko 2023 - Ženský futbalový tím (Proof)
+reference: IR2023XC02
+categories: 15 Euro pamätné
+price_eur: 95
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 15 Euro
+- Krajina: Írsko
+- Rok: 2023
+- Náklad: 3.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 28,28 g
+- Balenie: Etui
+- Iné: Diameter 38,61mm
+- Dátum emisie: 14.07.2023
+- Mincovňa: Írska mincovňa Dublin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16582-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16582-2.jpg

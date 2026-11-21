@@ -1,0 +1,23 @@
+product_id: 8851
+url: https://www.euromince.sk/sk/8-euro-pamatne/8851-8-euro-portugalsko-2003-futbal-je-fair-play-proof.html
+status: ok
+name: 8 Euro Portugalsko 2003 - Futbal je fair play (Proof)
+reference: PT2003VC82
+categories: 8 Euro pamätné
+price_eur: 15
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Portugalsko
+- Rok: 2003
+- Náklad: 15.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 21 g
+- Balenie: Zap. sáčok
+- Iné: Ø 36 mm
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8851-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8851-2.jpg

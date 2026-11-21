@@ -1,0 +1,20 @@
+product_id: 4777
+url: https://www.euromince.sk/sk/50-cent-obehove/4777-50-cent-holandsko-2004-unc.html
+status: ok
+name: 50 cent Holandsko 2004 (UNC)
+reference: NL2004OC03
+categories: 50 cent obehové
+price_eur: 4.5
+availability: Vypredané
+description_on_page: Euromince s holandským národným motívom sú v obehu od 1. januára 2002. Na všetkých minciach až do roku 2013 je portrét kráľovnej Beatrix od autora Bruno Ninaber van Eyben. Portrét je uprostred mince a na obvode mince je nápis „Beatrix Konigin der Nederlanden“ (holandská kráľovna Beatrix). Na minciach je zobrazený aj rok emisie mince a 12 hviezd Európskej únie.
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Holandsko
+- Rok: 2004
+- Náklad: 300.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4777-1.jpg

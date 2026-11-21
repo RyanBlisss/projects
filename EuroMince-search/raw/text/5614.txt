@@ -1,0 +1,20 @@
+product_id: 5614
+url: https://www.euromince.sk/sk/2-euro-bu-karty/5614-2-euro-grecko-2017-archeologicke-nalezisko-philippi-bu-karta.html
+status: ok
+name: 2 Euro Grécko 2017 - Archeologické nálezisko Philippi (BU karta)
+reference: GR2017CK06
+categories: 2 Euro BU karty
+price_eur: 9.9
+availability: Vypredané
+description_on_page: Vzor zobrazuje časť Baziliky B a lineárne motívy inšpirované pohraničným vzorom z antickej gréckej mozaiky, ktorá bola objavená na nálezisku. Pozdĺž vnútorného kruhu mince sú vyryté nápisy „ARCHEOLOGICKÉ NÁLEZISKO PHILIPPI" a „HELÉNSKA REPUBLIKA" (v gréčtine). V pozadí je takisto vyrytý rok vydania mince „2017" a napravo sa nachádza palmeta (značka gréckej mincovne). Vľavo dole je zobrazený monogram umelca (George Stamatopoulos).
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Grécko
+- Rok: 2017
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5614-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5614-2.jpg

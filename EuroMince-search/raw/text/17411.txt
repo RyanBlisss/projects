@@ -1,0 +1,20 @@
+product_id: 17411
+url: https://www.euromince.sk/sk/katalog/17411-2-euro-san-marino-2024-obcianske-prava-unc.html
+status: ok
+name: 2 Euro San Marino 2024 - Občianske práva (UNC)
+reference: SM2024CC01
+categories: none
+price_eur: 29.5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: San Marino
+- Rok: 2024
+- Náklad: 56.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Kapsula
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17411-1.jpg

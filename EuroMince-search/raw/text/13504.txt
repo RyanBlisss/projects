@@ -1,0 +1,3 @@
+product_id: 13504
+url: https://www.euromince.sk/sk/2015/13504-2-euro-grecko-2015-30-rokov-europskej-vlajky-iii-farebna-unc.html
+status: 404, the sitemap lists this URL but the page is gone

@@ -1,0 +1,19 @@
+product_id: 3725
+url: https://www.euromince.sk/sk/2007/3725-finsko-2007-sada-10-eurominci-proof.html
+status: ok
+name: Fínsko 2007 - sada 10 euromincí (Proof)
+reference: FI2007PS01
+categories: Oficiálne sady, 2007
+price_eur: 189
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 15,88
+- Krajina: Fínsko
+- Rok: 2007
+- Náklad: 2.400
+- Kvalita: Proof
+- Balenie: Etui
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3725-1.jpg

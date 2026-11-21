@@ -1,0 +1,19 @@
+product_id: 11430
+url: https://www.euromince.sk/sk/sypane-sady/11430-luxembursko-2020-sada-so-znackou-most-unc.html
+status: ok
+name: Luxembursko 2020 sada so značkou "most" (UNC) 
+reference: LX2020SS02
+categories: Sypané sady
+price_eur: 23.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Luxemb.
+- Rok: 2020
+- Náklad: 12.000
+- Kvalita: BU
+- Balenie: Blister
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11430-1.jpg

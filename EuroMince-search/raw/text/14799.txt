@@ -1,0 +1,23 @@
+product_id: 14799
+url: https://www.euromince.sk/sk/rakusko/14799-10-euro-rakusko-2003-schonbrunn-bu.html
+status: ok
+name: 10 Euro Rakúsko 2003 Schönbrunn (BU)
+reference: AT2003XC77
+categories: 10 Euro pamätné, Rakúsko
+price_eur: 18.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Rakúsko
+- Rok: 2003
+- Náklad: 40.000
+- Kvalita: BU
+- Prevedenie: 925 Ag
+- Hmotnosť: 17,3g
+- Balenie: Karta
+- Iné: 32 mm
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14799-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14799-2.jpg

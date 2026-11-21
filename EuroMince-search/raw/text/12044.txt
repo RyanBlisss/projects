@@ -1,0 +1,22 @@
+product_id: 12044
+url: https://www.euromince.sk/sk/usa-stvrtaky/12044-25-cent-usa-2005-kansas-s-proof.html
+status: ok
+name: 25 cent USA 2005 Kansas "S" (Proof)
+reference: US2005QD512
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 2.95
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 2005
+- Náklad: 3.262.960
+- Kvalita: Proof
+- Prevedenie: 91,67% Copper - 8,33% Nickel
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm
+- Mincovňa: San Francisco
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12044-1.jpg

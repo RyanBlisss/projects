@@ -1,0 +1,3 @@
+product_id: 16179
+url: https://www.euromince.sk/sk/nemecko/16179-2-euro-nemecko-2023-karol-velky-pozlatena-unc.html
+status: 404, the sitemap lists this URL but the page is gone

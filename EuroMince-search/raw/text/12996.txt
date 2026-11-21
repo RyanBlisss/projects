@@ -1,0 +1,20 @@
+product_id: 12996
+url: https://www.euromince.sk/sk/5-cent-obehove/12996-5-cent-vatikan-2021-bu.html
+status: ok
+name: 5 cent Vatikán 2021 (BU)
+reference: VT2021OC06
+categories: 5 cent obehové
+price_eur: 4
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Vatikan
+- Rok: 2021
+- Náklad: 45.000
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12996-1.jpg

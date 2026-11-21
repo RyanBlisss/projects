@@ -1,0 +1,20 @@
+product_id: 7063
+url: https://www.euromince.sk/sk/finsko/7063-5-euro-finsko-2018-pallastunturi-unc.html
+status: ok
+name: 5 Euro Fínsko 2018 - Pallastunturi (UNC)
+reference: FI2018VC05
+categories: 5 Euro pamätné, Fínsko
+price_eur: 7.25
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Fínsko
+- Rok: 2018
+- Kvalita: UNC
+- Hmotnosť: 9,8 g
+- Balenie: Zap. sáčok
+- Iné: Ø 27,25 mm
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7063-1.jpg

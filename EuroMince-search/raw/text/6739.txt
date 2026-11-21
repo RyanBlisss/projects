@@ -1,0 +1,18 @@
+product_id: 6739
+url: https://www.euromince.sk/sk/1-cent-obehove/6739-1-cent-lotyssko-2018-unc.html
+status: ok
+name: 1 cent Lotyšsko 2018 (UNC)
+reference: LT2018OC08
+categories: 1 cent obehové
+price_eur: 12
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Lotyšsko
+- Rok: 2018
+- Náklad: 7.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6739-1.jpg

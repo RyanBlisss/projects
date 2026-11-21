@@ -1,0 +1,18 @@
+product_id: 3076
+url: https://www.euromince.sk/sk/sypane-sady/3076-sada-7-nemeckych-minci-2012-j-unc.html
+status: ok
+name: Nemecko 2012 "J" - sada 7 mincí (UNC)
+reference: GE2012SS05
+categories: Sypané sady
+price_eur: 11.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1,88 Euro
+- Krajina: Nemecko
+- Rok: 2012
+- Kvalita: UNC
+- Balenie: Blister
+- Iné: "J" - Hamburg
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3076-1.jpg

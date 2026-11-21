@@ -1,0 +1,21 @@
+product_id: 4648
+url: https://www.euromince.sk/sk/2-euro-pamatne/4648-2-euro-vatikan-2007-80-narodeniny-papeza-benedicta-xvi-unc-bez-foldra.html
+status: ok
+name: 2 Euro Vatikan 2007 - 80. narodeniny pápeža Benedicta XVI. (UNC bez foldra)
+reference: VT2007CC02
+categories: 2 Euro pamätné
+price_eur: 189
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Vatikan
+- Rok: 2007
+- Náklad: 100.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Kapsula
+- Dátum emisie: 23.10.2007
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4648-1.jpg

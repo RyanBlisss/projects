@@ -1,0 +1,21 @@
+product_id: 13237
+url: https://www.euromince.sk/sk/2021/13237-2-euro-grecko-2021-200-vyrocie-greckej-revolucie-bu.html
+status: ok
+name: 2 Euro Grécko 2021 - 200. výročie Gréckej revolúcie (BU)
+reference: GR2021CK01
+categories: 2 Euro BU karty, 2021
+price_eur: 16.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Grécko
+- Rok: 2021
+- Náklad: 5.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13237-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13237-2.jpg

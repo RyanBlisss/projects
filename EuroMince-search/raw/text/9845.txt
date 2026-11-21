@@ -1,0 +1,19 @@
+product_id: 9845
+url: https://www.euromince.sk/sk/2-euro-bu-karty/9845-2-euro-vatikan-2013-28-svetove-dni-mladeze-rio-de-janeiro-numisbrief.html
+status: ok
+name: 2 Euro Vatikan 2013 - 28. Svetové dni mládeže, Rio de Janeiro (Numisbrief)
+reference: VT2013CK22
+categories: 2 Euro BU karty
+price_eur: 48
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Vatikan
+- Rok: 2013
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9845-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9845-2.jpg

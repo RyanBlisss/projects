@@ -1,0 +1,20 @@
+product_id: 15530
+url: https://www.euromince.sk/sk/estonsko/15530-estonsko-2022-sada-8-eurominci-bu.html
+status: ok
+name: Estónsko 2022 sada 8 euromincí (BU)
+reference: ET2022ST01
+categories: Oficiálne sady, Estónsko
+price_eur: 29
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Estónsko
+- Rok: 2022
+- Náklad: 7.500
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15530-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15530-2.jpg

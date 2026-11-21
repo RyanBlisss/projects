@@ -1,0 +1,20 @@
+product_id: 15301
+url: https://www.euromince.sk/sk/san-marino/15301-10-euro-san-marino-2022-potkan-unc.html
+status: ok
+name: 10 Euro San Marino 2022 - Potkan (UNC)
+reference: SM2022XC100
+categories: 10 Euro pamätné, San Marino
+price_eur: 14.9
+availability: Posledné kusy na sklade
+description_on_page: Nová séria čínsky lunárny kalendár
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: San Marino
+- Rok: 2022
+- Náklad: 20.000
+- Kvalita: UNC
+- Prevedenie: CuNi
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15301-1.jpg

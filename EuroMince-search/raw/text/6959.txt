@@ -1,0 +1,20 @@
+product_id: 6959
+url: https://www.euromince.sk/sk/oficialne-sady/6959-grecko-2006-sada-minci-s-10-euro-mincou-bu.html
+status: ok
+name: Grécko 2006 sada mincí s 10 Euro mincou (BU)
+reference: GR2006ST02
+categories: Oficiálne sady
+price_eur: 65
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 13,88 Euro
+- Krajina: Grécko
+- Rok: 2006
+- Náklad: 25.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6959-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6959-2.jpg

@@ -1,0 +1,19 @@
+product_id: 16144
+url: https://www.euromince.sk/sk/grecko/16144-grecko-2023-sada-minci-unc.html
+status: ok
+name: Grécko 2023 sada mincí (UNC)
+reference: GR2023SS01
+categories: Sypané sady, Grécko
+price_eur: 8.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Grécko
+- Rok: 2023
+- Náklad: 7.500
+- Kvalita: UNC
+- Balenie: Blister
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16144-1.jpg

@@ -1,0 +1,18 @@
+product_id: 9987
+url: https://www.euromince.sk/sk/spanielsko/9987-spanielsko-2009-sada-cantabria-s-pamatnou-2-euro-mincou-bu.html
+status: ok
+name: Španielsko 2009 sada Cantabria s pamätnou 2 Euro mincou (BU)
+reference: SP2009ST01
+categories: Oficiálne sady, Španielsko
+price_eur: 29.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Španielsko
+- Rok: 2009
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9987-1.jpg

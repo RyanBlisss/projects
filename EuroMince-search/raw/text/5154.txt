@@ -1,0 +1,21 @@
+product_id: 5154
+url: https://www.euromince.sk/sk/1-cent-obehove/5154-1-cent-belgicko-2002-unc.html
+status: ok
+name: 1 cent Belgicko 2002 (UNC)
+reference: BE2002OC08
+categories: 1 cent obehové
+price_eur: 5
+availability: Vypredané
+description_on_page: Národná strana mince vyobrazuje portrét jeho výsosti Alberta II., kráľa Belgicka
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Belgicko
+- Rok: 2002
+- Náklad: 140.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Belgická kráľovská mincovňa
+- Poznámka: dostupnosť len v sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5154-1.jpg

@@ -1,0 +1,20 @@
+product_id: 3733
+url: https://www.euromince.sk/sk/taliansko/3733-taliansko-2012-oficialna-sada-s-pamatnou-2-euro-mincou-bu.html
+status: ok
+name: Taliansko 2012 oficiálna sada s pamätnou 2 Euro mincou (BU)
+reference: IT2012ST01
+categories: Oficiálne sady, Taliansko
+price_eur: 29
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Taliansko
+- Rok: 2012
+- Náklad: 16.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3733-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3733-2.jpg

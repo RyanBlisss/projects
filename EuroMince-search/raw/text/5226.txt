@@ -1,0 +1,19 @@
+product_id: 5226
+url: https://www.euromince.sk/sk/2014/5226-rakusko-2014-sada-8-minci-bu.html
+status: ok
+name: Rakúsko 2014 sada 8 mincí (BU)
+reference: AT2014ST01
+categories: Oficiálne sady, 2014
+price_eur: 39
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Rakúsko
+- Rok: 2014
+- Náklad: 50.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5226-1.jpg

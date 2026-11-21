@@ -1,0 +1,20 @@
+product_id: 9916
+url: https://www.euromince.sk/sk/2019/9916-2-euro-luxembursko-2019-so-znackou-lev-100-vyrocie-volebneho-prava-unc.html
+status: ok
+name: 2 Euro Luxembursko 2019 so značkou "Lev" - 100. výročie volebného práva (UNC)
+reference: LX2019CK89
+categories: 2 Euro BU karty, 2019
+price_eur: 6.9
+availability: Vypredané
+description_on_page: V Luxembursku bolo 26. októbra 1919 zavedené všeobecné právo voliť a byť volený. Pred týmto dátumom bolo volebné právo spojené s majetkovým pomerom dotyčnej osoby, čo znamenalo, že iba 25% mužov malo právo zúčastniť sa volieb. Napriek tomuto právu sa však aktívna účasť žien v politike vyvíjala veľmi pomaly. Iba jedna žena dokázala vstúpiť do parlamentu v prvých všeobecných voľbách v roku 1919 a až v roku 1967 vstúpila do luxemburskej vlády prvá žena.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Luxemb.
+- Rok: 2019
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9916-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9916-2.jpg

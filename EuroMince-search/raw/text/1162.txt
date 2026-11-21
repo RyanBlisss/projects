@@ -1,0 +1,21 @@
+product_id: 1162
+url: https://www.euromince.sk/sk/oficialne-sady/1162-grecko-2012-sada-minci-bu.html
+status: ok
+name: Grécko 2012 sada mincí (BU)
+reference: GR2012ST01
+categories: Oficiálne sady
+price_eur: 45
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Grécko
+- Rok: 2012
+- Náklad: 20.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1162-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1162-2.jpg

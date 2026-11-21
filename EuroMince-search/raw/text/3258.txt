@@ -1,0 +1,20 @@
+product_id: 3258
+url: https://www.euromince.sk/sk/1-euro-obehove/3258-1-euro-holandsko-2003-kralovna-beatrix-unc.html
+status: ok
+name: 1 Euro Holandsko 2003 - Kráľovná Beatrix (UNC)
+reference: NL2003OC02
+categories: 1 Euro obehové
+price_eur: 3
+availability: Posledné kusy na sklade
+description_on_page: Euromince s holandským národným motívom sú v obehu od 1. januára 2002 a až do roku 2014 sú bez zmeny. Na všetkých minciach je do roku 2014 portrét kráľovnej Beatrix, autorom je Bruno Ninaber van Eyben.
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Holandsko
+- Rok: 2003
+- Náklad: 1.400.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3258-1.jpg

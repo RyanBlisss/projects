@@ -1,0 +1,22 @@
+product_id: 1706
+url: https://www.euromince.sk/sk/1-euro-obehove/1706-1-euro-belgicko-2002-unc.html
+status: ok
+name: 1 Euro Belgicko 2002 (UNC)
+reference: BE2002OC02
+categories: 1 Euro obehové
+price_eur: 2.5
+availability: Vypredané
+description_on_page: Národná strana mince vyobrazuje portrét jeho výsosti Alberta II., kráľa Belgicka
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Belgicko
+- Rok: 2002
+- Náklad: 90.500.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Zap. sáčok
+- Emisná cena: 1 Euro
+- Mincovňa: Belgická kráľovská mincovňa
+- Poznámka: Dostupná len v ofic.sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/1706-1.jpg

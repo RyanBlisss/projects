@@ -1,0 +1,3 @@
+product_id: 10451
+url: https://www.euromince.sk/sk/nemecko/10451-poskodena-2-euro-nemecko-f-2020-brandenburg-unc.html
+status: 404, the sitemap lists this URL but the page is gone

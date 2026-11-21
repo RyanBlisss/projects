@@ -1,0 +1,20 @@
+product_id: 4646
+url: https://www.euromince.sk/sk/2-euro-pamatne/4646-2-euro-vatikan-2009-medzinarodny-rok-astronomie-unc-bez-foldra.html
+status: ok
+name: 2 Euro Vatikán 2009 - Medzinárodný rok astronómie (UNC bez foldra)
+reference: VT2009CC02
+categories: 2 Euro pamätné
+price_eur: 82
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Vatikan
+- Rok: 2009
+- Náklad: 106.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Kapsula
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4646-1.jpg

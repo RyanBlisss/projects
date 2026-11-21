@@ -1,0 +1,21 @@
+product_id: 16995
+url: https://www.euromince.sk/sk/katalog/16995-5-libier-velka-britania-2023-byk-clarence-bu.html
+status: ok
+name: 5 libier Veľká Británia 2023 - Býk Clarence (BU)
+reference: UK2023P5N1
+categories: none
+price_eur: 16.5
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: £5
+- Krajina: Veľká Británia
+- Rok: 2023
+- Kvalita: BU
+- Prevedenie: CuNi
+- Hmotnosť: 28.28 g
+- Balenie: Karta
+- Iné: 38.61 mm
+- Mincovňa: The Royal Mint
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16995-1.jpg

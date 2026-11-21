@@ -1,0 +1,24 @@
+product_id: 15953
+url: https://www.euromince.sk/sk/spanielsko/15953-10-euro-spanielsko-2023-medzinarodny-den-zien-proof.html
+status: ok
+name: 10 Euro Španielsko 2023 - Medzinárodný deň žien (Proof)
+reference: SP2023XC01
+categories: 10 Euro pamätné, Španielsko
+price_eur: 65
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Španielsko
+- Rok: 2023
+- Náklad: 7.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 27 g
+- Balenie: Etui
+- Iné: 40 mm
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15953-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15953-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15953-3.jpg

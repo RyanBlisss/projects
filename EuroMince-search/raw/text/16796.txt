@@ -1,0 +1,14 @@
+product_id: 16796
+url: https://www.euromince.sk/sk/rakusko/16796-uv-baterka-z-rakuskej-mincovne.html
+status: ok
+name: UV baterka z Rakúskej mincovne
+reference: AT2023XC999
+categories: 3 Euro pamätné, Rakúsko
+price_eur: 9.9
+availability: Vypredané
+description_on_page: Nástroj, ktorý sa hodí a patrí k „Luminous Sea Worlds“ – sérii mincí a albumu. Iba s takouto baterkou môžete získať plný zážitok - skutočne rozžiariť morské svety. Ak posvietite svetlom lampy na jednu z mincí, môžete sledovať, ako morský tvor mení farbu. Nechajte sa prekvapiť - dva z dvanástich oceánskych tolárov nie sú v skutočnosti mavé - skrývajú tajomstvo. UV svetlo, skratka pre ultrafialové svetlo. Hovorí sa mu aj čierne svetlo. Na zadnej strane obalu nájdete dôležité informácie o používaní a bezpečnom používaní svietidla.
+facts:
+- Krajina: Rakúsko
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16796-1.jpg

@@ -1,0 +1,20 @@
+product_id: 12467
+url: https://www.euromince.sk/sk/2012/12467-2-euro-taliansko-2012-100-vyrocie-umrtia-giovanni-pascoli-bu.html
+status: ok
+name: 2 Euro Taliansko 2012 - 100. výročie úmrtia Giovanni Pascoli (BU)
+reference: IT2012CK02
+categories: 2 Euro BU karty, 2012
+price_eur: 21.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Taliansko
+- Rok: 2012
+- Náklad: 12.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12467-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12467-2.jpg

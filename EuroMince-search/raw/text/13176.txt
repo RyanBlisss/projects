@@ -1,0 +1,19 @@
+product_id: 13176
+url: https://www.euromince.sk/sk/nemecko/13176-20-euro-nemecko-2021-vysielanie-s-mysou-unc.html
+status: ok
+name: 20 Euro Nemecko 2021 - Vysielanie s Myšou (UNC)
+reference: GE2021XC35
+categories: 20 Euro pamätné, Nemecko
+price_eur: 29.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Nemecko
+- Rok: 2021
+- Prevedenie: Ag 925
+- Hmotnosť: 18 g
+- Balenie: Zap. sáčok
+- Iné: "A" - Berlin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13176-1.jpg

@@ -1,0 +1,18 @@
+product_id: 14009
+url: https://www.euromince.sk/sk/2021/14009-2-euro-nemecko-2021-sachsen-anhalt-ii-farebna-unc.html
+status: ok
+name: 2 Euro Nemecko 2021 - Sachsen-Anhalt II. (farebná UNC)
+reference: GE2021FCT02
+categories: 2 Euro farebné, 2021
+price_eur: 10.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Nemecko
+- Rok: 2021
+- Kvalita: UNC
+- Prevedenie: Farebné (vnútorná časť národnej strany farebne zvýraznená)
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14009-1.jpg

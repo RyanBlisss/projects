@@ -1,0 +1,20 @@
+product_id: 14468
+url: https://www.euromince.sk/sk/peru/14468-peru-5-nuevos-soles-2009-unc.html
+status: ok
+name: Peru 5 Nuevos Soles 2009 (UNC)
+reference: WC09AM2038
+categories: Mince z Ameriky, Peru
+price_eur: 7.15
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5
+- Mena: Nuovos Soles
+- Krajina: Peru
+- Rok: 2009
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.316
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14468-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14468-2.jpg

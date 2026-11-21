@@ -1,0 +1,20 @@
+product_id: 4871
+url: https://www.euromince.sk/sk/malta/4871-2-euro-malta-2017-hagar-qim-francuzska-znacka-unc.html
+status: ok
+name: 2 Euro Malta 2017 Hagar Qim - francúzska značka (UNC)
+reference: MT2017CC05
+categories: 2 Euro pamätné, Malta
+price_eur: 13.9
+availability: Vypredané
+description_on_page: So značkou francúzskej mincovne, náklad len 30.000 ks.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Malta
+- Rok: 2017
+- Náklad: 30.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4871-1.jpg

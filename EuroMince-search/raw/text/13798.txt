@@ -1,0 +1,21 @@
+product_id: 13798
+url: https://www.euromince.sk/sk/san-marino/13798-san-marino-2021-sada-10-minci-proof.html
+status: ok
+name: San Marino 2021 sada 10 mincí (Proof)
+reference: SM2021PS01
+categories: Oficiálne sady, San Marino
+price_eur: 259
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 7,88 Euro
+- Krajina: San Marino
+- Rok: 2021
+- Náklad: 2.500
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13798-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13798-2.jpg

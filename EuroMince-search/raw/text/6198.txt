@@ -1,0 +1,20 @@
+product_id: 6198
+url: https://www.euromince.sk/sk/oficialne-sady/6198-sada-8-minci-andorra-2017-bu.html
+status: ok
+name: Andorra 2017 sada 8 mincí (BU)
+reference: AN2017ST01
+categories: Oficiálne sady
+price_eur: 41.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Andorra
+- Rok: 2017
+- Náklad: 22.000
+- Kvalita: BU
+- Balenie: Karta
+- Dátum emisie: 7.2.2018
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6198-1.jpg

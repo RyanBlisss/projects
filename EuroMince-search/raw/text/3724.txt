@@ -1,0 +1,19 @@
+product_id: 3724
+url: https://www.euromince.sk/sk/oficialne-sady/3724-finsko-2006-sada-10-eurominci-proof.html
+status: ok
+name: Fínsko 2006 - sada 10 euromincí (Proof)
+reference: FI2006PS01
+categories: Oficiálne sady
+price_eur: 150
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 8,88 Euro
+- Krajina: Fínsko
+- Rok: 2006
+- Náklad: 3.300
+- Kvalita: Proof
+- Balenie: Etui
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3724-1.jpg

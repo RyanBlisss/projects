@@ -1,0 +1,23 @@
+product_id: 14290
+url: https://www.euromince.sk/sk/spanielsko/14290-10-euro-spanielsko-2013-400-rokov-spoluprace-s-japonskom-proof.html
+status: ok
+name: 10 Euro Španielsko 2013 - 400 rokov spolupráce s Japonskom (Proof)
+reference: SP2013XC32
+categories: 10 Euro pamätné, Španielsko
+price_eur: 28
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Španielsko
+- Rok: 2013
+- Náklad: 30.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 27 g
+- Balenie: Etui
+- Iné: 40 mm
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14290-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14290-2.jpg

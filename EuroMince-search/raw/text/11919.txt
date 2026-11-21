@@ -1,0 +1,21 @@
+product_id: 11919
+url: https://www.euromince.sk/sk/10-euro-pamatne/11919-10-euro-francuzsko-2020-notre-dame-proof.html
+status: ok
+name: 10 Euro Francúzsko 2020 Notre Dame (Proof)
+reference: FR2020XC80
+categories: 10 Euro pamätné
+price_eur: 69
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Francúzsko
+- Rok: 2020
+- Kvalita: Proof
+- Prevedenie: Ag 900
+- Hmotnosť: 22,2 g
+- Balenie: Etui
+- Iné: 37 mm
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11919-1.jpg

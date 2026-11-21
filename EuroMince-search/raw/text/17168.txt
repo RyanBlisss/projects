@@ -1,0 +1,17 @@
+product_id: 17168
+url: https://www.euromince.sk/sk/katalog/17168-2-euro-belgicko-2024-predsednictvo-eu-ii-farebna-unc.html
+status: ok
+name: 2 Euro Belgicko 2024 - Predsedníctvo EU II. (farebná UNC)
+reference: BE2024FCT02
+categories: none
+price_eur: 19.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Krajina: Belgicko
+- Rok: 2023
+- Kvalita: BU
+- Prevedenie: Farebné (vnútorná časť národnej strany farebne zvýraznená)
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17168-1.jpg

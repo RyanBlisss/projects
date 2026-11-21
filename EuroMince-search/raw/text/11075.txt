@@ -1,0 +1,19 @@
+product_id: 11075
+url: https://www.euromince.sk/sk/5-cent-obehove/11075-5-cent-nemecko-a-2020-unc.html
+status: ok
+name: 5 cent Nemecko "A" 2020 (UNC)
+reference: GE2020OC16
+categories: 5 cent obehové
+price_eur: 2
+availability: Vypredané
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Nemecko
+- Rok: 2020
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "A" - Berlin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11075-1.jpg

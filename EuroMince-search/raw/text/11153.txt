@@ -1,0 +1,20 @@
+product_id: 11153
+url: https://www.euromince.sk/sk/5-cent-obehove/11153-5-cent-malta-2020-unc.html
+status: ok
+name: 5 cent Malta 2020 (UNC)
+reference: MT2020OC06
+categories: 5 cent obehové
+price_eur: 1.5
+availability: Posledné kusy na sklade
+description_on_page: Malta prijala Euro 1.1.2008. 5 centová minca je prácou dizájnera Noel Galea Bason. Vyobrazuje oltár z chrámu Mnajdra, ktorý sa nachádza na južnej strane ostrova. Je súčasťou trojice neolityckých chrámov, z ktorých najstarší má 5500 rokov. Historici si myslia, že ide o najstaršiu samostatne stojacu budovu na svete. Do roku 2011 boli mince razené v Paríži, o čom svedčí aj značka F v najspodnejšej hviezde. Tieto majú aj značku dizajnera NGB na pravej strane. Od roku 2011 zmizli obe značky.
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Malta
+- Rok: 2020
+- Náklad: 10.000
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11153-1.jpg

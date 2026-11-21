@@ -1,0 +1,20 @@
+product_id: 6674
+url: https://www.euromince.sk/sk/20-cent-obehove/6674-20-cent-monaco-2003-unc.html
+status: ok
+name: 20 cent Monaco 2003 (UNC)
+reference: MC2003OC04
+categories: 20 cent obehové
+price_eur: 12
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Monaco
+- Rok: 2003
+- Náklad: 100.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6674-1.jpg

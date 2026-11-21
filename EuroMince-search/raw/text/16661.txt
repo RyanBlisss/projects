@@ -1,0 +1,12 @@
+product_id: 16661
+url: https://www.euromince.sk/sk/na-1-mincu/16661-strana-do-lindner-albumu-na-5-euro-mince-nemecko-2022-2024.html
+status: ok
+name: Strana do Lindner albumu na 5 Euro mince Nemecko 2022-2024
+reference: LO4001AC136
+categories: Zbieram iné, Na 1 mincu
+price_eur: 4.7
+availability: Na sklade
+description_on_page: none
+facts:
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16661-1.jpg

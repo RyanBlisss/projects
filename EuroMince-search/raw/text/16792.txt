@@ -1,0 +1,20 @@
+product_id: 16792
+url: https://www.euromince.sk/sk/rakusko/16792-rakusko-2008-sada-8-minci-bu.html
+status: ok
+name: Rakúsko 2008 sada 8 mincí (BU)
+reference: AT2008ST01
+categories: Oficiálne sady, Rakúsko
+price_eur: 19.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Rakúsko
+- Rok: 2008
+- Náklad: 50.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16792-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16792-2.jpg

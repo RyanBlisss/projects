@@ -1,0 +1,20 @@
+product_id: 5254
+url: https://www.euromince.sk/sk/2-cent-obehove/5254-2-cent-vatikan-2007-benedikt-xvi-bu.html
+status: ok
+name: 2 cent Vatikán 2007 Benedikt XVI. (BU)
+reference: VT2007OC07
+categories: 2 cent obehové
+price_eur: 12.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 cent
+- Krajina: Vatikan
+- Rok: 2007
+- Náklad: 85.000
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5254-1.jpg

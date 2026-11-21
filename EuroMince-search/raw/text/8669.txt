@@ -1,0 +1,22 @@
+product_id: 8669
+url: https://www.euromince.sk/sk/2019/8669-2-euro-vatikan-2019-90-vyrocie-zalozenia-vatikanskeho-statu-bu.html
+status: ok
+name: 2 Euro Vatikán 2019 - 90. výročie založenia Vatikánskeho štátu (BU)
+reference: VT2019CK01
+categories: 2 Euro BU karty, 2019
+price_eur: 54.9
+availability: Posledné kusy na sklade
+description_on_page: Dňa 11. februára 1929, v Čestnej sieni Lateránskeho paláca, počas pontifikátu pápeža Pia XI., boli podpísané „Lateránske zmluvy“, medzi Svätou stolicou a Talianskom. Uznaná sa nezávislosť a zvrchovanosť Svätej stolice a zároveň bol formálne založený Vatikánsky štát.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Vatikan
+- Rok: 2019
+- Náklad: 69.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Folder
+- Emisná cena: 18 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8669-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8669-2.jpg

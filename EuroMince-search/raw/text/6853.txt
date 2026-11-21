@@ -1,0 +1,19 @@
+product_id: 6853
+url: https://www.euromince.sk/sk/5-cent-obehove/6853-5-cent-holandsko-2018-5-rokov-kralovstva-bu.html
+status: ok
+name: 5 cent Holandsko 2018 - 5 rokov kráľovstva (BU)
+reference: NL2018CK80
+categories: 5 cent obehové
+price_eur: 9.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Holandsko
+- Rok: 2018
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6853-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6853-2.jpg

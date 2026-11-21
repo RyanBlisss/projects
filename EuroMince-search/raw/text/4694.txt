@@ -1,0 +1,3 @@
+product_id: 4694
+url: https://www.euromince.sk/sk/5-euro-pamatne/4694-oficialny-album-na-3-euro-rakusko.html
+status: 404, the sitemap lists this URL but the page is gone

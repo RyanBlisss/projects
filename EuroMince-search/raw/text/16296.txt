@@ -1,0 +1,22 @@
+product_id: 16296
+url: https://www.euromince.sk/sk/2-euro-proof-/16296-2-euro-monaco-2023-prince-rainier-iii-proof.html
+status: ok
+name: 2 Euro Monaco 2023 - Prince Rainier III. (Proof)
+reference: MC2023CP01
+categories: 2 Euro proof
+price_eur: 375
+availability: Vypredané
+description_on_page: 10. výročie svadby princa Alberta II. a Charlene Wittstock Viac tu: https://www.eumince.sk/mince-2e-commemorative-coins/a2021/
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Monaco
+- Rok: 2023
+- Náklad: 25.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Emisná cena: 120 Euro
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16296-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16296-2.jpg

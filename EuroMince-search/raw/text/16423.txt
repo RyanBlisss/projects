@@ -1,0 +1,22 @@
+product_id: 16423
+url: https://www.euromince.sk/sk/vatikan/16423-25-euro-vatikan-2022-vianoce-proof.html
+status: ok
+name: 25 Euro Vatikán 2022 - Vianoce (Proof)
+reference: VT2022XC08
+categories: 25 Euro pamätné, Vatikán
+price_eur: 319
+availability: Vypredané
+description_on_page: Strieborná minca v hodnote 25 eur. Ide o reprodukciu Narodenia od sienského maliara Giovanniho di Paola (1398 – 1482). Panel je maľovaný temperou a je vystavený vo Vatikánskej Pinakotéke. Na lícnej strane mince je erb pápeža Františka obklopy svätým Petrom a Pavlom, patrónmi Ríma a Vatikánu. Na zadnej strane náš pohľad okamžite upúta svetlo vyžarujúce spod jaslí Svätého Dieťaťa. Panna Mária stojí pred ním a napravo od scény je vidieť svätého Jozefa. Dve ženy za Máriou dotvárajú scénu v popredí. V pozadí vidíme Ježiša a osla. V pozadí anjel osvetľuje oblohu, aby ukázal cestu dvom pastierom a psovi. Holubica vyrytá na striebornom ráme je symbolom Ducha Svätého.
+facts:
+- Nominálna hodnota: 25 Euro
+- Krajina: Vatikan
+- Rok: 2022
+- Náklad: 1.500
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Balenie: Etui
+- Iné: 30 x 40 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16423-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16423-2.jpg

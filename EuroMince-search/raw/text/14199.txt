@@ -1,0 +1,21 @@
+product_id: 14199
+url: https://www.euromince.sk/sk/nemecko/14199-20-euro-nemecko-2020-vlk-a-sedem-kozliatok-unc.html
+status: ok
+name: 20 Euro Nemecko 2020 - Vlk a sedem kozliatok (UNC)
+reference: GE2020XC36
+categories: 20 Euro pamätné, Nemecko
+price_eur: 25.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Nemecko
+- Rok: 2020
+- Kvalita: UNC
+- Prevedenie: Ag 925
+- Hmotnosť: 18 g
+- Balenie: Zap. sáčok
+- Iné: "D" - Mníchov
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14199-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14199-2.jpg

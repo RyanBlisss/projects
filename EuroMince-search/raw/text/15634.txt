@@ -1,0 +1,17 @@
+product_id: 15634
+url: https://www.euromince.sk/sk/2023/15634-chorvatsko-2023-sada-8-minci-unc.html
+status: ok
+name: Chorvátsko 2023 sada 8 mincí (UNC)
+reference: HO2023SS02
+categories: Sypané sady, 2023
+price_eur: 7.9
+availability: Vypredané
+description_on_page: Chorvátsko má oficiálne euro od 1.1.2023.
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Chorvátsko
+- Rok: 2023
+- Kvalita: UNC
+- Balenie: Blister
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15634-1.jpg

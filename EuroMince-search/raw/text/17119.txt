@@ -1,0 +1,18 @@
+product_id: 17119
+url: https://www.euromince.sk/sk/katalog/17119-2-euro-nemecko-2024-mecklenburg-vorpommern-koenigsstuhl-proof.html
+status: ok
+name: 2 Euro Nemecko 2024 Mecklenburg-Vorpommern - Königsstuhl (Proof)
+reference: GE2024CP01
+categories: none
+price_eur: 55
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5x2 Euro
+- Krajina: Nemecko
+- Rok: 2024
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17119-1.jpg

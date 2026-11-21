@@ -1,0 +1,21 @@
+product_id: 12020
+url: https://www.euromince.sk/sk/usa-stvrtaky/12020-25-cent-usa-2001-vermont-s-unc.html
+status: ok
+name: 25 cent USA 2001 Vermont "S" (UNC)
+reference: US2001QD334
+categories: Mince z Ameriky, USA štvrťáky
+price_eur: 2.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 25 cent
+- Krajina: USA
+- Rok: 2001
+- Kvalita: UNC
+- Prevedenie: 91,67% Copper - 8,33% Nickel 
+- Hmotnosť: 5,67 g
+- Balenie: Zap. sáčok
+- Iné: 24,3 mm 
+- Mincovňa: San Francisco
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12020-1.jpg

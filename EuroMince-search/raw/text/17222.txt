@@ -1,0 +1,19 @@
+product_id: 17222
+url: https://www.euromince.sk/sk/katalog/17222-holandsko-2010-sada-8-minci-wmf-bu.html
+status: ok
+name: Holandsko 2010 sada 8 mincí WMF (BU)
+reference: NL2010ST53
+categories: none
+price_eur: 49.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Holandsko
+- Rok: 2010
+- Náklad: 500
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17222-1.jpg

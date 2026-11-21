@@ -1,0 +1,21 @@
+product_id: 15274
+url: https://www.euromince.sk/sk/slovensko/15274-2-euro-slovensko-2022-potterov-parny-stroj-proof.html
+status: ok
+name: 2 Euro Slovensko 2022 - Potterov parný stroj (Proof)
+reference: SK2022CP54
+categories: 2 Euro proof, Slovensko
+price_eur: 79
+availability: Vypredané
+description_on_page: 300. výročie zostrojenia prvého parného stroja na odčerpanie vôd z baní v kontinentálnej Európe
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Slovensko
+- Rok: 2022
+- Náklad: 995.000 UNC + 5000 Proof
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Dátum emisie: 5.10.2022
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15274-1.jpg

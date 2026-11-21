@@ -1,0 +1,19 @@
+product_id: 11894
+url: https://www.euromince.sk/sk/slovensko/11894-slovensko-2013-privatna-sada-nbs-bu.html
+status: ok
+name: Slovensko 2013 Privátna sada NBS (BU)
+reference: SK2013ST99
+categories: Oficiálne sady, Slovensko
+price_eur: 99
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovensko
+- Rok: 2013
+- Kvalita: BU
+- Balenie: Etui
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11894-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11894-2.jpg

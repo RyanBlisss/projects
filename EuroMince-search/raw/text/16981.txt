@@ -1,0 +1,22 @@
+product_id: 16981
+url: https://www.euromince.sk/sk/spanielsko/16981-16x-150-euro-spanielsko-2022-ohrozene-zvierata-unc.html
+status: ok
+name: 16x 1,50 Euro Španielsko 2022 - Ohrozené zvieratá (UNC)
+reference: SP2022VC87
+categories: 1,50 Euro pamätné, Španielsko
+price_eur: 199
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 16 x 1,50 Euro
+- Krajina: Španielsko
+- Rok: 2022
+- Náklad: 5.000
+- Kvalita: UNC
+- Prevedenie: Farebné (vnútorná časť národnej strany farebne zvýraznená)
+- Balenie: Album
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16981-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16981-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16981-3.jpg

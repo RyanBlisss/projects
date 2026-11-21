@@ -1,0 +1,19 @@
+product_id: 901
+url: https://www.euromince.sk/sk/sypane-sady/901-slovensko-2010-sada-8-minci-unc.html
+status: ok
+name: Slovensko 2010 sada 8 mincí (UNC)
+reference: SK2010SS01
+categories: Sypané sady
+price_eur: 19.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovensko
+- Rok: 2010
+- Náklad: 45.000
+- Kvalita: BU
+- Balenie: Blister
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/901-1.jpg

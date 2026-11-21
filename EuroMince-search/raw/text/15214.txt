@@ -1,0 +1,23 @@
+product_id: 15214
+url: https://www.euromince.sk/sk/10-euro-pamatne/15214-10-euro-francuzsko-2022-rafale-m-proof.html
+status: ok
+name: 10 Euro Francúzsko 2022 - Rafale M (Proof)
+reference: FR2022XC89
+categories: 10 Euro pamätné
+price_eur: 69
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Francúzsko
+- Rok: 2022
+- Náklad: 3.000
+- Kvalita: Proof
+- Prevedenie: Ag 999
+- Hmotnosť: 22,2 g
+- Balenie: Etui
+- Iné: 37 mm
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15214-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15214-2.jpg

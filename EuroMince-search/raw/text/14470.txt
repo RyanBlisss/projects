@@ -1,0 +1,20 @@
+product_id: 14470
+url: https://www.euromince.sk/sk/katalog/14470-turkmensko-2-manat-2010-unc.html
+status: ok
+name: Turkménsko 2 manat 2010 (UNC)
+reference: WC09AZ2029
+categories: none
+price_eur: 4.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2
+- Mena: Manat (TMT)
+- Krajina: Turkmenistan
+- Rok: 2010
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km 104
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14470-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14470-2.jpg

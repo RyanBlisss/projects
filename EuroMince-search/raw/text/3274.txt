@@ -1,0 +1,19 @@
+product_id: 3274
+url: https://www.euromince.sk/sk/slovensko/3274-subor-8-slovenskych-minci-2016-levoca-spissky-hrad.html
+status: ok
+name: Súbor 8 Slovenských mincí 2016 Levoča, Spišský hrad
+reference: SK2016ST05
+categories: Oficiálne sady, Slovensko
+price_eur: 21.9
+availability: Vypredané
+description_on_page: Súbor obehových mincí z edície Kultúrne pamiatky UNESCO na Slovensku, s motívom - Slovensku Levoca, Spišský hrad a pamiatky okolia.
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovensko
+- Rok: 2016
+- Náklad: 3500
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3274-1.jpg

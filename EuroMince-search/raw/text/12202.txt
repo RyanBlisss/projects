@@ -1,0 +1,19 @@
+product_id: 12202
+url: https://www.euromince.sk/sk/katalog/12202-guyana-4-mince-1990-1992-unc.html
+status: ok
+name: Guyana 4 mince 1990-1992 (UNC)
+reference: WC30UST123
+categories: none
+price_eur: 2.5
+availability: Na sklade
+description_on_page: 1 Guyanský dolar = 100 cent. Prvé mince boli vydané v roku 1967 v hodnote 1, 5, 10, 25 a 50 centov. 1 a 5 centov boli z alpaky, ostatné mince CuNi. V roku 1996 kvôli inflácii pribudli 1 a 5 dolárové mince z medenej ocele a 10 dolárov z niklovanej ocele.
+facts:
+- Mena: Dolar (GYD) / cent
+- Krajina: Guyana
+- Rok: 1990-1992
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.31-34
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12202-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12202-2.jpg

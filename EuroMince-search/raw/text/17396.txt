@@ -1,0 +1,3 @@
+product_id: 17396
+url: https://www.euromince.sk/sk/katalog/17396-srbsko-100-dinarov-2023-nikola-tesla-anti-gravitacia-1-oz-bu.html
+status: 404, the sitemap lists this URL but the page is gone

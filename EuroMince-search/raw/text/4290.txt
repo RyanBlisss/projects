@@ -1,0 +1,18 @@
+product_id: 4290
+url: https://www.euromince.sk/sk/sypane-sady/4290-nemecko-2010-f-sada-8-minci-unc.html
+status: ok
+name: Nemecko 2010 "F" sada 8 mincí (UNC)
+reference: GE2010SS31
+categories: Sypané sady
+price_eur: 19.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Nemecko
+- Rok: 2010
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: "F" - Stuttgart
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4290-1.jpg

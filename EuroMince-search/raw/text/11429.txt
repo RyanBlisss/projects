@@ -1,0 +1,18 @@
+product_id: 11429
+url: https://www.euromince.sk/sk/sypane-sady/11429-belgicko-2020-sada-8-minci-kral-filip-unc.html
+status: ok
+name: Belgicko 2020 sada 8 mincí Kráľ Filip (UNC)
+reference: BE2020SS01
+categories: Sypané sady
+price_eur: 30.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Belgicko
+- Rok: 2020
+- Kvalita: UNC
+- Balenie: Blister
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11429-1.jpg

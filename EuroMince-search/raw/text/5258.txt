@@ -1,0 +1,20 @@
+product_id: 5258
+url: https://www.euromince.sk/sk/oficialne-sady/5258-monaco-2011-sada-9-minci-bu.html
+status: ok
+name: Monaco 2011 sada 9 mincí (BU)
+reference: MC2011ST01
+categories: Oficiálne sady
+price_eur: 389
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Monaco
+- Rok: 2011
+- Náklad: 7.000
+- Kvalita: BU
+- Balenie: Folder
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5258-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5258-2.jpg

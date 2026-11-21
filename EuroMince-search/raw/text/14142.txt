@@ -1,0 +1,20 @@
+product_id: 14142
+url: https://www.euromince.sk/sk/2009/14142-nemecko-2009-g-sada-9-eurominci-bu.html
+status: ok
+name: Nemecko 2009 "G" sada 9 euromincí (BU)
+reference: GE2009ST04
+categories: Oficiálne sady, 2009
+price_eur: 16.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Nemecko
+- Rok: 2009
+- Náklad: 60.000
+- Kvalita: BU
+- Balenie: Karta
+- Iné: "G" - Karlsruhe
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14142-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14142-2.jpg

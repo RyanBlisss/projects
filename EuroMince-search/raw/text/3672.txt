@@ -1,0 +1,21 @@
+product_id: 3672
+url: https://www.euromince.sk/sk/2-euro-pamatne/3672-2-euro-grecko-2016-dimitri-mitropoulos-unc.html
+status: ok
+name: 2 Euro Grécko 2016 - Dimitri Mitropoulos (UNC)
+reference: GR2016CC01
+categories: 2 Euro pamätné
+price_eur: 4.5
+availability: Na sklade
+description_on_page: Dimitri Mitropoulos (1896-1960) bol Grécky dirigent, pianista a skladateľ. Minca je vydaná na počesť 120. výročia jeho narodenia.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Grécko
+- Rok: 2016
+- Náklad: 750.000
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: December 2016
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3672-1.jpg

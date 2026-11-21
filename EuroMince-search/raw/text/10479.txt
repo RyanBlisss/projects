@@ -1,0 +1,20 @@
+product_id: 10479
+url: https://www.euromince.sk/sk/5-cent-obehove/10479-5-cent-san-marino-2007-unc.html
+status: ok
+name: 5 cent San Marino 2007 (UNC)
+reference: SM2007OC06
+categories: 5 cent obehové
+price_eur: 4.5
+availability: Vypredané
+description_on_page: Prvá veža (La Guaita) - je to prvá veža postavená v San Maríne s historiou siahajúcou až do XI. storočia . Viackrát bola prerobená, zväčšená, svoju naj krásu dosiahla v XV. storočí. Bola oficiálnym sídlom Guardia di Rocca v roku 1754. Designer: Frantisek Chochola Rytec: Ettore Lorenzo Frapiccini (ELF INC) Značka: R (Rím)
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: San Marino
+- Rok: 2007
+- Náklad: 70.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10479-1.jpg

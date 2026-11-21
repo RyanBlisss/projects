@@ -1,0 +1,21 @@
+product_id: 680
+url: https://www.euromince.sk/sk/10-cent-obehove/680-10-cent-spanielsko-2015-unc.html
+status: ok
+name: 10 cent Španielsko 2015 (UNC)
+reference: SP2015OC05
+categories: 10 cent obehové
+price_eur: 0.5
+availability: Na sklade
+description_on_page: Minca vo všetkých ročníkoch vyobrazuje španielskeho novelistu, poeta Miguel de Cervantes, autora slávneho Don Quijote.
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Španielsko
+- Rok: 2015
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Dátum emisie: 02/2015
+- Emisná cena: 10 cent
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/680-1.jpg

@@ -1,0 +1,20 @@
+product_id: 6903
+url: https://www.euromince.sk/sk/1-cent-obehove/6903-1-cent-san-marino-2011-unc.html
+status: ok
+name: 1 cent San Marino 2011 (UNC)
+reference: SM2011OC08
+categories: 1 cent obehové
+price_eur: 4.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: San Marino
+- Rok: 2011
+- Náklad: 56.000
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6903-1.jpg

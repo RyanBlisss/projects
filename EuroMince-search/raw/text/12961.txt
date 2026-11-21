@@ -1,0 +1,20 @@
+product_id: 12961
+url: https://www.euromince.sk/sk/2020/12961-2-euro-nemecko-adfgj-2020-brandenburg-bu.html
+status: ok
+name: 2 Euro Nemecko  "ADFGJ" 2020 - Brandenburg (BU)
+reference: GE2020CK06
+categories: 2 Euro BU karty, 2020
+price_eur: 24.5
+availability: Vypredané
+description_on_page: 14. minca zo série 16 mincí s temou Spolkové krajiny Nemecka.
+facts:
+- Nominálna hodnota: 5x 2 Euro
+- Krajina: Nemecko
+- Rok: 2020
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Iné: ADFGJ sada
+- Dátum emisie: 28.1.2020
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12961-1.jpg

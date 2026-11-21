@@ -1,0 +1,3 @@
+product_id: 13284
+url: https://www.euromince.sk/sk/2-euro-obehove/13284-2-euro-san-marino-2016-olympic-games-bu.html
+status: 404, the sitemap lists this URL but the page is gone

@@ -1,0 +1,22 @@
+product_id: 6284
+url: https://www.euromince.sk/sk/portugalsko/6284-25-euro-portugalsko-2011-pupils-of-the-army-unc.html
+status: ok
+name: 2,5 Euro Portugalsko 2011 - Pupils of the Army (UNC)
+reference: PT2011VC52
+categories: 2,50 Euro pamätné, Portugalsko
+price_eur: 4.25
+availability: Vypredané
+description_on_page: The Pupilos do Exército (Pupils of the Army) institute was created in May 1911. Throughout its 100 years of existence it has been part of the history and evolution of education in Portugal, in its role as an institute dedicated to the physical and intellectual training of citizens, in accordance with its motto - "Where there's a will there's a way". Its excellence in education, marked by the characteristic strictness, methods and discipline of a military institution, is universally acknowledged and has received several decorations, specifically that of Commander of the Military Order of Christ. The Portuguese Mint and Official Printing Office is joining the celebrations for the centenary of the Pupilos do Exército Institute by minting a commemorative coin bearing the barretina and the sword, symbols of the school and of its links to the Military Academy.
+facts:
+- Nominálna hodnota: 2,50 Euro
+- Krajina: Portugalsko
+- Rok: 2011
+- Náklad: 100.000
+- Kvalita: UNC
+- Hmotnosť: 12 g
+- Balenie: Zap. sáčok
+- Iné: Diameter 28 mm
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6284-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6284-2.jpg

@@ -1,0 +1,20 @@
+product_id: 3863
+url: https://www.euromince.sk/sk/10-cent-obehove/3863-10-cent-spanielsko-2014-unc.html
+status: ok
+name: 10 cent Španielsko 2014 (UNC)
+reference: SP2014OC05
+categories: 10 cent obehové
+price_eur: 0.6
+availability: Vypredané
+description_on_page: Minca vo všetkých ročníkoch vyobrazuje španielskeho novelistu, poeta Miguel de Cervantes, autora slávneho Don Quijote.
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Španielsko
+- Rok: 2014
+- Náklad: 79.900.000
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3863-1.jpg

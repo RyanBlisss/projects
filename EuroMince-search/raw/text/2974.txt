@@ -1,0 +1,19 @@
+product_id: 2974
+url: https://www.euromince.sk/sk/5-cent-obehove/2974-5-cent-portugalsko-2016-unc.html
+status: ok
+name: 5 cent Portugalsko 2016 (UNC)
+reference: PT2016OC06
+categories: 5 cent obehové
+price_eur: 0.5
+availability: Na sklade
+description_on_page: Portugalské euromince majú tri rôzne návrhy, aj keď na prvý pohľad sa môžu zdať rovnaké; vyobrazujú staré portugalské kráľovské pečate. Ide o kruh so siedmymi hradmi a piatimi štátnymi znakmi (rovnako ako na vlajke Portugalska) a nápis PORTUGAL. Všetky dizajny navrhol Vítor Manuel Fernandes dos Santos. Na obvode je 12 hviezd Európskej únie a rok vyrazenia. Na 5 centovej minci je kráľovská pečať z roku 1134.
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Portugalsko
+- Rok: 2016
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2974-1.jpg

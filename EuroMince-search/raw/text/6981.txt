@@ -1,0 +1,19 @@
+product_id: 6981
+url: https://www.euromince.sk/sk/1-euro-obehove/6981-1-euro-vatikan-2009-bu.html
+status: ok
+name: 1 Euro Vatikán 2009 (BU)
+reference: VT2009OC02
+categories: 1 Euro obehové
+price_eur: 19
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Vatikan
+- Rok: 2009
+- Kvalita: BU
+- Prevedenie: Vonkajšok niklová mosadz, stred medinikel
+- Balenie: Kapsula
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6981-1.jpg

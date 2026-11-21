@@ -1,0 +1,19 @@
+product_id: 16248
+url: https://www.euromince.sk/sk/nemecko/16248-5-euro-nemecko-2023-starosvetsky-lastovicnik-unc.html
+status: ok
+name: 5 Euro Nemecko 2023 Starosvetský lastovičník (UNC)
+reference: GE2023VC72
+categories: 5 Euro pamätné, Nemecko
+price_eur: 8.25
+availability: Vypredané
+description_on_page: Nová séria 5 Euro mincí / 3. minca
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Nemecko
+- Rok: 2023
+- Náklad: 100.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: "A" - Berlin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16248-1.jpg

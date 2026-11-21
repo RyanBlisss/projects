@@ -1,0 +1,24 @@
+product_id: 9356
+url: https://www.euromince.sk/sk/rakusko/9356-3-euro-rakusko-2019-rak-riecny-unc.html
+status: ok
+name: 3 Euro Rakúsko 2019 - Rak riečny (UNC)
+reference: AT2019XC76
+categories: 3 Euro pamätné, Rakúsko
+price_eur: 26
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3 Euro
+- Krajina: Rakúsko
+- Rok: 2019
+- Náklad: 50.000
+- Kvalita: BU
+- Prevedenie: CuNi 25
+- Hmotnosť: 16 g
+- Iné: 34 mm
+- Dátum emisie: 11.09.2019
+- Emisná cena: 9,90 Euro
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9356-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9356-2.jpg

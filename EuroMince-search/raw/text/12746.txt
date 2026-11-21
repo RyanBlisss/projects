@@ -1,0 +1,24 @@
+product_id: 12746
+url: https://www.euromince.sk/sk/slovensko/12746-10-euro-slovensko-2021-podzemna-vodna-elektraren-v-kremnici-bu.html
+status: ok
+name: 10 Euro Slovensko 2021 - Podzemná vodná elektráreň v Kremnici (BU)
+reference: SK2021AG05
+categories: 10 Euro pamätné, Slovensko
+price_eur: 25.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Slovensko
+- Rok: 2021
+- Náklad: 2.600
+- Kvalita: BU
+- Prevedenie: Ag 900/1000
+- Hmotnosť: 18 g
+- Balenie: Kapsula
+- Iné: 34 mm
+- Dátum emisie: 21.4.2021
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12746-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12746-2.jpg

@@ -1,0 +1,20 @@
+product_id: 6403
+url: https://www.euromince.sk/sk/50-cent-karty/6403-50-cent-vatikan-2018-oficialna-karta-no-9-bu.html
+status: ok
+name: 50 cent Vatikán 2018 oficiálna karta No. 9 (BU)
+reference: VT2018OCK71
+categories: 50 cent karty
+price_eur: 6.4
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 50 cent
+- Krajina: Vatikan
+- Rok: 2018
+- Náklad: 60.000
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6403-1.jpg

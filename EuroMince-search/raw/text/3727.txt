@@ -1,0 +1,19 @@
+product_id: 3727
+url: https://www.euromince.sk/sk/2013/3727-grecko-2013-sada-minci-bu.html
+status: ok
+name: Grécko 2013 sada mincí (BU)
+reference: GR2013ST01
+categories: Oficiálne sady, 2013
+price_eur: 39
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Grécko
+- Rok: 2013
+- Náklad: 20.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3727-1.jpg

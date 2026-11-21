@@ -1,0 +1,12 @@
+product_id: 17131
+url: https://www.euromince.sk/sk/katalog/17131-leuchtturm-2024-katalog-euro-meny-v-nemcine.html
+status: ok
+name: Leuchtturm 2024 katalóg Euro meny (v nemčine)
+reference: LM370196AC
+categories: none
+price_eur: 19.9
+availability: Na sklade
+description_on_page: none
+facts:
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17131-1.jpg

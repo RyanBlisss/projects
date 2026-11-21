@@ -1,0 +1,22 @@
+product_id: 4742
+url: https://www.euromince.sk/sk/2-euro-proof-/4742-2-euro-finsko-2017-100-rokov-nezavislosti-finska-proof.html
+status: ok
+name: 2 Euro Fínsko 2017 - 100 rokov nezávislosti Fínska (Proof)
+reference: FI2017CP05
+categories: 2 Euro proof
+price_eur: 22.9
+availability: Vypredané
+description_on_page: Takmer sedemstoročná príslušnosť Fínska k Švédskemu kráľovstvu a následné veľkovojvodstvo v personálnej únii s cárskym Ruskom skončilo 6. decembra 1917, keď Fínsko vyhlásilo samostatnosť.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Fínsko
+- Rok: 2017
+- Náklad: 11.000
+- Kvalita: Proof
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Etui
+- Dátum emisie: 
+
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4742-1.jpg

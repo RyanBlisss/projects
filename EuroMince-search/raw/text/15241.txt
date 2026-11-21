@@ -1,0 +1,21 @@
+product_id: 15241
+url: https://www.euromince.sk/sk/nemecko/15241-20-euro-nemecko-2019-volebne-pravo-zien-unc.html
+status: ok
+name: 20 Euro Nemecko 2019 - Volebné právo žien (UNC)
+reference: GE2019XC35
+categories: 20 Euro pamätné, Nemecko
+price_eur: 25.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Nemecko
+- Rok: 2019
+- Prevedenie: Ag 925
+- Hmotnosť: 18 g
+- Balenie: Zap. sáčok
+- Iné: "D" - Mníchov
+- Dátum emisie: 17.1.2019
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15241-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15241-2.jpg

@@ -1,0 +1,23 @@
+product_id: 11954
+url: https://www.euromince.sk/sk/30-euro-pamatne/11954-30-euro-spanielsko-2020-gracias-unc.html
+status: ok
+name: 30 Euro Španielsko 2020 Gracias (UNC)
+reference: SP2020XC30
+categories: 30 Euro pamätné
+price_eur: 41
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 30 Euro
+- Krajina: Španielsko
+- Rok: 2020
+- Náklad: 1.000.000
+- Kvalita: UNC
+- Prevedenie: 925 Ag
+- Hmotnosť: 18 g
+- Balenie: Kapsula
+- Iné: 33 mm
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11954-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11954-2.jpg

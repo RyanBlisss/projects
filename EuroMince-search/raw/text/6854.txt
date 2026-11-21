@@ -1,0 +1,19 @@
+product_id: 6854
+url: https://www.euromince.sk/sk/1-cent-obehove/6854-1-cent-holandsko-2018-moj-prvy-cent-chlapec-bu.html
+status: ok
+name: 1 cent Holandsko 2018 - Môj prvý cent - chlapec (BU)
+reference: NL2018CK71
+categories: 1 cent obehové
+price_eur: 11.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Holandsko
+- Rok: 2018
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6854-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6854-2.jpg

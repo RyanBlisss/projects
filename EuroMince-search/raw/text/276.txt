@@ -1,0 +1,18 @@
+product_id: 276
+url: https://www.euromince.sk/sk/2-euro-proof-/276-2-euro-finsko-2012-10-vyrocia-vzniku-eura-proof.html
+status: ok
+name: 2 Euro Fínsko 2012 - 10. výročia vzniku Eura (Proof)
+reference: FI2012CP12
+categories: 2 Euro proof
+price_eur: 26
+availability: Vypredané
+description_on_page: Proof minca v etui s certifikátom.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Fínsko
+- Rok: 2012
+- Náklad: 25.000
+- Kvalita: Proof
+- Balenie: Etui
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/276-1.jpg

@@ -1,0 +1,23 @@
+product_id: 11334
+url: https://www.euromince.sk/sk/slovensko/11334-20-euro-slovensko-2020-chranena-krajinna-oblast-polana-proof.html
+status: ok
+name: 20 Euro Slovensko 2020 Chránená krajinná oblasť Poľana (Proof)
+reference: SK2020AG10
+categories: 20 Euro pamätné, Slovensko
+price_eur: 51
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Slovensko
+- Rok: 2020
+- Náklad: 6.750
+- Kvalita: Proof
+- Prevedenie: Ag 925 / 75
+- Hmotnosť: 33,63 g
+- Balenie: Etui
+- Dátum emisie: 17.9.2020
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11334-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11334-2.jpg

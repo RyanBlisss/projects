@@ -1,0 +1,20 @@
+product_id: 17420
+url: https://www.euromince.sk/sk/katalog/17420-5-euro-taliansko-2024-jacovitti-cocco-bill-proof.html
+status: ok
+name: 5 Euro Taliansko 2024 - Jacovitti – Cocco Bill (Proof)
+reference: IT2024VC24
+categories: none
+price_eur: 36.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Taliansko
+- Rok: 2024
+- Kvalita: Proof
+- Balenie: Etui
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17420-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17420-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17420-3.jpg

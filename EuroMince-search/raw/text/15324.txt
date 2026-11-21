@@ -1,0 +1,21 @@
+product_id: 15324
+url: https://www.euromince.sk/sk/nemecko/15324-20-euro-nemecko-2022-klastor-corvey-unc.html
+status: ok
+name: 20 Euro Nemecko 2022 - Kláštor Corvey (UNC)
+reference: GE2022XC42
+categories: 20 Euro pamätné, Nemecko
+price_eur: 25.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Nemecko
+- Rok: 2022
+- Kvalita: UNC
+- Prevedenie: Ag 925
+- Hmotnosť: 18 g
+- Balenie: Zap. sáčok
+- Iné: "F" - Stuttgart
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15324-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15324-2.jpg

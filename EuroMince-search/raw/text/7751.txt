@@ -1,0 +1,15 @@
+product_id: 7751
+url: https://www.euromince.sk/sk/andorra/7751-obal-na-sadu-8-minci-andorra-2014.html
+status: ok
+name: Obal na sadu 8 mincí Andorra 2014
+reference: AN2014PB01
+categories: Zbieram iné, Originálne púzdra, Andorra
+price_eur: 1
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Krajina: Andorra
+- Rok: 2014
+- Náklad: 70.000
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7751-1.jpg

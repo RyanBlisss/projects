@@ -1,0 +1,24 @@
+product_id: 14749
+url: https://www.euromince.sk/sk/francuzsko/14749-150-euro-francuzsko-2008-armada-proof.html
+status: ok
+name: 1,50 Euro Francúzsko 2008 Armada (Proof)
+reference: FR2008XC01
+categories: 1,50 Euro pamätné, Francúzsko
+price_eur: 35
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1,50 Euro
+- Krajina: Francúzsko
+- Rok: 2008
+- Náklad: 5.000
+- Kvalita: Proof
+- Prevedenie: Ag 900
+- Hmotnosť: 22,2 g 
+
+- Balenie: Kapsula
+- Iné: 37 mm
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14749-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14749-2.jpg

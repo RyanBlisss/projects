@@ -1,0 +1,18 @@
+product_id: 17239
+url: https://www.euromince.sk/sk/katalog/17239-cyprus-6-minci-1998-unc.html
+status: ok
+name: Cyprus 6 mincí 1998 (UNC)
+reference: WC34EU0006
+categories: none
+price_eur: 6.9
+availability: Vypredané
+description_on_page: Cyperská libra bola mena Cypru od 1879 do roku 2008, kedy bola nahradená Eurom. V roku 1955 boli predstavené mince 3, 5, 25, 50 a 100 mil mince - menšie 2 z bronzu, ostatné CuNi. V roku 1963 prišla hliníkova jednotka ako dvanásťuholník, neskôr pribudla 3-ka a hliníkova 5-ka. V 1983 prišli mince ​ 1 ⁄ 2 , 1, 2, 5, 10 a 20 centov. V roku 1991 pribudla CuNi 50 centová minca.
+facts:
+- Mena: Pound  (CYP) / cent
+- Krajina: Cyprus
+- Rok: 1998
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: Km.53,3-66
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17239-1.jpg

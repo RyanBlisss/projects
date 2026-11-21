@@ -1,0 +1,19 @@
+product_id: 10250
+url: https://www.euromince.sk/sk/20-cent-obehove/10250-20-cent-luxembursko-2019-so-znackou-most-unc.html
+status: ok
+name: 20 cent Luxembursko 2019 so značkou "most" (UNC)
+reference: LX2019OC14
+categories: 20 cent obehové
+price_eur: 2.5
+availability: Na sklade
+description_on_page: Na všetkých luxemburských minciach je portrét Jeho kráľovskej výsosti veľkovojvodu Henriho. Henri Albert Gabriel Felix Marie Guillaume je hlava stavu Luxemburska od 7. októbra 2000 . Je najstarším synom veľkovojvodu Jeana Luxemburska a veľkokňažnej Josephine-Charlotte. Designer: Yvette Gastauer-Claire
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Luxemb.
+- Rok: 2019
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10250-1.jpg

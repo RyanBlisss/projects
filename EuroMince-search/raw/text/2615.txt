@@ -1,0 +1,17 @@
+product_id: 2615
+url: https://www.euromince.sk/sk/sypane-sady/2615-sada-8-minci-slovinsko-2015-unc.html
+status: ok
+name: Slovinsko 2015 sada 8 mincí (UNC)
+reference: SL2015SS01
+categories: Sypané sady
+price_eur: 31
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovinsko
+- Rok: 2015
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/2615-1.jpg

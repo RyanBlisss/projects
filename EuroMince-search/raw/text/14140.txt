@@ -1,0 +1,20 @@
+product_id: 14140
+url: https://www.euromince.sk/sk/2009/14140-nemecko-2009-d-sada-9-eurominci-bu.html
+status: ok
+name: Nemecko 2009 "D" sada 9 euromincí (BU)
+reference: GE2009ST02
+categories: Oficiálne sady, 2009
+price_eur: 16.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Nemecko
+- Rok: 2009
+- Náklad: 60.000
+- Kvalita: BU
+- Balenie: Karta
+- Iné: "D" - Mníchov
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14140-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14140-2.jpg

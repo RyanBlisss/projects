@@ -1,0 +1,22 @@
+product_id: 13242
+url: https://www.euromince.sk/sk/vatikan/13242-10-euro-vatikan-2020-michelangelo-pieta-v-krabici-unc.html
+status: ok
+name: 10 Euro Vatikán 2020 - Michelangelo: Pietà v krabici (UNC)
+reference: VT2020XC02
+categories: 10 Euro pamätné, Vatikán
+price_eur: 20.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Vatikan
+- Rok: 2020
+- Náklad: 43.000
+- Kvalita: UNC
+- Hmotnosť: 15 g
+- Balenie: Etui
+- Iné: Diameter 32 mm
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13242-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13242-2.jpg

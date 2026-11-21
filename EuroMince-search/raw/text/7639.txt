@@ -1,0 +1,20 @@
+product_id: 7639
+url: https://www.euromince.sk/sk/2006/7639-portugalsko-2006-sada-8-minci-bu.html
+status: ok
+name: Portugalsko 2006 sada 8 mincí (BU)
+reference: PT2006ST01
+categories: Oficiálne sady, 2006
+price_eur: 35
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Portugalsko
+- Rok: 2006
+- Náklad: 12.500
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7639-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/7639-2.jpg

@@ -1,0 +1,19 @@
+product_id: 16824
+url: https://www.euromince.sk/sk/grecko/16824-poskodena-2-euro-grecko-2023-maria-callas-unc.html
+status: ok
+name: Poškodená 2 Euro Grécko 2023 - Maria Callas (UNC)
+reference: GR2023DC02
+categories: Poškodené mince, Grécko
+price_eur: 2.99
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Grécko
+- Rok: 2023
+- Kvalita: Poškodená
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Mincovňa: Grécka mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16824-1.jpg

@@ -1,0 +1,20 @@
+product_id: 6761
+url: https://www.euromince.sk/sk/20-cent-obehove/6761-20-cent-belgicko-2018-kral-filip-unc.html
+status: ok
+name: 20 cent Belgicko 2018 - Kráľ Filip (UNC)
+reference: BE2018OC04
+categories: 20 cent obehové
+price_eur: 2.5
+availability: Posledné kusy na sklade
+description_on_page: Národná strana mince vyobrazuje portrét jeho výsosti Filipa, 3. najmladšieho panovníka v Európe. Na trón nastúpil 21. júla 2013 vo veku 54 rokov. Druhá sada belgických euromincí má opäť spoločný dizajn. Kráľ Filip je zobrazený z profilu, otočený doprava.
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Belgicko
+- Rok: 2018
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: Belgická kráľovská mincovňa
+- Poznámka: Dostupná len v ofic.sadách
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6761-1.jpg

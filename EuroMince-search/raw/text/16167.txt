@@ -1,0 +1,18 @@
+product_id: 16167
+url: https://www.euromince.sk/sk/san-marino/16167-san-marino-2023-sada-s-novym-motivom-s-5-euro-ag-mincou-bu.html
+status: ok
+name: San Marino 2023 sada s novým motívom s 5 Euro Ag mincou (BU)
+reference: SM2023ST02
+categories: Oficiálne sady, San Marino
+price_eur: 71.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 8,88 Euro
+- Krajina: San Marino
+- Rok: 2023
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16167-1.jpg

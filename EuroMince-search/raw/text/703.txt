@@ -1,0 +1,19 @@
+product_id: 703
+url: https://www.euromince.sk/sk/2-euro-farebne/703-2-euro-portugalsko-2008-60-vyrocie-vseobecnej-deklaracie-ludskych-prav-farebna-unc.html
+status: ok
+name: 2 Euro Portugalsko 2008 - 60. výročie Všeobecnej deklarácie ľudských práv (farebná UNC)
+reference: PT2008FCX01
+categories: 2 Euro farebné
+price_eur: 7.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Portugalsko
+- Rok: 2008
+- Náklad: 1.000.000
+- Kvalita: UNC
+- Prevedenie: Farebné (vnútorná časť národnej strany farebne zvýraznená)
+- Balenie: Kapsula
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/703-1.jpg

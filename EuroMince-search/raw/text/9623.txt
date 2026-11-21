@@ -1,0 +1,21 @@
+product_id: 9623
+url: https://www.euromince.sk/sk/belgicko/9623-25-euro-belgicko-2019-manneken-pis-holandsky-text-bu-karta.html
+status: ok
+name: 2,5 Euro Belgicko 2019 Manneken Pis (BU karta holandský text)
+reference: BE2019TC38
+categories: 2,50 Euro pamätné, Belgicko
+price_eur: 9.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2,50 Euro
+- Krajina: Belgicko
+- Rok: 2019
+- Náklad: 50.000
+- Kvalita: BU
+- Balenie: Karta
+- Dátum emisie: 10 / 2019
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9623-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/9623-2.jpg

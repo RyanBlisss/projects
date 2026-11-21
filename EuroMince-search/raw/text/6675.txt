@@ -1,0 +1,18 @@
+product_id: 6675
+url: https://www.euromince.sk/sk/sypane-sady/6675-sada-8-talianskych-minci-2017-unc.html
+status: ok
+name: Sada 8 talianskych mincí 2017 (UNC)
+reference: IT2017SS01
+categories: Sypané sady
+price_eur: 15.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Taliansko
+- Rok: 2017
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/6675-1.jpg

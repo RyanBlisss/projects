@@ -1,0 +1,18 @@
+product_id: 3095
+url: https://www.euromince.sk/sk/sypane-sady/3095-sada-8-nemeckych-minci-f-2016-unc.html
+status: ok
+name: Sada 8 nemeckých mincí "F" 2016 (UNC)
+reference: GE2016SS13
+categories: Sypané sady
+price_eur: 14.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Nemecko
+- Rok: 2016
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Iné: "F" - Stuttgart
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3095-1.jpg

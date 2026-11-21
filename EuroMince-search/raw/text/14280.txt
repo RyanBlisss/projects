@@ -1,0 +1,23 @@
+product_id: 14280
+url: https://www.euromince.sk/sk/10-euro-pamatne/14280-10-euro-finsko-2007-mikael-agricola-proof.html
+status: ok
+name: 10 Euro Fínsko 2007 - Mikael Agricola (Proof)
+reference: FI2007XC32
+categories: 10 Euro pamätné
+price_eur: 19.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Fínsko
+- Rok: 2007
+- Náklad: 30.000
+- Kvalita: Proof
+- Prevedenie: Ag 925
+- Hmotnosť: 25,5 g
+- Balenie: Etui
+- Iné: 38.6 mm
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14280-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14280-2.jpg

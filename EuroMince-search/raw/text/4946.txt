@@ -1,0 +1,21 @@
+product_id: 4946
+url: https://www.euromince.sk/sk/2-euro-bu-karty/4946-2-euro-belgicko-2006-atomium-bu-karta.html
+status: ok
+name: 2 Euro Belgicko 2006 - Atómium (BU karta)
+reference: BE2006CK01
+categories: 2 Euro BU karty
+price_eur: 15.5
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Belgicko
+- Rok: 2006
+- Náklad: 20.000
+- Kvalita: UNC
+- Balenie: Karta
+- Dátum emisie: 10.04.2006
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4946-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/4946-2.jpg

@@ -1,0 +1,20 @@
+product_id: 11384
+url: https://www.euromince.sk/sk/slovensko/11384-slovensko-2020-sada-minci-jozef-maximilian-petzval-bu.html
+status: ok
+name: Slovensko 2020 sada mincí - Jozef Maximilián Petzval (BU)
+reference: SK2020ST05
+categories: Oficiálne sady, Slovensko
+price_eur: 23.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Slovensko
+- Rok: 2020
+- Náklad: 2.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11384-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11384-2.jpg

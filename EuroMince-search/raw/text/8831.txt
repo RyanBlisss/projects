@@ -1,0 +1,20 @@
+product_id: 8831
+url: https://www.euromince.sk/sk/san-marino/8831-sada-8-minci-san-marino-2010-proof.html
+status: ok
+name: Sada 8 mincí San Marino 2010 (Proof)
+reference: SM2010PS01
+categories: Oficiálne sady, San Marino
+price_eur: 89
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: San Marino
+- Rok: 2010
+- Náklad: 8.600
+- Kvalita: Proof
+- Balenie: Etui
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8831-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8831-2.jpg

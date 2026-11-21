@@ -1,0 +1,17 @@
+product_id: 295
+url: https://www.euromince.sk/sk/1-euro-obehove/295-1-euro-monaco-2014-unc.html
+status: ok
+name: 1 Euro Monaco 2014 (UNC)
+reference: MC2014OC02
+categories: 1 Euro obehové
+price_eur: 4
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 1 Euro
+- Krajina: Monaco
+- Rok: 2014
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/295-1.jpg

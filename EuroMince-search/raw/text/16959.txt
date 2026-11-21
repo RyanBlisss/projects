@@ -1,0 +1,21 @@
+product_id: 16959
+url: https://www.euromince.sk/sk/malta/16959-10-euro-malta-2021-junior-college-proof.html
+status: ok
+name: 10 Euro Malta 2021 - Junior College (Proof)
+reference: MT2021XC02
+categories: 10 Euro pamätné, Malta
+price_eur: 75
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 10 Euro
+- Krajina: Malta
+- Rok: 2021
+- Náklad: 700
+- Kvalita: Proof
+- Prevedenie: Ag
+- Hmotnosť: 28,28 g
+- Balenie: Etui
+- Poznámka: 38,61 mm
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16959-1.jpg

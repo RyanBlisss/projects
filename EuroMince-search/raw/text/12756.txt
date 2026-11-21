@@ -1,0 +1,18 @@
+product_id: 12756
+url: https://www.euromince.sk/sk/2-euro-bu-karty/12756-2-euro-luxembursko-2008-henri-a-zamok-chateau-de-berg-bu-karta.html
+status: ok
+name: 2 Euro Luxembursko 2008 - Henri a zámok „Château de Berg“  (BU karta)
+reference: LX2008CK01
+categories: 2 Euro BU karty
+price_eur: 15.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Luxemb.
+- Rok: 2008
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12756-1.jpg

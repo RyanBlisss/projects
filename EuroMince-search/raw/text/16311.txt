@@ -1,0 +1,20 @@
+product_id: 16311
+url: https://www.euromince.sk/sk/vatikan/16311-vatikan-2021-sada-8-minci-20-euro-ag-minca-proof.html
+status: ok
+name: Vatikán 2021 sada 8 mincí + 20 Euro Ag minca (Proof)
+reference: VT2021ST201
+categories: Oficiálne sady, Vatikán
+price_eur: 215
+availability: Vypredané
+description_on_page: Set Price Euro 180.00 Diameter 36 mm Number of coins 9 Nominal values 2. 1 Euro 50. 20. 10. 5. 2. 1 Eurocent - 20 Euro Scultor 2. 1 Euro 50. 20. 10. 5. 2. 1 Eurocent (D.Longo) - 20 Euro (Gabriele Di Maulo) Engraver U. Pernazza, M.A. Cassol, L. De Simoni, M.G. UrbU. Pernazza, M.A. Cassol, L. De Simoni, M.G. Urbani, S. Petrassi, E.L. Frapiccini, M.C. Colaneri, C.Momoni Mint IPZS (Italy) Title 20 Euro silver Ag 925/1000 Weight 20 Euro silver 26 g Mintange 4,500 coins Bordo circolare scallops www.cfn.va
+facts:
+- Nominálna hodnota: 23,88 Euro
+- Krajina: Vatikan
+- Rok: 2021
+- Náklad: 4.500
+- Kvalita: Proof
+- Balenie: Etui
+- Emisná cena: 180 Euro
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16311-1.jpg

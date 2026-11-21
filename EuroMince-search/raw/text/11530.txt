@@ -1,0 +1,19 @@
+product_id: 11530
+url: https://www.euromince.sk/sk/5-cent-obehove/11530-5-cent-nemecko-2007-a-unc.html
+status: ok
+name: 5 cent Nemecko 2007 "A" (UNC)
+reference: GE2007OC16
+categories: 5 cent obehové
+price_eur: 0.5
+availability: Vypredané
+description_on_page: Dubový list používajú nemci na minciach už dávnejšie (pfennig).
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Nemecko
+- Rok: 2007
+- Kvalita: BU
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Iné: "A" - Berlin
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11530-1.jpg

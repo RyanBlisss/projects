@@ -1,0 +1,21 @@
+product_id: 3025
+url: https://www.euromince.sk/sk/oficialne-sady/3025-9-dielna-sada-minci-malta-2016-s-pamatnou-2-euro-mincou-s-francuzskou-znackou-bu.html
+status: ok
+name: 9 dielna sada mincí Malta 2016 s pamätnou 2 Euro mincou s francúzskou značkou (BU)
+reference: MT2016ST01
+categories: Oficiálne sady
+price_eur: 35
+availability: Vypredané
+description_on_page: Sada Euro mincí Malty z roku 2016, ktorý sa skladá z 8 základných národných mincí 1 cent až 2 Euro. Autorom je Noel Galea Bason. Súčasťou sady je aj pamätná 2 Euro minca so značkou Monnaie de Paris.
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Malta
+- Rok: 2016
+- Náklad: 30.000
+- Kvalita: BU
+- Balenie: Etui
+- Dátum emisie: 22.8.2016
+- Emisná cena: 26 Euro
+- Mincovňa: La Monnaie de Paris
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3025-1.jpg

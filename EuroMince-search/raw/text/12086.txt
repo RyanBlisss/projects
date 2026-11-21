@@ -1,0 +1,20 @@
+product_id: 12086
+url: https://www.euromince.sk/sk/2-euro-pamatne/12086-2-euro-portugalsko-2021-portugalske-predsednictvo-eu-unc.html
+status: ok
+name: 2 Euro Portugalsko 2021 - Portugalské predsedníctvo EÚ (UNC)
+reference: PT2021CC01
+categories: 2 Euro pamätné
+price_eur: 3.5
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Portugalsko
+- Rok: 2021
+- Náklad: 500.000
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 4.1.2021
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12086-1.jpg

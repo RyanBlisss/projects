@@ -1,0 +1,23 @@
+product_id: 14722
+url: https://www.euromince.sk/sk/8-euro-pamatne/14722-8-euro-portugalsko-2005-koniec-svetovej-vojny-proof.html
+status: ok
+name: 8 Euro Portugalsko 2005 - Koniec svetovej vojny (Proof)
+reference: PT2005VC45
+categories: 8 Euro pamätné
+price_eur: 19
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Portugalsko
+- Rok: 2005
+- Náklad: 300.000 UNC + 15.000 Proof
+- Kvalita: Proof
+- Prevedenie: Ag 500
+- Hmotnosť: 21 g
+- Balenie: Kapsula
+- Iné: Ø 36 mm
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14722-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14722-2.jpg

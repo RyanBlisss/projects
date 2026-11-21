@@ -1,0 +1,22 @@
+product_id: 16779
+url: https://www.euromince.sk/sk/2-euro-pamatne/16779-2-euro-slovensko-2023-expresna-posta-vieden-bratislava-unc.html
+status: ok
+name: 2 Euro Slovensko 2023 - Expresná pošta Viedeň – Bratislava (UNC)
+reference: SK2023CC02
+categories: 2 Euro pamätné
+price_eur: 2.5
+availability: Posledné kusy na sklade
+description_on_page: Pamätná eurominca v nominálnej hodnote 2 € Začiatok pravidelnej expresnej pošty ťahanej koňmi na trase Viedeň – Bratislava – 200. výročie Termín emisie: 11. októbra 2023 Náklad: 995 000 euromincí v obehovom vyhotovení 5 000 euromincí v proof-like vyhotovení Autor výtvarného návrhu: Mária Poldaufová Zdroj: NBS
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Slovensko
+- Rok: 2023
+- Náklad: 995.000 UNC + 5000 Proof
+- Kvalita: UNC
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Zap. sáčok
+- Dátum emisie: 11.10.2023
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16779-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16779-2.jpg

@@ -1,0 +1,22 @@
+product_id: 13960
+url: https://www.euromince.sk/sk/san-marino/13960-5-euro-san-marino-2021-tokio-zapasenie-volny-styl-bu.html
+status: ok
+name: 5 Euro San Marino 2021 Tokio: Zápasenie voľný štýl (BU)
+reference: SM2021VC60
+categories: 5 Euro pamätné, San Marino
+price_eur: 15.9
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: San Marino
+- Rok: 2021
+- Kvalita: BU
+- Prevedenie: Cu 999
+- Hmotnosť: 15 g
+- Balenie: Etui
+- Iné: 32 mm
+- Mincovňa: Münze Österreich
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13960-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/13960-2.jpg

@@ -1,0 +1,21 @@
+product_id: 8704
+url: https://www.euromince.sk/sk/2015/8704-2-euro-taliansko-2015-dante-alighieri-bu.html
+status: ok
+name: 2 Euro Taliansko 2015 - Dante Alighieri (BU)
+reference: IT2015CK02
+categories: 2 Euro BU karty, 2015
+price_eur: 28.5
+availability: Vypredané
+description_on_page: Minca venovaná 750. výročiu narodenia Dante Alighieri.
+facts:
+- Nominálna hodnota: 2 + 2 Euro
+- Krajina: Taliansko
+- Rok: 2015
+- Náklad: 15.000
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8704-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/8704-2.jpg

@@ -1,0 +1,22 @@
+product_id: 778
+url: https://www.euromince.sk/sk/5-cent-obehove/778-5-cent-spanielsko-1999-unc.html
+status: ok
+name: 5 cent Španielsko 1999 (UNC)
+reference: SP1999OC06
+categories: 5 cent obehové
+price_eur: 0.7
+availability: Vypredané
+description_on_page: Na minci je vyobrazená Katedrála v Santiagu de Compostela, najslávnejšia budova španielskej románskej architektúry. Motív je dielom Garcilasa Rollána. Na obvode je vyobrazených 12 hviezd európskej vlajky a slovo España, čo znamená v španielčine Španielsko.
+facts:
+- Nominálna hodnota: 5 cent
+- Krajina: Španielsko
+- Rok: 1999
+- Náklad: 483.450.970 
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Dátum emisie: 02/2015
+- Emisná cena: 5 cent
+- Mincovňa: Fabricia Nacional de Moneda y Timbre (Španielsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/778-1.jpg

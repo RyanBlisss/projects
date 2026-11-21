@@ -1,0 +1,22 @@
+product_id: 12663
+url: https://www.euromince.sk/sk/belgicko/12663-5-euro-belgicko-2021-charles-van-depoele-proof.html
+status: ok
+name: 5 Euro Belgicko 2021 - Charles van Depoele (Proof)
+reference: BE2021VC03
+categories: 5 Euro pamätné, Belgicko
+price_eur: 49
+availability: Posledné kusy na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 5 Euro
+- Krajina: Belgicko
+- Rok: 2021
+- Náklad: 5.000
+- Kvalita: Proof
+- Prevedenie: Ag
+- Hmotnosť: 14,6 g
+- Balenie: Etui
+- Iné: 30 mm
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12663-1.jpg

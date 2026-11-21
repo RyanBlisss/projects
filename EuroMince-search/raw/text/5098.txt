@@ -1,0 +1,19 @@
+product_id: 5098
+url: https://www.euromince.sk/sk/10-cent-obehove/5098-10-cent-taliansko-2017-unc.html
+status: ok
+name: 10 cent Taliansko 2017 (UNC)
+reference: IT2017OC05
+categories: 10 cent obehové
+price_eur: 3
+availability: Posledné kusy na sklade
+description_on_page: Minca vyobrazuje hlavu bohyne Venuša podľa maľby slávneho maliara Sandra Botticelliho, ako sa vynorila z mora ako dospelá žena.
+facts:
+- Nominálna hodnota: 10 cent
+- Krajina: Taliansko
+- Rok: 2017
+- Kvalita: UNC
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5098-1.jpg

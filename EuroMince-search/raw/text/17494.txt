@@ -1,0 +1,19 @@
+product_id: 17494
+url: https://www.euromince.sk/sk/katalog/17494-2-euro-belgicko-2024-boj-proti-rakovine-bu-s-francuzskym-textom.html
+status: ok
+name: 2 Euro Belgicko 2024 - Boj proti rakovine (BU s francúzskym textom)
+reference: BE2024CK14
+categories: none
+price_eur: 9.9
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Belgicko
+- Rok: 2024
+- Kvalita: BU
+- Prevedenie: Vonkajšia časť je z mediniklu a vnútorná z niklovej mosadze
+- Balenie: Karta
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/17494-1.jpg

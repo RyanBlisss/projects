@@ -1,0 +1,19 @@
+product_id: 16010
+url: https://www.euromince.sk/sk/1-cent-obehove/16010-1-cent-luxembursko-2023-unc.html
+status: ok
+name: 1 cent Luxembursko 2023 (UNC)
+reference: LX2023OC08
+categories: 1 cent obehové
+price_eur: 0.75
+availability: Na sklade
+description_on_page: Na všetkých luxemburských minciach je portrét Jeho kráľovskej výsosti veľkovojvodu Henriho. Henri Albert Gabriel Felix Marie Guillaume je hlava stavu Luxemburska od 7. októbra 2000 . Je najstarším synom veľkovojvodu Jeana Luxemburska a veľkokňažnej Josephine-Charlotte. Designer: Yvette Gastauer-Claire
+facts:
+- Nominálna hodnota: 1 cent
+- Krajina: Luxemb.
+- Rok: 2023
+- Kvalita: UNC
+- Prevedenie: Meďou pokovená oceľ
+- Balenie: Zap. sáčok
+- Mincovňa: Holandská kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/16010-1.jpg

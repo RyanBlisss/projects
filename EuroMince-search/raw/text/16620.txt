@@ -1,0 +1,3 @@
+product_id: 16620
+url: https://www.euromince.sk/sk/2-euro-farebne/16620-2-euro-vatikan-2012-7-svetove-stretnutie-rodin-iii-farebna-unc.html
+status: 404, the sitemap lists this URL but the page is gone

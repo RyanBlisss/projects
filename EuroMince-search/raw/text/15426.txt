@@ -1,0 +1,18 @@
+product_id: 15426
+url: https://www.euromince.sk/sk/2020/15426-2-euro-monaco-2020-prince-honore-iii-farebna-proof.html
+status: ok
+name: 2 Euro Monaco 2020 - Prince Honore III. (farebná Proof)
+reference: MC2020FCP01
+categories: 2 Euro farebné, 2020
+price_eur: 799
+availability: Posledné kusy na sklade
+description_on_page: 300. výročie narodenia princa Honore III.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Monaco
+- Rok: 2020
+- Kvalita: Proof
+- Prevedenie: Farebné (vnútorná časť národnej strany farebne zvýraznená)
+- Balenie: Etui
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/15426-1.jpg

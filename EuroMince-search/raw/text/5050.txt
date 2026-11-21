@@ -1,0 +1,21 @@
+product_id: 5050
+url: https://www.euromince.sk/sk/2-euro-pamatne/5050-2-euro-portugalsko-2017-policia-verejnej-bezpecnosti-unc.html
+status: ok
+name: 2 Euro Portugalsko 2017 - Polícia verejnej bezpečnosti (UNC)
+reference: PT2017CC01
+categories: 2 Euro pamätné
+price_eur: 3.9
+availability: Vypredané
+description_on_page: Portugalsko oslavuje 150. výročie založenia "Polícia de Segurança Pública" (PSP). Polícia verejnej bezpečnosti (PSP) je portugalská bezpečnostná sila, ktorej úlohou je obhajovať demokratickú zákonnosť, zaručiť vnútornú bezpečnosť a brániť práva občanov.
+facts:
+- Nominálna hodnota: 2 Euro
+- Krajina: Portugalsko
+- Rok: 2017
+- Náklad: 630.000
+- Kvalita: UNC
+- Balenie: Zap. sáčok
+- Dátum emisie: 03 / 2017
+- Mincovňa:  Imprensa Nacional e Casa da Moeda (Portugalsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5050-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/5050-2.jpg

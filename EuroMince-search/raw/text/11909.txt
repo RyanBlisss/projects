@@ -1,0 +1,20 @@
+product_id: 11909
+url: https://www.euromince.sk/sk/slovensko/11909-slovensko-2020-sada-minci-oecd-bu.html
+status: ok
+name: Slovensko 2020 sada mincí - OECD (BU)
+reference: SK2020ST06
+categories: Oficiálne sady, Slovensko
+price_eur: 23
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 5,88 Euro
+- Krajina: Slovensko
+- Rok: 2020
+- Náklad: 2.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11909-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/11909-2.jpg

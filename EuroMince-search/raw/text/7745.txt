@@ -1,0 +1,3 @@
+product_id: 7745
+url: https://www.euromince.sk/sk/slovensko/7745-obal-na-subor-8-slovenskych-minci-2016-euro.html
+status: 404, the sitemap lists this URL but the page is gone

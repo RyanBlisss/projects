@@ -1,0 +1,24 @@
+product_id: 14771
+url: https://www.euromince.sk/sk/slovensko/14771-20-euro-slovensko-2022-chranena-krajinna-oblast-kysuce-bu.html
+status: ok
+name: 20 Euro Slovensko 2022 - Chránená krajinná oblasť Kysuce (BU)
+reference: SK2022AG08
+categories: 20 Euro pamätné, Slovensko
+price_eur: 45.9
+availability: Vypredané
+description_on_page: Strieborná zberateľská eurominca v nominálnej hodnote 20 eur s tematikou Chránená krajinná oblasť Kysuce Termín emisie: 22. júna 2022 Náklad: 2 700 euromincí v bežnom vyhotovení 6 300 euromincí v proof vyhotovení Autor výtvarného návrhu: Karol Ličko Zdroj: www.nbs.sk
+facts:
+- Nominálna hodnota: 20 Euro
+- Krajina: Slovensko
+- Rok: 2022
+- Náklad: 6.300 Proof + 2700 BU
+- Kvalita: BU
+- Prevedenie: Ag 900/1000
+- Hmotnosť: 18 g
+- Balenie: Kapsula
+- Iné: 34 mm
+- Dátum emisie: 22.6.2022
+- Mincovňa: Mincovňa Kremnica (Slovensko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14771-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/14771-2.jpg

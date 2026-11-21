@@ -1,0 +1,20 @@
+product_id: 10869
+url: https://www.euromince.sk/sk/20-cent-obehove/10869-20-cent-vatikan-2014-bu.html
+status: ok
+name: 20 cent Vatikán 2014 (BU)
+reference: VT2014OC04
+categories: 20 cent obehové
+price_eur: 6
+availability: Na sklade
+description_on_page: none
+facts:
+- Nominálna hodnota: 20 cent
+- Krajina: Vatikan
+- Rok: 2014
+- Náklad: 85.000
+- Kvalita: BU
+- Prevedenie: Severské zlato
+- Balenie: Zap. sáčok
+- Mincovňa: IPZS Taliansko
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/10869-1.jpg

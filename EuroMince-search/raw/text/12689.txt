@@ -1,0 +1,19 @@
+product_id: 12689
+url: https://www.euromince.sk/sk/2002/12689-belgicko-2002-sada-12x-1-a-2-centov-bu.html
+status: ok
+name: Belgicko 2002 sada 12x 1 a 2 centov (BU)
+reference: BE2002ST08
+categories: Oficiálne sady, 2002
+price_eur: 19
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 0,36 Euro
+- Rok: 2002
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Belgická kráľovská mincovňa
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12689-1.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12689-2.jpg
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/12689-3.jpg

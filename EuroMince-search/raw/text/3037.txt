@@ -1,0 +1,19 @@
+product_id: 3037
+url: https://www.euromince.sk/sk/2016/3037-sada-8-eurominci-estonsko-2016-unc.html
+status: ok
+name: Sada 8 euromincí Estónsko 2016 (UNC)
+reference: ET2016ST01
+categories: Oficiálne sady, 2016
+price_eur: 38.9
+availability: Vypredané
+description_on_page: none
+facts:
+- Nominálna hodnota: 3,88 Euro
+- Krajina: Estónsko
+- Rok: 2016
+- Náklad: 20.000
+- Kvalita: BU
+- Balenie: Karta
+- Mincovňa: Suomen Rahapaja (Fínsko)
+photos:
+- /Users/tomastaraba/projekty/EuroMince-search/raw/images/3037-1.jpg
