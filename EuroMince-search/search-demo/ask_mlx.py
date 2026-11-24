@@ -93,24 +93,25 @@ class Asker:
         return [(name, math.exp(score)) for score, name in finished]
 
 
-def evaluate(asker, path, limit, seed):
+def evaluate(asker, path, limit, seed, k):
     with open(path, encoding="utf-8") as f:
         rows = [json.loads(line) for line in f]
     if limit:
         rows = random.Random(seed).sample(rows, min(limit, len(rows)))
-    top1 = top5 = long_n = long_top1 = 0
+    top1 = top5 = recall = long_n = long_top1 = 0
     started = time.time()
     for row in rows:
-        names = [name for name, _ in asker.ask(row["query"], k=5)]
+        names = [name for name, _ in asker.ask(row["query"], k=k)]
         hit1 = names[:1] == [row["answer"]]
         top1 += hit1
-        top5 += row["answer"] in names
+        top5 += row["answer"] in names[:5]
+        recall += row["answer"] in names
         if len(row["query"].split()) >= 20:
             long_n += 1
             long_top1 += hit1
     n = len(rows)
     print(f"queries: {n}  top-1: {top1 / n:.3f}  top-5: {top5 / n:.3f}  "
-          f"{(time.time() - started) / n:.2f}s per query")
+          f"recall@{k}: {recall / n:.3f}  {(time.time() - started) / n:.2f}s per query")
     if long_n:
         print(f"queries of 20 words or more: {long_n}  top-1: {long_top1 / long_n:.3f}")
 
@@ -124,6 +125,7 @@ def main(argv=None):
     parser.add_argument("--eval", help="pairs file to score, for example pairs/eval.jsonl")
     parser.add_argument("--limit", type=int, default=0, help="score a random sample of N rows")
     parser.add_argument("--seed", type=int, default=0)
+    parser.add_argument("--k", type=int, default=5, help="names to return per query")
     parser.add_argument("--cap-gb", type=float, default=3.0, help="MLX memory limit")
     args = parser.parse_args(argv)
 
@@ -132,7 +134,7 @@ def main(argv=None):
     asker = Asker(args.base, args.adapter, names)
 
     if args.eval:
-        evaluate(asker, args.eval, args.limit, args.seed)
+        evaluate(asker, args.eval, args.limit, args.seed, args.k)
         return
     query = " ".join(args.query)
     if not query:

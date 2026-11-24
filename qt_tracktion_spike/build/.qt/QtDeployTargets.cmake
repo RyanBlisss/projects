@@ -1,2 +1,0 @@
-set(__QT_DEPLOY_TARGET_spike_FILE /Users/tomastaraba/projekty/qt_tracktion_spike/build/spike)
-set(__QT_DEPLOY_TARGET_spike_TYPE EXECUTABLE)

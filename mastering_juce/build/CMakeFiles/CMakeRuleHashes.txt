@@ -1,4 +1,0 @@
-# Hashes of file build rules.
-db241ba6fec5ee08cfb62e23b89c75ec MasteringSuite_artefacts/JuceLibraryCode/JuceHeader.h
-7a9464fadfc4f81b78883cc0012d535f MasteringSuite_artefacts/JuceLibraryCode/MasteringSuite_Standalone/PkgInfo
-22ea9e72ee26ad7b675938fd7790f6ea MasteringSuite_artefacts/JuceLibraryCode/MasteringSuite_VST3/PkgInfo

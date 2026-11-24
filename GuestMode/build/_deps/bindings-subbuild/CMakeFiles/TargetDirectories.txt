@@ -1,3 +1,0 @@
-/Users/tomastaraba/projekty/GuestMode/build/_deps/bindings-subbuild/CMakeFiles/bindings-populate.dir
-/Users/tomastaraba/projekty/GuestMode/build/_deps/bindings-subbuild/CMakeFiles/edit_cache.dir
-/Users/tomastaraba/projekty/GuestMode/build/_deps/bindings-subbuild/CMakeFiles/rebuild_cache.dir
