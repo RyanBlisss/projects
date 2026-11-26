@@ -14,15 +14,17 @@ import random
 import sys
 import time
 
+import re
+
 import mlx.core as mx
 import numpy as np
-from mlx_lm import load
+from mlx_lm import load, stream_generate
 from mlx_lm.models.cache import make_prompt_cache
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 
-from ask_mlx import Asker  # noqa: E402
+from ask_mlx import Asker, Cancelled  # noqa: E402
 from make_pairs import answers, load_coins  # noqa: E402
 from search_demo import card  # noqa: E402
 from train_mlx import DEFAULT_ADAPTER  # noqa: E402
@@ -59,7 +61,12 @@ def split_prompt(tok, query):
     """Token IDs before the candidate, and the text that follows it."""
     messages = [
         {"role": "system", "content": SYSTEM},
-        {"role": "user", "content": QUESTION.format(query=clip(tok, query, QUERY_TOKENS), candidate=SLOT)},
+        {
+            "role": "user",
+            "content": QUESTION.format(
+                query=clip(tok, query, QUERY_TOKENS), candidate=SLOT
+            ),
+        },
     ]
     text = tok.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
     head, suffix = text.split(SLOT)
@@ -73,15 +80,33 @@ def single_token(tok, text):
     return ids[0]
 
 
+# One pass: the model sees the description and every candidate, and writes the order.
+LIST_SYSTEM = (
+    "You rank catalog entries for a coin search. A description may paraphrase a few facts "
+    "about the coin. Put first the entry that matches the most facts, and never rank an entry "
+    "that contradicts a fact above one that does not."
+)
+LIST_QUESTION = (
+    "Description of the coin:\n{query}\n\n"
+    "Catalog entries:\n{entries}\n\n"
+    "Rank every entry from best match to worst match. Answer only with the entry numbers, "
+    "separated by commas, for example: 3, 1, 2."
+)
+LIST_ENTRY_TOKENS = 60  # per entry, so 40 entries stay well inside the context
+RANK_MAX_NEW_TOKENS = 512  # enough for 40 numbers with separators, with room to spare
+
+
 class Reranker:
     def __init__(self, base, dtype="float16"):
         self.model, wrapper = load(base)
         self.model.set_dtype(getattr(mx, dtype))
         self.model.eval()
         self.tok = wrapper._tokenizer
-        self.choices = mx.array([single_token(self.tok, "No"), single_token(self.tok, "Yes")])
+        self.choices = mx.array(
+            [single_token(self.tok, "No"), single_token(self.tok, "Yes")]
+        )
 
-    def score(self, query, candidates, batch=20):
+    def score(self, query, candidates, batch=20, is_cancelled=lambda: False):
         """Probability of Yes for each candidate, in the same order.
 
         The system message and the query are processed once. Each candidate then
@@ -92,27 +117,96 @@ class Reranker:
         self.model.model(mx.array([head_ids]), cache=prefix)
         probs = []
         for start in range(0, len(candidates), batch):
+            if is_cancelled():
+                raise Cancelled("superseded")
             tails = [
-                self.tok(clip(self.tok, c, CANDIDATE_TOKENS) + suffix, add_special_tokens=False).input_ids
+                self.tok(
+                    clip(self.tok, c, CANDIDATE_TOKENS) + suffix,
+                    add_special_tokens=False,
+                ).input_ids
                 for c in candidates[start : start + batch]
             ]
             rows = len(tails)
             width = max(len(ids) for ids in tails)
-            inputs = mx.array([ids + [self.tok.pad_token_id] * (width - len(ids)) for ids in tails])
+            inputs = mx.array(
+                [ids + [self.tok.pad_token_id] * (width - len(ids)) for ids in tails]
+            )
             last = mx.array([len(ids) - 1 for ids in tails])
             cache = make_prompt_cache(self.model)
             for fork, old in zip(cache, prefix):
                 fork.keys = mx.broadcast_to(old.keys, (rows,) + old.keys.shape[1:])
-                fork.values = mx.broadcast_to(old.values, (rows,) + old.values.shape[1:])
+                fork.values = mx.broadcast_to(
+                    old.values, (rows,) + old.values.shape[1:]
+                )
                 fork.offset = old.offset
             hidden = self.model.model(inputs, cache=cache)
             size = hidden.shape[-1]
             picked = hidden.reshape(rows * width, size)[mx.arange(rows) * width + last]
-            logits = self.model.lm_head(picked) if not self.model.args.tie_word_embeddings \
+            logits = (
+                self.model.lm_head(picked)
+                if not self.model.args.tie_word_embeddings
                 else self.model.model.embed_tokens.as_linear(picked)
+            )
             two = mx.take(logits, self.choices, axis=1).astype(mx.float32)
             probs += np.array(mx.softmax(two, axis=-1)[:, 1]).tolist()
         return probs
+
+    def rank_in_one_pass(
+        self,
+        query,
+        candidates,
+        max_new_tokens=RANK_MAX_NEW_TOKENS,
+        is_cancelled=lambda: False,
+    ):
+        """Order all candidates with one generation.
+
+        Returns (order, raw_text). order holds candidate indexes, best first. Numbers the model
+        leaves out are appended in their original order, so every candidate gets a rank.
+        is_cancelled is checked after each token. When it returns True, Cancelled is raised.
+        """
+        entries = "\n".join(
+            f"[{i}] {clip(self.tok, c, LIST_ENTRY_TOKENS)}"
+            for i, c in enumerate(candidates, 1)
+        )
+        messages = [
+            {"role": "system", "content": LIST_SYSTEM},
+            {
+                "role": "user",
+                "content": LIST_QUESTION.format(
+                    query=clip(self.tok, query, QUERY_TOKENS), entries=entries
+                ),
+            },
+        ]
+        prompt = self.tok.apply_chat_template(
+            messages, tokenize=False, add_generation_prompt=True
+        )
+
+        def check(processed, total):
+            # Called between prefill chunks and after each token. Raising stops the generation.
+            if is_cancelled():
+                raise Cancelled("superseded")
+
+        pieces = []
+        for response in stream_generate(
+            self.model,
+            self.tok,
+            prompt=prompt,
+            max_tokens=max_new_tokens,
+            prefill_step_size=256,
+            prompt_progress_callback=check,
+        ):
+            pieces.append(response.text)
+            check(0, 0)
+        raw = "".join(pieces)
+
+        order, seen = [], set()
+        for token in re.findall(r"\d+", raw):
+            number = int(token)
+            if 1 <= number <= len(candidates) and number not in seen:
+                seen.add(number)
+                order.append(number - 1)
+        order += [i for i in range(len(candidates)) if i + 1 not in seen]
+        return order, raw
 
 
 def run_eval(args):
@@ -144,16 +238,26 @@ def run_eval(args):
 
     n = len(rows)
     print(f"queries: {n}  {(time.time() - started) / n:.2f}s per query")
-    print(f"generator, top-1: {gen_top1 / n:.3f}  recall@{args.k}: {gen_recall / n:.3f}")
+    print(
+        f"generator, top-1: {gen_top1 / n:.3f}  recall@{args.k}: {gen_recall / n:.3f}"
+    )
     print(f"reranked,  top-1: {rr_top1 / n:.3f}  top-5: {rr_top5 / n:.3f}")
 
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    parser.add_argument("--eval", required=True, help="pairs file to score, for example pairs/eval.jsonl")
-    parser.add_argument("--limit", type=int, default=0, help="score a random sample of N rows")
+    parser.add_argument(
+        "--eval",
+        required=True,
+        help="pairs file to score, for example pairs/eval.jsonl",
+    )
+    parser.add_argument(
+        "--limit", type=int, default=0, help="score a random sample of N rows"
+    )
     parser.add_argument("--seed", type=int, default=0)
-    parser.add_argument("--k", type=int, default=20, help="candidates the generator returns")
+    parser.add_argument(
+        "--k", type=int, default=20, help="candidates the generator returns"
+    )
     parser.add_argument("--base", default="Qwen/Qwen2.5-0.5B")
     parser.add_argument("--generator-adapter", default=DEFAULT_ADAPTER)
     parser.add_argument("--rerank-base", default=DEFAULT_RERANK_BASE)

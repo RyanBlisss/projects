@@ -30,6 +30,10 @@ from train_mlx import DEFAULT_ADAPTER  # noqa: E402
 DATA_DIR = os.path.join(HERE, "..", "data")
 
 
+class Cancelled(Exception):
+    """Raised when a search stops early because the caller no longer needs it."""
+
+
 def build_trie(tok, names):
     """Nested dicts keyed by token ID. Each path ends with EOS, whose node holds the name."""
     root = {}
@@ -55,8 +59,11 @@ class Asker:
         self.eos = self.tok.eos_token_id
         self.trie = build_trie(self.tok, names)
 
-    def ask(self, query, k=5, max_tokens=64):
-        """Return up to k (name, probability) pairs, most likely first."""
+    def ask(self, query, k=5, max_tokens=64, is_cancelled=lambda: False):
+        """Return up to k (name, probability) pairs, most likely first.
+
+        is_cancelled is checked before every decoding step. When it returns True, Cancelled is raised.
+        """
         prompt = self.tok(PROMPT.format(query=query), add_special_tokens=False).input_ids
         cache = make_prompt_cache(self.model)
         lp = log_probs(self.model(mx.array([prompt]), cache=cache)[:, -1, :])
@@ -66,6 +73,8 @@ class Asker:
         rows = lp
         finished = []
         for _ in range(max_tokens):
+            if is_cancelled():
+                raise Cancelled("superseded")
             candidates = []
             for i, (score, node) in enumerate(beams):
                 for token, child in node.items():
