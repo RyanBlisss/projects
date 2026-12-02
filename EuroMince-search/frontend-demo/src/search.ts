@@ -1,14 +1,23 @@
-export type Coin = { id: number; name: string; url: string; description: string };
+export type Coin = {
+  id: number;
+  name: string;
+  url: string;
+  description: string;
+  // Experimental mode only: the reranker's probability for this coin among the candidates.
+  score?: number;
+};
 
 export type Doc = { coin: Coin; name: string[]; body: string[] };
 
 // Lowercase, strip diacritics (Slovak č, ľ, ô and so on), split into ASCII words.
 export function tokenize(text: string): string[] {
-  return text
-    .normalize("NFD")
-    .replace(/[̀-ͯ]/g, "")
-    .toLowerCase()
-    .match(/[a-z0-9]+/g) ?? [];
+  return (
+    text
+      .normalize("NFD")
+      .replace(/[̀-ͯ]/g, "")
+      .toLowerCase()
+      .match(/[a-z0-9]+/g) ?? []
+  );
 }
 
 export function buildIndex(coins: Coin[]): Doc[] {

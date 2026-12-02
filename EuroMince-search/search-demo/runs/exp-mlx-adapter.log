@@ -1,0 +1,55 @@
+config: Config(bm25_n=50, bm25_features='denomination,fuzzy,dictionary,country,idfcap', generator_k=20, pool_gen=10, pool_bm25=10, card='name_desc', translate=1, translator='opus', rerank_query='original', gen_base='Qwen/Qwen2.5-0.5B', gen_adapter='/Users/tomastaraba/.cache/euromince-search/mlx-adapter', rerank_base='Qwen/Qwen2.5-0.5B-Instruct', rerank_adapter='/Users/tomastaraba/.cache/euromince-search/rerank-adapter', rerank='embed', embed_model='intfloat/multilingual-e5-base', dense_n=0, embed_fusion=1.0, cutoff_cosine=0.04, embed_gloss=1, candidates=10, exp_fusion=0.0)
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 3148.88it/s]
+W1202 18:52:50.658000 12651 .venv/lib/python3.15/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 10955.64it/s]
+/Users/tomastaraba/projekty/EuroMince-search/search-demo/.venv/lib/python3.15/site-packages/transformers/models/marian/tokenization_marian.py:176: UserWarning: Recommended: pip install sacremoses.
+  warnings.warn("Recommended: pip install sacremoses.")
+Loading weights:   0%|          | 0/258 [00:00<?, ?it/s]Loading weights: 100%|██████████| 258/258 [00:00<00:00, 26276.14it/s]
+  heldout 25/200  8s
+  heldout 50/200  16s
+  heldout 75/200  23s
+  heldout 100/200  31s
+  heldout 125/200  39s
+  heldout 150/200  47s
+  heldout 175/200  54s
+  heldout 200/200  62s
+  realistic 25/287  73s
+  realistic 50/287  82s
+  realistic 75/287  91s
+  realistic 100/287  99s
+  realistic 125/287  107s
+  realistic 150/287  114s
+  realistic 175/287  121s
+  realistic 200/287  129s
+  realistic 225/287  140s
+  realistic 250/287  151s
+  realistic 275/287  163s
+heldout                n=200  top-1 0.230  top-5 0.520  MRR 0.353  pool recall 0.750
+                       embed      p50      43 ms   p95      54 ms
+                       keyword    p50      28 ms   p95      50 ms
+                       reranker   p50     217 ms   p95     368 ms
+                       total      p50     296 ms   p95     443 ms
+                       translate  p50    2674 ms   p95    2674 ms
+  heldout, unique text n=92   top-1 0.359  top-5 0.652  MRR 0.491  pool recall 0.957
+                       embed      p50      44 ms   p95      53 ms
+                       keyword    p50      29 ms   p95      46 ms
+                       reranker   p50     228 ms   p95     372 ms
+                       total      p50     308 ms   p95     443 ms
+realistic              n=287  top-1 0.394  top-5 0.732  MRR 0.539  pool recall 0.951
+                       embed      p50      39 ms   p95      45 ms
+                       keyword    p50       5 ms   p95      14 ms
+                       reranker   p50     239 ms   p95     352 ms
+                       total      p50     331 ms   p95     619 ms
+                       translate  p50     231 ms   p95     361 ms
+  realistic, sk        n=96   top-1 0.323  top-5 0.688  MRR 0.467  pool recall 0.896
+                       embed      p50      35 ms   p95      47 ms
+                       keyword    p50       3 ms   p95       9 ms
+                       reranker   p50     223 ms   p95     330 ms
+                       total      p50     496 ms   p95     693 ms
+                       translate  p50     231 ms   p95     361 ms
+  realistic, en        n=191  top-1 0.429  top-5 0.754  MRR 0.574  pool recall 0.979
+                       embed      p50      39 ms   p95      45 ms
+                       keyword    p50       6 ms   p95      15 ms
+                       reranker   p50     247 ms   p95     357 ms
+                       total      p50     292 ms   p95     407 ms
