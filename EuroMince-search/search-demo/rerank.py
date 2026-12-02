@@ -79,7 +79,16 @@ def facts_card(coin):
 
 
 # Card builders by name, so the pipeline and the trainer can switch cards with one setting.
-CARDS = {"name_desc": rerank_card, "facts": facts_card}
+def slovak_card(coin, _slovak={}):
+    """The name, then the Slovak description from coins-sk.json (the English one if it has none)."""
+    if not _slovak:
+        from rerankers import load_slovak
+
+        _slovak.update(load_slovak())
+    return f"{coin['name']}. {_slovak.get(coin['product_id']) or coin.get('description') or ''}"
+
+
+CARDS = {"name_desc": rerank_card, "facts": facts_card, "name_desc_sk": slovak_card}
 
 
 def clip(tok, text, limit):

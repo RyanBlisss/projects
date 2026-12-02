@@ -16,7 +16,7 @@ Only facts the query states take part, so a query without a year never penalizes
 
 import re
 
-from retrieve import denominations, fold
+from retrieve import TERMS, country_map, denominations, fold, stem, tokens
 
 # Slovak and English words that name a denomination without a number and unit side by side.
 WORD_DENOMINATIONS = [
@@ -62,8 +62,38 @@ NAMED_MARKS = {"most": "most", "mostom": "most", "mosta": "most", "bridge": "mos
 YEAR = re.compile(r"(?<!\d)(19[5-9]\d|20[0-3]\d)(?!\d)")
 
 
-def query_facts(query):
-    """The facts a query states: denominations, years, quality, mint, and set, card, coloured flags."""
+class Countries:
+    """Finds the countries a text names, as the catalog's own country keys.
+
+    Built from retrieve.country_map: each catalog country (Rakúsko) with its Slovak stem and the
+    English name the descriptions pair with it (Austria). A query word matches by its stem, so
+    rakúska, rakúsky and austria all find Rakúsko. English adjectives go through retrieve.TERMS
+    first (austrian -> rakusko).
+    """
+
+    def __init__(self, coins):
+        # The catalog spells some countries two ways (Čína and China). Keys that share a word stem
+        # are one country, named by the first key seen.
+        self.of_stem = {}
+        for key, words in country_map(coins).items():
+            stems = {stem(word) for word in words}
+            canonical = next((self.of_stem[s] for s in stems if s in self.of_stem), key)
+            for s in stems:
+                self.of_stem.setdefault(s, canonical)
+
+    def find(self, text):
+        found = set()
+        for word in tokens(text):
+            for candidate in [word] + [fold(t) for t in TERMS.get(word, [])]:
+                key = self.of_stem.get(stem(candidate))
+                if key:
+                    found.add(key)
+        return found
+
+
+def query_facts(query, countries=None):
+    """The facts a query states: denominations, years, quality, mint, countries (when a Countries
+    is given), and set, card, coloured flags."""
     text = fold(query)
     denoms = set(denominations(query))
     for pattern, token in WORD_DENOMINATIONS:
@@ -82,6 +112,7 @@ def query_facts(query):
         if word in NAMED_MARKS:
             mint = NAMED_MARKS[word]
     return {
+        "countries": countries.find(query) if countries else set(),
         "denoms": denoms,
         "years": set(YEAR.findall(text)),
         "quality": quality,
@@ -105,7 +136,15 @@ class CoinFacts:
     """The facts of every coin in the catalog, computed once."""
 
     def __init__(self, coins):
+        self.countries = Countries(coins)
         self.facts = {c["product_id"]: self.of(c) for c in coins}
+        for coin in coins:
+            self.facts[coin["product_id"]]["country"] = next(
+                iter(self.countries.find((coin.get("info") or {}).get("country") or "")), None)
+
+    def query(self, query):
+        """query_facts with this catalog's countries."""
+        return query_facts(query, self.countries)
 
     @staticmethod
     def of(coin):
@@ -124,14 +163,31 @@ class CoinFacts:
             "quality": coin_quality(name, info.get("quality")),
             "mints": letters | (named - {""}),
             "set": is_set,
-            "card": bool(re.search(r"\bkart[ay]\b|\bcard\b", folded)),
+            # Many coins sold in a card say so only in their category ("2 Euro BU karty") or description.
+            "card": bool(re.search(r"\bkart[ay]\b|\bcard\b", folded)
+                         or any("kart" in fold(c) for c in coin.get("categories") or [])
+                         or re.search(r"\b(?:in|inside|into) (?:a|the) (?:coin ?)?card\b", coin.get("description") or "", re.I)),
             "coloured": "farebn" in folded,
+            # A special edition of a design: a named mark ("francúzska značka", so značkou "most")
+            # or a gilded coin. The plain coin is the default when the query names none of them.
+            "special": bool(re.search(r"\bznack|\bpozlat", folded)) or bool(named - {""}),
         }
+
+    def extras(self, wanted, pid):
+        """How many special features the coin has that the query did not ask for: colour, and a
+        named mark or gilding. Used only to order coins the conflicts leave tied."""
+        coin = self.facts[pid]
+        return int(coin["coloured"] and not wanted["coloured"]) + int(coin["special"] and not wanted["mint"])
 
     def compare(self, wanted, pid):
         """(matches, conflicts) between the query's facts and the coin's."""
         coin = self.facts[pid]
         matches = conflicts = 0
+        if wanted.get("countries") and coin["country"]:
+            if coin["country"] in wanted["countries"]:
+                matches += 1
+            else:
+                conflicts += 1
         if wanted["denoms"] and coin["denoms"] and not coin["set"]:
             if wanted["denoms"] & coin["denoms"]:
                 matches += 1

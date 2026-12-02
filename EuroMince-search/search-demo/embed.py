@@ -7,6 +7,7 @@ search over every coin.
 
     python embed.py build                              # the default model and card
     python embed.py build --model intfloat/multilingual-e5-small --card facts
+    python embed.py build --card name_desc_sk --device mps  # Slovak descriptions, for the experimental mode
     python embed.py search "silver coin with a horse"  # top 5 from the index
 """
 
@@ -40,10 +41,10 @@ def prefixes(model):
 class Embedder:
     """A sentence encoder on the CPU, so it never shares the GPU with an MLX job."""
 
-    def __init__(self, model=DEFAULT_MODEL):
+    def __init__(self, model=DEFAULT_MODEL, device="cpu"):
         from sentence_transformers import SentenceTransformer
 
-        self.model = SentenceTransformer(model, device="cpu")
+        self.model = SentenceTransformer(model, device=device)
         self.query_prefix, self.passage_prefix = prefixes(model)
 
     def encode(self, texts, query, batch=32, progress=False):
@@ -89,10 +90,10 @@ class Index:
         return [int(self.pids[i]) for i in order]
 
 
-def build(coins, card, model, batch=32):
+def build(coins, card, model, batch=32, device="cpu"):
     from rerank import CARDS
 
-    embedder = Embedder(model)
+    embedder = Embedder(model, device)
     started = time.time()
     texts = [CARDS[card](coin) for coin in coins]
     vectors = embedder.encode(texts, query=False, batch=batch, progress=True)
@@ -124,6 +125,7 @@ def main(argv=None):
     b.add_argument("--model", default=DEFAULT_MODEL)
     b.add_argument("--card", default="name_desc", choices=sorted(CARDS))
     b.add_argument("--batch", type=int, default=32)
+    b.add_argument("--device", default="cpu", help="cpu, or mps for the Apple GPU (about 8 minutes for the catalog)")
     s = commands.add_parser("search", help="print the top 5 coins for each query, from a built index")
     s.add_argument("queries", nargs="+")
     s.add_argument("--model", default=DEFAULT_MODEL)
@@ -132,7 +134,7 @@ def main(argv=None):
 
     coins = load_coins(args.data_dir)
     if args.command == "build":
-        build(coins, args.card, args.model, args.batch)
+        build(coins, args.card, args.model, args.batch, args.device)
     else:
         search(coins, args.card, args.model, args.queries)
 

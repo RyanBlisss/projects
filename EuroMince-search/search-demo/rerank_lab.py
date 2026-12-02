@@ -22,8 +22,7 @@ sys.path.insert(0, HERE)
 
 from eval_search import DATA_DIR, first_hit, load_sets  # noqa: E402
 from make_pairs import load_coins  # noqa: E402
-
-RRF_K = 60
+from pipeline import final_order  # noqa: E402
 
 
 def make_pools(args):
@@ -68,20 +67,11 @@ def score(args):
             took.append(time.perf_counter() - started)
             out.write(json.dumps({"set": pool["set"], "query": pool["query"],
                                   "scores": dict(zip(map(str, pids), values))}) + "\n")
-            if i % 100 == 0:
+            if i % 25 == 0:
                 print(f"  {i}/{len(pools)}", flush=True)
     took.sort()
     print(f"{args.reranker} card={args.card}: p50 {took[len(took) // 2] * 1000:.0f} ms, "
           f"p95 {took[int(len(took) * 0.95)] * 1000:.0f} ms for {args.n} candidates", flush=True)
-
-
-def ordered(pids, scores, fusion):
-    """pids by score; with fusion > 0, by 1/(K + score rank) + fusion/(K + retrieval rank)."""
-    by_score = sorted(pids, key=lambda p: -scores[p])
-    if not fusion:
-        return by_score
-    rank = {p: r for r, p in enumerate(by_score, 1)}
-    return sorted(pids, key=lambda p: -(1 / (RRF_K + rank[p]) + fusion / (RRF_K + pids.index(p) + 1)))
 
 
 def with_facts(final, wanted, coin_facts, mode):
@@ -92,16 +82,18 @@ def with_facts(final, wanted, coin_facts, mode):
     counts = {pid: coin_facts.compare(wanted, pid) for pid in final}
     if mode == "conflicts":
         return sorted(final, key=lambda p: counts[p][1])
+    if mode == "extras":
+        return sorted(final, key=lambda p: (counts[p][1], coin_facts.extras(wanted, p)))
     return sorted(final, key=lambda p: counts[p][1] - counts[p][0])
 
 
 def report(args):
-    from facts import CoinFacts, query_facts
+    from facts import CoinFacts
 
     pools = read(args.pools[0])
     modes = args.facts.split(",")
     coin_facts = CoinFacts(load_coins(DATA_DIR)) if modes != ["none"] else None
-    wanted = [query_facts(p["query"]) for p in pools] if coin_facts else None
+    wanted = [coin_facts.query(p["query"]) for p in pools] if coin_facts else None
     runs = [("retrieval order", None)] + [(os.path.basename(p), read(p)) for p in args.pools[1:]]
     groups = []
     for name in dict.fromkeys(p["set"] for p in pools):
@@ -127,7 +119,7 @@ def report(args):
                             final = pids
                         else:
                             scores = {int(k): v for k, v in run[i]["scores"].items()}
-                            final = ordered(pids, scores, fusion)
+                            final = final_order(pids, scores, fusion)
                         if coin_facts:
                             final = with_facts(final, wanted[i], coin_facts, mode)
                         ranks.append(first_hit(final, set(pools[i]["accept"])))

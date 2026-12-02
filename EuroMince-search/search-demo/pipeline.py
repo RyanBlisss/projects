@@ -19,8 +19,8 @@ Searcher.experimental() is a second order of stages, the one the page calls Expe
   candidates  the nearest coins by embedding (the whole catalog) fused with BM25 by reciprocal
               rank fusion, cut to `candidates` coins (10). Nothing is generated here, so a coin
               can only be missing if neither list ranks it high.
-  final       a reranker scores exactly those coins (GeneratorReranker today, Kev later), and
-              the page shows the top 5 by its probability.
+  final       a reranker (rerankers.py) scores exactly those coins, and coins that contradict a
+              fact the query states (facts.py) move below the rest. The page shows the top 5.
 
 All MLX work must run on the thread that built the Searcher.
 """
@@ -28,10 +28,11 @@ All MLX work must run on the thread that built the Searcher.
 import argparse
 import dataclasses
 import itertools
-import math
 import os
 import sys
 import time
+
+import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -96,6 +97,18 @@ class Config:
     # Experimental mode only. 0 orders by the reranker alone. Above 0 the final order fuses ranks,
     # 1 / (RRF_K + reranker rank) + weight / (RRF_K + candidate rank), so retrieval breaks close calls.
     exp_fusion: float = 0.0
+    # Experimental mode only. A second index of the Slovak descriptions (embed.py build --card
+    # name_desc_sk). Each coin's similarity is the higher of its two cosines, so a Slovak query can
+    # match the Slovak text without a language switch. On the realistic set it put the right coin
+    # in the 10 candidates for 0.917 of Slovak queries instead of 0.896, English unchanged.
+    sk_index: int = 1
+    # Experimental mode only. The reranker (rerankers.make_reranker): "generator", or
+    # "ce:<model>" for a cross-encoder, with exp_card choosing the description it reads (en, sk, both).
+    exp_reranker: str = "ce:BAAI/bge-reranker-v2-m3"
+    exp_card: str = "sk"
+    # Experimental mode only. 1 moves candidates that contradict a fact the query states
+    # (denomination, year, quality, mint mark, set, card, colour; facts.py) below the ones that do not.
+    exp_facts: int = 1
 
     @classmethod
     def from_args(cls, args):
@@ -112,39 +125,25 @@ def add_config_args(parser):
                             help=f"default {default}")
 
 
+def final_order(candidates, scores, fusion=0.0, conflicts=None):
+    """The experimental final order of the candidates (best first).
+
+    By reranker score; with fusion > 0, by 1/(RRF_K + score rank) + fusion/(RRF_K + candidate rank).
+    With conflicts (product ID -> a sort key such as (conflicts, extras) from facts.py), coins with
+    a smaller key come first and the order above breaks ties.
+    """
+    order = sorted(candidates, key=lambda p: -scores[p])
+    if fusion:
+        rank = {p: r for r, p in enumerate(order, 1)}
+        fused = {p: 1 / (RRF_K + rank[p]) + fusion / (RRF_K + r) for r, p in enumerate(candidates, 1)}
+        order = sorted(candidates, key=lambda p: -fused[p])
+    if conflicts:
+        order = sorted(order, key=lambda p: conflicts[p])
+    return order
+
+
 def make_retriever(coins, config):
     return Retriever(coins, [f for f in config.bm25_features.split(",") if f])
-
-
-class GeneratorReranker:
-    """Reorders candidates with the fine-tuned name generator (ask_mlx.py).
-
-    For each candidate it reads the coin's catalog name after the query and takes the log
-    probability of the model writing that name. The model only scores the coins it is given, so
-    it cannot add or drop one. A softmax over the candidates turns the log probabilities into
-    probabilities that add up to 1.
-
-    This is the seam for another reranker. Kev, for example, would be a class with the same
-    score(query, english, pids, is_cancelled) that asks Kev to choose among the candidates in one
-    call and returns its probability for each.
-    """
-
-    name = "generator"
-
-    def __init__(self, asker, names):
-        self.asker = asker
-        self.names = names  # product ID -> the name the generator was trained to write
-
-    def score(self, query, english, pids, is_cancelled=lambda: False):
-        """Probabilities for pids, in their order. The generator was trained on English, so it
-        reads the English translation of a Slovak query."""
-        logs = self.asker.score(english, [self.names[pid] for pid in pids], is_cancelled=is_cancelled)
-        if not logs:
-            return []
-        top = max(logs)
-        weights = [math.exp(v - top) for v in logs]
-        total = sum(weights)
-        return [w / total for w in weights]
 
 
 class Searcher:
@@ -168,11 +167,16 @@ class Searcher:
         if config.rerank not in ("yesno", "embed"):
             raise ValueError(f"rerank must be yesno or embed, not {config.rerank!r}")
         self.reranker = self.embedder = self.index = None
+        self.sk_index = None
         if config.rerank == "embed" or config.dense_n:
             from embed import Embedder, Index
 
             self.embedder = Embedder(config.embed_model)
             self.index = Index(config.embed_model, config.card)
+            if config.sk_index:
+                self.sk_index = Index(config.embed_model, "name_desc_sk")
+                if not (self.sk_index.pids == self.index.pids).all():
+                    raise ValueError("the Slovak index lists other coins than the main index; rebuild both")
         if config.rerank == "yesno":
             from rerank import Reranker
 
@@ -194,7 +198,17 @@ class Searcher:
             else:
                 raise ValueError(f"translator must be opus or qwen, not {config.translator!r}")
         self.translations = {}  # query -> English, so a repeated query is translated once
-        self.exp_reranker = GeneratorReranker(self.asker, self.names) if self.asker is not None else None
+        self.exp_reranker = None
+        if config.exp_reranker != "generator" or self.asker is not None:
+            from rerankers import make_reranker
+
+            self.exp_reranker = make_reranker(config.exp_reranker, coins, card=config.exp_card,
+                                              asker=self.asker, names=self.names)
+        self.coin_facts = None
+        if config.exp_facts:
+            from facts import CoinFacts
+
+            self.coin_facts = CoinFacts(coins)
 
     def warm_up(self):
         """Compile the GPU kernels with one throwaway query, so the first real search is not slow."""
@@ -297,7 +311,11 @@ class Searcher:
             timings["translate"] = time.perf_counter() - started
         started = time.perf_counter()
         embed_text = self.retriever.encoder_text(query) if self.config.embed_gloss else query
-        dense = self.index.top(self.embedder.encode([embed_text], query=True)[0], self.config.bm25_n)
+        vector = self.embedder.encode([embed_text], query=True)[0]
+        sims = self.index.vectors @ vector
+        if self.sk_index is not None:
+            sims = np.maximum(sims, self.sk_index.vectors @ vector)
+        dense = [int(self.index.pids[i]) for i in np.argsort(-sims)[: self.config.bm25_n]]
         candidates = fuse([dense, keyword])[:n]
         timings["embed"] = time.perf_counter() - started
         return candidates, english, dense, keyword
@@ -312,7 +330,8 @@ class Searcher:
         """
         cfg, timings = self.config, {}
         if self.index is None or self.exp_reranker is None:
-            raise RuntimeError("experimental search needs the embedding index and the generator")
+            raise RuntimeError("experimental search needs the embedding index and a reranker "
+                               "(the generator reranker needs the generator loaded)")
         if keyword is None:
             started = time.perf_counter()
             keyword = self.keyword(query)
@@ -330,12 +349,12 @@ class Searcher:
         probs = self.exp_reranker.score(query, english, candidates, is_cancelled=is_cancelled)
         timings["reranker"] = time.perf_counter() - started
         scores = dict(zip(candidates, probs))
-        final = sorted(candidates, key=scores.get, reverse=True)
-        if cfg.exp_fusion:
-            rerank_rank = {pid: r for r, pid in enumerate(final, 1)}
-            fused = {pid: 1 / (RRF_K + rerank_rank[pid]) + cfg.exp_fusion / (RRF_K + r)
-                     for r, pid in enumerate(candidates, 1)}
-            final = sorted(candidates, key=fused.get, reverse=True)
+        conflicts = None
+        if self.coin_facts is not None:
+            wanted = self.coin_facts.query(query)
+            conflicts = {pid: (self.coin_facts.compare(wanted, pid)[1], self.coin_facts.extras(wanted, pid))
+                         for pid in candidates}
+        final = final_order(candidates, scores, cfg.exp_fusion, conflicts)
         emit("final", final[:TOP], scores)
         timings["total"] = sum(timings.values())
 
