@@ -82,16 +82,20 @@ class Bm25:
             df.update(set(d))
         n = len(docs)
         self.idf = {t: math.log(1 + (n - c + 0.5) / (c + 0.5)) for t, c in df.items()}
+        # Postings: for each term, the documents that hold it with their term-frequency part
+        # precomputed, so a query only touches documents that share one of its terms.
+        self.postings = {}
+        for i, tf in enumerate(self.tf):
+            norm = self.k1 * (1 - self.b + self.b * len(docs[i]) / self.avgdl)
+            for t, f in tf.items():
+                self.postings.setdefault(t, []).append((i, f * (self.k1 + 1) / (f + norm)))
 
     def scores(self, query_tokens):
         out = [0.0] * len(self.docs)
-        for i, tf in enumerate(self.tf):
-            dl = len(self.docs[i])
-            norm = self.k1 * (1 - self.b + self.b * dl / self.avgdl)
-            for t in query_tokens:
-                f = tf.get(t, 0)
-                if f:
-                    out[i] += self.idf.get(t, 0.0) * f * (self.k1 + 1) / (f + norm)
+        for t in query_tokens:
+            idf = self.idf.get(t, 0.0)
+            for i, part in self.postings.get(t, ()):
+                out[i] += idf * part
         return out
 
 

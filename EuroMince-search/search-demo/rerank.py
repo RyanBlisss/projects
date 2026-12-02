@@ -24,28 +24,62 @@ from mlx_lm.models.cache import make_prompt_cache
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 
-from ask_mlx import Asker, Cancelled  # noqa: E402
-from make_pairs import answers, load_coins  # noqa: E402
+from ask_mlx import Asker, Cancelled, fuse_lora  # noqa: E402
+from make_pairs import answers, load_coins, sentences_without_name  # noqa: E402
+from retrieve import english_country  # noqa: E402,F401  make_realistic.py imports it from here
 from search_demo import card  # noqa: E402
 from train_mlx import DEFAULT_ADAPTER  # noqa: E402
 
 DATA_DIR = os.path.join(HERE, "..", "data")
 DEFAULT_RERANK_BASE = "Qwen/Qwen2.5-0.5B-Instruct"
+DEFAULT_RERANK_ADAPTER = os.path.expanduser("~/.cache/euromince-search/rerank-adapter")
 
-SYSTEM = (
-    "You match descriptions of coins to catalog entries. "
-    "A description may paraphrase a few facts about the coin, and it may leave out "
-    "most of them. Answer Yes only when the catalog entry is consistent with every "
-    "fact in the description. Answer No when the entry contradicts a fact, or when "
-    "the description names something the entry does not have."
-)
+SYSTEM = "Answer Yes only when the catalog entry is consistent with every fact in the coin description."
 QUESTION = (
     "Description of the coin:\n{query}\n\n"
     "Catalog entry:\n{candidate}\n\n"
     "Is this the coin the description refers to? Answer Yes or No."
 )
-QUERY_TOKENS = 192
-CANDIDATE_TOKENS = 160
+QUERY_TOKENS = 128
+CANDIDATE_TOKENS = 80  # the name and the first facts; train_rerank.py uses the same cut
+
+
+def rerank_card(coin):
+    """The text the reranker reads for one coin: the name, then the description without the
+    sentence that repeats the Slovak name, so the cut keeps more facts."""
+    return " ".join([coin["name"] + "."] + sentences_without_name(coin))
+
+
+# Sentences that only repeat what the name already says: the category, the Slovak name,
+# or "A 2 Euro coin from Malta, dated 2012, in UNC quality."
+BOILERPLATE = re.compile(
+    r"^(Listed under|It is listed|It is sold|The site lists|The shop lists|In Slovak|Its name is|The name is"
+    r"|The coin is called|Its Slovak name|The photos? shows? only)"
+    r"|^[^.]*\b(dated|issued|minted|struck|dates from|from)\b[^.]*\bquality\b[^.]*\.?$",
+    re.IGNORECASE,
+)
+VISUAL = re.compile(
+    r"\b(shows?|showing|depicts?|portrait|bust|profile|carries|fills?|sits?|stands?|bears?|inscriptions?|reads?)\b",
+    re.IGNORECASE,
+)
+
+
+def facts_card(coin):
+    """The name and the English country, then the sentences that describe the design, then the
+    other facts. Sentences that repeat the name, category or quality are dropped, so the
+    80-token cut keeps the visual facts that typed queries mention."""
+    head = coin["name"]
+    country = english_country(coin)
+    if country:
+        head += f" ({country})"
+    facts = [s for s in sentences_without_name(coin) if not BOILERPLATE.search(s)]
+    visual = [s for s in facts if VISUAL.search(s)]
+    other = [s for s in facts if not VISUAL.search(s)]
+    return " ".join([head + "."] + visual + other)
+
+
+# Card builders by name, so the pipeline and the trainer can switch cards with one setting.
+CARDS = {"name_desc": rerank_card, "facts": facts_card}
 
 
 def clip(tok, text, limit):
@@ -97,8 +131,11 @@ RANK_MAX_NEW_TOKENS = 512  # enough for 40 numbers with separators, with room to
 
 
 class Reranker:
-    def __init__(self, base, dtype="float16"):
-        self.model, wrapper = load(base)
+    def __init__(self, base, adapter=None, dtype="float16"):
+        """adapter is a LoRA from train_rerank.py. It is folded into the weights at load."""
+        self.model, wrapper = load(base, adapter_path=adapter)
+        if adapter:
+            fuse_lora(self.model)
         self.model.set_dtype(getattr(mx, dtype))
         self.model.eval()
         self.tok = wrapper._tokenizer

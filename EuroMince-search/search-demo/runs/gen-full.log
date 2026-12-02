@@ -1,0 +1,1011 @@
+[     0.00s] =================================================================
+[     0.00s] EUROMINCE MLX TRAINING
+[     0.00s] =================================================================
+[     0.00s] Base model: Qwen/Qwen2.5-0.5B
+[     0.00s] Dataset: /Users/tomastaraba/projekty/EuroMince-search/search-demo/pairs/train.jsonl
+[     0.00s] Epochs: 3
+[     0.00s] Batch size: 8
+[     0.00s] LoRA rank: 32
+[     0.00s] LoRA layers: 12
+[     0.00s] Data type: float16
+[     0.00s] Memory cap: 4.70 GB
+[     0.00s] Output: /Users/tomastaraba/.cache/euromince-search/gen-full
+[     0.00s] Configuring MLX memory limits
+[     0.00s] Memory configuration complete
+[     0.00s] Loading model: Qwen/Qwen2.5-0.5B
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 1276.69it/s]
+[     3.72s] Model loaded in 3.72s
+[     3.72s] Converting model to float16
+[     3.72s] Dtype conversion completed in 0.00s
+[     3.72s] Freezing base model
+[     3.72s] Base model frozen in 0.00s
+[     3.72s] Injecting LoRA into top 12 layers
+[     3.73s] LoRA injection completed in 0.00s
+[     3.73s] Trainable parameters: 8,798,208
+[     3.73s] Model initialization complete
+[     3.73s] Reading dataset: /Users/tomastaraba/projekty/EuroMince-search/search-demo/pairs/train.jsonl
+[     3.85s] Read 39116 rows in 0.12s
+[     3.88s] Held-out rows: 1000 from /Users/tomastaraba/projekty/EuroMince-search/search-demo/pairs/eval.jsonl, 1000 of them for coins in training
+[     3.88s] Encoding training examples
+[     9.89s] Encoding completed in 6.01s
+[     9.89s] Training examples: 39116 (skipped 0 too long)
+[     9.89s] Steps per epoch: 4890
+[     9.89s] Total planned steps: 14670
+[     9.89s] Warmup steps: 100
+[     9.89s] Initializing learning-rate schedule
+[     9.89s] Initializing gradient function
+[     9.89s] Training initialization complete
+[     9.89s] =================================================================
+[     9.89s] STARTING TRAINING
+[     9.89s] =================================================================
+[     9.89s] Starting epoch 1/3
+[     9.92s] First batch shapes: inputs=(8, 184), positions=(316,), targets=(316,)
+[     9.92s] Starting first forward/backward pass
+[     9.93s] First forward/backward pass completed in 0.01s
+[    12.33s] Epoch 1/3 | Step 1/14670 | Loss 2.2722 | 2.44s/step | ETA 9h56m | Peak GPU 1.91 GB
+[    28.23s] Stop requested. Saving after the current step (press Ctrl+C again to quit now).
+Traceback (most recent call last):
+  File "/Users/tomastaraba/projekty/EuroMince-search/search-demo/train_mlx.py", line 763, in <module>
+    main()
+    ~~~~^^
+  File "/Users/tomastaraba/projekty/EuroMince-search/search-demo/train_mlx.py", line 698, in main
+    time.sleep(busy * (1 - args.gpu_share) / args.gpu_share)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/tomastaraba/projekty/EuroMince-search/search-demo/train_mlx.py", line 620, in request_stop
+    raise KeyboardInterrupt
+KeyboardInterrupt
+[     0.00s] =================================================================
+[     0.00s] EUROMINCE MLX TRAINING
+[     0.00s] =================================================================
+[     0.00s] Base model: Qwen/Qwen2.5-0.5B
+[     0.00s] Dataset: /Users/tomastaraba/projekty/EuroMince-search/search-demo/pairs/train.jsonl
+[     0.00s] Epochs: 3
+[     0.00s] Batch size: 8
+[     0.00s] LoRA rank: 32
+[     0.00s] LoRA layers: 12
+[     0.00s] Data type: float16
+[     0.00s] Memory cap: 4.70 GB
+[     0.00s] Output: /Users/tomastaraba/.cache/euromince-search/gen-full
+[     0.00s] Configuring MLX memory limits
+[     0.00s] Memory configuration complete
+[     0.00s] Loading model: Qwen/Qwen2.5-0.5B
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 1563.21it/s]
+Traceback (most recent call last):
+  File "/Users/tomastaraba/projekty/EuroMince-search/search-demo/train_mlx.py", line 763, in <module>
+    main()
+    ~~~~^^
+  File "/Users/tomastaraba/projekty/EuroMince-search/search-demo/train_mlx.py", line 421, in main
+    model, wrapper = load(args.base)
+                     ~~~~^^^^^^^^^^^
+  File "/Users/tomastaraba/projekty/EuroMince-search/search-demo/.venv/lib/python3.15/site-packages/mlx_lm/utils.py", line 690, in load
+    model, config = load_model(
+                    ~~~~~~~~~~^
+        model_path,
+        ^^^^^^^^^^^
+    ...<2 lines>...
+        trust_remote_code=trust_remote_code,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/tomastaraba/projekty/EuroMince-search/search-demo/.venv/lib/python3.15/site-packages/mlx_lm/utils.py", line 602, in load_model
+    mx.eval(model.parameters())
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+[     0.00s] =================================================================
+[     0.00s] EUROMINCE MLX TRAINING
+[     0.00s] =================================================================
+[     0.00s] Base model: Qwen/Qwen2.5-0.5B
+[     0.00s] Dataset: /Users/tomastaraba/projekty/EuroMince-search/search-demo/pairs/train.jsonl
+[     0.00s] Epochs: 3
+[     0.00s] Batch size: 8
+[     0.00s] LoRA rank: 32
+[     0.00s] LoRA layers: 12
+[     0.00s] Data type: float16
+[     0.00s] Memory cap: 4.70 GB
+[     0.00s] Output: /Users/tomastaraba/.cache/euromince-search/gen-full
+[     0.00s] Configuring MLX memory limits
+[     0.00s] Memory configuration complete
+[     0.00s] Loading model: Qwen/Qwen2.5-0.5B
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 1412.97it/s]
+[     1.10s] Model loaded in 1.10s
+[     1.10s] Converting model to float16
+[     1.10s] Dtype conversion completed in 0.00s
+[     1.10s] Freezing base model
+[     1.10s] Base model frozen in 0.00s
+[     1.10s] Injecting LoRA into top 12 layers
+[     1.11s] LoRA injection completed in 0.00s
+[     1.11s] Trainable parameters: 8,798,208
+[     1.11s] Model initialization complete
+[     1.11s] Reading dataset: /Users/tomastaraba/projekty/EuroMince-search/search-demo/pairs/train.jsonl
+[     1.23s] Read 39116 rows in 0.12s
+[     1.26s] Held-out rows: 1000 from /Users/tomastaraba/projekty/EuroMince-search/search-demo/pairs/eval.jsonl, 1000 of them for coins in training
+[     1.26s] Encoding training examples
+[     7.20s] Encoding completed in 5.94s
+[     7.20s] Training examples: 39116 (skipped 0 too long)
+[     7.20s] Steps per epoch: 4890
+[     7.20s] Total planned steps: 14670
+[     7.20s] Warmup steps: 100
+[     7.20s] Initializing learning-rate schedule
+[     7.20s] Initializing gradient function
+[     7.20s] Training initialization complete
+[     7.20s] =================================================================
+[     7.20s] STARTING TRAINING
+[     7.20s] =================================================================
+[     7.20s] Starting epoch 1/3
+[     7.26s] First batch shapes: inputs=(8, 184), positions=(316,), targets=(316,)
+[     7.26s] Starting first forward/backward pass
+[     7.27s] First forward/backward pass completed in 0.01s
+[    12.05s] Epoch 1/3 | Step 1/14670 | Loss 2.2722 | 4.85s/step | ETA 19h44m | Peak GPU 1.91 GB
+[    51.50s] Epoch 1/3 | Step 20/14670 | Loss 2.1594 | 2.21s/step | ETA 9h00m | Peak GPU 1.91 GB
+[    82.44s] Epoch 1/3 | Step 40/14670 | Loss 1.3606 | 1.88s/step | ETA 7h38m | Peak GPU 1.93 GB
+[   107.46s] Epoch 1/3 | Step 60/14670 | Loss 0.9727 | 1.67s/step | ETA 6h46m | Peak GPU 1.93 GB
+[   129.32s] Epoch 1/3 | Step 80/14670 | Loss 1.0439 | 1.53s/step | ETA 6h11m | Peak GPU 2.01 GB
+[   149.35s] Epoch 1/3 | Step 100/14670 | Loss 1.0298 | 1.42s/step | ETA 5h45m | Peak GPU 2.01 GB
+[   172.27s] Epoch 1/3 | Step 120/14670 | Loss 0.9109 | 1.38s/step | ETA 5h33m | Peak GPU 2.01 GB
+[   194.37s] Epoch 1/3 | Step 140/14670 | Loss 0.8753 | 1.34s/step | ETA 5h23m | Peak GPU 2.01 GB
+[   215.72s] Epoch 1/3 | Step 160/14670 | Loss 1.0576 | 1.30s/step | ETA 5h15m | Peak GPU 2.01 GB
+[   238.56s] Epoch 1/3 | Step 180/14670 | Loss 0.9176 | 1.29s/step | ETA 5h10m | Peak GPU 2.01 GB
+[   259.33s] Epoch 1/3 | Step 200/14670 | Loss 0.8661 | 1.26s/step | ETA 5h04m | Peak GPU 2.01 GB
+[   281.01s] Epoch 1/3 | Step 220/14670 | Loss 0.8362 | 1.24s/step | ETA 4h59m | Peak GPU 2.01 GB
+[   301.72s] Epoch 1/3 | Step 240/14670 | Loss 0.8582 | 1.23s/step | ETA 4h55m | Peak GPU 2.01 GB
+[   328.09s] Epoch 1/3 | Step 260/14670 | Loss 0.8035 | 1.23s/step | ETA 4h56m | Peak GPU 2.01 GB
+[   351.48s] Epoch 1/3 | Step 280/14670 | Loss 0.7562 | 1.23s/step | ETA 4h54m | Peak GPU 2.01 GB
+[   372.44s] Epoch 1/3 | Step 300/14670 | Loss 0.7351 | 1.22s/step | ETA 4h51m | Peak GPU 2.01 GB
+[   391.61s] Epoch 1/3 | Step 320/14670 | Loss 0.9004 | 1.20s/step | ETA 4h47m | Peak GPU 2.01 GB
+[   412.96s] Epoch 1/3 | Step 340/14670 | Loss 0.7179 | 1.19s/step | ETA 4h45m | Peak GPU 2.01 GB
+[   435.45s] Epoch 1/3 | Step 360/14670 | Loss 0.6202 | 1.19s/step | ETA 4h43m | Peak GPU 2.01 GB
+[   458.34s] Epoch 1/3 | Step 380/14670 | Loss 0.6229 | 1.19s/step | ETA 4h42m | Peak GPU 2.01 GB
+[   481.91s] Epoch 1/3 | Step 400/14670 | Loss 0.7041 | 1.19s/step | ETA 4h42m | Peak GPU 2.01 GB
+[   503.75s] Epoch 1/3 | Step 420/14670 | Loss 0.7149 | 1.18s/step | ETA 4h40m | Peak GPU 2.01 GB
+[   523.57s] Epoch 1/3 | Step 440/14670 | Loss 0.7122 | 1.17s/step | ETA 4h38m | Peak GPU 2.01 GB
+[   545.36s] Epoch 1/3 | Step 460/14670 | Loss 0.6086 | 1.17s/step | ETA 4h37m | Peak GPU 2.01 GB
+[   569.08s] Epoch 1/3 | Step 480/14670 | Loss 0.6670 | 1.17s/step | ETA 4h36m | Peak GPU 2.01 GB
+[   591.99s] Epoch 1/3 | Step 500/14670 | Loss 0.5958 | 1.17s/step | ETA 4h36m | Peak GPU 2.01 GB
+[   617.81s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full
+[   617.83s] Adapter saved successfully
+[   617.83s] Held-out at step 500: exact 0.121, loss 0.8097, new best, saved to /Users/tomastaraba/.cache/euromince-search/gen-full
+[   617.87s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full/snapshots/step-0000500
+[   617.88s] Adapter saved successfully
+[   643.19s] Epoch 1/3 | Step 520/14670 | Loss 0.6564 | 1.22s/step | ETA 4h48m | Peak GPU 2.02 GB
+[   665.77s] Epoch 1/3 | Step 540/14670 | Loss 0.6117 | 1.22s/step | ETA 4h47m | Peak GPU 2.02 GB
+[   689.26s] Epoch 1/3 | Step 560/14670 | Loss 0.5682 | 1.22s/step | ETA 4h46m | Peak GPU 2.02 GB
+[   712.35s] Epoch 1/3 | Step 580/14670 | Loss 0.8050 | 1.22s/step | ETA 4h45m | Peak GPU 2.02 GB
+[   735.50s] Epoch 1/3 | Step 600/14670 | Loss 0.6058 | 1.21s/step | ETA 4h44m | Peak GPU 2.02 GB
+[   755.01s] Epoch 1/3 | Step 620/14670 | Loss 0.6311 | 1.21s/step | ETA 4h42m | Peak GPU 2.02 GB
+[   780.72s] Epoch 1/3 | Step 640/14670 | Loss 0.5684 | 1.21s/step | ETA 4h42m | Peak GPU 2.02 GB
+[   804.52s] Epoch 1/3 | Step 660/14670 | Loss 0.5400 | 1.21s/step | ETA 4h42m | Peak GPU 2.02 GB
+[   828.18s] Epoch 1/3 | Step 680/14670 | Loss 0.6245 | 1.21s/step | ETA 4h41m | Peak GPU 2.02 GB
+[   851.79s] Epoch 1/3 | Step 700/14670 | Loss 0.6450 | 1.21s/step | ETA 4h40m | Peak GPU 2.02 GB
+[   874.73s] Epoch 1/3 | Step 720/14670 | Loss 0.5137 | 1.20s/step | ETA 4h40m | Peak GPU 2.02 GB
+[   897.15s] Epoch 1/3 | Step 740/14670 | Loss 0.5360 | 1.20s/step | ETA 4h39m | Peak GPU 2.04 GB
+[   918.72s] Epoch 1/3 | Step 760/14670 | Loss 0.5320 | 1.20s/step | ETA 4h38m | Peak GPU 2.04 GB
+[   941.37s] Epoch 1/3 | Step 780/14670 | Loss 0.5551 | 1.20s/step | ETA 4h37m | Peak GPU 2.04 GB
+[   964.33s] Epoch 1/3 | Step 800/14670 | Loss 0.4652 | 1.20s/step | ETA 4h36m | Peak GPU 2.09 GB
+[   986.86s] Epoch 1/3 | Step 820/14670 | Loss 0.4697 | 1.19s/step | ETA 4h35m | Peak GPU 2.09 GB
+[  1010.60s] Epoch 1/3 | Step 840/14670 | Loss 0.4840 | 1.19s/step | ETA 4h35m | Peak GPU 2.09 GB
+[  1034.04s] Epoch 1/3 | Step 860/14670 | Loss 0.4903 | 1.19s/step | ETA 4h34m | Peak GPU 2.09 GB
+[  1056.75s] Epoch 1/3 | Step 880/14670 | Loss 0.5067 | 1.19s/step | ETA 4h34m | Peak GPU 2.09 GB
+[  1078.06s] Epoch 1/3 | Step 900/14670 | Loss 0.5760 | 1.19s/step | ETA 4h33m | Peak GPU 2.09 GB
+[  1098.40s] Epoch 1/3 | Step 920/14670 | Loss 0.5326 | 1.19s/step | ETA 4h31m | Peak GPU 2.09 GB
+[  1122.71s] Epoch 1/3 | Step 940/14670 | Loss 0.4796 | 1.19s/step | ETA 4h31m | Peak GPU 2.09 GB
+[  1146.49s] Epoch 1/3 | Step 960/14670 | Loss 0.4093 | 1.19s/step | ETA 4h31m | Peak GPU 2.09 GB
+[  1168.40s] Epoch 1/3 | Step 980/14670 | Loss 0.4953 | 1.18s/step | ETA 4h30m | Peak GPU 2.09 GB
+[  1192.76s] Epoch 1/3 | Step 1000/14670 | Loss 0.4222 | 1.19s/step | ETA 4h30m | Peak GPU 2.09 GB
+[  1219.11s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full
+[  1219.14s] Adapter saved successfully
+[  1219.14s] Held-out at step 1000: exact 0.143, loss 0.6457, new best, saved to /Users/tomastaraba/.cache/euromince-search/gen-full
+[  1219.19s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full/snapshots/step-0001000
+[  1219.20s] Adapter saved successfully
+[  1242.37s] Epoch 1/3 | Step 1020/14670 | Loss 0.5325 | 1.21s/step | ETA 4h35m | Peak GPU 2.09 GB
+[  1263.75s] Epoch 1/3 | Step 1040/14670 | Loss 0.4233 | 1.21s/step | ETA 4h34m | Peak GPU 2.09 GB
+[  1285.28s] Epoch 1/3 | Step 1060/14670 | Loss 0.4702 | 1.21s/step | ETA 4h33m | Peak GPU 2.09 GB
+[  1307.08s] Epoch 1/3 | Step 1080/14670 | Loss 0.4621 | 1.20s/step | ETA 4h32m | Peak GPU 2.09 GB
+[  1328.06s] Epoch 1/3 | Step 1100/14670 | Loss 0.3998 | 1.20s/step | ETA 4h31m | Peak GPU 2.09 GB
+[  1349.34s] Epoch 1/3 | Step 1120/14670 | Loss 0.5336 | 1.20s/step | ETA 4h30m | Peak GPU 2.09 GB
+[  1370.03s] Epoch 1/3 | Step 1140/14670 | Loss 0.5244 | 1.20s/step | ETA 4h29m | Peak GPU 2.09 GB
+[  1393.98s] Epoch 1/3 | Step 1160/14670 | Loss 0.4081 | 1.20s/step | ETA 4h29m | Peak GPU 2.09 GB
+[  1416.51s] Epoch 1/3 | Step 1180/14670 | Loss 0.5074 | 1.19s/step | ETA 4h28m | Peak GPU 2.09 GB
+[  1437.30s] Epoch 1/3 | Step 1200/14670 | Loss 0.4294 | 1.19s/step | ETA 4h27m | Peak GPU 2.09 GB
+[  1459.64s] Epoch 1/3 | Step 1220/14670 | Loss 0.4244 | 1.19s/step | ETA 4h26m | Peak GPU 2.09 GB
+[  1481.61s] Epoch 1/3 | Step 1240/14670 | Loss 0.4019 | 1.19s/step | ETA 4h26m | Peak GPU 2.10 GB
+[  1504.05s] Epoch 1/3 | Step 1260/14670 | Loss 0.4849 | 1.19s/step | ETA 4h25m | Peak GPU 2.10 GB
+[  1523.90s] Epoch 1/3 | Step 1280/14670 | Loss 0.5760 | 1.18s/step | ETA 4h24m | Peak GPU 2.10 GB
+[  1545.64s] Epoch 1/3 | Step 1300/14670 | Loss 0.3917 | 1.18s/step | ETA 4h23m | Peak GPU 2.10 GB
+[  1567.37s] Epoch 1/3 | Step 1320/14670 | Loss 0.4384 | 1.18s/step | ETA 4h22m | Peak GPU 2.10 GB
+[  1588.92s] Epoch 1/3 | Step 1340/14670 | Loss 0.3917 | 1.18s/step | ETA 4h22m | Peak GPU 2.10 GB
+[  1610.44s] Epoch 1/3 | Step 1360/14670 | Loss 0.4282 | 1.18s/step | ETA 4h21m | Peak GPU 2.10 GB
+[  1633.89s] Epoch 1/3 | Step 1380/14670 | Loss 0.3780 | 1.18s/step | ETA 4h21m | Peak GPU 2.10 GB
+[  1659.22s] Epoch 1/3 | Step 1400/14670 | Loss 0.4371 | 1.18s/step | ETA 4h20m | Peak GPU 2.10 GB
+[  1682.06s] Epoch 1/3 | Step 1420/14670 | Loss 0.3762 | 1.18s/step | ETA 4h20m | Peak GPU 2.10 GB
+[  1705.07s] Epoch 1/3 | Step 1440/14670 | Loss 0.4149 | 1.18s/step | ETA 4h19m | Peak GPU 2.10 GB
+[  1727.08s] Epoch 1/3 | Step 1460/14670 | Loss 0.5224 | 1.18s/step | ETA 4h19m | Peak GPU 2.10 GB
+[  1750.01s] Epoch 1/3 | Step 1480/14670 | Loss 0.4555 | 1.18s/step | ETA 4h18m | Peak GPU 2.10 GB
+[  1771.25s] Epoch 1/3 | Step 1500/14670 | Loss 0.4841 | 1.18s/step | ETA 4h18m | Peak GPU 2.10 GB
+[  1797.38s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full
+[  1797.41s] Adapter saved successfully
+[  1797.41s] Held-out at step 1500: exact 0.154, loss 0.5833, new best, saved to /Users/tomastaraba/.cache/euromince-search/gen-full
+[  1797.46s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full/snapshots/step-0001500
+[  1797.47s] Adapter saved successfully
+[  1820.18s] Epoch 1/3 | Step 1520/14670 | Loss 0.4327 | 1.19s/step | ETA 4h21m | Peak GPU 2.10 GB
+[  1841.83s] Epoch 1/3 | Step 1540/14670 | Loss 0.4147 | 1.19s/step | ETA 4h20m | Peak GPU 2.10 GB
+[  1865.01s] Epoch 1/3 | Step 1560/14670 | Loss 0.3553 | 1.19s/step | ETA 4h20m | Peak GPU 2.10 GB
+[  1886.82s] Epoch 1/3 | Step 1580/14670 | Loss 0.4167 | 1.19s/step | ETA 4h19m | Peak GPU 2.10 GB
+[  1910.62s] Epoch 1/3 | Step 1600/14670 | Loss 0.4102 | 1.19s/step | ETA 4h19m | Peak GPU 2.10 GB
+[  1930.96s] Epoch 1/3 | Step 1620/14670 | Loss 0.4103 | 1.19s/step | ETA 4h18m | Peak GPU 2.10 GB
+[  1953.78s] Epoch 1/3 | Step 1640/14670 | Loss 0.3896 | 1.19s/step | ETA 4h17m | Peak GPU 2.10 GB
+[  1976.54s] Epoch 1/3 | Step 1660/14670 | Loss 0.4295 | 1.19s/step | ETA 4h17m | Peak GPU 2.10 GB
+[  1998.15s] Epoch 1/3 | Step 1680/14670 | Loss 0.3522 | 1.19s/step | ETA 4h16m | Peak GPU 2.10 GB
+[  2019.41s] Epoch 1/3 | Step 1700/14670 | Loss 0.4072 | 1.18s/step | ETA 4h15m | Peak GPU 2.10 GB
+[  2041.50s] Epoch 1/3 | Step 1720/14670 | Loss 0.3348 | 1.18s/step | ETA 4h15m | Peak GPU 2.10 GB
+[  2064.89s] Epoch 1/3 | Step 1740/14670 | Loss 0.3951 | 1.18s/step | ETA 4h14m | Peak GPU 2.10 GB
+[  2085.98s] Epoch 1/3 | Step 1760/14670 | Loss 0.4057 | 1.18s/step | ETA 4h14m | Peak GPU 2.10 GB
+[  2110.35s] Epoch 1/3 | Step 1780/14670 | Loss 0.4226 | 1.18s/step | ETA 4h13m | Peak GPU 2.10 GB
+[  2134.93s] Epoch 1/3 | Step 1800/14670 | Loss 0.3864 | 1.18s/step | ETA 4h13m | Peak GPU 2.10 GB
+[  2156.47s] Epoch 1/3 | Step 1820/14670 | Loss 0.4350 | 1.18s/step | ETA 4h12m | Peak GPU 2.10 GB
+[  2178.55s] Epoch 1/3 | Step 1840/14670 | Loss 0.4104 | 1.18s/step | ETA 4h12m | Peak GPU 2.10 GB
+[  2200.55s] Epoch 1/3 | Step 1860/14670 | Loss 0.3588 | 1.18s/step | ETA 4h11m | Peak GPU 2.10 GB
+[  2221.61s] Epoch 1/3 | Step 1880/14670 | Loss 0.4069 | 1.18s/step | ETA 4h11m | Peak GPU 2.10 GB
+[  2243.84s] Epoch 1/3 | Step 1900/14670 | Loss 0.4405 | 1.18s/step | ETA 4h10m | Peak GPU 2.10 GB
+[  2265.43s] Epoch 1/3 | Step 1920/14670 | Loss 0.3866 | 1.18s/step | ETA 4h09m | Peak GPU 2.10 GB
+[  2287.89s] Epoch 1/3 | Step 1940/14670 | Loss 0.3354 | 1.18s/step | ETA 4h09m | Peak GPU 2.10 GB
+[  2311.88s] Epoch 1/3 | Step 1960/14670 | Loss 0.3780 | 1.18s/step | ETA 4h09m | Peak GPU 2.10 GB
+[  2333.66s] Epoch 1/3 | Step 1980/14670 | Loss 0.3655 | 1.17s/step | ETA 4h08m | Peak GPU 2.10 GB
+[  2354.97s] Epoch 1/3 | Step 2000/14670 | Loss 0.3650 | 1.17s/step | ETA 4h07m | Peak GPU 2.10 GB
+[  2381.46s] Held-out at step 2000: exact 0.147, loss 0.5086, best is step 1500 (exact 0.154)
+[  2381.50s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full/snapshots/step-0002000
+[  2381.52s] Adapter saved successfully
+[  2402.99s] Epoch 1/3 | Step 2020/14670 | Loss 0.3552 | 1.19s/step | ETA 4h10m | Peak GPU 2.10 GB
+[  2425.49s] Epoch 1/3 | Step 2040/14670 | Loss 0.3665 | 1.19s/step | ETA 4h09m | Peak GPU 2.10 GB
+[  2448.34s] Epoch 1/3 | Step 2060/14670 | Loss 0.4222 | 1.19s/step | ETA 4h09m | Peak GPU 2.10 GB
+[  2467.68s] Epoch 1/3 | Step 2080/14670 | Loss 0.4127 | 1.18s/step | ETA 4h08m | Peak GPU 2.10 GB
+[  2491.56s] Epoch 1/3 | Step 2100/14670 | Loss 0.3168 | 1.18s/step | ETA 4h07m | Peak GPU 2.10 GB
+[  2513.91s] Epoch 1/3 | Step 2120/14670 | Loss 0.3459 | 1.18s/step | ETA 4h07m | Peak GPU 2.10 GB
+[  2533.14s] Epoch 1/3 | Step 2140/14670 | Loss 0.3764 | 1.18s/step | ETA 4h06m | Peak GPU 2.10 GB
+[  2555.49s] Epoch 1/3 | Step 2160/14670 | Loss 0.3859 | 1.18s/step | ETA 4h05m | Peak GPU 2.10 GB
+[  2580.32s] Epoch 1/3 | Step 2180/14670 | Loss 0.2100 | 1.18s/step | ETA 4h05m | Peak GPU 2.10 GB
+[  2602.22s] Epoch 1/3 | Step 2200/14670 | Loss 0.3638 | 1.18s/step | ETA 4h05m | Peak GPU 2.10 GB
+[  2625.77s] Epoch 1/3 | Step 2220/14670 | Loss 0.3387 | 1.18s/step | ETA 4h04m | Peak GPU 2.10 GB
+[  2646.26s] Epoch 1/3 | Step 2240/14670 | Loss 0.3853 | 1.18s/step | ETA 4h04m | Peak GPU 2.10 GB
+[  2669.06s] Epoch 1/3 | Step 2260/14670 | Loss 0.4055 | 1.18s/step | ETA 4h03m | Peak GPU 2.10 GB
+[  2690.63s] Epoch 1/3 | Step 2280/14670 | Loss 0.3658 | 1.18s/step | ETA 4h03m | Peak GPU 2.10 GB
+[  2711.92s] Epoch 1/3 | Step 2300/14670 | Loss 0.3382 | 1.18s/step | ETA 4h02m | Peak GPU 2.10 GB
+[  2733.66s] Epoch 1/3 | Step 2320/14670 | Loss 0.3173 | 1.18s/step | ETA 4h01m | Peak GPU 2.10 GB
+[  2756.79s] Epoch 1/3 | Step 2340/14670 | Loss 0.2938 | 1.18s/step | ETA 4h01m | Peak GPU 2.10 GB
+[  2777.66s] Epoch 1/3 | Step 2360/14670 | Loss 0.3372 | 1.17s/step | ETA 4h00m | Peak GPU 2.10 GB
+[  2799.26s] Epoch 1/3 | Step 2380/14670 | Loss 0.3690 | 1.17s/step | ETA 4h00m | Peak GPU 2.10 GB
+[  2819.89s] Epoch 1/3 | Step 2400/14670 | Loss 0.3966 | 1.17s/step | ETA 3h59m | Peak GPU 2.10 GB
+[  2842.43s] Epoch 1/3 | Step 2420/14670 | Loss 0.2908 | 1.17s/step | ETA 3h59m | Peak GPU 2.10 GB
+[  2864.06s] Epoch 1/3 | Step 2440/14670 | Loss 0.3038 | 1.17s/step | ETA 3h58m | Peak GPU 2.10 GB
+[  2886.64s] Epoch 1/3 | Step 2460/14670 | Loss 0.3066 | 1.17s/step | ETA 3h58m | Peak GPU 2.10 GB
+[  2908.34s] Epoch 1/3 | Step 2480/14670 | Loss 0.3487 | 1.17s/step | ETA 3h57m | Peak GPU 2.10 GB
+[  2931.20s] Epoch 1/3 | Step 2500/14670 | Loss 0.3121 | 1.17s/step | ETA 3h57m | Peak GPU 2.10 GB
+[  2958.27s] Held-out at step 2500: exact 0.144, loss 0.4751, best is step 1500 (exact 0.154)
+[  2958.32s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full/snapshots/step-0002500
+[  2958.33s] Adapter saved successfully
+[  2979.71s] Epoch 1/3 | Step 2520/14670 | Loss 0.3603 | 1.18s/step | ETA 3h58m | Peak GPU 2.10 GB
+[  2999.88s] Epoch 1/3 | Step 2540/14670 | Loss 0.2987 | 1.18s/step | ETA 3h58m | Peak GPU 2.10 GB
+[  3020.06s] Epoch 1/3 | Step 2560/14670 | Loss 0.3405 | 1.18s/step | ETA 3h57m | Peak GPU 2.10 GB
+[  3041.00s] Epoch 1/3 | Step 2580/14670 | Loss 0.2735 | 1.18s/step | ETA 3h56m | Peak GPU 2.10 GB
+[  3064.48s] Epoch 1/3 | Step 2600/14670 | Loss 0.3159 | 1.18s/step | ETA 3h56m | Peak GPU 2.10 GB
+[  3087.78s] Epoch 1/3 | Step 2620/14670 | Loss 0.2642 | 1.18s/step | ETA 3h56m | Peak GPU 2.10 GB
+[  3108.98s] Epoch 1/3 | Step 2640/14670 | Loss 0.3154 | 1.17s/step | ETA 3h55m | Peak GPU 2.10 GB
+[  3129.08s] Epoch 1/3 | Step 2660/14670 | Loss 0.3271 | 1.17s/step | ETA 3h54m | Peak GPU 2.10 GB
+[  3150.32s] Epoch 1/3 | Step 2680/14670 | Loss 0.3599 | 1.17s/step | ETA 3h54m | Peak GPU 2.10 GB
+[  3173.77s] Epoch 1/3 | Step 2700/14670 | Loss 0.2988 | 1.17s/step | ETA 3h53m | Peak GPU 2.10 GB
+[  3197.86s] Epoch 1/3 | Step 2720/14670 | Loss 0.2657 | 1.17s/step | ETA 3h53m | Peak GPU 2.10 GB
+[  3220.76s] Epoch 1/3 | Step 2740/14670 | Loss 0.2657 | 1.17s/step | ETA 3h53m | Peak GPU 2.10 GB
+[  3242.58s] Epoch 1/3 | Step 2760/14670 | Loss 0.2820 | 1.17s/step | ETA 3h52m | Peak GPU 2.10 GB
+[  3265.23s] Epoch 1/3 | Step 2780/14670 | Loss 0.2929 | 1.17s/step | ETA 3h52m | Peak GPU 2.10 GB
+[  3287.63s] Epoch 1/3 | Step 2800/14670 | Loss 0.2984 | 1.17s/step | ETA 3h51m | Peak GPU 2.10 GB
+[  3313.13s] Epoch 1/3 | Step 2820/14670 | Loss 0.2733 | 1.17s/step | ETA 3h51m | Peak GPU 2.10 GB
+[  3333.64s] Epoch 1/3 | Step 2840/14670 | Loss 0.3040 | 1.17s/step | ETA 3h50m | Peak GPU 2.10 GB
+[  3354.09s] Epoch 1/3 | Step 2860/14670 | Loss 0.3057 | 1.17s/step | ETA 3h50m | Peak GPU 2.10 GB
+[  3376.21s] Epoch 1/3 | Step 2880/14670 | Loss 0.3006 | 1.17s/step | ETA 3h49m | Peak GPU 2.10 GB
+[  3397.41s] Epoch 1/3 | Step 2900/14670 | Loss 0.2694 | 1.17s/step | ETA 3h49m | Peak GPU 2.10 GB
+[  3418.43s] Epoch 1/3 | Step 2920/14670 | Loss 0.2780 | 1.17s/step | ETA 3h48m | Peak GPU 2.10 GB
+[  3438.59s] Epoch 1/3 | Step 2940/14670 | Loss 0.3086 | 1.17s/step | ETA 3h48m | Peak GPU 2.10 GB
+[  3460.09s] Epoch 1/3 | Step 2960/14670 | Loss 0.2808 | 1.17s/step | ETA 3h47m | Peak GPU 2.11 GB
+[  3482.48s] Epoch 1/3 | Step 2980/14670 | Loss 0.2624 | 1.17s/step | ETA 3h47m | Peak GPU 2.11 GB
+[  3504.45s] Epoch 1/3 | Step 3000/14670 | Loss 0.2797 | 1.17s/step | ETA 3h46m | Peak GPU 2.11 GB
+[  3530.58s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full
+[  3530.59s] Adapter saved successfully
+[  3530.59s] Held-out at step 3000: exact 0.161, loss 0.4409, new best, saved to /Users/tomastaraba/.cache/euromince-search/gen-full
+[  3530.62s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full/snapshots/step-0003000
+[  3530.64s] Adapter saved successfully
+[  3552.70s] Epoch 1/3 | Step 3020/14670 | Loss 0.2433 | 1.17s/step | ETA 3h47m | Peak GPU 2.11 GB
+[  3572.51s] Epoch 1/3 | Step 3040/14670 | Loss 0.3663 | 1.17s/step | ETA 3h47m | Peak GPU 2.11 GB
+[  3594.97s] Epoch 1/3 | Step 3060/14670 | Loss 0.2907 | 1.17s/step | ETA 3h46m | Peak GPU 2.11 GB
+[  3617.20s] Epoch 1/3 | Step 3080/14670 | Loss 0.2167 | 1.17s/step | ETA 3h46m | Peak GPU 2.11 GB
+[  3635.14s] Epoch 1/3 | Step 3100/14670 | Loss 0.3195 | 1.17s/step | ETA 3h45m | Peak GPU 2.11 GB
+[  3657.10s] Epoch 1/3 | Step 3120/14670 | Loss 0.2447 | 1.17s/step | ETA 3h45m | Peak GPU 2.11 GB
+[  3678.55s] Epoch 1/3 | Step 3140/14670 | Loss 0.2733 | 1.17s/step | ETA 3h44m | Peak GPU 2.11 GB
+[  3700.33s] Epoch 1/3 | Step 3160/14670 | Loss 0.3049 | 1.17s/step | ETA 3h44m | Peak GPU 2.11 GB
+[  3722.08s] Epoch 1/3 | Step 3180/14670 | Loss 0.2813 | 1.17s/step | ETA 3h43m | Peak GPU 2.11 GB
+[  3742.85s] Epoch 1/3 | Step 3200/14670 | Loss 0.2699 | 1.17s/step | ETA 3h43m | Peak GPU 2.11 GB
+[  3767.42s] Epoch 1/3 | Step 3220/14670 | Loss 0.2609 | 1.17s/step | ETA 3h42m | Peak GPU 2.11 GB
+[  3790.40s] Epoch 1/3 | Step 3240/14670 | Loss 0.2108 | 1.17s/step | ETA 3h42m | Peak GPU 2.11 GB
+[  3811.02s] Epoch 1/3 | Step 3260/14670 | Loss 0.2640 | 1.17s/step | ETA 3h41m | Peak GPU 2.11 GB
+[  3832.34s] Epoch 1/3 | Step 3280/14670 | Loss 0.2108 | 1.17s/step | ETA 3h41m | Peak GPU 2.11 GB
+[  3853.75s] Epoch 1/3 | Step 3300/14670 | Loss 0.3080 | 1.17s/step | ETA 3h40m | Peak GPU 2.11 GB
+[  3875.12s] Epoch 1/3 | Step 3320/14670 | Loss 0.2686 | 1.17s/step | ETA 3h40m | Peak GPU 2.11 GB
+[  3897.64s] Epoch 1/3 | Step 3340/14670 | Loss 0.2634 | 1.16s/step | ETA 3h39m | Peak GPU 2.11 GB
+[  3920.86s] Epoch 1/3 | Step 3360/14670 | Loss 0.2783 | 1.16s/step | ETA 3h39m | Peak GPU 2.11 GB
+[  3942.52s] Epoch 1/3 | Step 3380/14670 | Loss 0.3014 | 1.16s/step | ETA 3h39m | Peak GPU 2.11 GB
+[  3965.70s] Epoch 1/3 | Step 3400/14670 | Loss 0.2814 | 1.16s/step | ETA 3h38m | Peak GPU 2.11 GB
+[  3987.54s] Epoch 1/3 | Step 3420/14670 | Loss 0.2440 | 1.16s/step | ETA 3h38m | Peak GPU 2.11 GB
+[  4007.34s] Epoch 1/3 | Step 3440/14670 | Loss 0.3127 | 1.16s/step | ETA 3h37m | Peak GPU 2.11 GB
+[  4028.21s] Epoch 1/3 | Step 3460/14670 | Loss 0.2709 | 1.16s/step | ETA 3h37m | Peak GPU 2.11 GB
+[  4050.66s] Epoch 1/3 | Step 3480/14670 | Loss 0.2466 | 1.16s/step | ETA 3h36m | Peak GPU 2.11 GB
+[  4074.44s] Epoch 1/3 | Step 3500/14670 | Loss 0.2509 | 1.16s/step | ETA 3h36m | Peak GPU 2.11 GB
+[  4100.45s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full
+[  4100.47s] Adapter saved successfully
+[  4100.47s] Held-out at step 3500: exact 0.163, loss 0.4101, new best, saved to /Users/tomastaraba/.cache/euromince-search/gen-full
+[  4100.50s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full/snapshots/step-0003500
+[  4100.51s] Adapter saved successfully
+[  4122.00s] Epoch 1/3 | Step 3520/14670 | Loss 0.2818 | 1.17s/step | ETA 3h37m | Peak GPU 2.11 GB
+[  4144.61s] Epoch 1/3 | Step 3540/14670 | Loss 0.2787 | 1.17s/step | ETA 3h36m | Peak GPU 2.11 GB
+[  4166.65s] Epoch 1/3 | Step 3560/14670 | Loss 0.2722 | 1.17s/step | ETA 3h36m | Peak GPU 2.11 GB
+[  4186.02s] Epoch 1/3 | Step 3580/14670 | Loss 0.3600 | 1.17s/step | ETA 3h35m | Peak GPU 2.11 GB
+[  4207.39s] Epoch 1/3 | Step 3600/14670 | Loss 0.2299 | 1.17s/step | ETA 3h35m | Peak GPU 2.11 GB
+[  4229.59s] Epoch 1/3 | Step 3620/14670 | Loss 0.2045 | 1.17s/step | ETA 3h34m | Peak GPU 2.11 GB
+[  4252.22s] Epoch 1/3 | Step 3640/14670 | Loss 0.2544 | 1.17s/step | ETA 3h34m | Peak GPU 2.11 GB
+[  4274.76s] Epoch 1/3 | Step 3660/14670 | Loss 0.2502 | 1.17s/step | ETA 3h33m | Peak GPU 2.11 GB
+[  4297.23s] Epoch 1/3 | Step 3680/14670 | Loss 0.2224 | 1.17s/step | ETA 3h33m | Peak GPU 2.11 GB
+[  4317.58s] Epoch 1/3 | Step 3700/14670 | Loss 0.3026 | 1.16s/step | ETA 3h32m | Peak GPU 2.11 GB
+[  4338.80s] Epoch 1/3 | Step 3720/14670 | Loss 0.2563 | 1.16s/step | ETA 3h32m | Peak GPU 2.11 GB
+[  4361.39s] Epoch 1/3 | Step 3740/14670 | Loss 0.2736 | 1.16s/step | ETA 3h32m | Peak GPU 2.11 GB
+[  4383.55s] Epoch 1/3 | Step 3760/14670 | Loss 0.2550 | 1.16s/step | ETA 3h31m | Peak GPU 2.11 GB
+[  4403.51s] Epoch 1/3 | Step 3780/14670 | Loss 0.2855 | 1.16s/step | ETA 3h31m | Peak GPU 2.11 GB
+[  4426.81s] Epoch 1/3 | Step 3800/14670 | Loss 0.1982 | 1.16s/step | ETA 3h30m | Peak GPU 2.11 GB
+[  4449.32s] Epoch 1/3 | Step 3820/14670 | Loss 0.2204 | 1.16s/step | ETA 3h30m | Peak GPU 2.11 GB
+[  4469.99s] Epoch 1/3 | Step 3840/14670 | Loss 0.2600 | 1.16s/step | ETA 3h29m | Peak GPU 2.11 GB
+[  4491.58s] Epoch 1/3 | Step 3860/14670 | Loss 0.2501 | 1.16s/step | ETA 3h29m | Peak GPU 2.11 GB
+[  4513.17s] Epoch 1/3 | Step 3880/14670 | Loss 0.2138 | 1.16s/step | ETA 3h28m | Peak GPU 2.11 GB
+[  4536.14s] Epoch 1/3 | Step 3900/14670 | Loss 0.2460 | 1.16s/step | ETA 3h28m | Peak GPU 2.11 GB
+[  4559.03s] Epoch 1/3 | Step 3920/14670 | Loss 0.2218 | 1.16s/step | ETA 3h28m | Peak GPU 2.11 GB
+[  4580.05s] Epoch 1/3 | Step 3940/14670 | Loss 0.2609 | 1.16s/step | ETA 3h27m | Peak GPU 2.11 GB
+[  4601.56s] Epoch 1/3 | Step 3960/14670 | Loss 0.2373 | 1.16s/step | ETA 3h27m | Peak GPU 2.11 GB
+[  4623.88s] Epoch 1/3 | Step 3980/14670 | Loss 0.2354 | 1.16s/step | ETA 3h26m | Peak GPU 2.11 GB
+[  4648.61s] Epoch 1/3 | Step 4000/14670 | Loss 0.1812 | 1.16s/step | ETA 3h26m | Peak GPU 2.11 GB
+[  4674.60s] Held-out at step 4000: exact 0.161, loss 0.3982, best is step 3500 (exact 0.163)
+[  4674.64s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full/snapshots/step-0004000
+[  4674.65s] Adapter saved successfully
+[  4695.73s] Epoch 1/3 | Step 4020/14670 | Loss 0.2629 | 1.17s/step | ETA 3h27m | Peak GPU 2.11 GB
+[  4717.92s] Epoch 1/3 | Step 4040/14670 | Loss 0.2414 | 1.17s/step | ETA 3h26m | Peak GPU 2.11 GB
+[  4738.14s] Epoch 1/3 | Step 4060/14670 | Loss 0.2554 | 1.17s/step | ETA 3h26m | Peak GPU 2.11 GB
+[  4759.21s] Epoch 1/3 | Step 4080/14670 | Loss 0.2164 | 1.16s/step | ETA 3h25m | Peak GPU 2.11 GB
+[  4780.39s] Epoch 1/3 | Step 4100/14670 | Loss 0.2570 | 1.16s/step | ETA 3h25m | Peak GPU 2.11 GB
+[  4800.42s] Epoch 1/3 | Step 4120/14670 | Loss 0.2850 | 1.16s/step | ETA 3h24m | Peak GPU 2.11 GB
+[  4819.18s] Epoch 1/3 | Step 4140/14670 | Loss 0.2517 | 1.16s/step | ETA 3h23m | Peak GPU 2.11 GB
+[  4840.04s] Epoch 1/3 | Step 4160/14670 | Loss 0.2325 | 1.16s/step | ETA 3h23m | Peak GPU 2.11 GB
+[  4860.83s] Epoch 1/3 | Step 4180/14670 | Loss 0.2465 | 1.16s/step | ETA 3h23m | Peak GPU 2.11 GB
+[  4882.99s] Epoch 1/3 | Step 4200/14670 | Loss 0.2060 | 1.16s/step | ETA 3h22m | Peak GPU 2.11 GB
+[  4905.80s] Epoch 1/3 | Step 4220/14670 | Loss 0.2091 | 1.16s/step | ETA 3h22m | Peak GPU 2.11 GB
+[  4927.36s] Epoch 1/3 | Step 4240/14670 | Loss 0.2327 | 1.16s/step | ETA 3h21m | Peak GPU 2.11 GB
+[  4950.81s] Epoch 1/3 | Step 4260/14670 | Loss 0.1690 | 1.16s/step | ETA 3h21m | Peak GPU 2.11 GB
+[  4974.88s] Epoch 1/3 | Step 4280/14670 | Loss 0.1730 | 1.16s/step | ETA 3h20m | Peak GPU 2.11 GB
+[  4995.09s] Epoch 1/3 | Step 4300/14670 | Loss 0.2218 | 1.16s/step | ETA 3h20m | Peak GPU 2.11 GB
+[  5016.92s] Epoch 1/3 | Step 4320/14670 | Loss 0.2341 | 1.16s/step | ETA 3h20m | Peak GPU 2.11 GB
+[  5040.29s] Epoch 1/3 | Step 4340/14670 | Loss 0.2151 | 1.16s/step | ETA 3h19m | Peak GPU 2.11 GB
+[  5060.01s] Epoch 1/3 | Step 4360/14670 | Loss 0.2647 | 1.16s/step | ETA 3h19m | Peak GPU 2.11 GB
+[  5078.95s] Epoch 1/3 | Step 4380/14670 | Loss 0.2775 | 1.16s/step | ETA 3h18m | Peak GPU 2.11 GB
+[  5100.32s] Epoch 1/3 | Step 4400/14670 | Loss 0.1955 | 1.16s/step | ETA 3h18m | Peak GPU 2.11 GB
+[  5121.97s] Epoch 1/3 | Step 4420/14670 | Loss 0.2007 | 1.16s/step | ETA 3h17m | Peak GPU 2.11 GB
+[  5146.53s] Epoch 1/3 | Step 4440/14670 | Loss 0.2037 | 1.16s/step | ETA 3h17m | Peak GPU 2.11 GB
+[  5169.40s] Epoch 1/3 | Step 4460/14670 | Loss 0.2264 | 1.16s/step | ETA 3h16m | Peak GPU 2.11 GB
+[  5192.98s] Epoch 1/3 | Step 4480/14670 | Loss 0.1646 | 1.16s/step | ETA 3h16m | Peak GPU 2.11 GB
+[  5213.73s] Epoch 1/3 | Step 4500/14670 | Loss 0.2468 | 1.16s/step | ETA 3h16m | Peak GPU 2.11 GB
+[  5239.77s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full
+[  5239.79s] Adapter saved successfully
+[  5239.79s] Held-out at step 4500: exact 0.169, loss 0.3811, new best, saved to /Users/tomastaraba/.cache/euromince-search/gen-full
+[  5239.83s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full/snapshots/step-0004500
+[  5239.84s] Adapter saved successfully
+[  5259.29s] Epoch 1/3 | Step 4520/14670 | Loss 0.2008 | 1.16s/step | ETA 3h16m | Peak GPU 2.11 GB
+[  5281.79s] Epoch 1/3 | Step 4540/14670 | Loss 0.1956 | 1.16s/step | ETA 3h16m | Peak GPU 2.11 GB
+[  5302.93s] Epoch 1/3 | Step 4560/14670 | Loss 0.2296 | 1.16s/step | ETA 3h15m | Peak GPU 2.11 GB
+[  5322.12s] Epoch 1/3 | Step 4580/14670 | Loss 0.2617 | 1.16s/step | ETA 3h15m | Peak GPU 2.11 GB
+[  5344.62s] Epoch 1/3 | Step 4600/14670 | Loss 0.2185 | 1.16s/step | ETA 3h14m | Peak GPU 2.11 GB
+[  5367.40s] Epoch 1/3 | Step 4620/14670 | Loss 0.2263 | 1.16s/step | ETA 3h14m | Peak GPU 2.11 GB
+[  5391.08s] Epoch 1/3 | Step 4640/14670 | Loss 0.2085 | 1.16s/step | ETA 3h13m | Peak GPU 2.11 GB
+[  5411.97s] Epoch 1/3 | Step 4660/14670 | Loss 0.2452 | 1.16s/step | ETA 3h13m | Peak GPU 2.11 GB
+[  5435.60s] Epoch 1/3 | Step 4680/14670 | Loss 0.2025 | 1.16s/step | ETA 3h13m | Peak GPU 2.11 GB
+[  5455.17s] Epoch 1/3 | Step 4700/14670 | Loss 0.2372 | 1.16s/step | ETA 3h12m | Peak GPU 2.11 GB
+[  5479.04s] Epoch 1/3 | Step 4720/14670 | Loss 0.1880 | 1.16s/step | ETA 3h12m | Peak GPU 2.11 GB
+[  5498.87s] Epoch 1/3 | Step 4740/14670 | Loss 0.2540 | 1.16s/step | ETA 3h11m | Peak GPU 2.11 GB
+[  5520.50s] Epoch 1/3 | Step 4760/14670 | Loss 0.1841 | 1.16s/step | ETA 3h11m | Peak GPU 2.11 GB
+[  5542.11s] Epoch 1/3 | Step 4780/14670 | Loss 0.2095 | 1.16s/step | ETA 3h10m | Peak GPU 2.11 GB
+[  5563.79s] Epoch 1/3 | Step 4800/14670 | Loss 0.2022 | 1.16s/step | ETA 3h10m | Peak GPU 2.11 GB
+[  5585.32s] Epoch 1/3 | Step 4820/14670 | Loss 0.2129 | 1.16s/step | ETA 3h09m | Peak GPU 2.11 GB
+[  5607.60s] Epoch 1/3 | Step 4840/14670 | Loss 0.1865 | 1.16s/step | ETA 3h09m | Peak GPU 2.11 GB
+[  5628.15s] Epoch 1/3 | Step 4860/14670 | Loss 0.2753 | 1.16s/step | ETA 3h09m | Peak GPU 2.11 GB
+[  5646.78s] Epoch 1/3 | Step 4880/14670 | Loss 0.2521 | 1.16s/step | ETA 3h08m | Peak GPU 2.11 GB
+[  5657.44s] Epoch 1/3 completed in 5650.24s
+[  5657.44s] Starting epoch 2/3
+[  5668.01s] Epoch 2/3 | Step 4900/14670 | Loss 0.2110 | 1.16s/step | ETA 3h08m | Peak GPU 2.11 GB
+[  5692.14s] Epoch 2/3 | Step 4920/14670 | Loss 0.1215 | 1.16s/step | ETA 3h07m | Peak GPU 2.11 GB
+[  5715.63s] Epoch 2/3 | Step 4940/14670 | Loss 0.1167 | 1.16s/step | ETA 3h07m | Peak GPU 2.11 GB
+[  5737.26s] Epoch 2/3 | Step 4960/14670 | Loss 0.2170 | 1.16s/step | ETA 3h06m | Peak GPU 2.11 GB
+[  5757.09s] Epoch 2/3 | Step 4980/14670 | Loss 0.1941 | 1.15s/step | ETA 3h06m | Peak GPU 2.11 GB
+[  5778.90s] Epoch 2/3 | Step 5000/14670 | Loss 0.1519 | 1.15s/step | ETA 3h06m | Peak GPU 2.11 GB
+[  5804.91s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full
+[  5804.93s] Adapter saved successfully
+[  5804.93s] Held-out at step 5000: exact 0.185, loss 0.3618, new best, saved to /Users/tomastaraba/.cache/euromince-search/gen-full
+[  5804.96s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full/snapshots/step-0005000
+[  5804.97s] Adapter saved successfully
+[  5826.14s] Epoch 2/3 | Step 5020/14670 | Loss 0.1901 | 1.16s/step | ETA 3h06m | Peak GPU 2.11 GB
+[  5847.14s] Epoch 2/3 | Step 5040/14670 | Loss 0.1637 | 1.16s/step | ETA 3h05m | Peak GPU 2.11 GB
+[  5869.93s] Epoch 2/3 | Step 5060/14670 | Loss 0.1489 | 1.16s/step | ETA 3h05m | Peak GPU 2.11 GB
+[  5892.51s] Epoch 2/3 | Step 5080/14670 | Loss 0.1593 | 1.16s/step | ETA 3h05m | Peak GPU 2.11 GB
+[  5916.11s] Epoch 2/3 | Step 5100/14670 | Loss 0.1444 | 1.16s/step | ETA 3h04m | Peak GPU 2.11 GB
+[  5937.66s] Epoch 2/3 | Step 5120/14670 | Loss 0.1469 | 1.16s/step | ETA 3h04m | Peak GPU 2.11 GB
+[  5957.37s] Epoch 2/3 | Step 5140/14670 | Loss 0.1790 | 1.16s/step | ETA 3h03m | Peak GPU 2.11 GB
+[  5980.87s] Epoch 2/3 | Step 5160/14670 | Loss 0.1410 | 1.16s/step | ETA 3h03m | Peak GPU 2.11 GB
+[  6004.25s] Epoch 2/3 | Step 5180/14670 | Loss 0.1303 | 1.16s/step | ETA 3h03m | Peak GPU 2.11 GB
+[  6023.22s] Epoch 2/3 | Step 5200/14670 | Loss 0.2262 | 1.16s/step | ETA 3h02m | Peak GPU 2.11 GB
+[  6045.78s] Epoch 2/3 | Step 5220/14670 | Loss 0.1572 | 1.16s/step | ETA 3h02m | Peak GPU 2.11 GB
+[  6066.87s] Epoch 2/3 | Step 5240/14670 | Loss 0.1814 | 1.16s/step | ETA 3h01m | Peak GPU 2.11 GB
+[  6089.49s] Epoch 2/3 | Step 5260/14670 | Loss 0.1401 | 1.16s/step | ETA 3h01m | Peak GPU 2.11 GB
+[  6111.57s] Epoch 2/3 | Step 5280/14670 | Loss 0.1677 | 1.16s/step | ETA 3h00m | Peak GPU 2.11 GB
+[  6132.78s] Epoch 2/3 | Step 5300/14670 | Loss 0.1759 | 1.16s/step | ETA 3h00m | Peak GPU 2.11 GB
+[  6156.51s] Epoch 2/3 | Step 5320/14670 | Loss 0.1152 | 1.16s/step | ETA 3h00m | Peak GPU 2.11 GB
+[  6179.72s] Epoch 2/3 | Step 5340/14670 | Loss 0.1263 | 1.16s/step | ETA 2h59m | Peak GPU 2.11 GB
+[  6202.11s] Epoch 2/3 | Step 5360/14670 | Loss 0.1596 | 1.16s/step | ETA 2h59m | Peak GPU 2.11 GB
+[  6223.20s] Epoch 2/3 | Step 5380/14670 | Loss 0.1665 | 1.16s/step | ETA 2h58m | Peak GPU 2.11 GB
+[  6245.68s] Epoch 2/3 | Step 5400/14670 | Loss 0.1289 | 1.16s/step | ETA 2h58m | Peak GPU 2.11 GB
+[  6268.11s] Epoch 2/3 | Step 5420/14670 | Loss 0.1452 | 1.16s/step | ETA 2h58m | Peak GPU 2.11 GB
+[  6290.74s] Epoch 2/3 | Step 5440/14670 | Loss 0.1674 | 1.16s/step | ETA 2h57m | Peak GPU 2.11 GB
+[  6314.07s] Epoch 2/3 | Step 5460/14670 | Loss 0.1454 | 1.16s/step | ETA 2h57m | Peak GPU 2.11 GB
+[  6333.52s] Epoch 2/3 | Step 5480/14670 | Loss 0.2105 | 1.15s/step | ETA 2h56m | Peak GPU 2.11 GB
+[  6354.14s] Epoch 2/3 | Step 5500/14670 | Loss 0.1771 | 1.15s/step | ETA 2h56m | Peak GPU 2.11 GB
+[  6380.19s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full
+[  6380.21s] Adapter saved successfully
+[  6380.21s] Held-out at step 5500: exact 0.185, loss 0.3562, new best, saved to /Users/tomastaraba/.cache/euromince-search/gen-full
+[  6380.24s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full/snapshots/step-0005500
+[  6380.26s] Adapter saved successfully
+[  6401.59s] Epoch 2/3 | Step 5520/14670 | Loss 0.1493 | 1.16s/step | ETA 2h56m | Peak GPU 2.11 GB
+[  6425.66s] Epoch 2/3 | Step 5540/14670 | Loss 0.1306 | 1.16s/step | ETA 2h56m | Peak GPU 2.11 GB
+[  6450.60s] Epoch 2/3 | Step 5560/14670 | Loss 0.1198 | 1.16s/step | ETA 2h55m | Peak GPU 2.11 GB
+[  6473.42s] Epoch 2/3 | Step 5580/14670 | Loss 0.1374 | 1.16s/step | ETA 2h55m | Peak GPU 2.11 GB
+[  6496.89s] Epoch 2/3 | Step 5600/14670 | Loss 0.1068 | 1.16s/step | ETA 2h55m | Peak GPU 2.11 GB
+[  6519.01s] Epoch 2/3 | Step 5620/14670 | Loss 0.1713 | 1.16s/step | ETA 2h54m | Peak GPU 2.11 GB
+[  6540.13s] Epoch 2/3 | Step 5640/14670 | Loss 0.1695 | 1.16s/step | ETA 2h54m | Peak GPU 2.11 GB
+[  6561.42s] Epoch 2/3 | Step 5660/14670 | Loss 0.1351 | 1.16s/step | ETA 2h53m | Peak GPU 2.11 GB
+[  6580.45s] Epoch 2/3 | Step 5680/14670 | Loss 0.1850 | 1.16s/step | ETA 2h53m | Peak GPU 2.11 GB
+[  6600.40s] Epoch 2/3 | Step 5700/14670 | Loss 0.2211 | 1.16s/step | ETA 2h52m | Peak GPU 2.11 GB
+[  6621.44s] Epoch 2/3 | Step 5720/14670 | Loss 0.1485 | 1.16s/step | ETA 2h52m | Peak GPU 2.11 GB
+[  6642.63s] Epoch 2/3 | Step 5740/14670 | Loss 0.1733 | 1.16s/step | ETA 2h52m | Peak GPU 2.11 GB
+[  6662.96s] Epoch 2/3 | Step 5760/14670 | Loss 0.1365 | 1.16s/step | ETA 2h51m | Peak GPU 2.11 GB
+[  6684.94s] Epoch 2/3 | Step 5780/14670 | Loss 0.1615 | 1.16s/step | ETA 2h51m | Peak GPU 2.11 GB
+[  6705.59s] Epoch 2/3 | Step 5800/14670 | Loss 0.1923 | 1.15s/step | ETA 2h50m | Peak GPU 2.11 GB
+[  6727.63s] Epoch 2/3 | Step 5820/14670 | Loss 0.1649 | 1.15s/step | ETA 2h50m | Peak GPU 2.11 GB
+[  6747.13s] Epoch 2/3 | Step 5840/14670 | Loss 0.1917 | 1.15s/step | ETA 2h49m | Peak GPU 2.11 GB
+[  6769.38s] Epoch 2/3 | Step 5860/14670 | Loss 0.1549 | 1.15s/step | ETA 2h49m | Peak GPU 2.11 GB
+[  6791.86s] Epoch 2/3 | Step 5880/14670 | Loss 0.1667 | 1.15s/step | ETA 2h49m | Peak GPU 2.11 GB
+[  6811.53s] Epoch 2/3 | Step 5900/14670 | Loss 0.2128 | 1.15s/step | ETA 2h48m | Peak GPU 2.11 GB
+[  6833.29s] Epoch 2/3 | Step 5920/14670 | Loss 0.1709 | 1.15s/step | ETA 2h48m | Peak GPU 2.11 GB
+[  6853.30s] Epoch 2/3 | Step 5940/14670 | Loss 0.1778 | 1.15s/step | ETA 2h47m | Peak GPU 2.11 GB
+[  6877.84s] Epoch 2/3 | Step 5960/14670 | Loss 0.1269 | 1.15s/step | ETA 2h47m | Peak GPU 2.11 GB
+[  6901.64s] Epoch 2/3 | Step 5980/14670 | Loss 0.1554 | 1.15s/step | ETA 2h46m | Peak GPU 2.11 GB
+[  6921.73s] Epoch 2/3 | Step 6000/14670 | Loss 0.1583 | 1.15s/step | ETA 2h46m | Peak GPU 2.11 GB
+[  6947.75s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full
+[  6947.78s] Adapter saved successfully
+[  6947.78s] Held-out at step 6000: exact 0.197, loss 0.3455, new best, saved to /Users/tomastaraba/.cache/euromince-search/gen-full
+[  6947.83s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full/snapshots/step-0006000
+[  6947.84s] Adapter saved successfully
+[  6968.28s] Epoch 2/3 | Step 6020/14670 | Loss 0.1722 | 1.16s/step | ETA 2h46m | Peak GPU 2.11 GB
+[  6991.36s] Epoch 2/3 | Step 6040/14670 | Loss 0.1576 | 1.16s/step | ETA 2h46m | Peak GPU 2.11 GB
+[  7012.07s] Epoch 2/3 | Step 6060/14670 | Loss 0.1884 | 1.16s/step | ETA 2h45m | Peak GPU 2.11 GB
+[  7034.13s] Epoch 2/3 | Step 6080/14670 | Loss 0.1636 | 1.16s/step | ETA 2h45m | Peak GPU 2.11 GB
+[  7055.48s] Epoch 2/3 | Step 6100/14670 | Loss 0.1917 | 1.16s/step | ETA 2h45m | Peak GPU 2.11 GB
+[  7078.41s] Epoch 2/3 | Step 6120/14670 | Loss 0.1574 | 1.16s/step | ETA 2h44m | Peak GPU 2.11 GB
+[  7100.32s] Epoch 2/3 | Step 6140/14670 | Loss 0.1616 | 1.16s/step | ETA 2h44m | Peak GPU 2.11 GB
+[  7122.51s] Epoch 2/3 | Step 6160/14670 | Loss 0.1293 | 1.16s/step | ETA 2h43m | Peak GPU 2.11 GB
+[  7143.30s] Epoch 2/3 | Step 6180/14670 | Loss 0.1655 | 1.15s/step | ETA 2h43m | Peak GPU 2.11 GB
+[  7164.88s] Epoch 2/3 | Step 6200/14670 | Loss 0.1609 | 1.15s/step | ETA 2h42m | Peak GPU 2.11 GB
+[  7187.15s] Epoch 2/3 | Step 6220/14670 | Loss 0.1453 | 1.15s/step | ETA 2h42m | Peak GPU 2.11 GB
+[  7210.82s] Epoch 2/3 | Step 6240/14670 | Loss 0.1445 | 1.15s/step | ETA 2h42m | Peak GPU 2.11 GB
+[  7233.36s] Epoch 2/3 | Step 6260/14670 | Loss 0.1262 | 1.15s/step | ETA 2h41m | Peak GPU 2.11 GB
+[  7252.95s] Epoch 2/3 | Step 6280/14670 | Loss 0.1842 | 1.15s/step | ETA 2h41m | Peak GPU 2.11 GB
+[  7275.36s] Epoch 2/3 | Step 6300/14670 | Loss 0.1318 | 1.15s/step | ETA 2h40m | Peak GPU 2.11 GB
+[  7295.67s] Epoch 2/3 | Step 6320/14670 | Loss 0.1366 | 1.15s/step | ETA 2h40m | Peak GPU 2.11 GB
+[  7317.63s] Epoch 2/3 | Step 6340/14670 | Loss 0.1189 | 1.15s/step | ETA 2h40m | Peak GPU 2.11 GB
+[  7337.17s] Epoch 2/3 | Step 6360/14670 | Loss 0.1824 | 1.15s/step | ETA 2h39m | Peak GPU 2.11 GB
+[  7358.84s] Epoch 2/3 | Step 6380/14670 | Loss 0.1472 | 1.15s/step | ETA 2h39m | Peak GPU 2.11 GB
+[  7379.34s] Epoch 2/3 | Step 6400/14670 | Loss 0.1745 | 1.15s/step | ETA 2h38m | Peak GPU 2.11 GB
+[  7401.51s] Epoch 2/3 | Step 6420/14670 | Loss 0.1410 | 1.15s/step | ETA 2h38m | Peak GPU 2.11 GB
+[  7423.30s] Epoch 2/3 | Step 6440/14670 | Loss 0.1461 | 1.15s/step | ETA 2h37m | Peak GPU 2.11 GB
+[  7443.91s] Epoch 2/3 | Step 6460/14670 | Loss 0.1578 | 1.15s/step | ETA 2h37m | Peak GPU 2.11 GB
+[  7464.47s] Epoch 2/3 | Step 6480/14670 | Loss 0.1466 | 1.15s/step | ETA 2h37m | Peak GPU 2.11 GB
+[  7486.45s] Epoch 2/3 | Step 6500/14670 | Loss 0.1998 | 1.15s/step | ETA 2h36m | Peak GPU 2.11 GB
+[  7512.47s] Held-out at step 6500: exact 0.195, loss 0.3470, best is step 6000 (exact 0.197)
+[  7512.51s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full/snapshots/step-0006500
+[  7512.52s] Adapter saved successfully
+[  7532.50s] Epoch 2/3 | Step 6520/14670 | Loss 0.1919 | 1.15s/step | ETA 2h36m | Peak GPU 2.11 GB
+[  7553.68s] Epoch 2/3 | Step 6540/14670 | Loss 0.1630 | 1.15s/step | ETA 2h36m | Peak GPU 2.11 GB
+[  7572.84s] Epoch 2/3 | Step 6560/14670 | Loss 0.1705 | 1.15s/step | ETA 2h35m | Peak GPU 2.11 GB
+[  7594.68s] Epoch 2/3 | Step 6580/14670 | Loss 0.1732 | 1.15s/step | ETA 2h35m | Peak GPU 2.11 GB
+[  7616.27s] Epoch 2/3 | Step 6600/14670 | Loss 0.1746 | 1.15s/step | ETA 2h35m | Peak GPU 2.11 GB
+[  7638.80s] Epoch 2/3 | Step 6620/14670 | Loss 0.1127 | 1.15s/step | ETA 2h34m | Peak GPU 2.11 GB
+[  7660.56s] Epoch 2/3 | Step 6640/14670 | Loss 0.1621 | 1.15s/step | ETA 2h34m | Peak GPU 2.11 GB
+[  7681.45s] Epoch 2/3 | Step 6660/14670 | Loss 0.1623 | 1.15s/step | ETA 2h33m | Peak GPU 2.11 GB
+[  7702.55s] Epoch 2/3 | Step 6680/14670 | Loss 0.1607 | 1.15s/step | ETA 2h33m | Peak GPU 2.11 GB
+[  7725.38s] Epoch 2/3 | Step 6700/14670 | Loss 0.1109 | 1.15s/step | ETA 2h33m | Peak GPU 2.11 GB
+[  7746.06s] Epoch 2/3 | Step 6720/14670 | Loss 0.1672 | 1.15s/step | ETA 2h32m | Peak GPU 2.11 GB
+[  7766.05s] Epoch 2/3 | Step 6740/14670 | Loss 0.1718 | 1.15s/step | ETA 2h32m | Peak GPU 2.11 GB
+[  7788.49s] Epoch 2/3 | Step 6760/14670 | Loss 0.1170 | 1.15s/step | ETA 2h31m | Peak GPU 2.11 GB
+[  7811.56s] Epoch 2/3 | Step 6780/14670 | Loss 0.1182 | 1.15s/step | ETA 2h31m | Peak GPU 2.11 GB
+[  7834.16s] Epoch 2/3 | Step 6800/14670 | Loss 0.1326 | 1.15s/step | ETA 2h30m | Peak GPU 2.11 GB
+[  7854.29s] Epoch 2/3 | Step 6820/14670 | Loss 0.1673 | 1.15s/step | ETA 2h30m | Peak GPU 2.11 GB
+[  7876.65s] Epoch 2/3 | Step 6840/14670 | Loss 0.1050 | 1.15s/step | ETA 2h30m | Peak GPU 2.11 GB
+[  7900.81s] Epoch 2/3 | Step 6860/14670 | Loss 0.1346 | 1.15s/step | ETA 2h29m | Peak GPU 2.11 GB
+[  7924.46s] Epoch 2/3 | Step 6880/14670 | Loss 0.1290 | 1.15s/step | ETA 2h29m | Peak GPU 2.11 GB
+[  7945.71s] Epoch 2/3 | Step 6900/14670 | Loss 0.1353 | 1.15s/step | ETA 2h28m | Peak GPU 2.11 GB
+[  7965.54s] Epoch 2/3 | Step 6920/14670 | Loss 0.1819 | 1.15s/step | ETA 2h28m | Peak GPU 2.11 GB
+[  7988.31s] Epoch 2/3 | Step 6940/14670 | Loss 0.1628 | 1.15s/step | ETA 2h28m | Peak GPU 2.11 GB
+[  8009.24s] Epoch 2/3 | Step 6960/14670 | Loss 0.1731 | 1.15s/step | ETA 2h27m | Peak GPU 2.11 GB
+[  8030.83s] Epoch 2/3 | Step 6980/14670 | Loss 0.1415 | 1.15s/step | ETA 2h27m | Peak GPU 2.11 GB
+[  8053.40s] Epoch 2/3 | Step 7000/14670 | Loss 0.1526 | 1.15s/step | ETA 2h26m | Peak GPU 2.11 GB
+[  8079.48s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full
+[  8079.50s] Adapter saved successfully
+[  8079.50s] Held-out at step 7000: exact 0.198, loss 0.3282, new best, saved to /Users/tomastaraba/.cache/euromince-search/gen-full
+[  8079.54s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full/snapshots/step-0007000
+[  8079.55s] Adapter saved successfully
+[  8101.34s] Epoch 2/3 | Step 7020/14670 | Loss 0.1547 | 1.15s/step | ETA 2h27m | Peak GPU 2.11 GB
+[  8123.50s] Epoch 2/3 | Step 7040/14670 | Loss 0.1218 | 1.15s/step | ETA 2h26m | Peak GPU 2.11 GB
+[  8145.63s] Epoch 2/3 | Step 7060/14670 | Loss 0.1452 | 1.15s/step | ETA 2h26m | Peak GPU 2.11 GB
+[  8168.06s] Epoch 2/3 | Step 7080/14670 | Loss 0.1387 | 1.15s/step | ETA 2h25m | Peak GPU 2.11 GB
+[  8190.37s] Epoch 2/3 | Step 7100/14670 | Loss 0.1324 | 1.15s/step | ETA 2h25m | Peak GPU 2.11 GB
+[  8214.54s] Epoch 2/3 | Step 7120/14670 | Loss 0.0984 | 1.15s/step | ETA 2h25m | Peak GPU 2.11 GB
+[  8235.44s] Epoch 2/3 | Step 7140/14670 | Loss 0.1436 | 1.15s/step | ETA 2h24m | Peak GPU 2.11 GB
+[  8256.99s] Epoch 2/3 | Step 7160/14670 | Loss 0.1338 | 1.15s/step | ETA 2h24m | Peak GPU 2.11 GB
+[  8281.63s] Epoch 2/3 | Step 7180/14670 | Loss 0.0856 | 1.15s/step | ETA 2h23m | Peak GPU 2.11 GB
+[  8304.60s] Epoch 2/3 | Step 7200/14670 | Loss 0.1332 | 1.15s/step | ETA 2h23m | Peak GPU 2.11 GB
+[  8326.55s] Epoch 2/3 | Step 7220/14670 | Loss 0.1306 | 1.15s/step | ETA 2h23m | Peak GPU 2.11 GB
+[  8349.92s] Epoch 2/3 | Step 7240/14670 | Loss 0.0998 | 1.15s/step | ETA 2h22m | Peak GPU 2.11 GB
+[  8368.42s] Epoch 2/3 | Step 7260/14670 | Loss 0.1834 | 1.15s/step | ETA 2h22m | Peak GPU 2.11 GB
+[  8390.96s] Epoch 2/3 | Step 7280/14670 | Loss 0.1468 | 1.15s/step | ETA 2h21m | Peak GPU 2.11 GB
+[  8412.94s] Epoch 2/3 | Step 7300/14670 | Loss 0.1432 | 1.15s/step | ETA 2h21m | Peak GPU 2.11 GB
+[  8435.68s] Epoch 2/3 | Step 7320/14670 | Loss 0.1161 | 1.15s/step | ETA 2h21m | Peak GPU 2.11 GB
+[  8456.10s] Epoch 2/3 | Step 7340/14670 | Loss 0.2023 | 1.15s/step | ETA 2h20m | Peak GPU 2.11 GB
+[  8478.16s] Epoch 2/3 | Step 7360/14670 | Loss 0.1368 | 1.15s/step | ETA 2h20m | Peak GPU 2.11 GB
+[  8500.96s] Epoch 2/3 | Step 7380/14670 | Loss 0.1151 | 1.15s/step | ETA 2h19m | Peak GPU 2.11 GB
+[  8522.44s] Epoch 2/3 | Step 7400/14670 | Loss 0.1134 | 1.15s/step | ETA 2h19m | Peak GPU 2.11 GB
+[  8541.54s] Epoch 2/3 | Step 7420/14670 | Loss 0.1933 | 1.15s/step | ETA 2h18m | Peak GPU 2.11 GB
+[  8560.94s] Epoch 2/3 | Step 7440/14670 | Loss 0.1976 | 1.15s/step | ETA 2h18m | Peak GPU 2.11 GB
+[  8582.63s] Epoch 2/3 | Step 7460/14670 | Loss 0.1418 | 1.15s/step | ETA 2h18m | Peak GPU 2.11 GB
+[  8605.41s] Epoch 2/3 | Step 7480/14670 | Loss 0.1254 | 1.15s/step | ETA 2h17m | Peak GPU 2.11 GB
+[  8625.90s] Epoch 2/3 | Step 7500/14670 | Loss 0.1279 | 1.15s/step | ETA 2h17m | Peak GPU 2.11 GB
+[  8651.92s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full
+[  8651.94s] Adapter saved successfully
+[  8651.94s] Held-out at step 7500: exact 0.201, loss 0.3200, new best, saved to /Users/tomastaraba/.cache/euromince-search/gen-full
+[  8651.96s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full/snapshots/step-0007500
+[  8651.97s] Adapter saved successfully
+[  8674.75s] Epoch 2/3 | Step 7520/14670 | Loss 0.1160 | 1.15s/step | ETA 2h17m | Peak GPU 2.11 GB
+[  8696.96s] Epoch 2/3 | Step 7540/14670 | Loss 0.1124 | 1.15s/step | ETA 2h16m | Peak GPU 2.11 GB
+[  8717.30s] Epoch 2/3 | Step 7560/14670 | Loss 0.1684 | 1.15s/step | ETA 2h16m | Peak GPU 2.11 GB
+[  8739.57s] Epoch 2/3 | Step 7580/14670 | Loss 0.1379 | 1.15s/step | ETA 2h16m | Peak GPU 2.11 GB
+[  8760.54s] Epoch 2/3 | Step 7600/14670 | Loss 0.1465 | 1.15s/step | ETA 2h15m | Peak GPU 2.11 GB
+[  8784.10s] Epoch 2/3 | Step 7620/14670 | Loss 0.1178 | 1.15s/step | ETA 2h15m | Peak GPU 2.11 GB
+[  8806.95s] Epoch 2/3 | Step 7640/14670 | Loss 0.1239 | 1.15s/step | ETA 2h14m | Peak GPU 2.11 GB
+[  8829.37s] Epoch 2/3 | Step 7660/14670 | Loss 0.0975 | 1.15s/step | ETA 2h14m | Peak GPU 2.11 GB
+[  8850.13s] Epoch 2/3 | Step 7680/14670 | Loss 0.1637 | 1.15s/step | ETA 2h14m | Peak GPU 2.11 GB
+[  8873.48s] Epoch 2/3 | Step 7700/14670 | Loss 0.1418 | 1.15s/step | ETA 2h13m | Peak GPU 2.11 GB
+[  8897.09s] Epoch 2/3 | Step 7720/14670 | Loss 0.0724 | 1.15s/step | ETA 2h13m | Peak GPU 2.11 GB
+[  8922.07s] Epoch 2/3 | Step 7740/14670 | Loss 0.1000 | 1.15s/step | ETA 2h13m | Peak GPU 2.11 GB
+[  8942.47s] Epoch 2/3 | Step 7760/14670 | Loss 0.1458 | 1.15s/step | ETA 2h12m | Peak GPU 2.11 GB
+[  8965.24s] Epoch 2/3 | Step 7780/14670 | Loss 0.1000 | 1.15s/step | ETA 2h12m | Peak GPU 2.11 GB
+[  8986.04s] Epoch 2/3 | Step 7800/14670 | Loss 0.2053 | 1.15s/step | ETA 2h11m | Peak GPU 2.11 GB
+[  9008.18s] Epoch 2/3 | Step 7820/14670 | Loss 0.1295 | 1.15s/step | ETA 2h11m | Peak GPU 2.11 GB
+[  9028.95s] Epoch 2/3 | Step 7840/14670 | Loss 0.1497 | 1.15s/step | ETA 2h10m | Peak GPU 2.11 GB
+[  9049.91s] Epoch 2/3 | Step 7860/14670 | Loss 0.1631 | 1.15s/step | ETA 2h10m | Peak GPU 2.11 GB
+[  9070.08s] Epoch 2/3 | Step 7880/14670 | Loss 0.1681 | 1.15s/step | ETA 2h10m | Peak GPU 2.11 GB
+[  9091.52s] Epoch 2/3 | Step 7900/14670 | Loss 0.1333 | 1.15s/step | ETA 2h09m | Peak GPU 2.11 GB
+[  9114.46s] Epoch 2/3 | Step 7920/14670 | Loss 0.1212 | 1.15s/step | ETA 2h09m | Peak GPU 2.11 GB
+[  9134.07s] Epoch 2/3 | Step 7940/14670 | Loss 0.1715 | 1.15s/step | ETA 2h08m | Peak GPU 2.11 GB
+[  9155.18s] Epoch 2/3 | Step 7960/14670 | Loss 0.1171 | 1.15s/step | ETA 2h08m | Peak GPU 2.11 GB
+[  9179.13s] Epoch 2/3 | Step 7980/14670 | Loss 0.0908 | 1.15s/step | ETA 2h08m | Peak GPU 2.11 GB
+[  9202.15s] Epoch 2/3 | Step 8000/14670 | Loss 0.1484 | 1.15s/step | ETA 2h07m | Peak GPU 2.11 GB
+[  9228.16s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full
+[  9228.18s] Adapter saved successfully
+[  9228.18s] Held-out at step 8000: exact 0.201, loss 0.3162, new best, saved to /Users/tomastaraba/.cache/euromince-search/gen-full
+[  9228.21s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full/snapshots/step-0008000
+[  9228.22s] Adapter saved successfully
+[  9251.10s] Epoch 2/3 | Step 8020/14670 | Loss 0.0967 | 1.15s/step | ETA 2h07m | Peak GPU 2.11 GB
+[  9273.26s] Epoch 2/3 | Step 8040/14670 | Loss 0.1486 | 1.15s/step | ETA 2h07m | Peak GPU 2.11 GB
+[  9295.17s] Epoch 2/3 | Step 8060/14670 | Loss 0.0947 | 1.15s/step | ETA 2h06m | Peak GPU 2.11 GB
+[  9313.44s] Epoch 2/3 | Step 8080/14670 | Loss 0.1846 | 1.15s/step | ETA 2h06m | Peak GPU 2.11 GB
+[  9335.31s] Epoch 2/3 | Step 8100/14670 | Loss 0.1181 | 1.15s/step | ETA 2h06m | Peak GPU 2.11 GB
+[  9357.21s] Epoch 2/3 | Step 8120/14670 | Loss 0.1799 | 1.15s/step | ETA 2h05m | Peak GPU 2.11 GB
+[  9379.93s] Epoch 2/3 | Step 8140/14670 | Loss 0.1062 | 1.15s/step | ETA 2h05m | Peak GPU 2.11 GB
+[  9403.10s] Epoch 2/3 | Step 8160/14670 | Loss 0.1013 | 1.15s/step | ETA 2h04m | Peak GPU 2.11 GB
+[  9423.83s] Epoch 2/3 | Step 8180/14670 | Loss 0.1242 | 1.15s/step | ETA 2h04m | Peak GPU 2.11 GB
+[  9444.69s] Epoch 2/3 | Step 8200/14670 | Loss 0.1215 | 1.15s/step | ETA 2h04m | Peak GPU 2.11 GB
+[  9467.35s] Epoch 2/3 | Step 8220/14670 | Loss 0.1144 | 1.15s/step | ETA 2h03m | Peak GPU 2.11 GB
+[  9490.78s] Epoch 2/3 | Step 8240/14670 | Loss 0.0997 | 1.15s/step | ETA 2h03m | Peak GPU 2.11 GB
+[  9513.43s] Epoch 2/3 | Step 8260/14670 | Loss 0.1116 | 1.15s/step | ETA 2h02m | Peak GPU 2.11 GB
+[  9534.87s] Epoch 2/3 | Step 8280/14670 | Loss 0.1113 | 1.15s/step | ETA 2h02m | Peak GPU 2.11 GB
+[  9557.68s] Epoch 2/3 | Step 8300/14670 | Loss 0.1252 | 1.15s/step | ETA 2h02m | Peak GPU 2.11 GB
+[  9579.69s] Epoch 2/3 | Step 8320/14670 | Loss 0.1601 | 1.15s/step | ETA 2h01m | Peak GPU 2.11 GB
+[  9599.79s] Epoch 2/3 | Step 8340/14670 | Loss 0.1643 | 1.15s/step | ETA 2h01m | Peak GPU 2.11 GB
+[  9618.48s] Epoch 2/3 | Step 8360/14670 | Loss 0.1928 | 1.15s/step | ETA 2h00m | Peak GPU 2.11 GB
+[  9644.09s] Epoch 2/3 | Step 8380/14670 | Loss 0.0769 | 1.15s/step | ETA 2h00m | Peak GPU 2.11 GB
+[  9664.53s] Epoch 2/3 | Step 8400/14670 | Loss 0.1328 | 1.15s/step | ETA 2h00m | Peak GPU 2.11 GB
+[  9685.14s] Epoch 2/3 | Step 8420/14670 | Loss 0.1351 | 1.15s/step | ETA 1h59m | Peak GPU 2.11 GB
+[  9707.13s] Epoch 2/3 | Step 8440/14670 | Loss 0.1142 | 1.15s/step | ETA 1h59m | Peak GPU 2.11 GB
+[  9728.07s] Epoch 2/3 | Step 8460/14670 | Loss 0.1659 | 1.15s/step | ETA 1h58m | Peak GPU 2.11 GB
+[  9748.42s] Epoch 2/3 | Step 8480/14670 | Loss 0.1325 | 1.15s/step | ETA 1h58m | Peak GPU 2.11 GB
+[  9770.05s] Epoch 2/3 | Step 8500/14670 | Loss 0.1080 | 1.15s/step | ETA 1h58m | Peak GPU 2.11 GB
+[  9796.09s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full
+[  9796.12s] Adapter saved successfully
+[  9796.12s] Held-out at step 8500: exact 0.209, loss 0.3088, new best, saved to /Users/tomastaraba/.cache/euromince-search/gen-full
+[  9796.15s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full/snapshots/step-0008500
+[  9796.16s] Adapter saved successfully
+[  9818.00s] Epoch 2/3 | Step 8520/14670 | Loss 0.1142 | 1.15s/step | ETA 1h58m | Peak GPU 2.11 GB
+[  9839.43s] Epoch 2/3 | Step 8540/14670 | Loss 0.1212 | 1.15s/step | ETA 1h57m | Peak GPU 2.11 GB
+[  9860.59s] Epoch 2/3 | Step 8560/14670 | Loss 0.1368 | 1.15s/step | ETA 1h57m | Peak GPU 2.11 GB
+[  9881.00s] Epoch 2/3 | Step 8580/14670 | Loss 0.1090 | 1.15s/step | ETA 1h56m | Peak GPU 2.11 GB
+[  9901.82s] Epoch 2/3 | Step 8600/14670 | Loss 0.1228 | 1.15s/step | ETA 1h56m | Peak GPU 2.11 GB
+[  9922.77s] Epoch 2/3 | Step 8620/14670 | Loss 0.1261 | 1.15s/step | ETA 1h55m | Peak GPU 2.11 GB
+[  9943.07s] Epoch 2/3 | Step 8640/14670 | Loss 0.1609 | 1.15s/step | ETA 1h55m | Peak GPU 2.11 GB
+[  9963.64s] Epoch 2/3 | Step 8660/14670 | Loss 0.1416 | 1.15s/step | ETA 1h55m | Peak GPU 2.11 GB
+[  9985.09s] Epoch 2/3 | Step 8680/14670 | Loss 0.1250 | 1.15s/step | ETA 1h54m | Peak GPU 2.11 GB
+[ 10008.35s] Epoch 2/3 | Step 8700/14670 | Loss 0.1156 | 1.15s/step | ETA 1h54m | Peak GPU 2.11 GB
+[ 10029.83s] Epoch 2/3 | Step 8720/14670 | Loss 0.1311 | 1.15s/step | ETA 1h53m | Peak GPU 2.11 GB
+[ 10052.79s] Epoch 2/3 | Step 8740/14670 | Loss 0.1257 | 1.15s/step | ETA 1h53m | Peak GPU 2.11 GB
+[ 10072.65s] Epoch 2/3 | Step 8760/14670 | Loss 0.1531 | 1.15s/step | ETA 1h53m | Peak GPU 2.11 GB
+[ 10096.14s] Epoch 2/3 | Step 8780/14670 | Loss 0.1065 | 1.15s/step | ETA 1h52m | Peak GPU 2.11 GB
+[ 10117.38s] Epoch 2/3 | Step 8800/14670 | Loss 0.1312 | 1.15s/step | ETA 1h52m | Peak GPU 2.11 GB
+[ 10141.56s] Epoch 2/3 | Step 8820/14670 | Loss 0.0941 | 1.15s/step | ETA 1h52m | Peak GPU 2.11 GB
+[ 10163.96s] Epoch 2/3 | Step 8840/14670 | Loss 0.0937 | 1.15s/step | ETA 1h51m | Peak GPU 2.11 GB
+[ 10185.78s] Epoch 2/3 | Step 8860/14670 | Loss 0.1082 | 1.15s/step | ETA 1h51m | Peak GPU 2.11 GB
+[ 10207.93s] Epoch 2/3 | Step 8880/14670 | Loss 0.1020 | 1.15s/step | ETA 1h50m | Peak GPU 2.11 GB
+[ 10231.04s] Epoch 2/3 | Step 8900/14670 | Loss 0.0962 | 1.15s/step | ETA 1h50m | Peak GPU 2.11 GB
+[ 10253.65s] Epoch 2/3 | Step 8920/14670 | Loss 0.1193 | 1.15s/step | ETA 1h50m | Peak GPU 2.11 GB
+[ 10273.77s] Epoch 2/3 | Step 8940/14670 | Loss 0.1509 | 1.15s/step | ETA 1h49m | Peak GPU 2.11 GB
+[ 10295.49s] Epoch 2/3 | Step 8960/14670 | Loss 0.1150 | 1.15s/step | ETA 1h49m | Peak GPU 2.11 GB
+[ 10316.18s] Epoch 2/3 | Step 8980/14670 | Loss 0.1234 | 1.15s/step | ETA 1h48m | Peak GPU 2.11 GB
+[ 10339.96s] Epoch 2/3 | Step 9000/14670 | Loss 0.0861 | 1.15s/step | ETA 1h48m | Peak GPU 2.11 GB
+[ 10365.93s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full
+[ 10365.95s] Adapter saved successfully
+[ 10365.95s] Held-out at step 9000: exact 0.212, loss 0.3032, new best, saved to /Users/tomastaraba/.cache/euromince-search/gen-full
+[ 10365.98s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full/snapshots/step-0009000
+[ 10365.99s] Adapter saved successfully
+[ 10387.57s] Epoch 2/3 | Step 9020/14670 | Loss 0.1200 | 1.15s/step | ETA 1h48m | Peak GPU 2.11 GB
+[ 10408.09s] Epoch 2/3 | Step 9040/14670 | Loss 0.1370 | 1.15s/step | ETA 1h47m | Peak GPU 2.11 GB
+[ 10431.03s] Epoch 2/3 | Step 9060/14670 | Loss 0.1076 | 1.15s/step | ETA 1h47m | Peak GPU 2.11 GB
+[ 10451.18s] Epoch 2/3 | Step 9080/14670 | Loss 0.1309 | 1.15s/step | ETA 1h47m | Peak GPU 2.11 GB
+[ 10472.22s] Epoch 2/3 | Step 9100/14670 | Loss 0.1162 | 1.15s/step | ETA 1h46m | Peak GPU 2.11 GB
+[ 10493.28s] Epoch 2/3 | Step 9120/14670 | Loss 0.1431 | 1.15s/step | ETA 1h46m | Peak GPU 2.11 GB
+[ 10515.95s] Epoch 2/3 | Step 9140/14670 | Loss 0.1115 | 1.15s/step | ETA 1h45m | Peak GPU 2.11 GB
+[ 10537.04s] Epoch 2/3 | Step 9160/14670 | Loss 0.1452 | 1.15s/step | ETA 1h45m | Peak GPU 2.11 GB
+[ 10557.18s] Epoch 2/3 | Step 9180/14670 | Loss 0.1335 | 1.15s/step | ETA 1h45m | Peak GPU 2.11 GB
+[ 10579.71s] Epoch 2/3 | Step 9200/14670 | Loss 0.1139 | 1.15s/step | ETA 1h44m | Peak GPU 2.11 GB
+[ 10603.87s] Epoch 2/3 | Step 9220/14670 | Loss 0.1119 | 1.15s/step | ETA 1h44m | Peak GPU 2.11 GB
+[ 10625.61s] Epoch 2/3 | Step 9240/14670 | Loss 0.1007 | 1.15s/step | ETA 1h44m | Peak GPU 2.11 GB
+[ 10648.18s] Epoch 2/3 | Step 9260/14670 | Loss 0.0810 | 1.15s/step | ETA 1h43m | Peak GPU 2.11 GB
+[ 10670.73s] Epoch 2/3 | Step 9280/14670 | Loss 0.1191 | 1.15s/step | ETA 1h43m | Peak GPU 2.11 GB
+[ 10692.24s] Epoch 2/3 | Step 9300/14670 | Loss 0.1403 | 1.15s/step | ETA 1h42m | Peak GPU 2.11 GB
+[ 10713.31s] Epoch 2/3 | Step 9320/14670 | Loss 0.1217 | 1.15s/step | ETA 1h42m | Peak GPU 2.11 GB
+[ 10736.45s] Epoch 2/3 | Step 9340/14670 | Loss 0.0742 | 1.15s/step | ETA 1h42m | Peak GPU 2.11 GB
+[ 10757.67s] Epoch 2/3 | Step 9360/14670 | Loss 0.1034 | 1.15s/step | ETA 1h41m | Peak GPU 2.11 GB
+[ 10782.04s] Epoch 2/3 | Step 9380/14670 | Loss 0.1074 | 1.15s/step | ETA 1h41m | Peak GPU 2.11 GB
+[ 10802.05s] Epoch 2/3 | Step 9400/14670 | Loss 0.1432 | 1.15s/step | ETA 1h40m | Peak GPU 2.11 GB
+[ 10824.48s] Epoch 2/3 | Step 9420/14670 | Loss 0.0981 | 1.15s/step | ETA 1h40m | Peak GPU 2.11 GB
+[ 10847.06s] Epoch 2/3 | Step 9440/14670 | Loss 0.1028 | 1.15s/step | ETA 1h40m | Peak GPU 2.11 GB
+[ 10867.31s] Epoch 2/3 | Step 9460/14670 | Loss 0.1343 | 1.15s/step | ETA 1h39m | Peak GPU 2.11 GB
+[ 10886.74s] Epoch 2/3 | Step 9480/14670 | Loss 0.1519 | 1.15s/step | ETA 1h39m | Peak GPU 2.11 GB
+[ 10911.30s] Epoch 2/3 | Step 9500/14670 | Loss 0.0761 | 1.15s/step | ETA 1h38m | Peak GPU 2.11 GB
+[ 10937.35s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full
+[ 10937.37s] Adapter saved successfully
+[ 10937.37s] Held-out at step 9500: exact 0.216, loss 0.2981, new best, saved to /Users/tomastaraba/.cache/euromince-search/gen-full
+[ 10937.41s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full/snapshots/step-0009500
+[ 10937.42s] Adapter saved successfully
+[ 10961.42s] Epoch 2/3 | Step 9520/14670 | Loss 0.1032 | 1.15s/step | ETA 1h38m | Peak GPU 2.11 GB
+[ 10982.75s] Epoch 2/3 | Step 9540/14670 | Loss 0.1077 | 1.15s/step | ETA 1h38m | Peak GPU 2.11 GB
+[ 11004.10s] Epoch 2/3 | Step 9560/14670 | Loss 0.1156 | 1.15s/step | ETA 1h37m | Peak GPU 2.11 GB
+[ 11026.43s] Epoch 2/3 | Step 9580/14670 | Loss 0.0924 | 1.15s/step | ETA 1h37m | Peak GPU 2.11 GB
+[ 11048.44s] Epoch 2/3 | Step 9600/14670 | Loss 0.1039 | 1.15s/step | ETA 1h37m | Peak GPU 2.11 GB
+[ 11068.98s] Epoch 2/3 | Step 9620/14670 | Loss 0.1262 | 1.15s/step | ETA 1h36m | Peak GPU 2.11 GB
+[ 11090.44s] Epoch 2/3 | Step 9640/14670 | Loss 0.1324 | 1.15s/step | ETA 1h36m | Peak GPU 2.11 GB
+[ 11111.22s] Epoch 2/3 | Step 9660/14670 | Loss 0.0758 | 1.15s/step | ETA 1h35m | Peak GPU 2.11 GB
+[ 11131.62s] Epoch 2/3 | Step 9680/14670 | Loss 0.1630 | 1.15s/step | ETA 1h35m | Peak GPU 2.11 GB
+[ 11153.99s] Epoch 2/3 | Step 9700/14670 | Loss 0.0944 | 1.15s/step | ETA 1h35m | Peak GPU 2.11 GB
+[ 11176.78s] Epoch 2/3 | Step 9720/14670 | Loss 0.0657 | 1.15s/step | ETA 1h34m | Peak GPU 2.11 GB
+[ 11200.30s] Epoch 2/3 | Step 9740/14670 | Loss 0.0901 | 1.15s/step | ETA 1h34m | Peak GPU 2.11 GB
+[ 11221.44s] Epoch 2/3 | Step 9760/14670 | Loss 0.1148 | 1.15s/step | ETA 1h34m | Peak GPU 2.11 GB
+[ 11243.56s] Epoch 2/3 | Step 9780/14670 | Loss 0.0878 | 1.15s/step | ETA 1h33m | Peak GPU 2.11 GB
+[ 11243.56s] Epoch 2/3 completed in 5586.12s
+[ 11243.56s] Starting epoch 3/3
+[ 11263.25s] Epoch 3/3 | Step 9800/14670 | Loss 0.1017 | 1.15s/step | ETA 1h33m | Peak GPU 2.11 GB
+[ 11286.24s] Epoch 3/3 | Step 9820/14670 | Loss 0.0578 | 1.15s/step | ETA 1h32m | Peak GPU 2.11 GB
+[ 11307.00s] Epoch 3/3 | Step 9840/14670 | Loss 0.0935 | 1.15s/step | ETA 1h32m | Peak GPU 2.11 GB
+[ 11327.52s] Epoch 3/3 | Step 9860/14670 | Loss 0.0847 | 1.15s/step | ETA 1h32m | Peak GPU 2.11 GB
+[ 11349.30s] Epoch 3/3 | Step 9880/14670 | Loss 0.0898 | 1.15s/step | ETA 1h31m | Peak GPU 2.11 GB
+[ 11372.09s] Epoch 3/3 | Step 9900/14670 | Loss 0.0517 | 1.15s/step | ETA 1h31m | Peak GPU 2.11 GB
+[ 11393.64s] Epoch 3/3 | Step 9920/14670 | Loss 0.0776 | 1.15s/step | ETA 1h30m | Peak GPU 2.11 GB
+[ 11418.02s] Epoch 3/3 | Step 9940/14670 | Loss 0.0459 | 1.15s/step | ETA 1h30m | Peak GPU 2.11 GB
+[ 11440.40s] Epoch 3/3 | Step 9960/14670 | Loss 0.0764 | 1.15s/step | ETA 1h30m | Peak GPU 2.11 GB
+[ 11464.63s] Epoch 3/3 | Step 9980/14670 | Loss 0.0562 | 1.15s/step | ETA 1h29m | Peak GPU 2.11 GB
+[ 11487.74s] Epoch 3/3 | Step 10000/14670 | Loss 0.0721 | 1.15s/step | ETA 1h29m | Peak GPU 2.11 GB
+[ 11513.73s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full
+[ 11513.75s] Adapter saved successfully
+[ 11513.75s] Held-out at step 10000: exact 0.223, loss 0.2996, new best, saved to /Users/tomastaraba/.cache/euromince-search/gen-full
+[ 11513.79s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full/snapshots/step-0010000
+[ 11513.80s] Adapter saved successfully
+[ 11534.37s] Epoch 3/3 | Step 10020/14670 | Loss 0.0926 | 1.15s/step | ETA 1h29m | Peak GPU 2.11 GB
+[ 11555.65s] Epoch 3/3 | Step 10040/14670 | Loss 0.1212 | 1.15s/step | ETA 1h28m | Peak GPU 2.11 GB
+[ 11577.53s] Epoch 3/3 | Step 10060/14670 | Loss 0.0931 | 1.15s/step | ETA 1h28m | Peak GPU 2.11 GB
+[ 11599.13s] Epoch 3/3 | Step 10080/14670 | Loss 0.1031 | 1.15s/step | ETA 1h27m | Peak GPU 2.11 GB
+[ 11621.62s] Epoch 3/3 | Step 10100/14670 | Loss 0.1199 | 1.15s/step | ETA 1h27m | Peak GPU 2.11 GB
+[ 11642.74s] Epoch 3/3 | Step 10120/14670 | Loss 0.0516 | 1.15s/step | ETA 1h27m | Peak GPU 2.11 GB
+[ 11664.92s] Epoch 3/3 | Step 10140/14670 | Loss 0.0609 | 1.15s/step | ETA 1h26m | Peak GPU 2.11 GB
+[ 11689.01s] Epoch 3/3 | Step 10160/14670 | Loss 0.0483 | 1.15s/step | ETA 1h26m | Peak GPU 2.11 GB
+[ 11710.95s] Epoch 3/3 | Step 10180/14670 | Loss 0.0814 | 1.15s/step | ETA 1h26m | Peak GPU 2.11 GB
+[ 11730.31s] Epoch 3/3 | Step 10200/14670 | Loss 0.0995 | 1.15s/step | ETA 1h25m | Peak GPU 2.11 GB
+[ 11750.65s] Epoch 3/3 | Step 10220/14670 | Loss 0.0948 | 1.15s/step | ETA 1h25m | Peak GPU 2.11 GB
+[ 11772.20s] Epoch 3/3 | Step 10240/14670 | Loss 0.0769 | 1.15s/step | ETA 1h24m | Peak GPU 2.11 GB
+[ 11793.28s] Epoch 3/3 | Step 10260/14670 | Loss 0.0474 | 1.15s/step | ETA 1h24m | Peak GPU 2.11 GB
+[ 11814.74s] Epoch 3/3 | Step 10280/14670 | Loss 0.1307 | 1.15s/step | ETA 1h24m | Peak GPU 2.11 GB
+[ 11837.55s] Epoch 3/3 | Step 10300/14670 | Loss 0.0747 | 1.15s/step | ETA 1h23m | Peak GPU 2.11 GB
+[ 11860.86s] Epoch 3/3 | Step 10320/14670 | Loss 0.0626 | 1.15s/step | ETA 1h23m | Peak GPU 2.11 GB
+[ 11884.71s] Epoch 3/3 | Step 10340/14670 | Loss 0.0446 | 1.15s/step | ETA 1h22m | Peak GPU 2.11 GB
+[ 11906.55s] Epoch 3/3 | Step 10360/14670 | Loss 0.0656 | 1.15s/step | ETA 1h22m | Peak GPU 2.11 GB
+[ 11930.30s] Epoch 3/3 | Step 10380/14670 | Loss 0.0592 | 1.15s/step | ETA 1h22m | Peak GPU 2.11 GB
+[ 11950.68s] Epoch 3/3 | Step 10400/14670 | Loss 0.0949 | 1.15s/step | ETA 1h21m | Peak GPU 2.11 GB
+[ 11972.75s] Epoch 3/3 | Step 10420/14670 | Loss 0.1024 | 1.15s/step | ETA 1h21m | Peak GPU 2.11 GB
+[ 11993.32s] Epoch 3/3 | Step 10440/14670 | Loss 0.0925 | 1.15s/step | ETA 1h20m | Peak GPU 2.11 GB
+[ 12016.60s] Epoch 3/3 | Step 10460/14670 | Loss 0.0522 | 1.15s/step | ETA 1h20m | Peak GPU 2.11 GB
+[ 12038.08s] Epoch 3/3 | Step 10480/14670 | Loss 0.0797 | 1.15s/step | ETA 1h20m | Peak GPU 2.11 GB
+[ 12058.73s] Epoch 3/3 | Step 10500/14670 | Loss 0.0742 | 1.15s/step | ETA 1h19m | Peak GPU 2.11 GB
+[ 12084.74s] Held-out at step 10500: exact 0.221, loss 0.3008, best is step 10000 (exact 0.223)
+[ 12084.79s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full/snapshots/step-0010500
+[ 12084.80s] Adapter saved successfully
+[ 12106.07s] Epoch 3/3 | Step 10520/14670 | Loss 0.0715 | 1.15s/step | ETA 1h19m | Peak GPU 2.11 GB
+[ 12126.07s] Epoch 3/3 | Step 10540/14670 | Loss 0.1011 | 1.15s/step | ETA 1h19m | Peak GPU 2.11 GB
+[ 12146.96s] Epoch 3/3 | Step 10560/14670 | Loss 0.0598 | 1.15s/step | ETA 1h18m | Peak GPU 2.11 GB
+[ 12168.26s] Epoch 3/3 | Step 10580/14670 | Loss 0.0684 | 1.15s/step | ETA 1h18m | Peak GPU 2.11 GB
+[ 12187.93s] Epoch 3/3 | Step 10600/14670 | Loss 0.1099 | 1.15s/step | ETA 1h17m | Peak GPU 2.11 GB
+[ 12208.65s] Epoch 3/3 | Step 10620/14670 | Loss 0.1020 | 1.15s/step | ETA 1h17m | Peak GPU 2.11 GB
+[ 12230.49s] Epoch 3/3 | Step 10640/14670 | Loss 0.0862 | 1.15s/step | ETA 1h17m | Peak GPU 2.11 GB
+[ 12251.52s] Epoch 3/3 | Step 10660/14670 | Loss 0.0756 | 1.15s/step | ETA 1h16m | Peak GPU 2.11 GB
+[ 12274.76s] Epoch 3/3 | Step 10680/14670 | Loss 0.0639 | 1.15s/step | ETA 1h16m | Peak GPU 2.11 GB
+[ 12297.41s] Epoch 3/3 | Step 10700/14670 | Loss 0.0671 | 1.15s/step | ETA 1h16m | Peak GPU 2.11 GB
+[ 12318.41s] Epoch 3/3 | Step 10720/14670 | Loss 0.0838 | 1.15s/step | ETA 1h15m | Peak GPU 2.11 GB
+[ 12339.57s] Epoch 3/3 | Step 10740/14670 | Loss 0.0644 | 1.15s/step | ETA 1h15m | Peak GPU 2.11 GB
+[ 12361.67s] Epoch 3/3 | Step 10760/14670 | Loss 0.0707 | 1.15s/step | ETA 1h14m | Peak GPU 2.11 GB
+[ 12384.37s] Epoch 3/3 | Step 10780/14670 | Loss 0.0707 | 1.15s/step | ETA 1h14m | Peak GPU 2.11 GB
+[ 12404.09s] Epoch 3/3 | Step 10800/14670 | Loss 0.1107 | 1.15s/step | ETA 1h14m | Peak GPU 2.11 GB
+[ 12425.88s] Epoch 3/3 | Step 10820/14670 | Loss 0.0781 | 1.15s/step | ETA 1h13m | Peak GPU 2.11 GB
+[ 12448.55s] Epoch 3/3 | Step 10840/14670 | Loss 0.0546 | 1.15s/step | ETA 1h13m | Peak GPU 2.11 GB
+[ 12469.04s] Epoch 3/3 | Step 10860/14670 | Loss 0.0910 | 1.15s/step | ETA 1h12m | Peak GPU 2.11 GB
+[ 12488.97s] Epoch 3/3 | Step 10880/14670 | Loss 0.0660 | 1.15s/step | ETA 1h12m | Peak GPU 2.11 GB
+[ 12509.03s] Epoch 3/3 | Step 10900/14670 | Loss 0.1005 | 1.15s/step | ETA 1h12m | Peak GPU 2.11 GB
+[ 12533.89s] Epoch 3/3 | Step 10920/14670 | Loss 0.0359 | 1.15s/step | ETA 1h11m | Peak GPU 2.11 GB
+[ 12558.69s] Epoch 3/3 | Step 10940/14670 | Loss 0.0447 | 1.15s/step | ETA 1h11m | Peak GPU 2.11 GB
+[ 12576.79s] Epoch 3/3 | Step 10960/14670 | Loss 0.1256 | 1.15s/step | ETA 1h10m | Peak GPU 2.11 GB
+[ 12601.66s] Epoch 3/3 | Step 10980/14670 | Loss 0.0403 | 1.15s/step | ETA 1h10m | Peak GPU 2.11 GB
+[ 12620.98s] Epoch 3/3 | Step 11000/14670 | Loss 0.1357 | 1.15s/step | ETA 1h10m | Peak GPU 2.11 GB
+[ 12647.01s] Held-out at step 11000: exact 0.218, loss 0.2996, best is step 10000 (exact 0.223)
+[ 12647.05s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full/snapshots/step-0011000
+[ 12647.06s] Adapter saved successfully
+[ 12667.70s] Epoch 3/3 | Step 11020/14670 | Loss 0.0866 | 1.15s/step | ETA 1h09m | Peak GPU 2.11 GB
+[ 12690.29s] Epoch 3/3 | Step 11040/14670 | Loss 0.0790 | 1.15s/step | ETA 1h09m | Peak GPU 2.11 GB
+[ 12713.95s] Epoch 3/3 | Step 11060/14670 | Loss 0.0485 | 1.15s/step | ETA 1h09m | Peak GPU 2.11 GB
+[ 12734.75s] Epoch 3/3 | Step 11080/14670 | Loss 0.1041 | 1.15s/step | ETA 1h08m | Peak GPU 2.11 GB
+[ 12755.74s] Epoch 3/3 | Step 11100/14670 | Loss 0.0517 | 1.15s/step | ETA 1h08m | Peak GPU 2.11 GB
+[ 12776.43s] Epoch 3/3 | Step 11120/14670 | Loss 0.0912 | 1.15s/step | ETA 1h07m | Peak GPU 2.11 GB
+[ 12799.43s] Epoch 3/3 | Step 11140/14670 | Loss 0.0528 | 1.15s/step | ETA 1h07m | Peak GPU 2.11 GB
+[ 12820.23s] Epoch 3/3 | Step 11160/14670 | Loss 0.0749 | 1.15s/step | ETA 1h07m | Peak GPU 2.11 GB
+[ 12839.76s] Epoch 3/3 | Step 11180/14670 | Loss 0.1122 | 1.15s/step | ETA 1h06m | Peak GPU 2.11 GB
+[ 12862.10s] Epoch 3/3 | Step 11200/14670 | Loss 0.0777 | 1.15s/step | ETA 1h06m | Peak GPU 2.11 GB
+[ 12883.28s] Epoch 3/3 | Step 11220/14670 | Loss 0.0846 | 1.15s/step | ETA 1h05m | Peak GPU 2.11 GB
+[ 12907.33s] Epoch 3/3 | Step 11240/14670 | Loss 0.0676 | 1.15s/step | ETA 1h05m | Peak GPU 2.11 GB
+[ 12929.63s] Epoch 3/3 | Step 11260/14670 | Loss 0.0885 | 1.15s/step | ETA 1h05m | Peak GPU 2.11 GB
+[ 12950.03s] Epoch 3/3 | Step 11280/14670 | Loss 0.0970 | 1.15s/step | ETA 1h04m | Peak GPU 2.11 GB
+[ 12971.85s] Epoch 3/3 | Step 11300/14670 | Loss 0.0805 | 1.15s/step | ETA 1h04m | Peak GPU 2.11 GB
+[ 12992.98s] Epoch 3/3 | Step 11320/14670 | Loss 0.0931 | 1.15s/step | ETA 1h04m | Peak GPU 2.11 GB
+[ 13014.98s] Epoch 3/3 | Step 11340/14670 | Loss 0.0685 | 1.15s/step | ETA 1h03m | Peak GPU 2.11 GB
+[ 13036.38s] Epoch 3/3 | Step 11360/14670 | Loss 0.0700 | 1.15s/step | ETA 1h03m | Peak GPU 2.11 GB
+[ 13058.29s] Epoch 3/3 | Step 11380/14670 | Loss 0.0496 | 1.15s/step | ETA 1h02m | Peak GPU 2.11 GB
+[ 13081.54s] Epoch 3/3 | Step 11400/14670 | Loss 0.0487 | 1.15s/step | ETA 1h02m | Peak GPU 2.11 GB
+[ 13105.04s] Epoch 3/3 | Step 11420/14670 | Loss 0.0523 | 1.15s/step | ETA 1h02m | Peak GPU 2.11 GB
+[ 13125.53s] Epoch 3/3 | Step 11440/14670 | Loss 0.0955 | 1.15s/step | ETA 1h01m | Peak GPU 2.11 GB
+[ 13146.18s] Epoch 3/3 | Step 11460/14670 | Loss 0.0859 | 1.15s/step | ETA 1h01m | Peak GPU 2.11 GB
+[ 13166.79s] Epoch 3/3 | Step 11480/14670 | Loss 0.0864 | 1.15s/step | ETA 1h00m | Peak GPU 2.11 GB
+[ 13190.23s] Epoch 3/3 | Step 11500/14670 | Loss 0.0563 | 1.15s/step | ETA 1h00m | Peak GPU 2.11 GB
+[ 13216.26s] Held-out at step 11500: exact 0.217, loss 0.2961, best is step 10000 (exact 0.223)
+[ 13216.31s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full/snapshots/step-0011500
+[ 13216.32s] Adapter saved successfully
+[ 13240.29s] Epoch 3/3 | Step 11520/14670 | Loss 0.0348 | 1.15s/step | ETA 1h00m | Peak GPU 2.11 GB
+[ 13259.55s] Epoch 3/3 | Step 11540/14670 | Loss 0.1146 | 1.15s/step | ETA 59m54s | Peak GPU 2.11 GB
+[ 13280.65s] Epoch 3/3 | Step 11560/14670 | Loss 0.0743 | 1.15s/step | ETA 59m30s | Peak GPU 2.11 GB
+[ 13301.84s] Epoch 3/3 | Step 11580/14670 | Loss 0.1091 | 1.15s/step | ETA 59m07s | Peak GPU 2.11 GB
+[ 13322.76s] Epoch 3/3 | Step 11600/14670 | Loss 0.0527 | 1.15s/step | ETA 58m44s | Peak GPU 2.11 GB
+[ 13345.74s] Epoch 3/3 | Step 11620/14670 | Loss 0.0432 | 1.15s/step | ETA 58m21s | Peak GPU 2.11 GB
+[ 13368.73s] Epoch 3/3 | Step 11640/14670 | Loss 0.0579 | 1.15s/step | ETA 57m58s | Peak GPU 2.11 GB
+[ 13390.40s] Epoch 3/3 | Step 11660/14670 | Loss 0.0803 | 1.15s/step | ETA 57m34s | Peak GPU 2.11 GB
+[ 13413.36s] Epoch 3/3 | Step 11680/14670 | Loss 0.0606 | 1.15s/step | ETA 57m11s | Peak GPU 2.11 GB
+[ 13436.72s] Epoch 3/3 | Step 11700/14670 | Loss 0.0458 | 1.15s/step | ETA 56m49s | Peak GPU 2.11 GB
+[ 13459.05s] Epoch 3/3 | Step 11720/14670 | Loss 0.0605 | 1.15s/step | ETA 56m25s | Peak GPU 2.11 GB
+[ 13481.58s] Epoch 3/3 | Step 11740/14670 | Loss 0.0567 | 1.15s/step | ETA 56m02s | Peak GPU 2.11 GB
+[ 13503.63s] Epoch 3/3 | Step 11760/14670 | Loss 0.0530 | 1.15s/step | ETA 55m39s | Peak GPU 2.11 GB
+[ 13526.91s] Epoch 3/3 | Step 11780/14670 | Loss 0.0558 | 1.15s/step | ETA 55m16s | Peak GPU 2.11 GB
+[ 13548.29s] Epoch 3/3 | Step 11800/14670 | Loss 0.0800 | 1.15s/step | ETA 54m53s | Peak GPU 2.11 GB
+[ 13570.08s] Epoch 3/3 | Step 11820/14670 | Loss 0.0709 | 1.15s/step | ETA 54m30s | Peak GPU 2.11 GB
+[ 13592.05s] Epoch 3/3 | Step 11840/14670 | Loss 0.0654 | 1.15s/step | ETA 54m07s | Peak GPU 2.11 GB
+[ 13612.58s] Epoch 3/3 | Step 11860/14670 | Loss 0.0771 | 1.15s/step | ETA 53m43s | Peak GPU 2.11 GB
+[ 13634.47s] Epoch 3/3 | Step 11880/14670 | Loss 0.0505 | 1.15s/step | ETA 53m20s | Peak GPU 2.11 GB
+[ 13656.70s] Epoch 3/3 | Step 11900/14670 | Loss 0.0589 | 1.15s/step | ETA 52m57s | Peak GPU 2.11 GB
+[ 13679.87s] Epoch 3/3 | Step 11920/14670 | Loss 0.0704 | 1.15s/step | ETA 52m34s | Peak GPU 2.11 GB
+[ 13702.36s] Epoch 3/3 | Step 11940/14670 | Loss 0.0467 | 1.15s/step | ETA 52m11s | Peak GPU 2.11 GB
+[ 13721.87s] Epoch 3/3 | Step 11960/14670 | Loss 0.1001 | 1.15s/step | ETA 51m47s | Peak GPU 2.11 GB
+[ 13744.75s] Epoch 3/3 | Step 11980/14670 | Loss 0.0445 | 1.15s/step | ETA 51m24s | Peak GPU 2.11 GB
+[ 13765.56s] Epoch 3/3 | Step 12000/14670 | Loss 0.0804 | 1.15s/step | ETA 51m01s | Peak GPU 2.11 GB
+[ 13791.58s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full
+[ 13791.60s] Adapter saved successfully
+[ 13791.60s] Held-out at step 12000: exact 0.226, loss 0.2910, new best, saved to /Users/tomastaraba/.cache/euromince-search/gen-full
+[ 13791.64s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full/snapshots/step-0012000
+[ 13791.65s] Adapter saved successfully
+[ 13812.32s] Epoch 3/3 | Step 12020/14670 | Loss 0.0905 | 1.15s/step | ETA 50m43s | Peak GPU 2.11 GB
+[ 13832.60s] Epoch 3/3 | Step 12040/14670 | Loss 0.0731 | 1.15s/step | ETA 50m19s | Peak GPU 2.11 GB
+[ 13853.67s] Epoch 3/3 | Step 12060/14670 | Loss 0.0639 | 1.15s/step | ETA 49m56s | Peak GPU 2.11 GB
+[ 13875.96s] Epoch 3/3 | Step 12080/14670 | Loss 0.0465 | 1.15s/step | ETA 49m33s | Peak GPU 2.11 GB
+[ 13899.31s] Epoch 3/3 | Step 12100/14670 | Loss 0.0425 | 1.15s/step | ETA 49m10s | Peak GPU 2.11 GB
+[ 13920.11s] Epoch 3/3 | Step 12120/14670 | Loss 0.0651 | 1.15s/step | ETA 48m47s | Peak GPU 2.11 GB
+[ 13941.22s] Epoch 3/3 | Step 12140/14670 | Loss 0.0836 | 1.15s/step | ETA 48m23s | Peak GPU 2.11 GB
+[ 13962.35s] Epoch 3/3 | Step 12160/14670 | Loss 0.0790 | 1.15s/step | ETA 48m00s | Peak GPU 2.11 GB
+[ 13984.23s] Epoch 3/3 | Step 12180/14670 | Loss 0.0536 | 1.15s/step | ETA 47m37s | Peak GPU 2.11 GB
+[ 14004.23s] Epoch 3/3 | Step 12200/14670 | Loss 0.0911 | 1.15s/step | ETA 47m13s | Peak GPU 2.11 GB
+[ 14024.56s] Epoch 3/3 | Step 12220/14670 | Loss 0.0979 | 1.15s/step | ETA 46m50s | Peak GPU 2.11 GB
+[ 14046.13s] Epoch 3/3 | Step 12240/14670 | Loss 0.0699 | 1.15s/step | ETA 46m27s | Peak GPU 2.11 GB
+[ 14070.40s] Epoch 3/3 | Step 12260/14670 | Loss 0.0486 | 1.15s/step | ETA 46m04s | Peak GPU 2.11 GB
+[ 14092.89s] Epoch 3/3 | Step 12280/14670 | Loss 0.0548 | 1.15s/step | ETA 45m41s | Peak GPU 2.11 GB
+[ 14113.54s] Epoch 3/3 | Step 12300/14670 | Loss 0.1030 | 1.15s/step | ETA 45m18s | Peak GPU 2.11 GB
+[ 14137.09s] Epoch 3/3 | Step 12320/14670 | Loss 0.0482 | 1.15s/step | ETA 44m55s | Peak GPU 2.11 GB
+[ 14161.03s] Epoch 3/3 | Step 12340/14670 | Loss 0.0362 | 1.15s/step | ETA 44m32s | Peak GPU 2.11 GB
+[ 14180.10s] Epoch 3/3 | Step 12360/14670 | Loss 0.1038 | 1.15s/step | ETA 44m08s | Peak GPU 2.11 GB
+[ 14202.71s] Epoch 3/3 | Step 12380/14670 | Loss 0.0436 | 1.15s/step | ETA 43m45s | Peak GPU 2.11 GB
+[ 14224.68s] Epoch 3/3 | Step 12400/14670 | Loss 0.0630 | 1.15s/step | ETA 43m22s | Peak GPU 2.11 GB
+[ 14249.16s] Epoch 3/3 | Step 12420/14670 | Loss 0.0433 | 1.15s/step | ETA 43m00s | Peak GPU 2.11 GB
+[ 14270.75s] Epoch 3/3 | Step 12440/14670 | Loss 0.0633 | 1.15s/step | ETA 42m36s | Peak GPU 2.11 GB
+[ 14293.01s] Epoch 3/3 | Step 12460/14670 | Loss 0.0433 | 1.15s/step | ETA 42m13s | Peak GPU 2.11 GB
+[ 14316.26s] Epoch 3/3 | Step 12480/14670 | Loss 0.0640 | 1.15s/step | ETA 41m50s | Peak GPU 2.11 GB
+[ 14337.50s] Epoch 3/3 | Step 12500/14670 | Loss 0.0701 | 1.15s/step | ETA 41m27s | Peak GPU 2.11 GB
+[ 14363.54s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full
+[ 14363.56s] Adapter saved successfully
+[ 14363.56s] Held-out at step 12500: exact 0.228, loss 0.2904, new best, saved to /Users/tomastaraba/.cache/euromince-search/gen-full
+[ 14363.61s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full/snapshots/step-0012500
+[ 14363.62s] Adapter saved successfully
+[ 14382.87s] Epoch 3/3 | Step 12520/14670 | Loss 0.1277 | 1.15s/step | ETA 41m08s | Peak GPU 2.11 GB
+[ 14404.70s] Epoch 3/3 | Step 12540/14670 | Loss 0.0936 | 1.15s/step | ETA 40m45s | Peak GPU 2.11 GB
+[ 14426.58s] Epoch 3/3 | Step 12560/14670 | Loss 0.0611 | 1.15s/step | ETA 40m22s | Peak GPU 2.11 GB
+[ 14449.87s] Epoch 3/3 | Step 12580/14670 | Loss 0.0324 | 1.15s/step | ETA 39m59s | Peak GPU 2.11 GB
+[ 14474.44s] Epoch 3/3 | Step 12600/14670 | Loss 0.0604 | 1.15s/step | ETA 39m36s | Peak GPU 2.11 GB
+[ 14495.70s] Epoch 3/3 | Step 12620/14670 | Loss 0.0441 | 1.15s/step | ETA 39m13s | Peak GPU 2.11 GB
+[ 14517.00s] Epoch 3/3 | Step 12640/14670 | Loss 0.0789 | 1.15s/step | ETA 38m50s | Peak GPU 2.11 GB
+[ 14540.73s] Epoch 3/3 | Step 12660/14670 | Loss 0.0352 | 1.15s/step | ETA 38m27s | Peak GPU 2.11 GB
+[ 14562.74s] Epoch 3/3 | Step 12680/14670 | Loss 0.0710 | 1.15s/step | ETA 38m04s | Peak GPU 2.11 GB
+[ 14584.83s] Epoch 3/3 | Step 12700/14670 | Loss 0.0752 | 1.15s/step | ETA 37m41s | Peak GPU 2.11 GB
+[ 14606.99s] Epoch 3/3 | Step 12720/14670 | Loss 0.0772 | 1.15s/step | ETA 37m18s | Peak GPU 2.11 GB
+[ 14628.33s] Epoch 3/3 | Step 12740/14670 | Loss 0.0850 | 1.15s/step | ETA 36m54s | Peak GPU 2.11 GB
+[ 14650.44s] Epoch 3/3 | Step 12760/14670 | Loss 0.0659 | 1.15s/step | ETA 36m31s | Peak GPU 2.11 GB
+[ 14671.06s] Epoch 3/3 | Step 12780/14670 | Loss 0.0543 | 1.15s/step | ETA 36m08s | Peak GPU 2.11 GB
+[ 14693.39s] Epoch 3/3 | Step 12800/14670 | Loss 0.0622 | 1.15s/step | ETA 35m45s | Peak GPU 2.11 GB
+[ 14716.82s] Epoch 3/3 | Step 12820/14670 | Loss 0.0500 | 1.15s/step | ETA 35m22s | Peak GPU 2.11 GB
+[ 14738.65s] Epoch 3/3 | Step 12840/14670 | Loss 0.0668 | 1.15s/step | ETA 34m59s | Peak GPU 2.11 GB
+[ 14760.47s] Epoch 3/3 | Step 12860/14670 | Loss 0.0513 | 1.15s/step | ETA 34m36s | Peak GPU 2.11 GB
+[ 14782.00s] Epoch 3/3 | Step 12880/14670 | Loss 0.0774 | 1.15s/step | ETA 34m13s | Peak GPU 2.11 GB
+[ 14805.07s] Epoch 3/3 | Step 12900/14670 | Loss 0.0569 | 1.15s/step | ETA 33m50s | Peak GPU 2.11 GB
+[ 14827.03s] Epoch 3/3 | Step 12920/14670 | Loss 0.0464 | 1.15s/step | ETA 33m27s | Peak GPU 2.11 GB
+[ 14848.54s] Epoch 3/3 | Step 12940/14670 | Loss 0.0692 | 1.15s/step | ETA 33m04s | Peak GPU 2.11 GB
+[ 14869.16s] Epoch 3/3 | Step 12960/14670 | Loss 0.0782 | 1.15s/step | ETA 32m40s | Peak GPU 2.11 GB
+[ 14893.19s] Epoch 3/3 | Step 12980/14670 | Loss 0.0647 | 1.15s/step | ETA 32m18s | Peak GPU 2.11 GB
+[ 14917.22s] Epoch 3/3 | Step 13000/14670 | Loss 0.0585 | 1.15s/step | ETA 31m55s | Peak GPU 2.11 GB
+[ 14943.22s] Held-out at step 13000: exact 0.227, loss 0.2895, best is step 12500 (exact 0.228)
+[ 14943.28s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full/snapshots/step-0013000
+[ 14943.29s] Adapter saved successfully
+[ 14962.76s] Epoch 3/3 | Step 13020/14670 | Loss 0.1160 | 1.15s/step | ETA 31m35s | Peak GPU 2.11 GB
+[ 14983.30s] Epoch 3/3 | Step 13040/14670 | Loss 0.0750 | 1.15s/step | ETA 31m12s | Peak GPU 2.11 GB
+[ 15004.48s] Epoch 3/3 | Step 13060/14670 | Loss 0.0873 | 1.15s/step | ETA 30m48s | Peak GPU 2.11 GB
+[ 15025.66s] Epoch 3/3 | Step 13080/14670 | Loss 0.0582 | 1.15s/step | ETA 30m25s | Peak GPU 2.11 GB
+[ 15047.86s] Epoch 3/3 | Step 13100/14670 | Loss 0.0878 | 1.15s/step | ETA 30m02s | Peak GPU 2.11 GB
+[ 15069.59s] Epoch 3/3 | Step 13120/14670 | Loss 0.0881 | 1.15s/step | ETA 29m39s | Peak GPU 2.11 GB
+[ 15089.55s] Epoch 3/3 | Step 13140/14670 | Loss 0.0786 | 1.15s/step | ETA 29m16s | Peak GPU 2.11 GB
+[ 15111.16s] Epoch 3/3 | Step 13160/14670 | Loss 0.0983 | 1.15s/step | ETA 28m53s | Peak GPU 2.11 GB
+[ 15135.34s] Epoch 3/3 | Step 13180/14670 | Loss 0.0446 | 1.15s/step | ETA 28m30s | Peak GPU 2.11 GB
+[ 15156.27s] Epoch 3/3 | Step 13200/14670 | Loss 0.0783 | 1.15s/step | ETA 28m07s | Peak GPU 2.11 GB
+[ 15176.96s] Epoch 3/3 | Step 13220/14670 | Loss 0.0641 | 1.15s/step | ETA 27m43s | Peak GPU 2.11 GB
+[ 15197.78s] Epoch 3/3 | Step 13240/14670 | Loss 0.0803 | 1.15s/step | ETA 27m20s | Peak GPU 2.11 GB
+[ 15218.24s] Epoch 3/3 | Step 13260/14670 | Loss 0.0710 | 1.15s/step | ETA 26m57s | Peak GPU 2.11 GB
+[ 15239.31s] Epoch 3/3 | Step 13280/14670 | Loss 0.0768 | 1.15s/step | ETA 26m34s | Peak GPU 2.11 GB
+[ 15259.76s] Epoch 3/3 | Step 13300/14670 | Loss 0.0719 | 1.15s/step | ETA 26m11s | Peak GPU 2.11 GB
+[ 15280.92s] Epoch 3/3 | Step 13320/14670 | Loss 0.0791 | 1.15s/step | ETA 25m48s | Peak GPU 2.11 GB
+[ 15300.69s] Epoch 3/3 | Step 13340/14670 | Loss 0.1356 | 1.15s/step | ETA 25m24s | Peak GPU 2.11 GB
+[ 15323.08s] Epoch 3/3 | Step 13360/14670 | Loss 0.0341 | 1.15s/step | ETA 25m01s | Peak GPU 2.11 GB
+[ 15343.79s] Epoch 3/3 | Step 13380/14670 | Loss 0.0695 | 1.15s/step | ETA 24m38s | Peak GPU 2.11 GB
+[ 15368.71s] Epoch 3/3 | Step 13400/14670 | Loss 0.0567 | 1.15s/step | ETA 24m15s | Peak GPU 2.11 GB
+[ 15391.22s] Epoch 3/3 | Step 13420/14670 | Loss 0.0663 | 1.15s/step | ETA 23m52s | Peak GPU 2.11 GB
+[ 15415.54s] Epoch 3/3 | Step 13440/14670 | Loss 0.0384 | 1.15s/step | ETA 23m30s | Peak GPU 2.11 GB
+[ 15438.04s] Epoch 3/3 | Step 13460/14670 | Loss 0.0762 | 1.15s/step | ETA 23m07s | Peak GPU 2.11 GB
+[ 15460.16s] Epoch 3/3 | Step 13480/14670 | Loss 0.0745 | 1.15s/step | ETA 22m44s | Peak GPU 2.11 GB
+[ 15483.77s] Epoch 3/3 | Step 13500/14670 | Loss 0.0704 | 1.15s/step | ETA 22m21s | Peak GPU 2.11 GB
+[ 15509.99s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full
+[ 15510.01s] Adapter saved successfully
+[ 15510.01s] Held-out at step 13500: exact 0.232, loss 0.2868, new best, saved to /Users/tomastaraba/.cache/euromince-search/gen-full
+[ 15510.04s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full/snapshots/step-0013500
+[ 15510.05s] Adapter saved successfully
+[ 15533.86s] Epoch 3/3 | Step 13520/14670 | Loss 0.0562 | 1.15s/step | ETA 22m00s | Peak GPU 2.11 GB
+[ 15554.02s] Epoch 3/3 | Step 13540/14670 | Loss 0.0830 | 1.15s/step | ETA 21m37s | Peak GPU 2.11 GB
+[ 15574.53s] Epoch 3/3 | Step 13560/14670 | Loss 0.0862 | 1.15s/step | ETA 21m14s | Peak GPU 2.11 GB
+[ 15596.46s] Epoch 3/3 | Step 13580/14670 | Loss 0.0487 | 1.15s/step | ETA 20m51s | Peak GPU 2.11 GB
+[ 15618.20s] Epoch 3/3 | Step 13600/14670 | Loss 0.0536 | 1.15s/step | ETA 20m28s | Peak GPU 2.11 GB
+[ 15640.43s] Epoch 3/3 | Step 13620/14670 | Loss 0.0675 | 1.15s/step | ETA 20m05s | Peak GPU 2.11 GB
+[ 15660.73s] Epoch 3/3 | Step 13640/14670 | Loss 0.1211 | 1.15s/step | ETA 19m42s | Peak GPU 2.11 GB
+[ 15682.93s] Epoch 3/3 | Step 13660/14670 | Loss 0.0469 | 1.15s/step | ETA 19m19s | Peak GPU 2.11 GB
+[ 15705.62s] Epoch 3/3 | Step 13680/14670 | Loss 0.0639 | 1.15s/step | ETA 18m56s | Peak GPU 2.11 GB
+[ 15729.06s] Epoch 3/3 | Step 13700/14670 | Loss 0.0627 | 1.15s/step | ETA 18m33s | Peak GPU 2.11 GB
+[ 15749.92s] Epoch 3/3 | Step 13720/14670 | Loss 0.0689 | 1.15s/step | ETA 18m10s | Peak GPU 2.11 GB
+[ 15771.55s] Epoch 3/3 | Step 13740/14670 | Loss 0.0777 | 1.15s/step | ETA 17m47s | Peak GPU 2.11 GB
+[ 15793.67s] Epoch 3/3 | Step 13760/14670 | Loss 0.0563 | 1.15s/step | ETA 17m24s | Peak GPU 2.11 GB
+[ 15815.28s] Epoch 3/3 | Step 13780/14670 | Loss 0.0573 | 1.15s/step | ETA 17m00s | Peak GPU 2.11 GB
+[ 15833.30s] Epoch 3/3 | Step 13800/14670 | Loss 0.1000 | 1.15s/step | ETA 16m37s | Peak GPU 2.11 GB
+[ 15858.05s] Epoch 3/3 | Step 13820/14670 | Loss 0.0276 | 1.15s/step | ETA 16m14s | Peak GPU 2.11 GB
+[ 15881.25s] Epoch 3/3 | Step 13840/14670 | Loss 0.0372 | 1.15s/step | ETA 15m51s | Peak GPU 2.11 GB
+[ 15901.70s] Epoch 3/3 | Step 13860/14670 | Loss 0.0635 | 1.15s/step | ETA 15m28s | Peak GPU 2.11 GB
+[ 15924.03s] Epoch 3/3 | Step 13880/14670 | Loss 0.0506 | 1.15s/step | ETA 15m05s | Peak GPU 2.11 GB
+[ 15946.03s] Epoch 3/3 | Step 13900/14670 | Loss 0.0587 | 1.15s/step | ETA 14m42s | Peak GPU 2.11 GB
+[ 15967.36s] Epoch 3/3 | Step 13920/14670 | Loss 0.0676 | 1.15s/step | ETA 14m19s | Peak GPU 2.11 GB
+[ 15989.07s] Epoch 3/3 | Step 13940/14670 | Loss 0.0587 | 1.15s/step | ETA 13m56s | Peak GPU 2.11 GB
+[ 16011.38s] Epoch 3/3 | Step 13960/14670 | Loss 0.0355 | 1.15s/step | ETA 13m33s | Peak GPU 2.11 GB
+[ 16032.17s] Epoch 3/3 | Step 13980/14670 | Loss 0.0981 | 1.15s/step | ETA 13m10s | Peak GPU 2.11 GB
+[ 16055.39s] Epoch 3/3 | Step 14000/14670 | Loss 0.0332 | 1.15s/step | ETA 12m48s | Peak GPU 2.11 GB
+[ 16081.44s] Held-out at step 14000: exact 0.226, loss 0.2852, best is step 13500 (exact 0.232)
+[ 16081.48s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full/snapshots/step-0014000
+[ 16081.49s] Adapter saved successfully
+[ 16103.22s] Epoch 3/3 | Step 14020/14670 | Loss 0.0379 | 1.15s/step | ETA 12m26s | Peak GPU 2.11 GB
+[ 16126.49s] Epoch 3/3 | Step 14040/14670 | Loss 0.0372 | 1.15s/step | ETA 12m03s | Peak GPU 2.11 GB
+[ 16147.70s] Epoch 3/3 | Step 14060/14670 | Loss 0.0738 | 1.15s/step | ETA 11m40s | Peak GPU 2.11 GB
+[ 16168.69s] Epoch 3/3 | Step 14080/14670 | Loss 0.0616 | 1.15s/step | ETA 11m17s | Peak GPU 2.11 GB
+[ 16189.52s] Epoch 3/3 | Step 14100/14670 | Loss 0.0743 | 1.15s/step | ETA 10m54s | Peak GPU 2.11 GB
+[ 16210.43s] Epoch 3/3 | Step 14120/14670 | Loss 0.0827 | 1.15s/step | ETA 10m31s | Peak GPU 2.11 GB
+[ 16230.40s] Epoch 3/3 | Step 14140/14670 | Loss 0.1133 | 1.15s/step | ETA 10m08s | Peak GPU 2.11 GB
+[ 16250.22s] Epoch 3/3 | Step 14160/14670 | Loss 0.0701 | 1.15s/step | ETA 9m45s | Peak GPU 2.11 GB
+[ 16270.95s] Epoch 3/3 | Step 14180/14670 | Loss 0.0636 | 1.15s/step | ETA 9m22s | Peak GPU 2.11 GB
+[ 16293.42s] Epoch 3/3 | Step 14200/14670 | Loss 0.0321 | 1.15s/step | ETA 8m59s | Peak GPU 2.11 GB
+[ 16313.40s] Epoch 3/3 | Step 14220/14670 | Loss 0.1020 | 1.15s/step | ETA 8m36s | Peak GPU 2.11 GB
+[ 16334.93s] Epoch 3/3 | Step 14240/14670 | Loss 0.0455 | 1.15s/step | ETA 8m13s | Peak GPU 2.11 GB
+[ 16355.71s] Epoch 3/3 | Step 14260/14670 | Loss 0.0607 | 1.15s/step | ETA 7m50s | Peak GPU 2.11 GB
+[ 16377.70s] Epoch 3/3 | Step 14280/14670 | Loss 0.0666 | 1.15s/step | ETA 7m27s | Peak GPU 2.11 GB
+[ 16399.05s] Epoch 3/3 | Step 14300/14670 | Loss 0.0378 | 1.15s/step | ETA 7m04s | Peak GPU 2.11 GB
+[ 16420.56s] Epoch 3/3 | Step 14320/14670 | Loss 0.0705 | 1.15s/step | ETA 6m41s | Peak GPU 2.11 GB
+[ 16443.73s] Epoch 3/3 | Step 14340/14670 | Loss 0.0531 | 1.15s/step | ETA 6m18s | Peak GPU 2.11 GB
+[ 16467.45s] Epoch 3/3 | Step 14360/14670 | Loss 0.0497 | 1.15s/step | ETA 5m55s | Peak GPU 2.11 GB
+[ 16488.48s] Epoch 3/3 | Step 14380/14670 | Loss 0.0613 | 1.15s/step | ETA 5m32s | Peak GPU 2.11 GB
+[ 16509.64s] Epoch 3/3 | Step 14400/14670 | Loss 0.0650 | 1.15s/step | ETA 5m09s | Peak GPU 2.11 GB
+[ 16532.39s] Epoch 3/3 | Step 14420/14670 | Loss 0.0378 | 1.15s/step | ETA 4m46s | Peak GPU 2.11 GB
+[ 16556.27s] Epoch 3/3 | Step 14440/14670 | Loss 0.0320 | 1.15s/step | ETA 4m23s | Peak GPU 2.11 GB
+[ 16578.18s] Epoch 3/3 | Step 14460/14670 | Loss 0.0768 | 1.15s/step | ETA 4m00s | Peak GPU 2.11 GB
+[ 16599.85s] Epoch 3/3 | Step 14480/14670 | Loss 0.0530 | 1.15s/step | ETA 3m37s | Peak GPU 2.11 GB
+[ 16620.97s] Epoch 3/3 | Step 14500/14670 | Loss 0.0631 | 1.15s/step | ETA 3m14s | Peak GPU 2.11 GB
+[ 16647.13s] Held-out at step 14500: exact 0.222, loss 0.2839, best is step 13500 (exact 0.232)
+[ 16647.17s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full/snapshots/step-0014500
+[ 16647.18s] Adapter saved successfully
+[ 16669.83s] Epoch 3/3 | Step 14520/14670 | Loss 0.0594 | 1.15s/step | ETA 2m52s | Peak GPU 2.11 GB
+[ 16692.32s] Epoch 3/3 | Step 14540/14670 | Loss 0.0634 | 1.15s/step | ETA 2m29s | Peak GPU 2.11 GB
+[ 16714.43s] Epoch 3/3 | Step 14560/14670 | Loss 0.0453 | 1.15s/step | ETA 2m06s | Peak GPU 2.11 GB
+[ 16735.78s] Epoch 3/3 | Step 14580/14670 | Loss 0.0690 | 1.15s/step | ETA 1m43s | Peak GPU 2.11 GB
+[ 16757.31s] Epoch 3/3 | Step 14600/14670 | Loss 0.0604 | 1.15s/step | ETA 1m20s | Peak GPU 2.11 GB
+[ 16779.32s] Epoch 3/3 | Step 14620/14670 | Loss 0.0561 | 1.15s/step | ETA 0m57s | Peak GPU 2.11 GB
+[ 16800.72s] Epoch 3/3 | Step 14640/14670 | Loss 0.0587 | 1.15s/step | ETA 0m34s | Peak GPU 2.11 GB
+[ 16820.42s] Epoch 3/3 | Step 14660/14670 | Loss 0.0620 | 1.15s/step | ETA 0m11s | Peak GPU 2.11 GB
+[ 16831.81s] Epoch 3/3 completed in 5588.25s
+[ 16831.81s] =================================================================
+[ 16831.81s] TRAINING COMPLETED
+[ 16831.81s] =================================================================
+[ 16857.90s] Held-out at step 14670: exact 0.221, loss 0.2835, best is step 13500 (exact 0.232)
+[ 16857.94s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full/snapshots/step-0014670
+[ 16857.95s] Adapter saved successfully
+[ 16857.95s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/gen-full-last
+[ 16857.96s] Adapter saved successfully
+[ 16857.96s] Best checkpoint: step 13500, in /Users/tomastaraba/.cache/euromince-search/gen-full. Final weights: /Users/tomastaraba/.cache/euromince-search/gen-full-last
+[ 16857.96s] Finished 14670 steps in 16850.76s

@@ -1,0 +1,296 @@
+# Hand-written realistic search queries for eval_search.py.
+# Format: product_id|quality|mint|query
+# quality (unc, bu, proof) and mint (a mint letter) are filled only when the query names them,
+# and they narrow which sibling coins count as correct. See build_realistic() in eval_search.py.
+# These were written from catalog facts without copying sentences, and must never be used for training.
+95|||2 euro portugal 2012 10 years of euro globe
+14956|bu||luxembourg 2 euro 2022 wedding guillaume stephanie BU
+5980|||2 eur slovensko 2018 25 rokov republiky mapa
+7167|||san marino bernini 2 euro
+13644|||2 euro belgicko karol V 2021
+1357|||finsko 2 euro 2013 parlament farebna
+1993|||colored dutch 2 euro 2013 two kings ribbons
+6693|||portugal 2 euro mint 250 years
+10368|bu||2 euro de gaulle bu card
+4885|proof||monaco 2 euro un membership proof
+6123|bu||slovensko 25 výročie 2 euro karta BU
+206|||2 euro bremen roland statue town hall
+1520|||cyril a metod 2 euro 2013 karta
+12198|proof||portugalsko predsednictvo eu 2021 2 euro proof
+88|||malta 2013 self government 2 euro coin with people
+1747|||2 euro zwinger dresden
+17581|||luxemburg 2024 100 years franc coins 2 euro
+3411|||latvia vidzeme griffin 2 euro
+104|||spain 2 euro 2012 globe euro sign
+14901|||erasmus 2 euro finland
+16866|||vatikan manzoni 2023
+15646|proof||greek constitution 2 euro proof 2022
+12805|||2 euro luxembourg 2021 wedding anniversary maria teresa henri bridge mark
+16670|proof||rugby 2 euro france proof
+16636|proof||cordoba 2 euro proof spain
+75|||elysee treaty 2 euro germany
+134|||kolínsky dóm 2 euro 2011
+11833|||saarland ludwigskirche 5 coins card
+13297|proof||belgium european year for development 2 euro proof
+14648|||lithuania basketball 2 euro
+16833|bu||croatia euro area 2 euro 2023 bu dubrovnik
+15580|proof||falcone borsellino 2 euro
+16031|||luxembourg chamber of deputies 175 2 euro
+13726|proof||slovenia 2 euro 2021 museum kranjsko proof
+6200|||andorra 2 euro anthem 100 years
+12372|||nemecko 2016 sasko zwinger karta 5 mincí
+16305|proof||art nouveau 2 euro belgium proof
+90|||francuzsko 2 euro 2013 elizejska zmluva
+13472|||malta heroes of the pandemic
+83|||2 euro clerigos tower porto
+12464|||italy 150 years unification 2 euro card
+5056|||tito livio 2 euro
+13194|proof||grazie 2 euro italy 2021 proof
+2166|proof||lusophony games 2 euro 2009 proof
+9859|||luxembourg universal suffrage ballot box coin
+5708|proof||finland nature crow moon 2 euro proof
+1420|||greece 2 euro eu flag 30 years
+6202|||andora hymna 2017 karta
+16655|||malta 2023 french arrival 2 euro card
+10999|||teruel mudejar tower 2 euro
+1057|||fínsko vlajka EÚ 2015 2 eurá
+11932|||andorra women's suffrage 2 euro spiral
+15289|proof||finland climate research 2 euro proof
+4821|||hagar qim temple coin
+6533|||greece special olympics athens colored 2 euro
+13137|proof||belgium child in need 2 euro proof
+13473|bu||malta 2021 pandemic heroes bu
+249|||belgicko 2009 hospodarska a menova unia 2 euro panacik
+15960|||italian air force 100 years 2 euro
+16375|||spanish eu presidency 2023 colored coin UE 23
+15997|||henri olympic committee 2 euro luxemburg
+6006|||helmut schmidt 2 euro
+227|||2 eur nemecko 2009 saarland kostol
+1165|||slovakia 2015 30 years eu flag 2 euro
+11434|proof||belgium 5 euro first european train proof
+4019|||austria 5 euro 2007 voting rights parliament
+14880|||asterix 10 euro france
+6434|||fado guitar coin portugal
+16141|||robbedoes 5 euro belgium colored card
+4025|||ski jumper silver coin austria 2010
+3939|||5 euro holandsko japonsko 400 rokov
+3134|||finsko 5 euro most lumberjack
+16578|proof||10 eur ceskoslovensky rozhlas proof
+3360|||malta 5 euro wwi nurse soldier poppy
+11143|||portuguese language 5 euro pencil unesco
+7915|||souto moura 7,5 euro
+10169|proof||tarragona amphitheater 5 euro proof
+11981|proof||spain 10 euro circumnavigation ship painted proof
+14322|||die fledermaus 5 euro austria new year
+16870|proof||vatican 10 euro saint james 2023 proof
+9386|||vespa 5 euro coins italy green white red
+9039|proof||italy 5 euro moon landing 2019 proof
+3005|proof||san marino 10 euro 10 years of euro proof
+4544|proof||first heart transplant coin belgium
+16665|||5 euro germany bee mauerbiene
+11375|proof||gothic 10 euro spain felipe proof
+5178|||nemecko 5 euro tropicka zona vtak
+14881|||asterix et la liberte 10 euro
+15275|proof||benedict xv 5 euro vatican bimetal proof
+15189|||1/4 euro west lake hangzhou
+14729|proof||jacquin 20 euro austria proof
+6649|||subtropicke pasmo 5 euro 2018
+14152|||planet earth 5 euro germany all 30 coins album
+8187|proof||austria knights tales 10 euro 2019 proof
+9586|proof||gemassigte zone 5 euro proof set of 5
+4669|||3 euro crocodile austria
+4659|bu||AS Roma 10 euro san marino BU
+11899|||janus new year coin copper austria 2021
+3346|||peace palace 5 euro netherlands
+16800|proof||les invalides 10 euro paris 2024 proof
+10758|bu||10 eur rakusko pribehy rytierov III bu
+3364|bu||20 eur poloniny vlk bu
+16353|||quarter euro rugby eiffel tower
+3953|||savonia 5 euro
+6861|proof||my latvia smiling face 5 euro proof
+3499|||kyosti kallio coin
+15731|proof||canova 5 euro proof
+8085|||austria 5 euro hare butterfly spring 2019
+16058|||creation of adam 20 euro vatican
+3956|||uusimaa 5 euro finland boat
+10003|proof||greece 6 euro man on the moon proof
+13629|proof||inca gold 100 euro llama
+11023|proof||beethoven 10 euro san marino
+3404|||hellbrunn 10 euro 2004
+12619|||uruguay 10 pesos 2011
+9449|||everglades quarter
+10660|||maryland quarter old line state
+10653|||north dakota quarter bison
+10038|||herbert hoover dollar
+12006|proof||delaware quarter proof caesar rodney horse
+12012|proof||virginia quarter 2000 three ships jamestown proof
+10687|||mount rushmore quarter 2013
+9457|||chickasaw quarter oklahoma bridge
+16013|||louisiana dollar higgins boat
+10686|||great basin quarter nevada
+12551|||colombia 1000 pesos
+9423|||georgia peach quarter 1999
+12040|proof||oregon crater lake quarter proof
+9569|||war in the pacific guam quarter
+10058|||truman dolar 2015
+15743|||bessie coleman quarter
+10059|||1 dollar harry truman
+11119|||jim thorpe dollar 2018
+10044|||calvin coolidge 1 dolar
+12064|proof||duke ellington piano quarter
+13166|||eisenhower dollar 1974 eagle moon
+12071|proof||olympic national park elk quarter washington proof
+16276|||jefferson nickel 2022 monticello
+12446||d|2 euro nemecko 2021 D orol
+6436|bu||vatican 10 cent 2018 bu
+9499|||vatikan 50 centov karta so znamkou 2019
+3032|||malta 50 cent 2016
+1092|||slovenia 2 euro presern 2007
+15806|||andorra 2 cent 2023 bird
+4260|||cyprus 1 euro idol 2009
+17514|||50 cent vatican 2024
+5875|||finland 10 cent 2009 lion
+5307||f|german 2 euro eagle 2011 F
+4834|||portugal 2 cent 2004
+16290|||5 centov portugalsko 2023
+14358|||italy 2 cent mole antonelliana 2022
+2264||a|10 cent germany 2016 brandenburg gate A
+2209|||belgium 2 cent king philippe 2016
+3603|||1 cent portugalsko 2008
+17534||g|50 cent nemecko 2024 G
+1765||a|germany 1 cent 2015 A oak
+14684|||finsko 20 centov 2022
+3562|||estonia 1 cent 2016 map
+5644||d|10 cent nemecko 2008 D
+5750|||netherlands 5 cent 2008 beatrix
+2741|||ireland 20 cent harp 2013
+4808|||5 cent portugal 2012
+8512||f|2 euro germany 2019 F
+13390|||portugal 1 cent 2021
+6619|||lithuania 50 cent 2018 knight on horse
+6913|||san marino 5 cent 2011 tower
+17102|||luxembourg 2 cent 2024
+12119|||20 cent portugal 2020
+783|||spain 5 cent 2006 cathedral
+4244|||belgicko 20 centov 1999 albert
+16101|||1 euro spain 2024 king felipe
+2449|||finland 50 cent 2012
+4530|||santiago de compostela 1 cent 2017
+16629||g|germany 2008 coin set 9 coins G karlsruhe
+15641|||garajonay set spain 2022
+16309|proof||vatican 2014 proof set with 20 euro silver francis
+4525||d|german coin set 2005 D 8 coins
+2481|||france 2003 euro coin set
+984|||portugal 2002 set of 8 coins
+2631|||sada euromincí grécko 2016
+2229|||austria 2016 set of 7 coins
+2625|||andorra 2015 euro set
+1268||g|nemecko 2007 sada 9 minci G
+14788|||vatican 2022 coin set blister
+1147|||netherlands 2005 set beatrix
+12233|||latvija 2021 sada
+12312|||belgium 2021 beer set
+3077||g|germany 2012 set 7 coins G
+7729|||malta 2013 10 piece set with token
+6275|||finland 2018 euro set
+8130|||latvia 2019 coin set
+12522|||china 10 yuan dog 2018
+2312|||san marino 5 euro year of light 2015
+11648|||10 euro germany 2020 on land polymer
+9019|||kenya coins set kenyatta
+8896|||eritrea coins 1997
+17123|proof||finland 20 euro 2023 social and health services proof
+5001|||damaged 2 euro greece ionian islands
+17104|proof||250 euro gold paris olympics hexagonal
+14578|||hong kong coins bauhinia
+17111|||lithuania 2024 set song festival
+17116|||indian citizenship act dollar 2024
+17181|||auf dem weg 5 euro austria 2024
+12936|||turkey coins lira set 2001
+17301|||moldova coins set
+14547|||uruguay 4 coins 2011 animals
+9174|||burundi coins
+17473|||pegasus bridge quarter euro
+# Second pass: more typos, Slovak visual phrasing, and loose descriptions.
+13575|||silver coin with a horse
+13575|||strieborná minca kôň so žriebäťom
+1747|||2 eurp zwinger drazdany
+5980|||slovenska minca 2 eura 25 vyrocie republiky
+16058|||vatikan minca stvorenie adama
+3364|||strieborna minca vlk poloniny
+4025|||skokan na lyziach minca
+13472|||malta korona hrdinovia 2 eura
+6006|||helmut shmidt 2 euro
+14648|||litva basketbal 2 eurá
+16665|||minca so včelou 5 eur
+4669|||krokodil 3 eura rakusko
+3360|||malta prvá svetová vojna 5 eur
+9386|||vespa skuter minca
+11023|||betoven 10 euro
+15580|||falkone borselino 2 euro
+16866|||manzzoni vatican 2 euro
+1993|||holandsko 2 eurá 2013 200 rokov kráľovstva farebná
+4821|||hagar kim chram malta
+10653|||quarter with a buffalo
+12006|||quarter with a man on horseback
+6619|||50 centov litva rytier na koni
+14358|||taliansko 2 centy veza turin
+5875|||fínsko 10 centov lev 2009
+13629|||zlatá minca lama inkovia
+8085|||zajac a motýľ minca rakúsko
+12522|||čína 10 juanov pes
+3404|||zamok helbrun 10 eur
+16353|||rugby eiffelovka 1/4 eura
+11648|||10 eur nemecko polymer na zemi
+6533|||grécko špeciálna olympiáda farebná 2 eurá
+3134|||finland bridge 5 euro 2012
+206|||brémy radnica 2 eurá
+134|||colonge cathedral 2 euro
+75|||2 euro germany france friendship 50 years two men
+4544|||transplantácia srdca minca
+16800|||invalidovna 10 eur
+2741|||írsko 20 centov harfa
+4260|||cyprus 1 euro pomos
+15743|||quarter with a woman pilot and an airplane
+9449|||quarter with herons and birds in a swamp
+3499|||finnish president kallio 5 euro old town
+16578|||rozhlas 100 rokov strieborná minca mikrofón
+11981|||strieborna 10 eur lod okolo sveta magalhaes
+3005|||san marino 10 euro coins overlapping 2002 2012
+6693|||portugalská mincovňa 250 rokov 2 eurá
+9859|||2 euro luxemburg volebne pravo 100 rokov
+88|||malta 1921 vlastna vlada 2 eura
+1165|||slovensko 2015 vlajka eu 30 rokov
+16375|||spanielsko predsednictvo 2023 farebna 2 eura
+# Third pass: visual queries. Object plus country, mostly Slovak, each pointing to one design.
+# Written from the design sentences of each coin. The objects avoid the horse, house, bridge, owl,
+# lion, ship and eagle queries used while tuning retrieve.py, so these test the general fixes.
+15325|||slovenska 5 eurovka so včelou
+3132|||fínska minca s majákom
+8086|||litovska minca s rybou
+13576|||estonske 2 eura s vlkom
+3946|||fínska minca s medveďom
+7698|||finska 5 euro minca s hradom
+46|||spanielske 2 eura s veternym mlynom
+6312|||nemecka minca s klavírom
+16264|||belgicka minca s cyklistom
+5083|||nemecka 10 euro s lokomotivou
+9295|||spanielska strieborna minca s mesiacom
+15483|||luxemburska minca s kvetom
+11005|||luxemburská minca s motýľom
+13568|||irska minca so psom
+3058|||fínska minca s rysom
+12286|||lotysska minca s mačkami
+1276|||lotysske dve eura s bocianom
+3052|||finska minca s liskou
+9618|||nemecka minca so zajacom
+3341|||rakuska minca s helikopterom
+12645|||americky quarter s lietadlom
+3124|||rakúska minca s tanečným párom
+12838|||litovska minca s maskou
+15214|||francuzska minca so stihackou
+9356|||rakuska minca s rakom
+17337|||portugalska minca s elektrickou
+3946|||finnish coin with a bear
+16264|||belgian coin with a cyclist
+3341|||austrian coin with helicopter

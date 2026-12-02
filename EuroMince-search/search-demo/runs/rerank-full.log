@@ -1,0 +1,285 @@
+[     0.00s] Loading Qwen/Qwen2.5-0.5B-Instruct
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 1165.50it/s]
+[     3.54s] Building groups for 39116 training and 300 held-out descriptions
+[   773.84s] Realistic groups: 15735, dropped 2226 queries too vague to have 5 wrong coins
+[   774.86s] Realistic groups: 265, dropped 35 queries too vague to have 5 wrong coins
+[   774.87s] Groups built in 771s: 54851 training, 565 held out
+[   975.93s] Held-out top-1 within a group of 6 before training: 0.211
+[   978.23s] step 1 loss 1.6780 2.29s/step open-ended peak 1.84 GB
+[  1015.75s] step 25 loss 1.8546 1.59s/step open-ended peak 1.84 GB
+[  1053.72s] step 50 loss 1.3994 1.56s/step open-ended peak 1.84 GB
+[  1094.47s] step 75 loss 0.7598 1.58s/step open-ended peak 1.84 GB
+[  1133.84s] step 100 loss 0.9244 1.58s/step open-ended peak 1.84 GB
+[  1172.34s] step 125 loss 1.7282 1.57s/step open-ended peak 1.84 GB
+[  1211.18s] step 150 loss 0.7940 1.57s/step open-ended peak 1.84 GB
+[  1249.06s] step 175 loss 1.1739 1.56s/step open-ended peak 1.84 GB
+[  1287.01s] step 200 loss 1.0887 1.56s/step open-ended peak 1.84 GB
+[  1325.97s] step 225 loss 1.0864 1.56s/step open-ended peak 1.84 GB
+[  1364.69s] step 250 loss 0.7513 1.56s/step open-ended peak 1.84 GB
+[  1405.67s] step 275 loss 0.2557 1.56s/step open-ended peak 1.84 GB
+[  1443.96s] step 300 loss 0.6865 1.56s/step open-ended peak 1.84 GB
+[  1483.60s] step 325 loss 0.4684 1.56s/step open-ended peak 1.84 GB
+[  1522.86s] step 350 loss 0.6312 1.56s/step open-ended peak 1.84 GB
+[  1561.20s] step 375 loss 1.1752 1.56s/step open-ended peak 1.84 GB
+[  1599.03s] step 400 loss 0.5701 1.56s/step open-ended peak 1.84 GB
+[  1639.93s] step 425 loss 0.3952 1.56s/step open-ended peak 1.84 GB
+[  1681.32s] step 450 loss 0.8588 1.57s/step open-ended peak 1.84 GB
+[  1721.03s] step 475 loss 0.8964 1.57s/step open-ended peak 1.84 GB
+[  1758.89s] step 500 loss 0.9384 1.57s/step open-ended peak 1.84 GB
+[  1800.65s] step 525 loss 0.6715 1.57s/step open-ended peak 1.84 GB
+[  1840.63s] step 550 loss 0.9652 1.57s/step open-ended peak 1.84 GB
+[  1879.80s] step 575 loss 0.7616 1.57s/step open-ended peak 1.84 GB
+[  1918.66s] step 600 loss 0.3158 1.57s/step open-ended peak 1.84 GB
+[  1958.13s] step 625 loss 0.6205 1.57s/step open-ended peak 1.84 GB
+[  1994.88s] step 650 loss 0.6015 1.57s/step open-ended peak 1.84 GB
+[  2033.22s] step 675 loss 0.6480 1.57s/step open-ended peak 1.84 GB
+[  2072.26s] step 700 loss 0.7780 1.57s/step open-ended peak 1.84 GB
+[  2109.95s] step 725 loss 0.4201 1.56s/step open-ended peak 1.84 GB
+[  2148.70s] step 750 loss 0.5557 1.56s/step open-ended peak 1.84 GB
+[  2188.50s] step 775 loss 0.9975 1.56s/step open-ended peak 1.85 GB
+[  2229.95s] step 800 loss 0.4871 1.57s/step open-ended peak 1.85 GB
+[  2270.86s] step 825 loss 0.6094 1.57s/step open-ended peak 1.85 GB
+[  2309.29s] step 850 loss 0.5964 1.57s/step open-ended peak 1.86 GB
+[  2346.88s] step 875 loss 0.5417 1.57s/step open-ended peak 1.86 GB
+[  2386.17s] step 900 loss 0.3781 1.57s/step open-ended peak 1.86 GB
+[  2424.66s] step 925 loss 0.4827 1.57s/step open-ended peak 1.86 GB
+[  2464.09s] step 950 loss 0.5670 1.57s/step open-ended peak 1.86 GB
+[  2503.73s] step 975 loss 0.3570 1.57s/step open-ended peak 1.86 GB
+[  2543.53s] step 1000 loss 0.2998 1.57s/step open-ended peak 1.86 GB
+[  2744.56s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/rerank-full
+[  2744.58s] Adapter saved successfully
+[  2744.58s] step 1000: held-out top-1 0.740, new best, saved
+[  2744.61s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/rerank-full/snapshots/step-0001000
+[  2744.62s] Adapter saved successfully
+[  2782.73s] step 1025 loss 0.5982 1.76s/step open-ended peak 1.89 GB
+[  2822.62s] step 1050 loss 0.2832 1.76s/step open-ended peak 1.89 GB
+[  2863.38s] step 1075 loss 0.3569 1.76s/step open-ended peak 1.89 GB
+[  2903.38s] step 1100 loss 0.5243 1.75s/step open-ended peak 1.89 GB
+[  2943.66s] step 1125 loss 0.2950 1.75s/step open-ended peak 1.89 GB
+[  2982.68s] step 1150 loss 0.4753 1.74s/step open-ended peak 1.89 GB
+[  3021.67s] step 1175 loss 0.2902 1.74s/step open-ended peak 1.89 GB
+[  3061.05s] step 1200 loss 0.3440 1.74s/step open-ended peak 1.89 GB
+[  3100.79s] step 1225 loss 0.6231 1.73s/step open-ended peak 1.89 GB
+[  3139.79s] step 1250 loss 0.5813 1.73s/step open-ended peak 1.89 GB
+[  3179.78s] step 1275 loss 0.2145 1.73s/step open-ended peak 1.89 GB
+[  3220.79s] step 1300 loss 0.1784 1.73s/step open-ended peak 1.89 GB
+[  3262.02s] step 1325 loss 0.4069 1.73s/step open-ended peak 1.89 GB
+[  3299.10s] step 1350 loss 0.7539 1.72s/step open-ended peak 1.89 GB
+[  3339.30s] step 1375 loss 0.2206 1.72s/step open-ended peak 1.89 GB
+[  3376.74s] step 1400 loss 1.7548 1.71s/step open-ended peak 1.89 GB
+[  3415.56s] step 1425 loss 0.9907 1.71s/step open-ended peak 1.89 GB
+[  3454.69s] step 1450 loss 0.5773 1.71s/step open-ended peak 1.89 GB
+[  3493.33s] step 1475 loss 0.5766 1.71s/step open-ended peak 1.89 GB
+[  3534.99s] step 1500 loss 0.2669 1.71s/step open-ended peak 1.89 GB
+[  3574.45s] step 1525 loss 0.8644 1.70s/step open-ended peak 1.89 GB
+[  3614.55s] step 1550 loss 0.8236 1.70s/step open-ended peak 1.89 GB
+[  3652.45s] step 1575 loss 0.4401 1.70s/step open-ended peak 1.89 GB
+[  3691.64s] step 1600 loss 0.5227 1.70s/step open-ended peak 1.89 GB
+[  3731.24s] step 1625 loss 0.5317 1.70s/step open-ended peak 1.89 GB
+[  3769.58s] step 1650 loss 0.4132 1.69s/step open-ended peak 1.89 GB
+[  3807.62s] step 1675 loss 0.6594 1.69s/step open-ended peak 1.89 GB
+[  3844.77s] step 1700 loss 0.6082 1.69s/step open-ended peak 1.89 GB
+[  3883.69s] step 1725 loss 0.4699 1.69s/step open-ended peak 1.89 GB
+[  3923.71s] step 1750 loss 0.5937 1.68s/step open-ended peak 1.89 GB
+[  3960.99s] step 1775 loss 0.2878 1.68s/step open-ended peak 1.89 GB
+[  3998.55s] step 1800 loss 0.1625 1.68s/step open-ended peak 1.89 GB
+[  4037.09s] step 1825 loss 0.5618 1.68s/step open-ended peak 1.89 GB
+[  4075.03s] step 1850 loss 0.4139 1.68s/step open-ended peak 1.89 GB
+[  4115.08s] step 1875 loss 0.4558 1.67s/step open-ended peak 1.89 GB
+[  4154.39s] step 1900 loss 0.3143 1.67s/step open-ended peak 1.89 GB
+[  4191.89s] step 1925 loss 0.4856 1.67s/step open-ended peak 1.89 GB
+[  4230.82s] step 1950 loss 0.2864 1.67s/step open-ended peak 1.89 GB
+[  4269.77s] step 1975 loss 0.1943 1.67s/step open-ended peak 1.89 GB
+[  4310.20s] step 2000 loss 0.3358 1.67s/step open-ended peak 1.89 GB
+[  4511.09s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/rerank-full
+[  4511.11s] Adapter saved successfully
+[  4511.11s] step 2000: held-out top-1 0.754, new best, saved
+[  4511.14s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/rerank-full/snapshots/step-0002000
+[  4511.14s] Adapter saved successfully
+[  4548.33s] step 2025 loss 0.2223 1.76s/step open-ended peak 1.90 GB
+[  4589.35s] step 2050 loss 0.6256 1.76s/step open-ended peak 1.90 GB
+[  4629.79s] step 2075 loss 0.3786 1.76s/step open-ended peak 1.90 GB
+[  4667.80s] step 2100 loss 0.5717 1.76s/step open-ended peak 1.90 GB
+[  4706.36s] step 2125 loss 0.6278 1.76s/step open-ended peak 1.90 GB
+[  4747.50s] step 2150 loss 0.2944 1.75s/step open-ended peak 1.90 GB
+[  4788.85s] step 2175 loss 0.3119 1.75s/step open-ended peak 1.90 GB
+[  4826.82s] step 2200 loss 0.6878 1.75s/step open-ended peak 1.90 GB
+[  4866.27s] step 2225 loss 0.3106 1.75s/step open-ended peak 1.90 GB
+[  4908.11s] step 2250 loss 0.2900 1.75s/step open-ended peak 1.90 GB
+[  4946.24s] step 2275 loss 0.3201 1.75s/step open-ended peak 1.90 GB
+[  4985.82s] step 2300 loss 0.1449 1.74s/step open-ended peak 1.90 GB
+[  5026.14s] step 2325 loss 0.3996 1.74s/step open-ended peak 1.90 GB
+[  5066.14s] step 2350 loss 0.3158 1.74s/step open-ended peak 1.90 GB
+[  5102.85s] step 2375 loss 0.4947 1.74s/step open-ended peak 1.90 GB
+[  5142.21s] step 2400 loss 0.3575 1.74s/step open-ended peak 1.90 GB
+[  5183.89s] step 2425 loss 0.1198 1.74s/step open-ended peak 1.90 GB
+[  5223.57s] step 2450 loss 0.2475 1.73s/step open-ended peak 1.90 GB
+[  5264.13s] step 2475 loss 0.0527 1.73s/step open-ended peak 1.90 GB
+[  5303.80s] step 2500 loss 0.2696 1.73s/step open-ended peak 1.90 GB
+[  5342.19s] step 2525 loss 0.3513 1.73s/step open-ended peak 1.90 GB
+[  5379.82s] step 2550 loss 0.4239 1.73s/step open-ended peak 1.90 GB
+[  5421.14s] step 2575 loss 0.3696 1.73s/step open-ended peak 1.90 GB
+[  5460.45s] step 2600 loss 0.1987 1.72s/step open-ended peak 1.90 GB
+[  5498.62s] step 2625 loss 0.2168 1.72s/step open-ended peak 1.90 GB
+[  5538.61s] step 2650 loss 0.0891 1.72s/step open-ended peak 1.90 GB
+[  5576.81s] step 2675 loss 0.3065 1.72s/step open-ended peak 1.90 GB
+[  5614.93s] step 2700 loss 0.2712 1.72s/step open-ended peak 1.90 GB
+[  5654.46s] step 2725 loss 0.2177 1.72s/step open-ended peak 1.90 GB
+[  5691.21s] step 2750 loss 0.4566 1.71s/step open-ended peak 1.90 GB
+[  5730.45s] step 2775 loss 0.5542 1.71s/step open-ended peak 1.90 GB
+[  5769.07s] step 2800 loss 0.2719 1.71s/step open-ended peak 1.90 GB
+[  5809.98s] step 2825 loss 0.0038 1.71s/step open-ended peak 1.90 GB
+[  5848.60s] step 2850 loss 0.5094 1.71s/step open-ended peak 1.90 GB
+[  5886.97s] step 2875 loss 0.2807 1.71s/step open-ended peak 1.90 GB
+[  5925.72s] step 2900 loss 0.3858 1.71s/step open-ended peak 1.90 GB
+[  5965.45s] step 2925 loss 0.2911 1.71s/step open-ended peak 1.90 GB
+[  6005.59s] step 2950 loss 0.1818 1.70s/step open-ended peak 1.90 GB
+[  6045.98s] step 2975 loss 0.1433 1.70s/step open-ended peak 1.90 GB
+[  6083.99s] step 3000 loss 0.4707 1.70s/step open-ended peak 1.90 GB
+[  6284.83s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/rerank-full
+[  6284.84s] Adapter saved successfully
+[  6284.84s] step 3000: held-out top-1 0.777, new best, saved
+[  6284.87s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/rerank-full/snapshots/step-0003000
+[  6284.88s] Adapter saved successfully
+[  6323.48s] step 3025 loss 0.4016 1.77s/step open-ended peak 1.90 GB
+[  6364.55s] step 3050 loss 0.3232 1.77s/step open-ended peak 1.90 GB
+[  6405.64s] step 3075 loss 0.2239 1.77s/step open-ended peak 1.90 GB
+[  6444.20s] step 3100 loss 0.2486 1.76s/step open-ended peak 1.90 GB
+[  6483.96s] step 3125 loss 0.4656 1.76s/step open-ended peak 1.90 GB
+[  6523.70s] step 3150 loss 0.3100 1.76s/step open-ended peak 1.90 GB
+[  6565.23s] step 3175 loss 0.2571 1.76s/step open-ended peak 1.90 GB
+[  6604.33s] step 3200 loss 0.5032 1.76s/step open-ended peak 1.90 GB
+[  6644.64s] step 3225 loss 0.4740 1.76s/step open-ended peak 1.90 GB
+[  6683.38s] step 3250 loss 0.2313 1.76s/step open-ended peak 1.90 GB
+[  6722.81s] step 3275 loss 0.1194 1.75s/step open-ended peak 1.90 GB
+[  6760.92s] step 3300 loss 0.9168 1.75s/step open-ended peak 1.90 GB
+[  6798.06s] step 3325 loss 0.3420 1.75s/step open-ended peak 1.90 GB
+[  6838.74s] step 3350 loss 0.1607 1.75s/step open-ended peak 1.90 GB
+[  6877.06s] step 3375 loss 0.3390 1.75s/step open-ended peak 1.90 GB
+[  6915.39s] step 3400 loss 0.4929 1.75s/step open-ended peak 1.90 GB
+[  6952.60s] step 3425 loss 0.1574 1.75s/step open-ended peak 1.90 GB
+[  6992.84s] step 3450 loss 0.0892 1.74s/step open-ended peak 1.90 GB
+[  7031.06s] step 3475 loss 0.6190 1.74s/step open-ended peak 1.90 GB
+[  7070.97s] step 3500 loss 0.3704 1.74s/step open-ended peak 1.90 GB
+[  7112.22s] step 3525 loss 0.4511 1.74s/step open-ended peak 1.90 GB
+[  7151.75s] step 3550 loss 0.2866 1.74s/step open-ended peak 1.90 GB
+[  7190.76s] step 3575 loss 0.4007 1.74s/step open-ended peak 1.90 GB
+[  7229.61s] step 3600 loss 0.2849 1.74s/step open-ended peak 1.90 GB
+[  7267.23s] step 3625 loss 0.8233 1.74s/step open-ended peak 1.90 GB
+[  7307.23s] step 3650 loss 0.2629 1.73s/step open-ended peak 1.90 GB
+[  7347.07s] step 3675 loss 0.1516 1.73s/step open-ended peak 1.90 GB
+[  7386.07s] step 3700 loss 0.2740 1.73s/step open-ended peak 1.90 GB
+[  7424.86s] step 3725 loss 0.3428 1.73s/step open-ended peak 1.90 GB
+[  7465.32s] step 3750 loss 0.5540 1.73s/step open-ended peak 1.90 GB
+[  7505.90s] step 3775 loss 0.2703 1.73s/step open-ended peak 1.90 GB
+[  7546.04s] step 3800 loss 0.5897 1.73s/step open-ended peak 1.90 GB
+[  7586.37s] step 3825 loss 0.1743 1.73s/step open-ended peak 1.90 GB
+[  7625.17s] step 3850 loss 0.4108 1.73s/step open-ended peak 1.90 GB
+[  7664.25s] step 3875 loss 0.2419 1.73s/step open-ended peak 1.90 GB
+[  7703.45s] step 3900 loss 0.2712 1.73s/step open-ended peak 1.90 GB
+[  7741.93s] step 3925 loss 0.3417 1.72s/step open-ended peak 1.90 GB
+[  7783.39s] step 3950 loss 0.3719 1.72s/step open-ended peak 1.90 GB
+[  7822.57s] step 3975 loss 0.3346 1.72s/step open-ended peak 1.90 GB
+[  7863.69s] step 4000 loss 0.1256 1.72s/step open-ended peak 1.90 GB
+[  8064.53s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/rerank-full
+[  8064.55s] Adapter saved successfully
+[  8064.55s] step 4000: held-out top-1 0.788, new best, saved
+[  8064.58s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/rerank-full/snapshots/step-0004000
+[  8064.59s] Adapter saved successfully
+[  8102.63s] step 4025 loss 0.3569 1.77s/step open-ended peak 1.90 GB
+[  8139.23s] step 4050 loss 0.6086 1.77s/step open-ended peak 1.90 GB
+[  8178.22s] step 4075 loss 0.2059 1.77s/step open-ended peak 1.90 GB
+[  8217.94s] step 4100 loss 0.1544 1.77s/step open-ended peak 1.90 GB
+[  8256.31s] step 4125 loss 0.3288 1.76s/step open-ended peak 1.90 GB
+[  8295.63s] step 4150 loss 0.2263 1.76s/step open-ended peak 1.90 GB
+[  8335.46s] step 4175 loss 0.5085 1.76s/step open-ended peak 1.90 GB
+[  8374.04s] step 4200 loss 0.2785 1.76s/step open-ended peak 1.90 GB
+[  8411.00s] step 4225 loss 0.3960 1.76s/step open-ended peak 1.90 GB
+[  8449.55s] step 4250 loss 0.2277 1.76s/step open-ended peak 1.90 GB
+[  8487.79s] step 4275 loss 0.2786 1.76s/step open-ended peak 1.90 GB
+[  8528.34s] step 4300 loss 0.1210 1.76s/step open-ended peak 1.90 GB
+[  8569.54s] step 4325 loss 0.0637 1.76s/step open-ended peak 1.90 GB
+[  8607.36s] step 4350 loss 0.7663 1.75s/step open-ended peak 1.90 GB
+[  8647.12s] step 4375 loss 0.5104 1.75s/step open-ended peak 1.90 GB
+[  8687.19s] step 4400 loss 0.1795 1.75s/step open-ended peak 1.90 GB
+[  8724.81s] step 4425 loss 0.5025 1.75s/step open-ended peak 1.90 GB
+[  8762.80s] step 4450 loss 0.2143 1.75s/step open-ended peak 1.90 GB
+[  8801.49s] step 4475 loss 0.5943 1.75s/step open-ended peak 1.90 GB
+[  8841.78s] step 4500 loss 0.3712 1.75s/step open-ended peak 1.90 GB
+[  8882.37s] step 4525 loss 0.4210 1.75s/step open-ended peak 1.90 GB
+[  8922.51s] step 4550 loss 0.3614 1.75s/step open-ended peak 1.90 GB
+[  8961.31s] step 4575 loss 0.5491 1.75s/step open-ended peak 1.90 GB
+[  9000.04s] step 4600 loss 0.2161 1.74s/step open-ended peak 1.90 GB
+[  9037.83s] step 4625 loss 0.2703 1.74s/step open-ended peak 1.90 GB
+[  9077.36s] step 4650 loss 0.4758 1.74s/step open-ended peak 1.90 GB
+[  9115.70s] step 4675 loss 0.5064 1.74s/step open-ended peak 1.90 GB
+[  9157.61s] step 4700 loss 0.2092 1.74s/step open-ended peak 1.90 GB
+[  9196.59s] step 4725 loss 0.2094 1.74s/step open-ended peak 1.90 GB
+[  9236.12s] step 4750 loss 0.3052 1.74s/step open-ended peak 1.90 GB
+[  9275.36s] step 4775 loss 0.1516 1.74s/step open-ended peak 1.90 GB
+[  9313.44s] step 4800 loss 0.5518 1.74s/step open-ended peak 1.90 GB
+[  9352.91s] step 4825 loss 0.3234 1.74s/step open-ended peak 1.90 GB
+[  9391.62s] step 4850 loss 0.1793 1.74s/step open-ended peak 1.90 GB
+[  9430.43s] step 4875 loss 0.3421 1.73s/step open-ended peak 1.90 GB
+[  9471.09s] step 4900 loss 0.0478 1.73s/step open-ended peak 1.90 GB
+[  9510.13s] step 4925 loss 0.0855 1.73s/step open-ended peak 1.90 GB
+[  9548.57s] step 4950 loss 0.4446 1.73s/step open-ended peak 1.90 GB
+[  9587.33s] step 4975 loss 0.2208 1.73s/step open-ended peak 1.90 GB
+[  9626.21s] step 5000 loss 0.3310 1.73s/step open-ended peak 1.90 GB
+[  9842.86s] step 5000: held-out top-1 0.742, best 0.788
+[  9842.90s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/rerank-full/snapshots/step-0005000
+[  9842.90s] Adapter saved successfully
+[  9893.17s] step 5025 loss 0.4493 1.77s/step open-ended peak 1.90 GB
+[  9934.88s] step 5050 loss 0.2626 1.77s/step open-ended peak 1.90 GB
+[  9974.07s] step 5075 loss 0.5304 1.77s/step open-ended peak 1.90 GB
+[ 10011.99s] step 5100 loss 0.1657 1.77s/step open-ended peak 1.90 GB
+[ 10050.58s] step 5125 loss 0.2521 1.77s/step open-ended peak 1.90 GB
+[ 10090.11s] step 5150 loss 0.2670 1.77s/step open-ended peak 1.90 GB
+[ 10128.34s] step 5175 loss 0.4101 1.77s/step open-ended peak 1.90 GB
+[ 10167.21s] step 5200 loss 0.3089 1.77s/step open-ended peak 1.90 GB
+[ 10204.81s] step 5225 loss 0.4583 1.77s/step open-ended peak 1.90 GB
+[ 10245.01s] step 5250 loss 0.2696 1.77s/step open-ended peak 1.90 GB
+[ 10284.53s] step 5275 loss 0.3724 1.76s/step open-ended peak 1.90 GB
+[ 10324.40s] step 5300 loss 0.1858 1.76s/step open-ended peak 1.90 GB
+[ 10364.22s] step 5325 loss 0.1563 1.76s/step open-ended peak 1.90 GB
+[ 10403.46s] step 5350 loss 0.5901 1.76s/step open-ended peak 1.90 GB
+[ 10442.89s] step 5375 loss 0.2337 1.76s/step open-ended peak 1.90 GB
+[ 10484.60s] step 5400 loss 0.3395 1.76s/step open-ended peak 1.90 GB
+[ 10525.03s] step 5425 loss 0.1952 1.76s/step open-ended peak 1.90 GB
+[ 10563.04s] step 5450 loss 0.1514 1.76s/step open-ended peak 1.90 GB
+[ 10601.73s] step 5475 loss 0.2543 1.76s/step open-ended peak 1.90 GB
+[ 10639.54s] step 5500 loss 0.3474 1.76s/step open-ended peak 1.90 GB
+[ 10679.06s] step 5525 loss 0.8398 1.76s/step open-ended peak 1.90 GB
+[ 10716.62s] step 5550 loss 0.7645 1.76s/step open-ended peak 1.90 GB
+[ 10757.01s] step 5575 loss 0.3824 1.75s/step open-ended peak 1.90 GB
+[ 10796.89s] step 5600 loss 0.3895 1.75s/step open-ended peak 1.90 GB
+[ 10835.86s] step 5625 loss 0.2727 1.75s/step open-ended peak 1.90 GB
+[ 10873.02s] step 5650 loss 0.2788 1.75s/step open-ended peak 1.90 GB
+[ 10914.01s] step 5675 loss 0.4183 1.75s/step open-ended peak 1.90 GB
+[ 10952.81s] step 5700 loss 0.3872 1.75s/step open-ended peak 1.90 GB
+[ 10990.96s] step 5725 loss 0.1549 1.75s/step open-ended peak 1.90 GB
+[ 11030.30s] step 5750 loss 0.4653 1.75s/step open-ended peak 1.90 GB
+[ 11071.54s] step 5775 loss 0.1376 1.75s/step open-ended peak 1.90 GB
+[ 11111.95s] step 5800 loss 0.1867 1.75s/step open-ended peak 1.90 GB
+[ 11151.68s] step 5825 loss 0.7673 1.75s/step open-ended peak 1.90 GB
+[ 11189.61s] step 5850 loss 0.3470 1.75s/step open-ended peak 1.90 GB
+[ 11227.86s] step 5875 loss 0.5115 1.75s/step open-ended peak 1.90 GB
+[ 11267.48s] step 5900 loss 0.3714 1.74s/step open-ended peak 1.90 GB
+[ 11306.39s] step 5925 loss 0.4876 1.74s/step open-ended peak 1.90 GB
+[ 11344.21s] step 5950 loss 0.5496 1.74s/step open-ended peak 1.90 GB
+[ 11383.27s] step 5975 loss 0.6180 1.74s/step open-ended peak 1.90 GB
+[ 11423.37s] step 6000 loss 0.3925 1.74s/step open-ended peak 1.90 GB
+[ 11624.15s] step 6000: held-out top-1 0.772, best 0.788
+[ 11624.18s] Saving adapter to /Users/tomastaraba/.cache/euromince-search/rerank-full/snapshots/step-0006000
+[ 11624.19s] Adapter saved successfully
+[ 11664.17s] step 6025 loss 0.6776 1.77s/step open-ended peak 1.90 GB
+[ 11703.38s] step 6050 loss 0.4069 1.77s/step open-ended peak 1.90 GB
+[ 11741.68s] step 6075 loss 0.2261 1.77s/step open-ended peak 1.90 GB
+[ 11790.36s] step 6100 loss 0.3529 1.77s/step open-ended peak 1.90 GB
+[ 11843.30s] step 6125 loss 0.3331 1.77s/step open-ended peak 1.90 GB
+[ 11894.93s] step 6150 loss 0.1080 1.78s/step open-ended peak 1.90 GB
+[ 11951.10s] step 6175 loss 0.1050 1.78s/step open-ended peak 1.90 GB
+[ 12013.10s] step 6200 loss 0.3548 1.78s/step open-ended peak 1.90 GB
+[ 12091.98s] step 6225 loss 0.5158 1.79s/step open-ended peak 1.90 GB
+[ 12151.09s] step 6250 loss 0.5348 1.79s/step open-ended peak 1.90 GB
+[ 12203.93s] step 6275 loss 0.4185 1.79s/step open-ended peak 1.90 GB

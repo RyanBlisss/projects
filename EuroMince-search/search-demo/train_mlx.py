@@ -7,6 +7,7 @@ Includes timestamped progress logging to identify slow or stalled stages.
 """
 
 import argparse
+import itertools
 import json
 import math
 import os
@@ -18,8 +19,9 @@ import time
 import mlx.core as mx
 import mlx.nn as nn
 import mlx.optimizers as optim
-from mlx.utils import tree_flatten
+from mlx.utils import tree_flatten, tree_unflatten
 from mlx_lm import load
+from mlx_lm.tuner.trainer import grad_checkpoint
 from mlx_lm.tuner.utils import linear_to_lora_layers
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -29,6 +31,10 @@ from make_pairs import encode, read_rows  # noqa: E402
 
 
 DEFAULT_ADAPTER = os.path.expanduser("~/.cache/euromince-search/mlx-adapter")
+
+# Total step count for a run with no end (--epochs 0). The learning rate decays over this horizon,
+# so after warmup it stays at its peak for any run that is stopped in practice.
+OPEN_ENDED = 10**9
 
 LORA_KEYS = [
     "self_attn.q_proj",
@@ -66,15 +72,19 @@ def show_progress(epoch, epochs, step, total, loss, rate, peak):
     """Redraw one status line in place. Does nothing when stderr is not a terminal."""
     if not sys.stderr.isatty():
         return
-    width = 30
-    filled = width * step // total
-    bar = "#" * filled + "-" * (width - filled)
-    eta = fmt_duration(rate * (total - step))
-    sys.stderr.write(
-        f"\r[{bar}] {step}/{total} epoch {epoch}/{epochs} "
-        f"loss {loss:.3f} {rate:.2f}s/step ETA {eta} "
-        f"peak {peak / 2**30:.2f} GB\033[K"
-    )
+    if total >= OPEN_ENDED:
+        where = f"step {step} epoch {epoch}"
+        tail = f"loss {loss:.3f} {rate:.2f}s/step peak {peak / 2**30:.2f} GB"
+    else:
+        width = 30
+        filled = width * step // total
+        bar = "#" * filled + "-" * (width - filled)
+        where = f"[{bar}] {step}/{total} epoch {epoch}/{epochs}"
+        tail = (
+            f"loss {loss:.3f} {rate:.2f}s/step ETA {fmt_duration(rate * (total - step))} "
+            f"peak {peak / 2**30:.2f} GB"
+        )
+    sys.stderr.write(f"\r{where} {tail}\033[K")
     sys.stderr.flush()
 
 
@@ -349,6 +359,26 @@ def main(argv=None):
         default=0,
     )
 
+    parser.add_argument(
+        "--gpu-share",
+        type=float,
+        default=0.6,
+        help="share of wall time the GPU may train; the rest it sleeps so the Mac stays responsive",
+    )
+
+    parser.add_argument(
+        "--checkpoint-every",
+        type=int,
+        default=500,
+        help="every N steps, write a resumable checkpoint and keep an adapter snapshot",
+    )
+
+    parser.add_argument(
+        "--resume",
+        action="store_true",
+        help="continue from the checkpoint in --out/checkpoint",
+    )
+
     args = parser.parse_args(argv)
 
     log("=" * 65)
@@ -374,7 +404,7 @@ def main(argv=None):
     log("Configuring MLX memory limits")
 
     mx.set_memory_limit(cap)
-    mx.set_cache_limit(cap // 4)
+    mx.set_cache_limit(min(cap // 4, 512 * 2**20))
 
     rng = random.Random(args.seed)
     mx.random.seed(args.seed)
@@ -438,6 +468,9 @@ def main(argv=None):
 
     log(f"LoRA injection completed in {time.time() - stage_started:.2f}s")
 
+    # Recompute each layer's activations during the backward pass instead of storing them,
+    # so training stays under the memory cap.
+    grad_checkpoint(model.layers[0])
     model.train()
 
     trainable = sum(v.size for _, v in tree_flatten(model.trainable_parameters()))
@@ -465,6 +498,9 @@ def main(argv=None):
     val_rows = []
     if args.val:
         val_rows = read_rows(args.val)
+        # eval_search.py scores 200 rows of this file, so checkpoint selection must not use them.
+        scored = {(r["product_id"], r["query"]) for r in random.Random(0).sample(val_rows, 200)}
+        val_rows = [r for r in val_rows if (r["product_id"], r["query"]) not in scored]
         if args.val_limit and len(val_rows) > args.val_limit:
             val_rows = random.Random(args.seed).sample(val_rows, args.val_limit)
         trained = {row["product_id"] for row in rows}
@@ -494,7 +530,7 @@ def main(argv=None):
 
     steps_per_epoch = math.ceil(len(examples) / args.batch_size)
 
-    total = steps_per_epoch * args.epochs
+    total = steps_per_epoch * args.epochs if args.epochs else OPEN_ENDED
 
     if args.max_steps:
         total = min(total, args.max_steps)
@@ -542,11 +578,41 @@ def main(argv=None):
     # -------------------------------------------------------------
 
     step = 0
-    started = time.time()
+    best = None  # (exact share, -loss, step) of the best checkpoint so far
+    checkpoint_dir = os.path.join(args.out, "checkpoint")
+    if args.resume and os.path.exists(os.path.join(checkpoint_dir, "state.json")):
+        with open(os.path.join(checkpoint_dir, "state.json")) as f:
+            state = json.load(f)
+        model.load_weights(os.path.join(checkpoint_dir, "adapters.safetensors"), strict=False)
+        optimizer.init(model.trainable_parameters())
+        optimizer.state = tree_unflatten(
+            list(mx.load(os.path.join(checkpoint_dir, "optimizer.safetensors")).items())
+        )
+        step = state["step"]
+        best = tuple(state["best"]) if state["best"] else None
+        log(f"Resumed after step {step}, best so far {best}")
+    first_step = step
+
+    def save_checkpoint():
+        """Resumable state, overwritten each time, plus an adapter snapshot that is kept."""
+        os.makedirs(checkpoint_dir, exist_ok=True)
+        mx.save_safetensors(
+            os.path.join(checkpoint_dir, "adapters.safetensors"),
+            dict(tree_flatten(model.trainable_parameters())),
+        )
+        mx.save_safetensors(
+            os.path.join(checkpoint_dir, "optimizer.safetensors"),
+            dict(tree_flatten(optimizer.state)),
+        )
+        with open(os.path.join(checkpoint_dir, "state.json"), "w") as f:
+            json.dump({"step": step, "best": list(best) if best else None, "total": total}, f)
+        save_adapter(
+            model, os.path.join(args.out, "snapshots", f"step-{step:07d}"), args.lora_layers, lora_config
+        )
+
     running = 0.0
     window = 0
     stop_requested = []
-    best = None  # (exact share, -loss, step) of the best checkpoint so far
 
     def request_stop(signum, frame):
         # The first Ctrl+C finishes the current step and saves. A second one exits at once.
@@ -556,26 +622,40 @@ def main(argv=None):
         log("Stop requested. Saving after the current step (press Ctrl+C again to quit now).")
 
     signal.signal(signal.SIGINT, request_stop)
+    signal.signal(signal.SIGTERM, request_stop)
 
     log("=" * 65)
     log("STARTING TRAINING")
     log("=" * 65)
 
-    for epoch in range(args.epochs):
-        log(f"Starting epoch {epoch + 1}/{args.epochs}")
+    started = time.time()
+    epochs_to_run = itertools.count() if args.epochs == 0 else range(args.epochs)
+    for epoch in epochs_to_run:
+        if step >= total or stop_requested:
+            break
+        if (epoch + 1) * steps_per_epoch <= step:
+            continue  # trained before the checkpoint, so skip the whole epoch
+        skip = step - epoch * steps_per_epoch  # batches of this epoch already trained
+        label = f"{epoch + 1}" if args.epochs == 0 else f"{epoch + 1}/{args.epochs}"
+        log(f"Starting epoch {label}")
 
         epoch_started = time.time()
 
+        # Each epoch has its own shuffle, seeded by the epoch number, so a resumed run
+        # sees the same batches in the same order.
         epoch_batches = batches(
             examples,
             args.batch_size,
             tok.pad_token_id,
-            rng,
+            random.Random(args.seed * 1000003 + epoch),
             longest_first=(epoch == 0),
         )
 
-        for inputs, positions, targets in epoch_batches:
-            if step == 0:
+        for index, (inputs, positions, targets) in enumerate(epoch_batches):
+            if index < skip:
+                continue
+
+            if step == first_step:
                 log(
                     f"First batch shapes: "
                     f"inputs={inputs.shape}, "
@@ -594,7 +674,7 @@ def main(argv=None):
                 targets,
             )
 
-            if step == 0:
+            if step == first_step:
                 log(
                     "First forward/backward pass completed in "
                     f"{time.time() - batch_started:.2f}s"
@@ -613,6 +693,10 @@ def main(argv=None):
             running += loss.item()
             window += 1
 
+            if args.gpu_share < 1:
+                busy = time.time() - batch_started
+                time.sleep(busy * (1 - args.gpu_share) / args.gpu_share)
+
             peak = mx.get_peak_memory()
 
             if peak > cap:
@@ -624,17 +708,20 @@ def main(argv=None):
 
                 sys.exit(2)
 
-            rate = (time.time() - started) / step
+            rate = (time.time() - started) / (step - first_step)
 
             show_progress(epoch + 1, args.epochs, step, total, running / window, rate, peak)
 
-            if step % args.log_every == 0 or step == 1:
+            if step % args.log_every == 0 or step == first_step + 1:
+                open_ended = total >= OPEN_ENDED
+                where = f"Step {step}" if open_ended else f"Step {step}/{total}"
+                eta = "open-ended" if open_ended else f"ETA {fmt_duration(rate * (total - step))}"
                 log(
-                    f"Epoch {epoch + 1}/{args.epochs} | "
-                    f"Step {step}/{total} | "
+                    f"Epoch {label} | "
+                    f"{where} | "
                     f"Loss {running / window:.4f} | "
                     f"{rate:.2f}s/step | "
-                    f"ETA {fmt_duration(rate * (total - step))} | "
+                    f"{eta} | "
                     f"Peak GPU {peak / 2**30:.2f} GB"
                 )
 
@@ -644,13 +731,13 @@ def main(argv=None):
             if val_examples and step % args.eval_every == 0 and step < total:
                 best = check_checkpoint(model, tok, val_examples, args, lora_config, step, best)
 
+            if step % args.checkpoint_every == 0:
+                save_checkpoint()
+
             if step >= total or stop_requested:
                 break
 
-        log(f"Epoch {epoch + 1} completed in {time.time() - epoch_started:.2f}s")
-
-        if step >= total or stop_requested:
-            break
+        log(f"Epoch {label} completed in {time.time() - epoch_started:.2f}s")
 
     # -------------------------------------------------------------
     # Save adapter
@@ -662,9 +749,11 @@ def main(argv=None):
 
     if val_examples:
         best = check_checkpoint(model, tok, val_examples, args, lora_config, step, best)
+        save_checkpoint()
         save_adapter(model, f"{args.out}-last", args.lora_layers, lora_config)
         log(f"Best checkpoint: step {best[2]}, in {args.out}. Final weights: {args.out}-last")
     else:
+        save_checkpoint()
         save_adapter(model, args.out, args.lora_layers, lora_config)
 
     log(f"Finished {step} steps in {time.time() - started:.2f}s")

@@ -1,6 +1,6 @@
 // Builds public/coins.json from the catalog in ../data. One coin per product ID, first copy wins,
 // the same rule make_pairs.py uses.
-import { mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, readdirSync, symlinkSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -26,3 +26,11 @@ for (const file of readdirSync(dataDir).filter((f) => f.endsWith(".json")).sort(
 mkdirSync(dirname(outFile), { recursive: true });
 writeFileSync(outFile, JSON.stringify(coins));
 console.log(`wrote ${coins.length} coins to ${outFile}`);
+
+// Coin photos from the crawl, served as /images/<product id>-1.jpg. A symlink, so the 686 MB
+// of photos are not copied.
+const imagesLink = join(here, "..", "public", "images");
+if (!existsSync(imagesLink)) {
+  symlinkSync(join(here, "..", "..", "raw", "images"), imagesLink, "dir");
+  console.log(`linked ${imagesLink} to raw/images`);
+}

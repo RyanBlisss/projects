@@ -1,0 +1,21 @@
+config: Config(bm25_n=50, bm25_features='denomination,fuzzy,dictionary', generator_k=20, pool_gen=10, pool_bm25=10, card='name_desc', gen_base='Qwen/Qwen2.5-0.5B', gen_adapter='/Users/tomastaraba/.cache/euromince-search/mlx-adapter', rerank_base='Qwen/Qwen2.5-0.5B-Instruct', rerank_adapter='/Users/tomastaraba/.cache/euromince-search/rerank-adapter')
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 3468.41it/s]
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 3474.16it/s]
+  peak MLX memory 2.51 GB
+  heldout 25/200  294s
+  peak MLX memory 2.51 GB
+  heldout 50/200  553s
+Traceback (most recent call last):
+  File "/Users/tomastaraba/projekty/EuroMince-search/search-demo/eval_search.py", line 365, in <module>
+    return run_wide(sets, coins, args)
+    ^^
+  File "/Users/tomastaraba/projekty/EuroMince-search/search-demo/eval_search.py", line 349, in main
+    parser.add_argument("--replay-keyword", default="full", help="plain or full BM25 in the replayed pool")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/tomastaraba/projekty/EuroMince-search/search-demo/eval_search.py", line 279, in run_wide
+    keyword = {k: [c["product_id"] for c, _ in r.search(query, depth[k])] for k, r in retrievers.items()}
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/tomastaraba/projekty/EuroMince-search/search-demo/rerank.py", line 159, in score
+    """
+    
+KeyboardInterrupt

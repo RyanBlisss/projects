@@ -1,0 +1,9 @@
+no Slovak descriptions yet; Slovak queries get English descriptions. Make them with: python translate.py --descriptions
+loading models: Config(bm25_n=50, bm25_features='denomination,fuzzy,dictionary', generator_k=20, pool_gen=10, pool_bm25=10, card='name_desc', translate=0, rerank_query='english', gen_base='Qwen/Qwen2.5-0.5B', gen_adapter='/Users/tomastaraba/.cache/euromince-search/mlx-adapter', rerank_base='Qwen/Qwen2.5-0.5B-Instruct', rerank_adapter='/Users/tomastaraba/.cache/euromince-search/rerank-adapter')
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 3503.60it/s]
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 3396.20it/s]
+listening on http://127.0.0.1:8787/api/search
+-> rerank 'silver coin with a horse'
+<- rerank 'silver coin with a horse' [en] in 2.99s (keyword 25ms, generator 1423ms, reranker 1537ms)
+-> rerank 'strieborná minca s koním'
+<- rerank 'strieborná minca s koním' [sk] in 3.65s (keyword 5ms, generator 2107ms, reranker 1537ms)

@@ -1,0 +1,60 @@
+config: Config(bm25_n=50, bm25_features='denomination,fuzzy,dictionary,country,idfcap', generator_k=20, pool_gen=10, pool_bm25=10, card='name_desc', translate=1, translator='opus', rerank_query='original', gen_base='Qwen/Qwen2.5-0.5B', gen_adapter='/Users/tomastaraba/.cache/euromince-search/gen-full', rerank_base='Qwen/Qwen2.5-0.5B-Instruct', rerank_adapter='/Users/tomastaraba/.cache/euromince-search/rerank-adapter', rerank='embed', embed_model='intfloat/multilingual-e5-base', dense_n=10, embed_fusion=1.0, cutoff_cosine=0.04, embed_gloss=1)
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 4696.87it/s]
+W1129 21:04:22.841000 63774 .venv/lib/python3.15/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 5897.74it/s]
+/Users/tomastaraba/projekty/EuroMince-search/search-demo/.venv/lib/python3.15/site-packages/transformers/models/marian/tokenization_marian.py:176: UserWarning: Recommended: pip install sacremoses.
+  warnings.warn("Recommended: pip install sacremoses.")
+Loading weights:   0%|          | 0/258 [00:00<?, ?it/s]Loading weights: 100%|██████████| 258/258 [00:00<00:00, 33021.98it/s]
+  heldout 25/200  33s
+  heldout 50/200  70s
+  heldout 75/200  104s
+  heldout 100/200  138s
+  heldout 125/200  170s
+  heldout 150/200  219s
+  heldout 175/200  255s
+  heldout 200/200  290s
+  realistic 25/287  343s
+  realistic 50/287  387s
+  realistic 75/287  426s
+  realistic 100/287  461s
+  realistic 125/287  492s
+  realistic 150/287  525s
+  realistic 175/287  553s
+  realistic 200/287  587s
+  realistic 225/287  624s
+  realistic 250/287  663s
+  realistic 275/287  707s
+heldout                n=200  top-1 0.500  top-5 0.740  MRR 0.603  pool recall 0.830
+                       embed      p50      37 ms   p95      86 ms
+                       generator  p50     736 ms   p95    1201 ms
+                       keyword    p50      28 ms   p95      52 ms
+                       reranker   p50       0 ms   p95       0 ms
+                       total      p50     803 ms   p95    1344 ms
+                       translate  p50    1838 ms   p95    1838 ms
+  heldout, unique text n=92   top-1 0.804  top-5 0.957  MRR 0.869  pool recall 0.989
+                       embed      p50      38 ms   p95      60 ms
+                       generator  p50     799 ms   p95    1177 ms
+                       keyword    p50      29 ms   p95      49 ms
+                       reranker   p50       0 ms   p95       0 ms
+                       total      p50     873 ms   p95    1289 ms
+realistic              n=287  top-1 0.753  top-5 0.934  MRR 0.835  pool recall 0.969
+                       embed      p50      33 ms   p95      44 ms
+                       generator  p50     773 ms   p95    1189 ms
+                       keyword    p50       9 ms   p95      18 ms
+                       reranker   p50       0 ms   p95       0 ms
+                       total      p50     878 ms   p95    1307 ms
+                       translate  p50     182 ms   p95     265 ms
+  realistic, sk        n=96   top-1 0.667  top-5 0.885  MRR 0.764  pool recall 0.927
+                       embed      p50      32 ms   p95      43 ms
+                       generator  p50     782 ms   p95    1115 ms
+                       keyword    p50       7 ms   p95      16 ms
+                       reranker   p50       0 ms   p95       0 ms
+                       total      p50    1010 ms   p95    1333 ms
+                       translate  p50     182 ms   p95     265 ms
+  realistic, en        n=191  top-1 0.796  top-5 0.958  MRR 0.870  pool recall 0.990
+                       embed      p50      33 ms   p95      44 ms
+                       generator  p50     758 ms   p95    1197 ms
+                       keyword    p50      11 ms   p95      18 ms
+                       reranker   p50       0 ms   p95       0 ms
+                       total      p50     808 ms   p95    1240 ms
